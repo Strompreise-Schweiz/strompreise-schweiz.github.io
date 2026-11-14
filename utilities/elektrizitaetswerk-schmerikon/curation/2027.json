@@ -1,0 +1,24 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/curation/v1.schema.json",
+  "year": 2027,
+  "overrides": [
+    {
+      "match": { "tariffName": "GP (E)", "tariffType": "electricity", "customerVoltageLevel": 0 },
+      "set": { "customerVoltageLevel": 7 },
+      "reason": "The source gives voltage level 0, which is not a valid level (2 to 7). Set to the level of the matching grid tariff GP (N) in the same file, network level 7. Not yet confirmed by the utility.",
+      "sourceUrl": "https://www.ewschmerikon.ch/fileadmin/user_upload/Tarife_Elektrizitaetswerk_Schmerikon_AG_2026-202725.08.26.json"
+    },
+    {
+      "match": { "tariffName": "LP (E)", "tariffType": "electricity", "customerVoltageLevel": 0 },
+      "set": { "customerVoltageLevel": 7 },
+      "reason": "The source gives voltage level 0, which is not a valid level (2 to 7). Set to the level of the matching grid tariff LP (N) in the same file, network level 7. Not yet confirmed by the utility.",
+      "sourceUrl": "https://www.ewschmerikon.ch/fileadmin/user_upload/Tarife_Elektrizitaetswerk_Schmerikon_AG_2026-202725.08.26.json"
+    },
+    {
+      "match": { "tariffName": "MS (E)", "tariffType": "electricity", "customerVoltageLevel": 0 },
+      "set": { "customerVoltageLevel": 5 },
+      "reason": "The source gives voltage level 0, which is not a valid level (2 to 7). Set to the level of the matching grid tariff MS (N) in the same file, network level 5. Not yet confirmed by the utility.",
+      "sourceUrl": "https://www.ewschmerikon.ch/fileadmin/user_upload/Tarife_Elektrizitaetswerk_Schmerikon_AG_2026-202725.08.26.json"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Strompreise Schweiz: hub repository
 
-Tariff data of all utilities with constant and multilevel tariffs only, maintained by the
+Tariff data of all utilities without day prices (dynamic tariffs), maintained by the
 [Strompreise Schweiz](https://github.com/Strompreise-Schweiz) initiative. Each utility has one folder.
 All logic lives in [`tariff-core`](https://github.com/Strompreise-Schweiz/tariff-core).
 
@@ -12,6 +12,7 @@ including those with their own repo:
 | Every utility | [`https://data.strompreise-schweiz.ch/index.json`](https://data.strompreise-schweiz.ch/index.json) |
 | One utility | `https://data.strompreise-schweiz.ch/<slug>/index.json` |
 | Its current tariffs | `https://data.strompreise-schweiz.ch/<slug>/tariffs/current.json` |
+| What is wrong with its data | `https://data.strompreise-schweiz.ch/<slug>/checks.json` |
 | Status of all utilities | [`https://data.strompreise-schweiz.ch/status.html`](https://data.strompreise-schweiz.ch/status.html) |
 
 The format is the VSE format with additional fields, see
@@ -20,33 +21,38 @@ The format is the VSE format with additional fields, see
 
 ## VSE conformance
 
-Whether the tariff file each utility publishes follows the [OpenAPI definitions of the VSE](https://github.com/Strompreise-Schweiz/tariff-core/tree/main/schemas/vse).
-Details in `utilities/<slug>/data/vse-conformance.json`. Add a row when adding a utility.
+Whether the yearly tariff file each utility publishes follows the [OpenAPI definitions of the VSE](https://github.com/Strompreise-Schweiz/tariff-core/tree/main/schemas/vse).
+Details in `utilities/<slug>/data/checks.json`. Add a row when adding a utility.
 
 | Utility | VSE 1.0.0 | VSE 1.0.1 |
 |---|---|---|
-| [`elektrizitaetswerk-wangen`](utilities/elektrizitaetswerk-wangen/) | [![VSE 1.0.0](https://img.shields.io/endpoint?url=https%3A%2F%2Fdata.strompreise-schweiz.ch%2Felektrizitaetswerk-wangen%2Fbadges%2Fvse-1.0.0.json)](utilities/elektrizitaetswerk-wangen/data/vse-conformance.json) | [![VSE 1.0.1](https://img.shields.io/endpoint?url=https%3A%2F%2Fdata.strompreise-schweiz.ch%2Felektrizitaetswerk-wangen%2Fbadges%2Fvse-1.0.1.json)](utilities/elektrizitaetswerk-wangen/data/vse-conformance.json) |
+| [`elektrizitaetswerk-schmerikon`](utilities/elektrizitaetswerk-schmerikon/) | [![VSE 1.0.0](https://img.shields.io/endpoint?url=https%3A%2F%2Fdata.strompreise-schweiz.ch%2Felektrizitaetswerk-schmerikon%2Fbadges%2Fvse-1.0.0.json)](utilities/elektrizitaetswerk-schmerikon/data/checks.json) | [![VSE 1.0.1](https://img.shields.io/endpoint?url=https%3A%2F%2Fdata.strompreise-schweiz.ch%2Felektrizitaetswerk-schmerikon%2Fbadges%2Fvse-1.0.1.json)](utilities/elektrizitaetswerk-schmerikon/data/checks.json) |
+| [`elektrizitaetswerk-wangen`](utilities/elektrizitaetswerk-wangen/) | [![VSE 1.0.0](https://img.shields.io/endpoint?url=https%3A%2F%2Fdata.strompreise-schweiz.ch%2Felektrizitaetswerk-wangen%2Fbadges%2Fvse-1.0.0.json)](utilities/elektrizitaetswerk-wangen/data/checks.json) | [![VSE 1.0.1](https://img.shields.io/endpoint?url=https%3A%2F%2Fdata.strompreise-schweiz.ch%2Felektrizitaetswerk-wangen%2Fbadges%2Fvse-1.0.1.json)](utilities/elektrizitaetswerk-wangen/data/checks.json) |
 
 ## Hub or own repo
 
 A utility lives in exactly one place:
 
-- **Here**, if it has constant and multilevel tariffs only. One workflow run publishes all of them.
-- **In its own repo**, if it has dynamic tariffs or maintains its data itself. Those repos are listed
-  in [`repositories.json`](repositories.json), so the overall index includes them.
+- **Here**, if it has no day prices. One workflow run publishes all of them.
+- **In its own repo**, if it has day prices (dynamic tariffs) or maintains its data itself. Those
+  repos are listed in [`repositories.json`](repositories.json), so the overall index includes them.
 
 A utility can move between the two without any URL on `data.strompreise-schweiz.ch` changing.
 See [`docs/decisions.md`](https://github.com/Strompreise-Schweiz/tariff-core/blob/main/docs/decisions.md).
 
 ## Structure
 
-| Path | Content | Who changes it |
+| Question | Place | Changed by |
 |---|---|---|
-| `utilities/<slug>/config/source.json` | Data sources | Person |
-| `utilities/<slug>/curation/<year>.json` | Corrections and product mapping, each with a reason | Person |
-| `utilities/<slug>/data/supplier.json` and logo | Details of the utility | Person |
-| `utilities/<slug>/data/**` otherwise | Generated data | GitHub Actions only |
-| `repositories.json` | Utilities with their own repo | Person |
+| Where does the data come from? | `utilities/<slug>/config/source.json` | a person |
+| What does a person change? | `utilities/<slug>/curation/<year>.json`, each change with a reason | a person |
+| What is wrong with it? | `utilities/<slug>/data/checks.json` | GitHub Actions |
+| What is published? | `utilities/<slug>/data/`: `sources/` as the utility sent it, the rest built from it | GitHub Actions |
+| Details of the utility | `utilities/<slug>/data/supplier.json` and logo | a person |
+| Utilities with their own repo | `repositories.json` | a person |
+
+The workflow "Update tariffs" downloads the yearly files weekly and after each change to `curation/`
+or `config/`, and builds everything.
 
 The folder name must equal `slug` in `config/source.json`, because it is part of the URL.
 
