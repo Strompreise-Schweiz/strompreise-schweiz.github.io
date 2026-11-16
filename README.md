@@ -47,9 +47,14 @@ See [`docs/decisions.md`](https://github.com/Strompreise-Schweiz/tariff-core/blo
 | Where does the data come from? | `utilities/<slug>/config/source.json` | a person |
 | What does a person change? | `utilities/<slug>/curation/<year>.json`, each change with a reason | a person |
 | What is wrong with it? | `utilities/<slug>/data/checks.json` | GitHub Actions |
-| What is published? | `utilities/<slug>/data/`: `sources/` as the utility sent it, the rest built from it | GitHub Actions |
+| What the utility publishes, unchanged | `utilities/<slug>/data/sources/` | GitHub Actions |
+| All tariffs, repaired to VSE 1.0.1 and corrected | `utilities/<slug>/data/tariffs/<year>.json` | GitHub Actions |
+| What a customer pays: every component and the total | `utilities/<slug>/data/products/<id>/<year>.json` | GitHub Actions |
 | Details of the utility | `utilities/<slug>/data/supplier.json` and logo | a person |
 | Utilities with their own repo | `repositories.json` | a person |
+
+The product with `"default": true` in `curation/<year>.json` is the standard product of a household:
+what it gets in the basic supply without choosing anything. The status page shows it first.
 
 The workflow "Update tariffs" downloads the yearly files weekly and after each change to `curation/`
 or `config/`, and builds everything.

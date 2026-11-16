@@ -4,7 +4,7 @@
   "slug": "elektrizitaetswerk-schmerikon",
   "summary": {
     "errors": 0,
-    "warnings": 11,
+    "warnings": 13,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -89,7 +89,7 @@
         }
       }
     ],
-    "prices": []
+    "days": []
   },
   "tariffs": [
     {
@@ -137,6 +137,11 @@
           "code": "multilevel_with_single_price",
           "tariff": "metering-messung-virtuell-ne7",
           "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
         }
       ],
       "excluded": [],
@@ -232,6 +237,11 @@
           "code": "multilevel_with_single_price",
           "tariff": "metering-messung-virtuell-ne7",
           "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
         }
       ],
       "excluded": [],
@@ -265,6 +275,6 @@
       }
     }
   ],
-  "prices": [],
+  "days": [],
   "products": []
 }
