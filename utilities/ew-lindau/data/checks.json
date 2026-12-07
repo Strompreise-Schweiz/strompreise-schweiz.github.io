@@ -4,7 +4,7 @@
   "slug": "ew-lindau",
   "summary": {
     "errors": 0,
-    "warnings": 2,
+    "warnings": 4,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -75,31 +75,121 @@
       "year": 2026,
       "published": true,
       "online": true,
-      "repairs": [
-        {
-          "code": "minute_gap_closed",
-          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
-          "count": 48
-        }
-      ],
+      "repairs": [],
       "issues": [
         {
           "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
+        {
+          "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
-      "excluded": [],
+      "excluded": [
+        {
+          "id": "electricity-haushalt-und-gewerbe-energie-ne7",
+          "tariffName": "Haushalt und Gewerbe - Energie",
+          "tariffType": "electricity",
+          "customerType": "Haushalt und Gewerbe bis 100'000 kWh",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 42 month/weekday pairs, e.g. Apr/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-haushalt-und-gewerbe-netznutzung-ne7",
+          "tariffName": "Haushalt und Gewerbe - Netznutzung",
+          "tariffType": "grid",
+          "customerType": "Haushalt und Gewerbe bis 100'000 kWh",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-grossbezuger-energie-ne7",
+          "tariffName": "Grossbezüger - Energie",
+          "tariffType": "electricity",
+          "customerType": "Grosskunden ab 100'000 kWh",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 42 month/weekday pairs, e.g. Apr/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-mittelspannungsbezuger-energie-ne5",
+          "tariffName": "Mittelspannungsbezüger - Energie",
+          "tariffType": "electricity",
+          "customerType": "Mittelspannungsbezüger",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "[energy_time_gap] no price for parts of 42 month/weekday pairs, e.g. Apr/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-temporare-anschlusse-energie-ne7",
+          "tariffName": "Temporäre Anschlüsse - Energie",
+          "tariffType": "electricity",
+          "customerType": "Temporäre Anschlüsse (Baustrom, Anlässe)",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 42 month/weekday pairs, e.g. Apr/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-temporare-anschlusse-netznutzung-ne7",
+          "tariffName": "Temporäre Anschlüsse - Netznutzung",
+          "tariffType": "grid",
+          "customerType": "Temporäre Anschlüsse (Baustrom, Anlässe)",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        }
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 32,
+          "errors": 4,
           "summary": [
-            {
-              "path": "tariffs/*/prices/energy/*/weekdays/*",
-              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 28
-            },
             {
               "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
               "message": "must be >= 10000",
@@ -118,21 +208,96 @@
       "year": 2027,
       "published": true,
       "online": true,
-      "repairs": [
-        {
-          "code": "minute_gap_closed",
-          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
-          "count": 48
-        }
-      ],
+      "repairs": [],
       "issues": [
         {
           "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
+        {
+          "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [
+        {
+          "id": "electricity-haushalt-und-gewerbe-energie",
+          "tariffName": "Haushalt und Gewerbe - Energie",
+          "tariffType": "electricity",
+          "customerType": "Haushalt und Gewerbe bis 100'000 kWh",
+          "problems": [
+            "[energy_time_gap] no price for parts of 42 month/weekday pairs, e.g. Apr/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-haushalt-und-gewerbe-netznutzung-ne7",
+          "tariffName": "Haushalt und Gewerbe - Netznutzung",
+          "tariffType": "grid",
+          "customerType": "Haushalt und Gewerbe bis 100'000 kWh",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-grossbezuger-energie",
+          "tariffName": "Grossbezüger - Energie",
+          "tariffType": "electricity",
+          "customerType": "Grossbezüger > 100'000 kWh",
+          "problems": [
+            "[energy_time_gap] no price for parts of 42 month/weekday pairs, e.g. Apr/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-mittelspannungsbezuger-energie",
+          "tariffName": "Mittelspannungsbezüger - Energie",
+          "tariffType": "electricity",
+          "customerType": "Mittelspannungsbezüger",
+          "problems": [
+            "[energy_time_gap] no price for parts of 42 month/weekday pairs, e.g. Apr/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-temporare-anschlusse-energie",
+          "tariffName": "Temporäre Anschlüsse - Energie",
+          "tariffType": "electricity",
+          "customerType": "Temporäre Anschlüsse (Baustrom, Anlässe)",
+          "problems": [
+            "[energy_time_gap] no price for parts of 42 month/weekday pairs, e.g. Apr/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
         {
           "id": "grid-temporare-anschlusse-netznutzung-ne7",
           "tariffName": "Temporäre Anschlüsse - Netznutzung",
@@ -140,25 +305,28 @@
           "customerType": "Temporäre Anschlüsse (Baustrom, Anlässe)",
           "customerVoltageLevel": 7,
           "problems": [
-            "[energy_time_gap] no price for parts of 12 month/weekday pairs, e.g. Jan/Fr",
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo",
             "[energy_time_overlap] several prices for parts of 12 month/weekday pairs, e.g. Jan/Su"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            },
+            {
+              "code": "energy_time_overlap"
+            }
           ]
         }
       ],
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 38,
+          "errors": 12,
           "summary": [
-            {
-              "path": "tariffs/*/prices/energy/*/weekdays/*",
-              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 22
-            },
             {
               "path": "tariffs/*",
               "message": "must have required property 'customerVoltageLevel'",
-              "count": 12
+              "count": 8
             },
             {
               "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",

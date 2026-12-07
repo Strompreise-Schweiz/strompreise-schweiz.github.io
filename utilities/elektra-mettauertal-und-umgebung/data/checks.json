@@ -4,7 +4,7 @@
   "slug": "elektra-mettauertal-und-umgebung",
   "summary": {
     "errors": 0,
-    "warnings": 2,
+    "warnings": 3,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -76,13 +76,7 @@
       "published": true,
       "online": true,
       "repairs": [],
-      "issues": [
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
-        }
-      ],
+      "issues": [],
       "excluded": [],
       "vse": {
         "1.0.0": {
@@ -116,8 +110,27 @@
       "issues": [
         {
           "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "electricity"
+          },
+          "message": "no electricity tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
+        {
+          "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [
@@ -129,6 +142,14 @@
           "customerVoltageLevel": 7,
           "problems": [
             "[implausible_energy_price] 10 CHF/kWh: was it entered in Rappen?"
+          ],
+          "issues": [
+            {
+              "code": "implausible_energy_price",
+              "params": {
+                "price": 10
+              }
+            }
           ]
         }
       ],
@@ -163,5 +184,21 @@
     }
   ],
   "days": [],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "year": 2026,
+      "default": true,
+      "missing": [
+        "metering"
+      ],
+      "dynamic": [],
+      "days": 0,
+      "incomplete": [],
+      "notes": [
+        "grid-n-emu-flex-2026-ne7: reactive power is not included",
+        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+      ]
+    }
+  ]
 }

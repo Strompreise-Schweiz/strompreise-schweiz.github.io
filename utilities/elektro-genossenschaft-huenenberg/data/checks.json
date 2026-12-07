@@ -4,7 +4,7 @@
   "slug": "elektro-genossenschaft-huenenberg",
   "summary": {
     "errors": 0,
-    "warnings": 2,
+    "warnings": 4,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -85,50 +85,223 @@
       "year": 2026,
       "published": true,
       "online": true,
-      "repairs": [
-        {
-          "code": "minute_gap_closed",
-          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
-          "count": 96
-        }
-      ],
+      "repairs": [],
       "issues": [
         {
           "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "electricity"
+          },
+          "message": "no electricity tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
+        {
+          "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
-      "excluded": [],
+      "excluded": [
+        {
+          "id": "electricity-2026-dt-doppeltarif-e",
+          "tariffName": "2026 - DT Doppeltarif - E",
+          "tariffType": "electricity",
+          "customerType": "Haushaltungen, kleine Gewerbe",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-2026-dt-doppeltarif-n-ne7",
+          "tariffName": "2026 - DT Doppeltarif - N",
+          "tariffType": "grid",
+          "customerType": "Haushaltungen, kleine Gewerbe",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-2026-sw-warmepumpen-e",
+          "tariffName": "2026 - SW - Wärmepumpen - E",
+          "tariffType": "electricity",
+          "customerType": "Sondertarif Wärmepumpen",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-2026-sw-warmepumpen-n-ne7",
+          "tariffName": "2026 - SW - Wärmepumpen - N",
+          "tariffType": "grid",
+          "customerType": "Sondertarif Wärmepumpen",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-2026-sh-elektr-heizungen-e",
+          "tariffName": "2026 - SH - elektr. Heizungen - E",
+          "tariffType": "electricity",
+          "customerType": "Sondertarif elektr. Heizungen",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-2026-sh-elektr-heizungen-n-ne7",
+          "tariffName": "2026 - SH - elektr. Heizungen - N",
+          "tariffType": "grid",
+          "customerType": "Sondertarif elektr. Heizungen",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-2026-l1-leistung-1-e",
+          "tariffName": "2026 - L1 - Leistung 1 - E",
+          "tariffType": "electricity",
+          "customerType": "Gewerbe",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-2026-l1-leistung-1-n-ne7",
+          "tariffName": "2026 - L1 - Leistung 1 - N",
+          "tariffType": "grid",
+          "customerType": "Gewerbe",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-2026-l2-leistung-2-e",
+          "tariffName": "2026 - L2 - Leistung 2 - E",
+          "tariffType": "electricity",
+          "customerType": "Industie",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-2026-l2-leistung-2-n-ne7",
+          "tariffName": "2026 - L2 - Leistung 2 - N",
+          "tariffType": "grid",
+          "customerType": "Industrie",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-2026-ms-mittelspannung-ne5-e",
+          "tariffName": "2026 - MS - Mittelspannung NE5 - E",
+          "tariffType": "electricity",
+          "customerType": "Mittelspannung",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-2026-ms-mittelspannung-ne5-n-ne7",
+          "tariffName": "2026 - MS - Mittelspannung NE5 - N",
+          "tariffType": "grid",
+          "customerType": "Mittelspannung",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        }
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 69,
+          "errors": 21,
           "summary": [
-            {
-              "path": "tariffs/*/prices/energy/*/weekdays/*",
-              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 36
-            },
             {
               "path": "tariffs/*",
               "message": "must have required property 'customerVoltageLevel'",
-              "count": 19
+              "count": 13
             },
             {
               "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
               "message": "must be >= 10000",
               "count": 8
-            },
-            {
-              "path": "tariffs/*/prices/power/*/weekdays/*",
-              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 3
-            },
-            {
-              "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
-              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 3
             }
           ]
         },
@@ -143,50 +316,205 @@
       "year": 2027,
       "published": true,
       "online": true,
-      "repairs": [
-        {
-          "code": "minute_gap_closed",
-          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
-          "count": 96
-        }
-      ],
+      "repairs": [],
       "issues": [
         {
           "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
-      "excluded": [],
+      "excluded": [
+        {
+          "id": "electricity-2027-dt-doppeltarif-e",
+          "tariffName": "2027 - DT Doppeltarif - E ",
+          "tariffType": "electricity",
+          "customerType": "Haushaltungen, kleine Gewerbe",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-2027-dt-doppeltarif-n-ne7",
+          "tariffName": "2027- DT Doppeltarif - N ",
+          "tariffType": "grid",
+          "customerType": "Haushaltungen, kleine Gewerbe",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-2027-su-sondertarif-unterbrechbar-e",
+          "tariffName": "2027 - SU Sondertarif Unterbrechbar - E",
+          "tariffType": "electricity",
+          "customerType": "Haushaltungen, kleine Gewerbe mit sperrbarer Anwendung",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-2027-su-sondertarif-unterbrechbar-n-ne7",
+          "tariffName": "2027- SU Sondertarif Unterbrechbar - N",
+          "tariffType": "grid",
+          "customerType": "Haushaltungen, kleine Gewerbe mit sperrbarer Anwendung",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-2027-sl-sondertarif-ladestationen-e",
+          "tariffName": "2027 - SL Sondertarif Ladestationen - E",
+          "tariffType": "electricity",
+          "customerType": "Ladestationen mit Lastmanagement",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-2027-sl-sondertarif-ladestationen-n-ne7",
+          "tariffName": "2027- SL Sondertarif Ladestationen - N",
+          "tariffType": "grid",
+          "customerType": "Ladestationen mit Lastmanagement",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-2027-l1-leistungstarif-1-e",
+          "tariffName": "2027 - L1 Leistungstarif 1 - E",
+          "tariffType": "electricity",
+          "customerType": "Kunden ab 50'000 bis 100'000 kWh/Jahr",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-2027-l1-leistungstarif-1-n-ne7",
+          "tariffName": "2027- L1 Leistungstarif 1- N",
+          "tariffType": "grid",
+          "customerType": "Kunden ab 50'000 bis 100'000 kWh/Jahr",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-2027-l2-leistungstarif-2-e",
+          "tariffName": "2027 - L2 Leistungstarif 2 - E",
+          "tariffType": "electricity",
+          "customerType": "Kunden ab 100'000 kWh/Jahr",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-2027-l2-leistungstarif-2-n-ne7",
+          "tariffName": "2027- L2 Leistungstarif 2- N",
+          "tariffType": "grid",
+          "customerType": "Kunden ab 100'000 kWh/Jahr",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-2027-ms-mittelspannung-ne5-e",
+          "tariffName": "2027 - MS Mittelspannung NE5 - E",
+          "tariffType": "electricity",
+          "customerType": "Kunden ab 1'000'000 kWh/Jahr",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-2027-ms-mittelspannung-ne5-n-ne5",
+          "tariffName": "2027- MS Mittelspannung NE5 - N",
+          "tariffType": "grid",
+          "customerType": "Kunden ab 1'000'000 kWh/Jahr",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        }
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 123,
+          "errors": 15,
           "summary": [
-            {
-              "path": "tariffs/*/prices/energy/*/weekdays/*",
-              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 96
-            },
             {
               "path": "tariffs/*",
               "message": "must have required property 'customerVoltageLevel'",
-              "count": 15
+              "count": 9
             },
             {
               "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
               "message": "must be >= 10000",
               "count": 6
-            },
-            {
-              "path": "tariffs/*/prices/power/*/weekdays/*",
-              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 3
-            },
-            {
-              "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
-              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 3
             }
           ]
         },

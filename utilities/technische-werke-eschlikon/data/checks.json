@@ -4,7 +4,7 @@
   "slug": "technische-werke-eschlikon",
   "summary": {
     "errors": 0,
-    "warnings": 2,
+    "warnings": 3,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -65,8 +65,27 @@
       "issues": [
         {
           "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "electricity"
+          },
+          "message": "no electricity tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
+        {
+          "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [
@@ -78,6 +97,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         }
       ],
@@ -110,13 +136,7 @@
       "published": true,
       "online": true,
       "repairs": [],
-      "issues": [
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
-        }
-      ],
+      "issues": [],
       "excluded": [
         {
           "id": "metering-messung-virtueller-zahler-ne0",
@@ -126,6 +146,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         }
       ],
@@ -155,5 +182,20 @@
     }
   ],
   "days": [],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "year": 2027,
+      "default": true,
+      "missing": [
+        "metering"
+      ],
+      "dynamic": [],
+      "days": 0,
+      "incomplete": [],
+      "notes": [
+        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+      ]
+    }
+  ]
 }

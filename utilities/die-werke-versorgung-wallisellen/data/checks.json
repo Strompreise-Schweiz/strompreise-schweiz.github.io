@@ -4,7 +4,7 @@
   "slug": "die-werke-versorgung-wallisellen",
   "summary": {
     "errors": 0,
-    "warnings": 1,
+    "warnings": 2,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -84,8 +84,18 @@
       "issues": [
         {
           "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
+        {
+          "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [
@@ -97,6 +107,14 @@
           "customerVoltageLevel": 5,
           "problems": [
             "[implausible_energy_price] 11.95 CHF/kWh: was it entered in Rappen?"
+          ],
+          "issues": [
+            {
+              "code": "implausible_energy_price",
+              "params": {
+                "price": 11.95
+              }
+            }
           ]
         },
         {
@@ -106,6 +124,11 @@
           "customerType": "Strom Panorama",
           "problems": [
             "[energy_time_overlap] several prices for parts of 12 month/weekday pairs, e.g. Jan/Su"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_overlap"
+            }
           ]
         },
         {
@@ -115,6 +138,11 @@
           "customerType": "Strom Panorama",
           "problems": [
             "[energy_time_overlap] several prices for parts of 12 month/weekday pairs, e.g. Jan/Su"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_overlap"
+            }
           ]
         },
         {
@@ -124,6 +152,11 @@
           "customerType": "-",
           "problems": [
             "[energy_time_overlap] several prices for parts of 12 month/weekday pairs, e.g. Jan/Su"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_overlap"
+            }
           ]
         },
         {
@@ -133,6 +166,11 @@
           "customerType": "Strom Panorama",
           "problems": [
             "[energy_time_overlap] several prices for parts of 12 month/weekday pairs, e.g. Jan/Su"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_overlap"
+            }
           ]
         },
         {
@@ -142,6 +180,11 @@
           "customerType": "Strom Panorama",
           "problems": [
             "[energy_time_overlap] several prices for parts of 12 month/weekday pairs, e.g. Jan/Su"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_overlap"
+            }
           ]
         }
       ],

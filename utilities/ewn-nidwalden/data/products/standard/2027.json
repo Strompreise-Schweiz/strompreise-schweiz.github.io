@@ -1,0 +1,180 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/product/v1.schema.json",
+  "id": "standard",
+  "name": "2027 Standardstrom 50 + 2027 NN Netzebene 7 Standardstrom 50 / Naturstrom 50",
+  "year": 2027,
+  "default": true,
+  "dsoName": "Kantonales Elektrizitätswerk Nidwalden",
+  "dsoNumber": 10038012345,
+  "pricesExcludeVat": true,
+  "total": {
+    "fixed": {
+      "electricity": [{"unit": "CHF_m", "value": 0}],
+      "grid": [{"unit": "CHF_m", "value": 8}],
+      "total": [{"unit": "CHF_m", "value": 8}]
+    },
+    "windows": [
+      {
+        "months": ["Jan", "Feb", "Mar", "Oct", "Nov", "Dec"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+        "from": "00:00",
+        "to": "23:59",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.07}],
+        "grid": [{"unit": "CHF_kWh", "value": 0.083}],
+        "total": [{"unit": "CHF_kWh", "value": 0.153}]
+      },
+      {
+        "months": ["Apr", "May", "Jun", "Jul", "Aug", "Sep"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+        "from": "00:00",
+        "to": "23:59",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.05}],
+        "grid": [{"unit": "CHF_kWh", "value": 0.083}],
+        "total": [{"unit": "CHF_kWh", "value": 0.133}]
+      }
+    ],
+    "dynamic": []
+  },
+  "missing": ["metering"],
+  "regionalFees": {
+    "tariffs": [
+      "regional-fees-2027-konzessionsabgaben-kanton-nidwalden-ne7",
+      "regional-fees-2027-konzessionsabgaben-kanton-nidwalden-ne5",
+      "regional-fees-2027-konzessionsabgaben-kanton-nidwalden-ne3"
+    ],
+    "cantons": [
+      {
+        "canton": "NW",
+        "entries": [
+          {
+            "tariff": "regional-fees-2027-konzessionsabgaben-kanton-nidwalden-ne3",
+            "name": "2027 Konzessionsabgaben Kanton Nidwalden NE3",
+            "comment": "Abgabe zur Nutzung von öffentlichem Grund des Kanton Nidwalden",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
+          },
+          {
+            "tariff": "regional-fees-2027-konzessionsabgaben-kanton-nidwalden-ne5",
+            "name": "2027 Konzessionsabgaben Kanton Nidwalden NE5",
+            "comment": "Abgabe zur Nutzung von öffentlichem Grund des Kanton Nidwalden",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
+          },
+          {
+            "tariff": "regional-fees-2027-konzessionsabgaben-kanton-nidwalden-ne7",
+            "name": "2027 Konzessionsabgaben Kanton Nidwalden NE7",
+            "comment": "Abgabe zur Nutzung von öffentlichem Grund des Kanton Nidwalden",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
+          }
+        ]
+      }
+    ],
+    "municipalities": []
+  },
+  "components": {
+    "electricity": {
+      "basis": "standardBasegroup",
+      "tariff": {
+        "tariffName": "2027 Standardstrom 50",
+        "tariffType": "electricity",
+        "standardBasegroup": true,
+        "tariffForm": "multilevel",
+        "startDate": "2027-01-01",
+        "endDate": "2027-12-31",
+        "comment": "",
+        "customerType": "Kunden weniger als 50'000 kWh",
+        "prices": {
+          "base": {"price": 0, "priceUnit": "CHF/M"},
+          "energy": [
+            {
+              "months": ["Apr", "May", "Jun", "Jul", "Aug", "Sep"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+              "from": "00:00",
+              "to": "23:59",
+              "price": 0.05,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Jan", "Feb", "Mar", "Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+              "from": "00:00",
+              "to": "23:59",
+              "price": 0.07,
+              "priceUnit": "CHF/kWh"
+            }
+          ]
+        },
+        "id": "electricity-2027-standardstrom-50"
+      }
+    },
+    "grid": {
+      "basis": "standardBasegroup",
+      "tariff": {
+        "customerVoltageLevel": 7,
+        "tariffName": "2027 NN Netzebene 7 Standardstrom 50 / Naturstrom 50",
+        "tariffType": "grid",
+        "standardBasegroup": true,
+        "tariffForm": "multilevel",
+        "startDate": "2027-01-01",
+        "endDate": "2027-12-31",
+        "comment": "",
+        "customerType": "Kundengruppe weniger als 50'000 kWh",
+        "prices": {
+          "base": {"price": 8, "priceUnit": "CHF/M"},
+          "energy": [
+            {
+              "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+              "from": "00:00",
+              "to": "23:59",
+              "price": 0.083,
+              "priceUnit": "CHF/kWh"
+            }
+          ],
+          "refundStorage": {"price": 0.1115, "priceUnit": "CHF/kWh"}
+        },
+        "id": "grid-2027-nn-netzebene-7-standardstrom-50-naturstrom-50-ne7"
+      }
+    },
+    "metering": {
+      "basis": "choice",
+      "options": [
+        {
+          "id": "metering-2027-direktmessung-ne7-bis-80-ampere",
+          "tariffName": "2027 Direktmessung NE7 (bis 80 Ampère)",
+          "fixed": [{"unit": "CHF_m", "value": 6}]
+        },
+        {
+          "id": "metering-2027-wandlermessung-ne7-ab-80-ampere",
+          "tariffName": "2027 Wandlermessung NE7 (ab 80 Ampere)",
+          "fixed": [{"unit": "CHF_m", "value": 12}]
+        },
+        {
+          "id": "metering-2027-messtarif-ne-5",
+          "tariffName": "2027 Messtarif NE 5",
+          "fixed": [{"unit": "CHF_m", "value": 40}]
+        },
+        {
+          "id": "metering-2027-messtarif-ne-3",
+          "tariffName": "2027 Messtarif NE 3",
+          "fixed": [{"unit": "CHF_m", "value": 82}]
+        }
+      ]
+    }
+  },
+  "_meta": {
+    "schemaVersion": "5.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "8.0.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "tariffs": "tariffs/2027.json",
+    "days": null,
+    "notes": [
+      "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+    ]
+  }
+}

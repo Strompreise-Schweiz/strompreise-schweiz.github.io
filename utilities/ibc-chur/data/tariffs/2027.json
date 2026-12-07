@@ -3,11 +3,11 @@
   "dsoName": " IBC Energie Wasser Chur",
   "dsoNumber": 10764012345,
   "_meta": {
-    "schemaVersion": "4.0",
+    "schemaVersion": "5.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "7.1.0",
+      "version": "8.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -744,5 +744,36 @@
       "id": "electricity-vivapower-europa-ne5"
     }
   ],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "name": "VivaPower Grischa NE7 + Netznutzung H NE7",
+      "default": true,
+      "components": {
+        "electricity": {
+          "tariff": "electricity-vivapower-grischa-ne7",
+          "basis": "standardBasegroup"
+        },
+        "grid": {
+          "tariff": "grid-netznutzung-h-ne7-ne7",
+          "basis": "standardBasegroup"
+        },
+        "metering": {
+          "basis": "choice",
+          "options": [
+            "metering-messtarif-direktmessung-ne7",
+            "metering-messtarif-wandlermessung-ne7",
+            "metering-messtarif-virtuelle-messung-ne7",
+            "metering-messtarif-wandlermessung-ne5",
+            "metering-messtarif-virtuelle-messung-ne5"
+          ]
+        }
+      },
+      "regionalFees": {
+        "tariffs": [
+          "regional-fees-konzessionsabgaben"
+        ]
+      }
+    }
+  ]
 }

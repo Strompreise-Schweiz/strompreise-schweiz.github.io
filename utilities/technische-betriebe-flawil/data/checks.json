@@ -4,7 +4,7 @@
   "slug": "technische-betriebe-flawil",
   "summary": {
     "errors": 0,
-    "warnings": 10,
+    "warnings": 11,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -66,18 +66,41 @@
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "electricity-tbf-baustrom-energietarif",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "TBF Baustrom Energietarif"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-tbf-baustrom-netztarif-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "TBF Baustrom Netztarif"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "electricity"
+          },
+          "message": "no electricity tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
         },
         {
           "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [
@@ -88,6 +111,11 @@
           "customerType": "Haushalt",
           "problems": [
             "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_overlap"
+            }
           ]
         },
         {
@@ -97,6 +125,11 @@
           "customerType": "Top",
           "problems": [
             "[energy_time_overlap] several prices for parts of 7 month/weekday pairs, e.g. Mar/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_overlap"
+            }
           ]
         },
         {
@@ -106,6 +139,11 @@
           "customerType": "Top500",
           "problems": [
             "[energy_time_overlap] several prices for parts of 7 month/weekday pairs, e.g. Sep/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_overlap"
+            }
           ]
         }
       ],
@@ -143,42 +181,49 @@
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-tbf-haushalt-netztarif-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "TBF Haushalt Netztarif"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-tbf-gewerbe-netztarif-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "TBF Gewerbe Netztarif"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-tbf-top-netztarif-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "TBF Top Netztarif"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-tbf-top500-netztarif-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "TBF Top500 Netztarif"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-tbf-pro2-netztarif-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "TBF Pro2 Netztarif"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-tbf-baustrom-netztarif-ne7",
-          "message": "only one price level: should this be constant?"
-        },
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "TBF Baustrom Netztarif"
         }
       ],
       "excluded": [],
@@ -213,5 +258,16 @@
     }
   ],
   "days": [],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "year": 2027,
+      "default": true,
+      "missing": [],
+      "dynamic": [],
+      "days": 0,
+      "incomplete": [],
+      "notes": []
+    }
+  ]
 }

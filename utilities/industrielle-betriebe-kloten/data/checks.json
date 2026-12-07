@@ -4,7 +4,7 @@
   "slug": "industrielle-betriebe-kloten",
   "summary": {
     "errors": 0,
-    "warnings": 19,
+    "warnings": 23,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -121,8 +121,27 @@
       "issues": [
         {
           "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "electricity"
+          },
+          "message": "no electricity tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
+        {
+          "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [],
@@ -196,108 +215,161 @@
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-5-ibk-industrie-netz-ne5",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "5 ibk.industrie Netz"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-5-ibk-industrie-e-netz-ne5",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "5 ibk.industrie E Netz"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-7-ibk-p-netz-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "7 ibk.P Netz"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-7-ibk-tas-netz-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "7 ibk.TAS Netz"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "electricity-ibk-tas-energie",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "ibk.TAS Energie"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "electricity-ibk-p-energie",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "ibk.P Energie"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-7-ibk-classic-netz-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "7 ibk.classic Netz"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-6-ibk-classic-6-netz-ne5",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "6 ibk.classic 6 Netz"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "electricity-ibk-classic-energie",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "ibk.classic Energie"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "electricity-ibk-industrie-energie",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "ibk.industrie Energie"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "electricity-ibk-business-energie",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "ibk.business Energie"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-7-ibk-business-netz-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "7 ibk.business Netz"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-6-ibk-industrie-6-netz-ne5",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "6 ibk.industrie 6 Netz"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messung-niederspannung-direkt-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messung Niederspannung Direkt"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messung-niederspannung-wandler-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messung Niederspannung Wandler"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messung-niederspannung-virtuell-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messung Niederspannung Virtuell"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messung-mittelspannung-wandler-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messung Mittelspannung Wandler"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "electricity"
+          },
+          "message": "no electricity tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
         },
         {
           "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [],

@@ -3,11 +3,11 @@
   "dsoName": "Elektrizitätswerk Wangen",
   "dsoNumber": 10357012345,
   "_meta": {
-    "schemaVersion": "4.0",
+    "schemaVersion": "5.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "7.1.0",
+      "version": "8.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -864,5 +864,44 @@
       "id": "metering-emn-t-messtarif-virtuell"
     }
   ],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "name": "EMN 050 Energietarif + EMN 050 Netznutzung",
+      "default": true,
+      "components": {
+        "electricity": {
+          "tariff": "electricity-emn-050-energietarif",
+          "basis": "standardBasegroup"
+        },
+        "grid": {
+          "tariff": "grid-emn-050-netznutzung-ne7",
+          "basis": "standardBasegroup"
+        },
+        "metering": {
+          "basis": "choice",
+          "options": [
+            "metering-emn-050-messtarif-direkt",
+            "metering-emn-050-messtarif-indirekt",
+            "metering-emn-050-messtarif-virtuell",
+            "metering-emn-100-messtarif-direkt",
+            "metering-emn-100-messtarif-indirekt",
+            "metering-emn-100-messtarif-virtuell",
+            "metering-emn-100ns-messtarif-direkt",
+            "metering-emn-100ns-messtarif-indirekt",
+            "metering-emn-100ns-messtarif-virtuell",
+            "metering-emn-100hs-messtarif-direkt",
+            "metering-emn-100hs-messtarif-indirekt",
+            "metering-emn-100hs-messtarif-virtuell",
+            "metering-emn-t-messtarif-direkt",
+            "metering-emn-t-messtarif-indirekt",
+            "metering-emn-t-messtarif-virtuell"
+          ]
+        }
+      },
+      "regionalFees": {
+        "tariffs": []
+      }
+    }
+  ]
 }

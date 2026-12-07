@@ -1,0 +1,190 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/product/v1.schema.json",
+  "id": "standard",
+  "name": "Energie Consommation modérée + Réseau Consommation modérée",
+  "year": 2027,
+  "default": true,
+  "dsoName": "Monthey Energies SA",
+  "dsoNumber": 10140012345,
+  "pricesExcludeVat": true,
+  "total": {
+    "fixed": {
+      "electricity": [{"unit": "CHF_m", "value": 0}],
+      "grid": [{"unit": "CHF_m", "value": 0}],
+      "total": [{"unit": "CHF_m", "value": 0}]
+    },
+    "windows": [
+      {
+        "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+        "from": "00:00",
+        "to": "23:59",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.1205}],
+        "grid": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.1275}],
+        "total": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.248}]
+      }
+    ],
+    "dynamic": []
+  },
+  "missing": ["metering"],
+  "regionalFees": {
+    "tariffs": ["regional-fees-taxes-et-pcp"],
+    "cantons": [
+      {
+        "canton": "VS",
+        "entries": [
+          {
+            "tariff": "regional-fees-taxes-et-pcp",
+            "name": "Taxes et PCP ",
+            "tariffComment": "Taxes communales et cantonales",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0}]
+          }
+        ]
+      }
+    ],
+    "municipalities": [
+      {
+        "number": 12323,
+        "name": "Monthey",
+        "entries": [
+          {
+            "tariff": "regional-fees-taxes-et-pcp",
+            "name": "Taxes et PCP ",
+            "tariffComment": "Taxes communales et cantonales",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0}]
+          }
+        ]
+      }
+    ]
+  },
+  "components": {
+    "electricity": {
+      "basis": "standardBasegroup",
+      "tariff": {
+        "tariffName": "Energie Consommation modérée",
+        "tariffType": "electricity",
+        "standardBasegroup": true,
+        "tariffForm": "constant",
+        "startDate": "2027-01-01",
+        "endDate": "2027-12-31",
+        "comment": "Fourniture d'énergie renouvelable",
+        "customerType": "Basse tension, consommation annuelle <= 50'000",
+        "prices": {
+          "base": {"price": 0, "priceUnit": "CHF/M"},
+          "energy": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0.1205,
+              "priceUnit": "CHF/kWh",
+              "months": [],
+              "weekdays": []
+            }
+          ]
+        },
+        "id": "electricity-energie-consommation-moderee"
+      }
+    },
+    "grid": {
+      "basis": "standardBasegroup",
+      "tariff": {
+        "customerVoltageLevel": 7,
+        "tariffName": "Réseau Consommation modérée",
+        "tariffType": "grid",
+        "standardBasegroup": true,
+        "tariffForm": "constant",
+        "startDate": "2027-01-01",
+        "endDate": "2027-12-31",
+        "comment": "Utilisation du réseau",
+        "customerType": "Basse tension, consommation annuelle <= 50'000",
+        "prices": {
+          "base": {"price": 0, "priceUnit": "CHF/M"},
+          "energy": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0.1275,
+              "priceUnit": "CHF/kWh",
+              "months": [],
+              "weekdays": []
+            }
+          ],
+          "power": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0,
+              "priceUnit": "CHF/kW/M",
+              "months": [],
+              "weekdays": []
+            }
+          ],
+          "reactivePower": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0,
+              "priceUnit": "CHF/kVarh",
+              "months": [],
+              "weekdays": []
+            }
+          ],
+          "refundStorage": {"price": 0.1275, "priceUnit": "CHF/kWh"}
+        },
+        "id": "grid-reseau-consommation-moderee-ne7"
+      }
+    },
+    "metering": {
+      "basis": "choice",
+      "options": [
+        {
+          "id": "metering-mesure-consomation-elevee-ne7",
+          "tariffName": "Mesure Consomation élevée",
+          "comment": "Mesure",
+          "fixed": [{"unit": "CHF_m", "value": 6.8}]
+        },
+        {
+          "id": "metering-mesure-consommation-moderee-ne7",
+          "tariffName": "Mesure Consommation modérée",
+          "comment": "Mesure",
+          "fixed": [{"unit": "CHF_m", "value": 6.8}]
+        },
+        {
+          "id": "metering-mesure-consommation-moderee-option-double-tarif-ne7",
+          "tariffName": "Mesure Consommation modérée option double tarif",
+          "comment": "Mesure",
+          "fixed": [{"unit": "CHF_m", "value": 6.8}]
+        },
+        {
+          "id": "metering-mesure-consommation-moderee-option-interruptible-ne7",
+          "tariffName": "Mesure Consommation modérée option interruptible",
+          "comment": "Mesure",
+          "fixed": [{"unit": "CHF_m", "value": 6.8}]
+        },
+        {
+          "id": "metering-mesure-temporaire-ne7",
+          "tariffName": "Mesure Temporaire",
+          "comment": "Mesure",
+          "fixed": [{"unit": "CHF_m", "value": 6.8}]
+        }
+      ]
+    }
+  },
+  "_meta": {
+    "schemaVersion": "5.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "8.0.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "tariffs": "tariffs/2027.json",
+    "days": null,
+    "notes": [
+      "grid-reseau-consommation-moderee-ne7: reactive power is not included",
+      "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+    ]
+  }
+}

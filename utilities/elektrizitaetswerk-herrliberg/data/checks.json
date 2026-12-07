@@ -4,7 +4,7 @@
   "slug": "elektrizitaetswerk-herrliberg",
   "summary": {
     "errors": 0,
-    "warnings": 1,
+    "warnings": 0,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -61,13 +61,7 @@
       "published": true,
       "online": true,
       "repairs": [],
-      "issues": [
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
-        }
-      ],
+      "issues": [],
       "excluded": [],
       "vse": {
         "1.0.0": {
@@ -90,5 +84,21 @@
     }
   ],
   "days": [],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "year": 2027,
+      "default": true,
+      "missing": [
+        "metering"
+      ],
+      "dynamic": [],
+      "days": 0,
+      "incomplete": [],
+      "notes": [
+        "grid-n-economy-ne7: reactive power is not included",
+        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+      ]
+    }
+  ]
 }

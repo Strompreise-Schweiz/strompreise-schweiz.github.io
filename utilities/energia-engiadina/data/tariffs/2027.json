@@ -3,11 +3,11 @@
   "dsoName": "EE-Energia Engiadina",
   "dsoNumber": 10177012345,
   "_meta": {
-    "schemaVersion": "4.0",
+    "schemaVersion": "5.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "7.1.0",
+      "version": "8.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -464,5 +464,36 @@
       "id": "grid-c7-netz-ne5"
     }
   ],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "name": "H1-C7  Energie + H1-C2 Netz ",
+      "default": true,
+      "components": {
+        "electricity": {
+          "tariff": "electricity-h1-c7-energie",
+          "basis": "standardBasegroup"
+        },
+        "grid": {
+          "tariff": "grid-h1-c2-netz-ne7",
+          "basis": "standardBasegroup"
+        },
+        "metering": {
+          "basis": "choice",
+          "options": [
+            "metering-messtarif-h1-c2",
+            "metering-messtarif-c3-c6",
+            "metering-messtarif-c7"
+          ]
+        }
+      },
+      "regionalFees": {
+        "tariffs": [
+          "regional-fees-abgaben-scuol",
+          "regional-fees-abgaben-valsot",
+          "regional-fees-abgaben-zernez"
+        ]
+      }
+    }
+  ]
 }

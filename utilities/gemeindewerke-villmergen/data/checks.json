@@ -4,7 +4,7 @@
   "slug": "gemeindewerke-villmergen",
   "summary": {
     "errors": 0,
-    "warnings": 12,
+    "warnings": 16,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -98,36 +98,65 @@
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "electricity-gwv-atom-temp-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "gwv.atom Temp"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-ns-direktmessung-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "NS Direktmessung"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-ns-wandlermessung-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "NS Wandlermessung"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-virtuelle-messung-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Virtuelle Messung"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-ms-wandlermessung-ne5",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "MS Wandlermessung"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "electricity"
+          },
+          "message": "no electricity tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
         },
         {
           "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [
@@ -139,6 +168,11 @@
           "customerVoltageLevel": 7,
           "problems": [
             "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_overlap"
+            }
           ]
         },
         {
@@ -149,6 +183,11 @@
           "customerVoltageLevel": 7,
           "problems": [
             "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_overlap"
+            }
           ]
         }
       ],
@@ -217,36 +256,65 @@
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "electricity-gwv-atom-temp-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "gwv.atom Temp"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-ns-direktmessung-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "NS Direktmessung"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-ns-wandlermessung-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "NS Wandlermessung"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-virtuelle-messung-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Virtuelle Messung"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-ms-wandlermessung-ne5",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "MS Wandlermessung"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "electricity"
+          },
+          "message": "no electricity tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
         },
         {
           "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [
@@ -258,6 +326,11 @@
           "customerVoltageLevel": 7,
           "problems": [
             "[energy_time_overlap] several prices for parts of 42 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_overlap"
+            }
           ]
         }
       ],

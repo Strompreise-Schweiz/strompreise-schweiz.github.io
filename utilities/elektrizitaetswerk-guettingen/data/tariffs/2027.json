@@ -3,11 +3,11 @@
   "dsoName": "\t Elektrizitätswerk der politischen Gemeinde Güttingen",
   "dsoNumber": 10834012345,
   "_meta": {
-    "schemaVersion": "4.0",
+    "schemaVersion": "5.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "7.1.0",
+      "version": "8.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -425,5 +425,34 @@
       "id": "metering-m-ns-virtuelle-messung-2027"
     }
   ],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "name": "E - Grundpreis ≤ 50'000 kWh - 2027 + N - Grundpreis ≤ 50'000 kWh - 2027",
+      "default": true,
+      "components": {
+        "electricity": {
+          "tariff": "electricity-e-grundpreis-50-000-kwh-2027",
+          "basis": "standardBasegroup"
+        },
+        "grid": {
+          "tariff": "grid-n-grundpreis-50-000-kwh-2027-ne7",
+          "basis": "standardBasegroup"
+        },
+        "metering": {
+          "basis": "choice",
+          "options": [
+            "metering-m-ns-physische-messung-2027",
+            "metering-m-ms-virtuelle-oder-physische-messung-2027",
+            "metering-m-ns-virtuelle-messung-2027"
+          ]
+        }
+      },
+      "regionalFees": {
+        "tariffs": [
+          "regional-fees-g-gemeinwesen-2027"
+        ]
+      }
+    }
+  ]
 }

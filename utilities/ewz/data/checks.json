@@ -4,7 +4,7 @@
   "slug": "ewz",
   "summary": {
     "errors": 0,
-    "warnings": 4,
+    "warnings": 5,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -60,27 +60,111 @@
       "year": 2026,
       "published": true,
       "online": true,
-      "repairs": [
-        {
-          "code": "minute_gap_closed",
-          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
-          "count": 71
-        }
-      ],
+      "repairs": [],
       "issues": [
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "electricity-ewz-pronatur-ruckvergutung",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "ewz.pronatur Rückvergütung"
         },
         {
           "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [
+        {
+          "id": "electricity-ewz-pronatur",
+          "tariffName": "ewz.pronatur",
+          "tariffType": "electricity",
+          "customerType": "Grundversorgung",
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-ewz-natur",
+          "tariffName": "ewz.natur",
+          "tariffType": "electricity",
+          "customerType": "Grundversorgung",
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-ewz-econatur",
+          "tariffName": "ewz.econatur",
+          "tariffType": "electricity",
+          "customerType": "Grundversorgung",
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-nna-zh-ne7",
+          "tariffName": "NNA_ZH",
+          "tariffType": "grid",
+          "customerType": " Kund*innen in Niederspannung bis 60’000 kWh in der Stadt Zürich ",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-nnb-zh-ne7",
+          "tariffName": "NNB_ZH",
+          "tariffType": "grid",
+          "customerType": " Kund*innen in Niederspannung ab 60’000 kWh in der Stadt Zürich",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-nne-h-zh-ne7",
+          "tariffName": "NNE-H_ZH",
+          "tariffType": "grid",
+          "customerType": "Wahltarif für kleinere Ladestationen in der Stadt Zürich",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
         {
           "id": "grid-nne-s-zh-ne7",
           "tariffName": "NNE-S_ZH",
@@ -89,6 +173,11 @@
           "customerVoltageLevel": 7,
           "problems": [
             "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
           ]
         },
         {
@@ -99,6 +188,101 @@
           "customerVoltageLevel": 5,
           "problems": [
             "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-nnc-u-ne5",
+          "tariffName": "NNC-U",
+          "tariffType": "grid",
+          "customerType": "Kund*innen mit steuerbaren Lastsprüngen von mindestens 7 MW in der Stadt Zürich",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-nnc-a-ne5",
+          "tariffName": "NNC-A",
+          "tariffType": "grid",
+          "customerType": "Kund*innen in Arealnetzen in der Stadt Zürich",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-nngfn3-ne3",
+          "tariffName": "NNGFN3",
+          "tariffType": "grid",
+          "customerType": "Nachlieger Spannungsebene 3",
+          "customerVoltageLevel": 3,
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-nngfn5-ne5",
+          "tariffName": "NNGFN5",
+          "tariffType": "grid",
+          "customerType": "Nachlieger Spannungsebene 5",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-nna-gr-ne7",
+          "tariffName": "NNA_GR",
+          "tariffType": "grid",
+          "customerType": " Kund*innen in Niederspannung bis 60’000 kWh in Graubünden",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-nnb-gr-ne7",
+          "tariffName": "NNB_GR",
+          "tariffType": "grid",
+          "customerType": " Kund*innen in Niederspannung ab 60’000 kWh in Graubünden",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
           ]
         },
         {
@@ -109,28 +293,78 @@
           "customerVoltageLevel": 7,
           "problems": [
             "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-nne-s-gr-ne7",
+          "tariffName": "NNE-S_GR",
+          "tariffType": "grid",
+          "customerType": "obligatorischer Tarif für grössere Ladestationen in Graubünden",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-nnc-gr-ne5",
+          "tariffName": "NNC_GR",
+          "tariffType": "grid",
+          "customerType": " Kund*innen in Mittelspannung in Graubünden",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-nngfn5-n6-ne6",
+          "tariffName": "NNGFN5(N6)",
+          "tariffType": "grid",
+          "customerType": "Nachlieger Spannungsebene 5 inklusive Transformationszuschlag",
+          "customerVoltageLevel": 6,
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
           ]
         }
       ],
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 41,
+          "errors": 23,
           "summary": [
             {
               "path": "tariffs/*",
               "message": "must have required property 'customerVoltageLevel'",
-              "count": 16
-            },
-            {
-              "path": "tariffs/*/prices/energy/*/weekdays/*",
-              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 16
+              "count": 13
             },
             {
               "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
               "message": "must be >= 10000",
               "count": 9
+            },
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 1
             }
           ]
         },
@@ -145,47 +379,235 @@
       "year": 2027,
       "published": true,
       "online": true,
-      "repairs": [
-        {
-          "code": "minute_gap_closed",
-          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
-          "count": 71
-        }
-      ],
+      "repairs": [],
       "issues": [
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "electricity-ewz-pronatur-ruckvergutung",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "ewz.pronatur Rückvergütung"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "electricity"
+          },
+          "message": "no electricity tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
         },
         {
           "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [
+        {
+          "id": "electricity-ewz-pronatur",
+          "tariffName": "ewz.pronatur",
+          "tariffType": "electricity",
+          "customerType": "Grundversorgung",
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-ewz-natur",
+          "tariffName": "ewz.natur",
+          "tariffType": "electricity",
+          "customerType": "Grundversorgung",
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
         {
           "id": "electricity-ewz-econatur",
           "tariffName": "ewz.econatur",
           "tariffType": "electricity",
           "customerType": "Grundversorgung",
           "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo",
             "[energy_time_overlap] several prices for parts of 12 month/weekday pairs, e.g. Jan/Su"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            },
+            {
+              "code": "energy_time_overlap"
+            }
+          ]
+        },
+        {
+          "id": "grid-nna-ne7",
+          "tariffName": "NNA",
+          "tariffType": "grid",
+          "customerType": " Kund*innen in Niederspannung bis 60’000 kWh",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-nnb-ne7",
+          "tariffName": "NNB",
+          "tariffType": "grid",
+          "customerType": " Kund*innen in Niederspannung ab 60’000 kWh",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-nne-h-ne7",
+          "tariffName": "NNE-H",
+          "tariffType": "grid",
+          "customerType": "Wahltarif für kleinere Ladestationen",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-nne-s-ne7",
+          "tariffName": "NNE-S",
+          "tariffType": "grid",
+          "customerType": "obligatorischer Tarif für grössere Ladestationen",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-nnc-ne5",
+          "tariffName": "NNC",
+          "tariffType": "grid",
+          "customerType": " Kund*innen in Mittelspannung",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-nnc-u-ne5",
+          "tariffName": "NNC-U",
+          "tariffType": "grid",
+          "customerType": "Kund*innen mit steuerbaren Lastsprüngen von mindestens 7 MW",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-nnc-a-ne5",
+          "tariffName": "NNC-A",
+          "tariffType": "grid",
+          "customerType": "Kund*innen in Arealnetzen",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-nngfn3-ne3",
+          "tariffName": "NNGFN3",
+          "tariffType": "grid",
+          "customerType": "Nachlieger Spannungsebene 3",
+          "customerVoltageLevel": 3,
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-nngfn5-ne5",
+          "tariffName": "NNGFN5",
+          "tariffType": "grid",
+          "customerType": "Nachlieger Spannungsebene 5",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-nngfn5-n6-ne6",
+          "tariffName": "NNGFN5(N6)",
+          "tariffType": "grid",
+          "customerType": "Nachlieger Spannungsebene 5 inklusive Transformationszuschlag",
+          "customerVoltageLevel": 6,
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
           ]
         }
       ],
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 29,
+          "errors": 15,
           "summary": [
-            {
-              "path": "tariffs/*/prices/energy/*/weekdays/*",
-              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 13
-            },
             {
               "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
               "message": "must be >= 10000",
@@ -194,7 +616,12 @@
             {
               "path": "tariffs/*",
               "message": "must have required property 'customerVoltageLevel'",
-              "count": 7
+              "count": 5
+            },
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 1
             }
           ]
         },

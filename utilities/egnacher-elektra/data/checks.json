@@ -3,7 +3,7 @@
   "utility": "Egnacher Elektra Genossenschaft",
   "slug": "egnacher-elektra",
   "summary": {
-    "errors": 0,
+    "errors": 5,
     "warnings": 2,
     "accepted": 0,
     "incompleteDays": 0
@@ -70,25 +70,96 @@
       "year": 2026,
       "published": true,
       "online": true,
-      "repairs": [
-        {
-          "code": "minute_gap_closed",
-          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
-          "count": 40
-        }
-      ],
+      "repairs": [],
       "issues": [
         {
           "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
-      "excluded": [],
+      "excluded": [
+        {
+          "id": "grid-basistarif-ee-01-haushalt-kleingewerbe-n-ne7",
+          "tariffName": "Basistarif EE 01 Haushalt / Kleingewerbe (N)",
+          "tariffType": "grid",
+          "customerType": "Grundversorgung",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-gewerbe-ee-02-n-ne7",
+          "tariffName": "Gewerbe EE 02 (N)",
+          "tariffType": "grid",
+          "customerType": "Gewerbe",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-gewerbe-ee-04-mit-fnz-n-ne7",
+          "tariffName": "Gewerbe EE 04 mit FNZ (N)",
+          "tariffType": "grid",
+          "customerType": "Gewerbe",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-gewerbe-ee-05-mit-fnz-n-ne7",
+          "tariffName": "Gewerbe EE 05 mit FNZ (N)",
+          "tariffType": "grid",
+          "customerType": "Gewerbe",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-industrie-ee-06-16-kv-mit-fnz-n-ne5",
+          "tariffName": "Industrie EE 06 16 kV mit FNZ (N)",
+          "tariffType": "grid",
+          "customerType": "Industrie",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        }
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 29,
+          "errors": 20,
           "summary": [
             {
               "path": "tariffs/*",
@@ -96,19 +167,9 @@
               "count": 15
             },
             {
-              "path": "tariffs/*/prices/energy/*/weekdays/*",
-              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 5
-            },
-            {
               "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
               "message": "must be >= 10000",
               "count": 5
-            },
-            {
-              "path": "tariffs/*/prices/power/*/weekdays/*",
-              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 4
             }
           ]
         },
@@ -121,20 +182,55 @@
     },
     {
       "year": 2027,
-      "published": true,
+      "published": false,
       "online": true,
-      "repairs": [
-        {
-          "code": "minute_gap_closed",
-          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
-          "count": 40
-        }
-      ],
+      "repairs": [],
       "issues": [
+        {
+          "severity": "error",
+          "code": "energy_time_gap",
+          "tariff": "grid-basistarif-ee-01-haushalt-kleingewerbe-n-ne7",
+          "message": "no price for parts of 72 month/weekday pairs, e.g. Jan/Mo",
+          "owner": "utility",
+          "tariffName": "Basistarif EE 01 Haushalt / Kleingewerbe (N)"
+        },
+        {
+          "severity": "error",
+          "code": "energy_time_gap",
+          "tariff": "grid-gewerbe-ee-02-n-ne7",
+          "message": "no price for parts of 72 month/weekday pairs, e.g. Jan/Mo",
+          "owner": "utility",
+          "tariffName": "Gewerbe EE 02 (N)"
+        },
+        {
+          "severity": "error",
+          "code": "energy_time_gap",
+          "tariff": "grid-gewerbe-ee-04-mit-fnz-n-ne7",
+          "message": "no price for parts of 72 month/weekday pairs, e.g. Jan/Mo",
+          "owner": "utility",
+          "tariffName": "Gewerbe EE 04 mit FNZ (N)"
+        },
+        {
+          "severity": "error",
+          "code": "energy_time_gap",
+          "tariff": "grid-gewerbe-ee-05-mit-fnz-n-ne7",
+          "message": "no price for parts of 72 month/weekday pairs, e.g. Jan/Mo",
+          "owner": "utility",
+          "tariffName": "Gewerbe EE 05 mit FNZ (N)"
+        },
+        {
+          "severity": "error",
+          "code": "energy_time_gap",
+          "tariff": "grid-industrie-ee-06-16-kv-mit-fnz-n-ne5",
+          "message": "no price for parts of 72 month/weekday pairs, e.g. Jan/Mo",
+          "owner": "utility",
+          "tariffName": "Industrie EE 06 16 kV mit FNZ (N)"
+        },
         {
           "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [],

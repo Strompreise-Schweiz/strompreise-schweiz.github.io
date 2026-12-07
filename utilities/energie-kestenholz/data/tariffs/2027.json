@@ -3,11 +3,11 @@
   "dsoName": "Energie Kestenholz",
   "dsoNumber": 10237012345,
   "_meta": {
-    "schemaVersion": "4.0",
+    "schemaVersion": "5.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "7.1.0",
+      "version": "8.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -312,5 +312,30 @@
       "id": "regional-fees-2027-konzessionsabgabe"
     }
   ],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "name": "2027-Basistarif-Energie + 2027-Basistarif-Netz",
+      "default": true,
+      "components": {
+        "electricity": {
+          "tariff": "electricity-2027-basistarif-energie",
+          "basis": "standardBasegroup"
+        },
+        "grid": {
+          "tariff": "grid-2027-basistarif-netz-ne7",
+          "basis": "standardBasegroup"
+        },
+        "metering": {
+          "tariff": "metering-2027-messtarif",
+          "basis": "only"
+        }
+      },
+      "regionalFees": {
+        "tariffs": [
+          "regional-fees-2027-konzessionsabgabe"
+        ]
+      }
+    }
+  ]
 }

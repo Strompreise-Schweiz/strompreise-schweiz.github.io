@@ -1,0 +1,304 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/product/v1.schema.json",
+  "id": "standard",
+  "name": "S1 Energie + S1 Acheminement",
+  "year": 2026,
+  "default": true,
+  "dsoName": "SI Fully",
+  "dsoNumber": 10220012345,
+  "pricesExcludeVat": true,
+  "total": {
+    "fixed": {
+      "electricity": [{"unit": "CHF_m", "value": 3}],
+      "grid": [{"unit": "CHF_m", "value": 8}],
+      "total": [{"unit": "CHF_m", "value": 11}]
+    },
+    "windows": [
+      {
+        "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+        "from": "00:00",
+        "to": "23:59",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.1327}],
+        "grid": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.095}],
+        "total": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.2277}]
+      }
+    ],
+    "dynamic": []
+  },
+  "missing": ["metering"],
+  "regionalFees": {
+    "tariffs": [
+      "regional-fees-pcp-s1-ne7",
+      "regional-fees-pcp-s2-ne7",
+      "regional-fees-pcp-d1-ne7",
+      "regional-fees-pcp-bt1-ne7",
+      "regional-fees-pcp-bt2-ne7"
+    ],
+    "cantons": [],
+    "municipalities": [
+      {
+        "number": 6133,
+        "name": "Fully",
+        "entries": [
+          {
+            "tariff": "regional-fees-pcp-bt1-ne7",
+            "name": "PCP BT1",
+            "tariffComment": "8% de l'acheminement : abonnement 30 + mesure 6.7 CHF/mois ; energie + 0.27 ct/kWh de taxes. Hors taxe de puissance.",
+            "fixed": [{"unit": "CHF_m", "value": 2.936}],
+            "windows": [
+              {
+                "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+                "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+                "from": "00:00",
+                "to": "05:59",
+                "total": [{"unit": "CHF_kWh", "value": 0.005016}]
+              },
+              {
+                "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+                "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+                "from": "06:00",
+                "to": "11:59",
+                "total": [{"unit": "CHF_kWh", "value": 0.007096}]
+              },
+              {
+                "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+                "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+                "from": "12:00",
+                "to": "16:59",
+                "total": [{"unit": "CHF_kWh", "value": 0.005016}]
+              },
+              {
+                "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+                "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+                "from": "17:00",
+                "to": "21:59",
+                "total": [{"unit": "CHF_kWh", "value": 0.007096}]
+              },
+              {
+                "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+                "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+                "from": "22:00",
+                "to": "23:59",
+                "total": [{"unit": "CHF_kWh", "value": 0.005016}]
+              }
+            ]
+          },
+          {
+            "tariff": "regional-fees-pcp-bt2-ne7",
+            "name": "PCP BT2",
+            "tariffComment": "8% de l'acheminement : abonnement 30 + mesure 6.7 CHF/mois ; energie + 0.27 ct/kWh de taxes. Hors taxe de puissance.",
+            "fixed": [{"unit": "CHF_m", "value": 2.936}],
+            "windows": [
+              {
+                "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+                "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+                "from": "00:00",
+                "to": "05:59",
+                "total": [{"unit": "CHF_kWh", "value": 0.003896}]
+              },
+              {
+                "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+                "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+                "from": "06:00",
+                "to": "11:59",
+                "total": [{"unit": "CHF_kWh", "value": 0.005976}]
+              },
+              {
+                "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+                "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+                "from": "12:00",
+                "to": "16:59",
+                "total": [{"unit": "CHF_kWh", "value": 0.003896}]
+              },
+              {
+                "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+                "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+                "from": "17:00",
+                "to": "21:59",
+                "total": [{"unit": "CHF_kWh", "value": 0.005976}]
+              },
+              {
+                "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+                "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+                "from": "22:00",
+                "to": "23:59",
+                "total": [{"unit": "CHF_kWh", "value": 0.003896}]
+              }
+            ]
+          },
+          {
+            "tariff": "regional-fees-pcp-d1-ne7",
+            "name": "PCP D1",
+            "tariffComment": "8% de l'acheminement : abonnement 10.5 + mesure 6.7 CHF/mois ; energie + 0.27 ct/kWh de taxes. Hors taxe de puissance.",
+            "fixed": [{"unit": "CHF_m", "value": 1.376}],
+            "windows": [
+              {
+                "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+                "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+                "from": "00:00",
+                "to": "05:59",
+                "total": [{"unit": "CHF_kWh", "value": 0.005016}]
+              },
+              {
+                "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+                "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+                "from": "06:00",
+                "to": "11:59",
+                "total": [{"unit": "CHF_kWh", "value": 0.008536}]
+              },
+              {
+                "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+                "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+                "from": "12:00",
+                "to": "16:59",
+                "total": [{"unit": "CHF_kWh", "value": 0.005016}]
+              },
+              {
+                "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+                "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+                "from": "17:00",
+                "to": "21:59",
+                "total": [{"unit": "CHF_kWh", "value": 0.008536}]
+              },
+              {
+                "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+                "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+                "from": "22:00",
+                "to": "23:59",
+                "total": [{"unit": "CHF_kWh", "value": 0.005016}]
+              }
+            ]
+          },
+          {
+            "tariff": "regional-fees-pcp-s1-ne7",
+            "name": "PCP S1",
+            "tariffComment": "8% de l'acheminement : abonnement 8 + mesure 6.7 CHF/mois ; energie + 0.27 ct/kWh de taxes. Hors taxe de puissance.",
+            "fixed": [{"unit": "CHF_m", "value": 1.176}],
+            "energy": [{"unit": "CHF_kWh", "value": 0.007816}]
+          },
+          {
+            "tariff": "regional-fees-pcp-s2-ne7",
+            "name": "PCP S2",
+            "tariffComment": "8% de l'acheminement : abonnement 18 + mesure 6.7 CHF/mois ; energie + 0.27 ct/kWh de taxes. Hors taxe de puissance.",
+            "fixed": [{"unit": "CHF_m", "value": 1.976}],
+            "energy": [{"unit": "CHF_kWh", "value": 0.007816}]
+          }
+        ]
+      }
+    ]
+  },
+  "components": {
+    "electricity": {
+      "basis": "standardBasegroup",
+      "tariff": {
+        "tariffName": "S1 Energie",
+        "tariffType": "electricity",
+        "standardBasegroup": true,
+        "tariffForm": "constant",
+        "startDate": "2026-01-01",
+        "endDate": "2026-12-31",
+        "comment": "",
+        "customerType": "Simple",
+        "prices": {
+          "base": {"price": 3, "priceUnit": "CHF/M"},
+          "energy": [
+            {
+              "from": "00:00",
+              "to": "23:59",
+              "price": 0.1327,
+              "priceUnit": "CHF/kWh",
+              "months": [],
+              "weekdays": []
+            }
+          ]
+        },
+        "id": "electricity-s1-energie"
+      }
+    },
+    "grid": {
+      "basis": "standardBasegroup",
+      "tariff": {
+        "customerVoltageLevel": 7,
+        "tariffName": "S1 Acheminement",
+        "tariffType": "grid",
+        "standardBasegroup": true,
+        "tariffForm": "constant",
+        "startDate": "2026-01-01",
+        "endDate": "2026-12-31",
+        "comment": "",
+        "customerType": "Simple",
+        "prices": {
+          "base": {"price": 8, "priceUnit": "CHF/M"},
+          "energy": [
+            {
+              "from": "00:00",
+              "to": "23:59",
+              "price": 0.095,
+              "priceUnit": "CHF/kWh",
+              "months": [],
+              "weekdays": []
+            }
+          ],
+          "power": [
+            {
+              "from": "00:00",
+              "to": "23:59",
+              "price": 0,
+              "priceUnit": "CHF/kW/M",
+              "months": [],
+              "weekdays": []
+            }
+          ],
+          "reactivePower": [
+            {
+              "from": "00:00",
+              "to": "23:59",
+              "price": 0.036,
+              "priceUnit": "CHF/kVarh",
+              "months": [],
+              "weekdays": []
+            }
+          ],
+          "refundStorage": {"price": 0, "priceUnit": "CHF/kWh"}
+        },
+        "id": "grid-s1-acheminement-ne7"
+      }
+    },
+    "metering": {
+      "basis": "choice",
+      "options": [
+        {
+          "id": "metering-bt-direct-mesure",
+          "tariffName": "BT direct Mesure",
+          "fixed": [{"unit": "CHF_m", "value": 6.7}]
+        },
+        {
+          "id": "metering-bt-indirect-mesure",
+          "tariffName": "BT indirect Mesure",
+          "fixed": [{"unit": "CHF_m", "value": 12}]
+        },
+        {
+          "id": "metering-virtuel-mesure",
+          "tariffName": "Virtuel Mesure",
+          "fixed": [{"unit": "CHF_m", "value": 1}]
+        }
+      ]
+    }
+  },
+  "_meta": {
+    "schemaVersion": "5.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "8.0.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "tariffs": "tariffs/2026.json",
+    "days": null,
+    "notes": [
+      "grid-s1-acheminement-ne7: reactive power is not included",
+      "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+    ]
+  }
+}

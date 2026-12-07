@@ -3,11 +3,11 @@
   "dsoName": "Elektra Sisseln",
   "dsoNumber": 10663012345,
   "_meta": {
-    "schemaVersion": "4.0",
+    "schemaVersion": "5.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "7.1.0",
+      "version": "8.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -19,13 +19,7 @@
         "sha256": "bcaedf34f1449ecd3ea736c91c6f3b019d8fcff8ffa0a02779840655aae2bde5"
       }
     ],
-    "repairs": [
-      {
-        "code": "minute_gap_closed",
-        "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
-        "count": 12
-      }
-    ],
+    "repairs": [],
     "corrections": []
   },
   "tariffs": [
@@ -431,5 +425,34 @@
       "id": "regional-fees-konzessionsabgabe-2027"
     }
   ],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "name": "NSO 2027 (E) + NSO 2027 (N)",
+      "default": true,
+      "components": {
+        "electricity": {
+          "tariff": "electricity-nso-2027-e",
+          "basis": "standardBasegroup"
+        },
+        "grid": {
+          "tariff": "grid-nso-2027-n-ne7",
+          "basis": "standardBasegroup"
+        },
+        "metering": {
+          "basis": "choice",
+          "options": [
+            "metering-messtarif-direktmessung-netzebene-7-2027",
+            "metering-messtarif-wandlermessung-netzebene-7-2027",
+            "metering-messtarif-wandlermessung-netzebene-5-2027"
+          ]
+        }
+      },
+      "regionalFees": {
+        "tariffs": [
+          "regional-fees-konzessionsabgabe-2027"
+        ]
+      }
+    }
+  ]
 }

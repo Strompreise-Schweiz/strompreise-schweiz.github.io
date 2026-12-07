@@ -4,7 +4,7 @@
   "slug": "ail",
   "summary": {
     "errors": 0,
-    "warnings": 9,
+    "warnings": 11,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -71,54 +71,89 @@
           "severity": "warning",
           "code": "dynamic_without_prices",
           "tariff": "electricity-casa-pmi-dinamica-tiacqua-electricity",
-          "message": "no entry in prices of config/source.json has the url https://www.ail.ch/privati/elettricita/prodotti/Tariffa-dinamica/tariffa-dinamica.html"
+          "message": "no entry in prices of config/source.json has the url https://www.ail.ch/privati/elettricita/prodotti/Tariffa-dinamica/tariffa-dinamica.html",
+          "owner": "project",
+          "tariffName": "Casa & PMI dinamica tìacqua-electricity"
         },
         {
           "severity": "warning",
           "code": "dynamic_without_prices",
           "tariff": "grid-casa-pmi-dinamica-tiacqua-grid7-ne7",
-          "message": "no entry in prices of config/source.json has the url https://www.ail.ch/privati/elettricita/prodotti/Tariffa-dinamica/tariffa-dinamica.html"
+          "message": "no entry in prices of config/source.json has the url https://www.ail.ch/privati/elettricita/prodotti/Tariffa-dinamica/tariffa-dinamica.html",
+          "owner": "project",
+          "tariffName": "Casa & PMI dinamica tìacqua-grid7"
         },
         {
           "severity": "warning",
           "code": "dynamic_without_prices",
           "tariff": "electricity-casa-pmi-dinamica-electricity",
-          "message": "no entry in prices of config/source.json has the url https://www.ail.ch/privati/elettricita/prodotti/Tariffa-dinamica/tariffa-dinamica.html"
+          "message": "no entry in prices of config/source.json has the url https://www.ail.ch/privati/elettricita/prodotti/Tariffa-dinamica/tariffa-dinamica.html",
+          "owner": "project",
+          "tariffName": "Casa & PMI dinamica-electricity"
         },
         {
           "severity": "warning",
           "code": "dynamic_without_prices",
           "tariff": "grid-casa-pmi-dinamica-grid7-ne7",
-          "message": "no entry in prices of config/source.json has the url https://www.ail.ch/privati/elettricita/prodotti/Tariffa-dinamica/tariffa-dinamica.html"
+          "message": "no entry in prices of config/source.json has the url https://www.ail.ch/privati/elettricita/prodotti/Tariffa-dinamica/tariffa-dinamica.html",
+          "owner": "project",
+          "tariffName": "Casa & PMI dinamica-grid7"
         },
         {
           "severity": "warning",
           "code": "dynamic_with_energy_prices",
           "tariff": "electricity-casa-pmi-dinamica-tiacqua-electricity",
-          "message": "dynamic tariff also lists fixed energy prices"
+          "message": "dynamic tariff also lists fixed energy prices",
+          "owner": "utility",
+          "tariffName": "Casa & PMI dinamica tìacqua-electricity"
         },
         {
           "severity": "warning",
           "code": "dynamic_with_energy_prices",
           "tariff": "grid-casa-pmi-dinamica-tiacqua-grid7-ne7",
-          "message": "dynamic tariff also lists fixed energy prices"
+          "message": "dynamic tariff also lists fixed energy prices",
+          "owner": "utility",
+          "tariffName": "Casa & PMI dinamica tìacqua-grid7"
         },
         {
           "severity": "warning",
           "code": "dynamic_with_energy_prices",
           "tariff": "electricity-casa-pmi-dinamica-electricity",
-          "message": "dynamic tariff also lists fixed energy prices"
+          "message": "dynamic tariff also lists fixed energy prices",
+          "owner": "utility",
+          "tariffName": "Casa & PMI dinamica-electricity"
         },
         {
           "severity": "warning",
           "code": "dynamic_with_energy_prices",
           "tariff": "grid-casa-pmi-dinamica-grid7-ne7",
-          "message": "dynamic tariff also lists fixed energy prices"
+          "message": "dynamic tariff also lists fixed energy prices",
+          "owner": "utility",
+          "tariffName": "Casa & PMI dinamica-grid7"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "electricity"
+          },
+          "message": "no electricity tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
         },
         {
           "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [
@@ -130,6 +165,18 @@
           "problems": [
             "[constant_with_several_prices] energy has 2 entries",
             "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "constant_with_several_prices",
+              "params": {
+                "field": "energy",
+                "count": 2
+              }
+            },
+            {
+              "code": "energy_time_overlap"
+            }
           ]
         },
         {
@@ -139,6 +186,11 @@
           "customerType": "Casa e PMI < 50MWh",
           "problems": [
             "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_overlap"
+            }
           ]
         },
         {
@@ -148,6 +200,11 @@
           "customerType": "Casa e PMI < 50MWh",
           "problems": [
             "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_overlap"
+            }
           ]
         },
         {
@@ -158,6 +215,18 @@
           "problems": [
             "[constant_with_several_prices] energy has 2 entries",
             "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "constant_with_several_prices",
+              "params": {
+                "field": "energy",
+                "count": 2
+              }
+            },
+            {
+              "code": "energy_time_overlap"
+            }
           ]
         },
         {
@@ -167,6 +236,11 @@
           "customerType": "Casa 50-100MWh",
           "problems": [
             "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_overlap"
+            }
           ]
         },
         {
@@ -176,6 +250,11 @@
           "customerType": "Casa 50-100MWh",
           "problems": [
             "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_overlap"
+            }
           ]
         },
         {
@@ -186,6 +265,18 @@
           "problems": [
             "[constant_with_several_prices] energy has 2 entries",
             "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "constant_with_several_prices",
+              "params": {
+                "field": "energy",
+                "count": 2
+              }
+            },
+            {
+              "code": "energy_time_overlap"
+            }
           ]
         },
         {
@@ -196,6 +287,18 @@
           "problems": [
             "[constant_with_several_prices] energy has 2 entries",
             "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "constant_with_several_prices",
+              "params": {
+                "field": "energy",
+                "count": 2
+              }
+            },
+            {
+              "code": "energy_time_overlap"
+            }
           ]
         },
         {
@@ -206,6 +309,18 @@
           "problems": [
             "[constant_with_several_prices] energy has 2 entries",
             "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "constant_with_several_prices",
+              "params": {
+                "field": "energy",
+                "count": 2
+              }
+            },
+            {
+              "code": "energy_time_overlap"
+            }
           ]
         }
       ],

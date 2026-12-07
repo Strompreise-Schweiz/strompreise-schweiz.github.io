@@ -93,24 +93,31 @@
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messung-niederspannung-direkt-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messung Niederspannung Direkt"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messung-niederspannung-wandler-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messung Niederspannung Wandler"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messung-niederspannung-mit-vmp-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messung Niederspannung mit VMP"
         },
         {
           "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [
@@ -122,6 +129,13 @@
           "customerVoltageLevel": 7,
           "problems": [
             "prices/municipalityTaxes/0/municipalityNumber: must be >= 1, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "prices/municipalityTaxes/0/municipalityNumber",
+              "value": "0"
+            }
           ]
         },
         {
@@ -132,6 +146,13 @@
           "customerVoltageLevel": 7,
           "problems": [
             "prices/municipalityTaxes/0/municipalityNumber: must be >= 1, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "prices/municipalityTaxes/0/municipalityNumber",
+              "value": "0"
+            }
           ]
         },
         {
@@ -141,6 +162,14 @@
           "customerType": "Gross",
           "problems": [
             "[constant_with_time_window] energy applies only part of the time"
+          ],
+          "issues": [
+            {
+              "code": "constant_with_time_window",
+              "params": {
+                "field": "energy"
+              }
+            }
           ]
         },
         {
@@ -150,6 +179,14 @@
           "customerType": "Gross",
           "problems": [
             "[constant_with_time_window] energy applies only part of the time"
+          ],
+          "issues": [
+            {
+              "code": "constant_with_time_window",
+              "params": {
+                "field": "energy"
+              }
+            }
           ]
         }
       ],
@@ -182,24 +219,31 @@
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messung-niederspannung-direkt-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messung Niederspannung Direkt"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messung-niederspannung-wandler-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messung Niederspannung Wandler"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messung-niederspannung-mit-vmp-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messung Niederspannung mit VMP"
         },
         {
           "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [
@@ -211,6 +255,13 @@
           "customerVoltageLevel": 7,
           "problems": [
             "prices/municipalityTaxes/0/municipalityNumber: must be >= 1, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "prices/municipalityTaxes/0/municipalityNumber",
+              "value": "0"
+            }
           ]
         },
         {
@@ -221,6 +272,13 @@
           "customerVoltageLevel": 7,
           "problems": [
             "prices/municipalityTaxes/0/municipalityNumber: must be >= 1, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "prices/municipalityTaxes/0/municipalityNumber",
+              "value": "0"
+            }
           ]
         },
         {
@@ -230,6 +288,14 @@
           "customerType": "Gross",
           "problems": [
             "[constant_with_time_window] energy applies only part of the time"
+          ],
+          "issues": [
+            {
+              "code": "constant_with_time_window",
+              "params": {
+                "field": "energy"
+              }
+            }
           ]
         },
         {
@@ -239,6 +305,14 @@
           "customerType": "Gross",
           "problems": [
             "[constant_with_time_window] energy applies only part of the time"
+          ],
+          "issues": [
+            {
+              "code": "constant_with_time_window",
+              "params": {
+                "field": "energy"
+              }
+            }
           ]
         }
       ],

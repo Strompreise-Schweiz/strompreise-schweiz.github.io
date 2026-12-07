@@ -3,11 +3,11 @@
   "dsoName": "EGO Elektrizitätsgenossenschaft Otelfingen",
   "dsoNumber": 10285012345,
   "_meta": {
-    "schemaVersion": "4.0",
+    "schemaVersion": "5.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "7.1.0",
+      "version": "8.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -792,5 +792,37 @@
       "id": "metering-bs-messtarif"
     }
   ],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "name": "ET30 Energie + ET30 Netz",
+      "default": true,
+      "components": {
+        "electricity": {
+          "tariff": "electricity-et30-energie",
+          "basis": "standardBasegroup"
+        },
+        "grid": {
+          "tariff": "grid-et30-netz-ne7",
+          "basis": "standardBasegroup"
+        },
+        "metering": {
+          "basis": "choice",
+          "options": [
+            "metering-hs-messtarif",
+            "metering-ns-messtarif",
+            "metering-et30-messtarif",
+            "metering-wt-opt-messtarif",
+            "metering-wt-wp-messtarif",
+            "metering-bm-konventionell-messtarif",
+            "metering-bo-messtarif",
+            "metering-bs-messtarif"
+          ]
+        }
+      },
+      "regionalFees": {
+        "tariffs": []
+      }
+    }
+  ]
 }

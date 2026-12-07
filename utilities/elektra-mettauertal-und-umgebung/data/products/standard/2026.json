@@ -1,0 +1,255 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/product/v1.schema.json",
+  "id": "standard",
+  "name": "E EMU-Flex 2026 + N EMU-Flex 2026",
+  "year": 2026,
+  "default": true,
+  "dsoName": "Elektra Mettauertal und Umgebung",
+  "dsoNumber": 10673012345,
+  "pricesExcludeVat": true,
+  "total": {
+    "fixed": {
+      "electricity": [{"unit": "CHF_m", "value": 0}],
+      "grid": [{"unit": "CHF_m", "value": 7}],
+      "total": [{"unit": "CHF_m", "value": 7}]
+    },
+    "windows": [
+      {
+        "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+        "from": "00:00",
+        "to": "23:59",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.123}],
+        "grid": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.088}],
+        "total": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.211}]
+      }
+    ],
+    "dynamic": []
+  },
+  "missing": ["metering"],
+  "regionalFees": {
+    "tariffs": [
+      "regional-fees-a-emu-konzessionsabgaben-ne7-2026",
+      "regional-fees-a-emu-konzessionsabgaben-ne5-2026"
+    ],
+    "cantons": [],
+    "municipalities": [
+      {
+        "number": 4307,
+        "name": "Full-Reuenthal",
+        "entries": [
+          {
+            "tariff": "regional-fees-a-emu-konzessionsabgaben-ne5-2026",
+            "name": "A EMU Konzessionsabgaben NE5 2026",
+            "comment": "Full-Reuenthal",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0015}]
+          },
+          {
+            "tariff": "regional-fees-a-emu-konzessionsabgaben-ne7-2026",
+            "name": "A EMU Konzessionsabgaben NE7 2026",
+            "comment": "Full-Reuenthal",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0021}]
+          }
+        ]
+      },
+      {
+        "number": 4313,
+        "name": "Leuggern",
+        "entries": [
+          {
+            "tariff": "regional-fees-a-emu-konzessionsabgaben-ne5-2026",
+            "name": "A EMU Konzessionsabgaben NE5 2026",
+            "comment": "Ortsteile Hettenschwil, Etzwil, Hagenfirst",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0015}]
+          },
+          {
+            "tariff": "regional-fees-a-emu-konzessionsabgaben-ne7-2026",
+            "name": "A EMU Konzessionsabgaben NE7 2026",
+            "comment": "Ortsteile Hettenschwil, Etzwil, Hagenfirst",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0021}]
+          }
+        ]
+      },
+      {
+        "number": 4105,
+        "name": "Mandach",
+        "entries": [
+          {
+            "tariff": "regional-fees-a-emu-konzessionsabgaben-ne5-2026",
+            "name": "A EMU Konzessionsabgaben NE5 2026",
+            "comment": "Mandach",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0015}]
+          },
+          {
+            "tariff": "regional-fees-a-emu-konzessionsabgaben-ne7-2026",
+            "name": "A EMU Konzessionsabgaben NE7 2026",
+            "comment": "Mandach",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0021}]
+          }
+        ]
+      },
+      {
+        "number": 4184,
+        "name": "Mettauertal",
+        "entries": [
+          {
+            "tariff": "regional-fees-a-emu-konzessionsabgaben-ne5-2026",
+            "name": "A EMU Konzessionsabgaben NE5 2026",
+            "comment": "Ortsteile Hottwil, Wil, Oberhofen, Mettau, Etzgen",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0015}]
+          },
+          {
+            "tariff": "regional-fees-a-emu-konzessionsabgaben-ne7-2026",
+            "name": "A EMU Konzessionsabgaben NE7 2026",
+            "comment": "Ortsteile Hottwil, Wil, Oberhofen, Mettau, Etzgen",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0021}]
+          }
+        ]
+      },
+      {
+        "number": 4176,
+        "name": "Schwaderloch",
+        "entries": [
+          {
+            "tariff": "regional-fees-a-emu-konzessionsabgaben-ne5-2026",
+            "name": "A EMU Konzessionsabgaben NE5 2026",
+            "comment": "Schwaderloch",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0015}]
+          },
+          {
+            "tariff": "regional-fees-a-emu-konzessionsabgaben-ne7-2026",
+            "name": "A EMU Konzessionsabgaben NE7 2026",
+            "comment": "Schwaderloch",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0021}]
+          }
+        ]
+      }
+    ]
+  },
+  "components": {
+    "electricity": {
+      "basis": "standardBasegroup",
+      "tariff": {
+        "tariffName": "E EMU-Flex 2026",
+        "tariffType": "electricity",
+        "standardBasegroup": true,
+        "tariffForm": "constant",
+        "startDate": "2026-01-01",
+        "endDate": "2026-12-31",
+        "comment": "",
+        "customerType": "Grundversorgung mit sperrbaren Verbrauchern und einem Jahresverbrauch zwischen 2'000 und 50'000 kWh",
+        "prices": {
+          "base": {"price": 0, "priceUnit": "CHF/M"},
+          "energy": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0.123,
+              "priceUnit": "CHF/kWh",
+              "months": [],
+              "weekdays": []
+            }
+          ]
+        },
+        "id": "electricity-e-emu-flex-2026"
+      }
+    },
+    "grid": {
+      "basis": "standardBasegroup",
+      "tariff": {
+        "customerVoltageLevel": 7,
+        "tariffName": "N EMU-Flex 2026",
+        "tariffType": "grid",
+        "standardBasegroup": true,
+        "tariffForm": "constant",
+        "startDate": "2026-01-01",
+        "endDate": "2026-12-31",
+        "comment": "",
+        "customerType": "Grundversorgung mit sperrbaren Verbrauchern und einem Jahresverbrauch zwischen 2'000 und 50'000 kWh",
+        "prices": {
+          "base": {"price": 7, "priceUnit": "CHF/M"},
+          "energy": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0.088,
+              "priceUnit": "CHF/kWh",
+              "months": [],
+              "weekdays": []
+            }
+          ],
+          "power": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0,
+              "priceUnit": "CHF/kW/M",
+              "months": [],
+              "weekdays": []
+            }
+          ],
+          "reactivePower": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0.018,
+              "priceUnit": "CHF/kVarh",
+              "months": [],
+              "weekdays": []
+            }
+          ],
+          "refundStorage": {"price": 0, "priceUnit": "CHF/kWh"}
+        },
+        "id": "grid-n-emu-flex-2026-ne7"
+      }
+    },
+    "metering": {
+      "basis": "choice",
+      "options": [
+        {
+          "id": "metering-m-emu-messtarif-ne7-direktmessung-2026",
+          "tariffName": "M EMU Messtarif NE7 Direktmessung 2026",
+          "comment": "Direktmessung",
+          "fixed": [{"unit": "CHF_m", "value": 7}]
+        },
+        {
+          "id": "metering-m-emu-messtarif-ne7-wandlermessung-2026",
+          "tariffName": "M EMU Messtarif NE7 Wandlermessung 2026",
+          "comment": "Wandlermessung",
+          "fixed": [{"unit": "CHF_m", "value": 12}]
+        },
+        {
+          "id": "metering-m-emu-messtarif-ne5-wandlermessung-2026",
+          "tariffName": "M EMU Messtarif NE5 Wandlermessung 2026",
+          "comment": "Wandlermessung",
+          "fixed": [{"unit": "CHF_m", "value": 45}]
+        }
+      ]
+    }
+  },
+  "_meta": {
+    "schemaVersion": "5.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "8.0.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "tariffs": "tariffs/2026.json",
+    "days": null,
+    "notes": [
+      "grid-n-emu-flex-2026-ne7: reactive power is not included",
+      "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+    ]
+  }
+}

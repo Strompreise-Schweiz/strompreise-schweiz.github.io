@@ -3,11 +3,11 @@
   "dsoName": "Forces Motrices de l'Avançon",
   "dsoNumber": 10027012345,
   "_meta": {
-    "schemaVersion": "4.0",
+    "schemaVersion": "5.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "7.1.0",
+      "version": "8.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -1551,5 +1551,36 @@
       "id": "regional-fees-taxes-communales-et-cantonales-nr5"
     }
   ],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "name": "Simple M1 Energie Suisse + Simple M1",
+      "default": true,
+      "components": {
+        "electricity": {
+          "tariff": "electricity-simple-m1-energie-suisse",
+          "basis": "standardBasegroup"
+        },
+        "grid": {
+          "tariff": "grid-simple-m1-ne7",
+          "basis": "standardBasegroup"
+        },
+        "metering": {
+          "basis": "choice",
+          "options": [
+            "metering-bt-direct",
+            "metering-bt-indirect",
+            "metering-mt",
+            "metering-virtuel"
+          ]
+        }
+      },
+      "regionalFees": {
+        "tariffs": [
+          "regional-fees-taxes-communales-et-cantonales-nr7",
+          "regional-fees-taxes-communales-et-cantonales-nr5"
+        ]
+      }
+    }
+  ]
 }

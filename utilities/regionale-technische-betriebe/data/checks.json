@@ -4,7 +4,7 @@
   "slug": "regionale-technische-betriebe",
   "summary": {
     "errors": 0,
-    "warnings": 6,
+    "warnings": 10,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -91,18 +91,41 @@
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-rtb-netznutzung-b-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "RTB.netznutzung B"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-rtb-netznutzung-a-ne5",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "RTB.netznutzung A"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "electricity"
+          },
+          "message": "no electricity tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
         },
         {
           "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [
@@ -113,6 +136,11 @@
           "customerType": "Tarif für Lieferung elektrischer Energie in Niederspannung (0,4kV) mit einem Jahresverbrauch von bis zu 50’000 kWh",
           "problems": [
             "[energy_time_overlap] several prices for parts of 7 month/weekday pairs, e.g. Sep/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_overlap"
+            }
           ]
         }
       ],
@@ -165,18 +193,41 @@
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-rtb-netznutzung-b-1-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "RTB.netznutzung B (1)"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-rtb-netznutzung-a-1-ne5",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "RTB.netznutzung A (1)"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "electricity"
+          },
+          "message": "no electricity tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
         },
         {
           "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [
@@ -187,6 +238,11 @@
           "customerType": "Tarif für Lieferung elektrischer Energie in Niederspannung (0,4kV) mit einem Jahresverbrauch von bis zu 50’000 kWh",
           "problems": [
             "[energy_time_overlap] several prices for parts of 7 month/weekday pairs, e.g. Sep/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_overlap"
+            }
           ]
         }
       ],

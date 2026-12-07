@@ -3,11 +3,11 @@
   "dsoName": "NetZulg AG",
   "dsoNumber": 10061012345,
   "_meta": {
-    "schemaVersion": "4.0",
+    "schemaVersion": "5.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "7.1.0",
+      "version": "8.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -1764,5 +1764,43 @@
       "id": "regional-fees-leistungen-gemeinde-fahrni-kwh-unterbrechbare-warme"
     }
   ],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "name": "Mischstrom H + Einfach Haushalt",
+      "default": true,
+      "components": {
+        "electricity": {
+          "tariff": "electricity-mischstrom-h",
+          "basis": "standardBasegroup"
+        },
+        "grid": {
+          "tariff": "grid-einfach-haushalt-ne7",
+          "basis": "standardBasegroup"
+        },
+        "metering": {
+          "basis": "choice",
+          "options": [
+            "metering-direktmessung",
+            "metering-wandlermessung-ns",
+            "metering-wandlermessung-ms",
+            "metering-virtuelle-messung"
+          ]
+        }
+      },
+      "regionalFees": {
+        "tariffs": [
+          "regional-fees-leistungen-gemeinde-steffisburg-kwh",
+          "regional-fees-leistungen-gemeinde-steffisburg",
+          "regional-fees-leistungen-gemeinde-steffisburg-kwh-unterbrechbare-warme",
+          "regional-fees-leistungen-gemeinde-heimberg-kwh",
+          "regional-fees-leistungen-gemeinde-heimberg",
+          "regional-fees-leistungen-gemeinde-heimberg-kwh-unterbrechbare-warme",
+          "regional-fees-leistungen-gemeinde-fahrni-kwh",
+          "regional-fees-leistungen-gemeinde-fahrni",
+          "regional-fees-leistungen-gemeinde-fahrni-kwh-unterbrechbare-warme"
+        ]
+      }
+    }
+  ]
 }

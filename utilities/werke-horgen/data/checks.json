@@ -4,7 +4,7 @@
   "slug": "werke-horgen",
   "summary": {
     "errors": 0,
-    "warnings": 4,
+    "warnings": 2,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -76,17 +76,14 @@
         {
           "severity": "warning",
           "code": "indistinguishable_tariffs",
-          "message": "2 tariffs share electricity / Gewerbe Horgen Niederspannungspreis / 7 / Gewerbe / 2026-01-01"
+          "message": "2 tariffs share electricity / Gewerbe Horgen Niederspannungspreis / 7 / Gewerbe / 2026-01-01",
+          "owner": "none"
         },
         {
           "severity": "warning",
           "code": "indistinguishable_tariffs",
-          "message": "2 tariffs share electricity / Temporäre Anschlüsse / 7 / Temporär / 2026-01-01"
-        },
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "2 tariffs share electricity / Temporäre Anschlüsse / 7 / Temporär / 2026-01-01",
+          "owner": "none"
         }
       ],
       "excluded": [
@@ -98,6 +95,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         }
       ],
@@ -135,13 +139,7 @@
       "published": true,
       "online": true,
       "repairs": [],
-      "issues": [
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
-        }
-      ],
+      "issues": [],
       "excluded": [
         {
           "id": "metering-virtueller-zahler-ns-ne0",
@@ -151,6 +149,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         },
         {
@@ -161,6 +166,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         }
       ],
@@ -195,5 +207,36 @@
     }
   ],
   "days": [],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "year": 2026,
+      "default": true,
+      "missing": [
+        "metering"
+      ],
+      "dynamic": [],
+      "days": 0,
+      "incomplete": [],
+      "notes": [
+        "grid-basis-haushalt-horgen-dt-ne7: reactive power is not included",
+        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+      ]
+    },
+    {
+      "id": "standard",
+      "year": 2027,
+      "default": true,
+      "missing": [
+        "metering"
+      ],
+      "dynamic": [],
+      "days": 0,
+      "incomplete": [],
+      "notes": [
+        "grid-basis-haushalt-horgen-dt-ne7: reactive power is not included",
+        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+      ]
+    }
+  ]
 }

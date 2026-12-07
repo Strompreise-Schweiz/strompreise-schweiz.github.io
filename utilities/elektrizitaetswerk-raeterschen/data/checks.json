@@ -4,7 +4,7 @@
   "slug": "elektrizitaetswerk-raeterschen",
   "summary": {
     "errors": 8,
-    "warnings": 2,
+    "warnings": 4,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -123,17 +123,33 @@
           "severity": "error",
           "code": "implausible_end_date",
           "tariff": "grid-d-haushalt-und-gewerbe-hgt-gwt-gewerbe-ne7",
-          "message": "ends 2999-12-31: tariffs are set per year"
+          "params": {
+            "end": "2999-12-31"
+          },
+          "message": "ends 2999-12-31: tariffs are set per year",
+          "owner": "utility",
+          "tariffName": "D - Haushalt und Gewerbe (HGT/GWT) - (Gewerbe)"
         },
         {
           "severity": "error",
           "code": "dso_number_mismatch",
-          "message": "file has 12345106140, config has CH10570012345"
+          "message": "file has 12345106140, config has CH10570012345",
+          "owner": "project"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
         },
         {
           "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [
@@ -147,6 +163,23 @@
             "prices/reactivePower/0/months/0: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Okt\"",
             "prices/reactivePower/0/months/2: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Dez\"",
             "prices/reactivePower/0/months/5: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mär\""
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "prices/reactivePower/0/months/0",
+              "value": "\"Okt\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/reactivePower/0/months/2",
+              "value": "\"Dez\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/reactivePower/0/months/5",
+              "value": "\"Mär\""
+            }
           ]
         }
       ]
@@ -182,23 +215,44 @@
           "severity": "error",
           "code": "implausible_end_date",
           "tariff": "grid-c-haushalt-und-gewerbe-hgt-gwt-ne7",
-          "message": "ends 2999-12-31: tariffs are set per year"
+          "params": {
+            "end": "2999-12-31"
+          },
+          "message": "ends 2999-12-31: tariffs are set per year",
+          "owner": "utility",
+          "tariffName": "C - Haushalt und Gewerbe (HGT/GWT)"
         },
         {
           "severity": "error",
           "code": "implausible_end_date",
           "tariff": "grid-e-haushalt-und-gewerbe-hdt-gwt-eea-ne7",
-          "message": "ends 2999-12-31: tariffs are set per year"
+          "params": {
+            "end": "2999-12-31"
+          },
+          "message": "ends 2999-12-31: tariffs are set per year",
+          "owner": "utility",
+          "tariffName": "E - Haushalt und Gewerbe (HDT/GWT) - EEA"
         },
         {
           "severity": "error",
           "code": "dso_number_mismatch",
-          "message": "file has 12345106140, config has CH10570012345"
+          "message": "file has 12345106140, config has CH10570012345",
+          "owner": "project"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
         },
         {
           "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": []
@@ -234,19 +288,22 @@
           "severity": "error",
           "code": "schema",
           "path": "tariffs/0/customerVoltageLevel",
-          "message": "must be >= 2"
+          "message": "must be >= 2",
+          "owner": "utility"
         },
         {
           "severity": "error",
           "code": "schema",
           "path": "tariffs/1/customerVoltageLevel",
-          "message": "must be >= 2"
+          "message": "must be >= 2",
+          "owner": "utility"
         },
         {
           "severity": "error",
           "code": "schema",
           "path": "tariffs/2/customerVoltageLevel",
-          "message": "must be >= 2"
+          "message": "must be >= 2",
+          "owner": "utility"
         }
       ],
       "excluded": []

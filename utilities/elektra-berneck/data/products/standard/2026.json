@@ -1,0 +1,161 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/product/v1.schema.json",
+  "id": "standard",
+  "name": "E - Basis Einfachtarif bis 50'000 kWh - 2026 + N - Basis Einfachtarif bis 50'000 kWh - 2026",
+  "year": 2026,
+  "default": true,
+  "dsoName": "Elektra Berneck",
+  "dsoNumber": 10872012345,
+  "pricesExcludeVat": true,
+  "total": {
+    "fixed": {
+      "electricity": [{"unit": "CHF_m", "value": 0}],
+      "grid": [{"unit": "CHF_m", "value": 5.41}],
+      "total": [{"unit": "CHF_m", "value": 5.41}]
+    },
+    "windows": [
+      {
+        "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+        "from": "00:00",
+        "to": "23:59",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.1336}],
+        "grid": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.1016}],
+        "total": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.2352}]
+      }
+    ],
+    "dynamic": []
+  },
+  "missing": ["metering"],
+  "regionalFees": {
+    "tariffs": [
+      "regional-fees-g-ns-gemeinwesen-bis-50-000-kwh-2026",
+      "regional-fees-g-ns-gemeinwesen-50-000-kwh-99-999-kwh-2026",
+      "regional-fees-g-ns-gemeinwesen-bis-100-000-kwh-2026",
+      "regional-fees-g-ms-gemeinwesen-ab-1-000-000-kwh-2026"
+    ],
+    "cantons": [],
+    "municipalities": [
+      {
+        "number": 3233,
+        "name": "Berneck",
+        "entries": [
+          {
+            "tariff": "regional-fees-g-ms-gemeinwesen-ab-1-000-000-kwh-2026",
+            "name": "G - MS Gemeinwesen ab 1'000'000 kWh - 2026 ",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0174}]
+          },
+          {
+            "tariff": "regional-fees-g-ns-gemeinwesen-bis-50-000-kwh-2026",
+            "name": "G - NS Gemeinwesen  bis 50'000 kWh- 2026",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0196}]
+          },
+          {
+            "tariff": "regional-fees-g-ns-gemeinwesen-50-000-kwh-99-999-kwh-2026",
+            "name": "G - NS Gemeinwesen 50'000 kWh - 99'999 kWh - 2026",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0184}]
+          },
+          {
+            "tariff": "regional-fees-g-ns-gemeinwesen-bis-100-000-kwh-2026",
+            "name": "G - NS Gemeinwesen bis 100'000 kWh - 2026",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0174}]
+          }
+        ]
+      }
+    ]
+  },
+  "components": {
+    "electricity": {
+      "basis": "standardBasegroup",
+      "tariff": {
+        "tariffName": "E - Basis Einfachtarif bis 50'000 kWh - 2026",
+        "tariffType": "electricity",
+        "standardBasegroup": true,
+        "tariffForm": "constant",
+        "startDate": "2026-01-01",
+        "endDate": "2026-12-31",
+        "comment": "",
+        "customerType": "Haushalt und Kleingewerbe, Kleinlandwirtschaftsbetriebe bis 50'000 kWh",
+        "prices": {
+          "base": {"price": 0, "priceUnit": "CHF/M"},
+          "energy": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0.1336,
+              "priceUnit": "CHF/kWh",
+              "months": [],
+              "weekdays": []
+            }
+          ]
+        },
+        "id": "electricity-e-basis-einfachtarif-bis-50-000-kwh-2026"
+      }
+    },
+    "grid": {
+      "basis": "standardBasegroup",
+      "tariff": {
+        "customerVoltageLevel": 7,
+        "tariffName": "N - Basis Einfachtarif bis 50'000 kWh - 2026",
+        "tariffType": "grid",
+        "standardBasegroup": true,
+        "tariffForm": "constant",
+        "startDate": "2026-01-01",
+        "endDate": "2026-12-31",
+        "comment": "",
+        "customerType": "Haushalt, Kleingewerbe, Kleinlandwirtschaftsbetriebe bis 50'000 kWh",
+        "prices": {
+          "base": {"price": 5.41, "priceUnit": "CHF/M"},
+          "energy": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0.1016,
+              "priceUnit": "CHF/kWh",
+              "months": [],
+              "weekdays": []
+            }
+          ],
+          "power": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0,
+              "priceUnit": "CHF/kW/M",
+              "months": [],
+              "weekdays": []
+            }
+          ],
+          "reactivePower": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0,
+              "priceUnit": "CHF/kVarh",
+              "months": [],
+              "weekdays": []
+            }
+          ],
+          "refundStorage": {"price": 0, "priceUnit": "CHF/kWh"}
+        },
+        "id": "grid-n-basis-einfachtarif-bis-50-000-kwh-2026-ne7"
+      }
+    }
+  },
+  "_meta": {
+    "schemaVersion": "5.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "8.0.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "tariffs": "tariffs/2026.json",
+    "days": null,
+    "notes": ["grid-n-basis-einfachtarif-bis-50-000-kwh-2026-ne7: reactive power is not included"]
+  }
+}

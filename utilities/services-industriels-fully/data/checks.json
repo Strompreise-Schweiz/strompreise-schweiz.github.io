@@ -4,7 +4,7 @@
   "slug": "services-industriels-fully",
   "summary": {
     "errors": 0,
-    "warnings": 8,
+    "warnings": 6,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -75,58 +75,136 @@
       "year": 2026,
       "published": true,
       "online": true,
-      "repairs": [
-        {
-          "code": "minute_gap_closed",
-          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
-          "count": 88
-        }
-      ],
+      "repairs": [],
       "issues": [
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "regional-fees-pcp-d1-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "PCP D1"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "regional-fees-pcp-bt1-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "PCP BT1"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "regional-fees-pcp-bt2-ne7",
-          "message": "only one price level: should this be constant?"
-        },
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "PCP BT2"
         }
       ],
-      "excluded": [],
+      "excluded": [
+        {
+          "id": "electricity-d1-energie",
+          "tariffName": "D1 Energie",
+          "tariffType": "electricity",
+          "customerType": "Double",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-bt1-energie",
+          "tariffName": "BT1 Energie",
+          "tariffType": "electricity",
+          "customerType": "Double BT DUP < 2500",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-bt2-energie",
+          "tariffName": "BT2 Energie",
+          "tariffType": "electricity",
+          "customerType": "Double BT DUP > 2500",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-d1-acheminement-ne7",
+          "tariffName": "D1 Acheminement",
+          "tariffType": "grid",
+          "customerType": "Double",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-bt1-acheminement-ne7",
+          "tariffName": "BT1 Acheminement",
+          "tariffType": "grid",
+          "customerType": "Double BT DUP < 2500",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-bt2-acheminement-ne7",
+          "tariffName": "BT2 Acheminement",
+          "tariffType": "grid",
+          "customerType": "Double BT DUP > 2500",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        }
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 32,
+          "errors": 9,
           "summary": [
-            {
-              "path": "tariffs/*/prices/energy/*/weekdays/*",
-              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 20
-            },
-            {
-              "path": "tariffs/*",
-              "message": "must have required property 'customerVoltageLevel'",
-              "count": 7
-            },
             {
               "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
               "message": "must be >= 10000",
               "count": 5
+            },
+            {
+              "path": "tariffs/*",
+              "message": "must have required property 'customerVoltageLevel'",
+              "count": 4
             }
           ]
         },
@@ -141,58 +219,136 @@
       "year": 2027,
       "published": true,
       "online": true,
-      "repairs": [
-        {
-          "code": "minute_gap_closed",
-          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
-          "count": 88
-        }
-      ],
+      "repairs": [],
       "issues": [
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "regional-fees-pcp-d1-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "PCP D1"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "regional-fees-pcp-bt1-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "PCP BT1"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "regional-fees-pcp-bt2-ne7",
-          "message": "only one price level: should this be constant?"
-        },
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "PCP BT2"
         }
       ],
-      "excluded": [],
+      "excluded": [
+        {
+          "id": "electricity-d1-energie",
+          "tariffName": "D1 Energie",
+          "tariffType": "electricity",
+          "customerType": "Double",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-bt1-energie",
+          "tariffName": "BT1 Energie",
+          "tariffType": "electricity",
+          "customerType": "Double BT DUP < 2500",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-bt2-energie",
+          "tariffName": "BT2 Energie",
+          "tariffType": "electricity",
+          "customerType": "Double BT DUP > 2500",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-d1-acheminement-ne7",
+          "tariffName": "D1 Acheminement",
+          "tariffType": "grid",
+          "customerType": "Double",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-bt1-acheminement-ne7",
+          "tariffName": "BT1 Acheminement",
+          "tariffType": "grid",
+          "customerType": "Double BT DUP < 2500",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-bt2-acheminement-ne7",
+          "tariffName": "BT2 Acheminement",
+          "tariffType": "grid",
+          "customerType": "Double BT DUP > 2500",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        }
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 32,
+          "errors": 9,
           "summary": [
-            {
-              "path": "tariffs/*/prices/energy/*/weekdays/*",
-              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 20
-            },
-            {
-              "path": "tariffs/*",
-              "message": "must have required property 'customerVoltageLevel'",
-              "count": 7
-            },
             {
               "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
               "message": "must be >= 10000",
               "count": 5
+            },
+            {
+              "path": "tariffs/*",
+              "message": "must have required property 'customerVoltageLevel'",
+              "count": 4
             }
           ]
         },
@@ -205,5 +361,36 @@
     }
   ],
   "days": [],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "year": 2026,
+      "default": true,
+      "missing": [
+        "metering"
+      ],
+      "dynamic": [],
+      "days": 0,
+      "incomplete": [],
+      "notes": [
+        "grid-s1-acheminement-ne7: reactive power is not included",
+        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+      ]
+    },
+    {
+      "id": "standard",
+      "year": 2027,
+      "default": true,
+      "missing": [
+        "metering"
+      ],
+      "dynamic": [],
+      "days": 0,
+      "incomplete": [],
+      "notes": [
+        "grid-s1-acheminement-ne7: reactive power is not included",
+        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+      ]
+    }
+  ]
 }

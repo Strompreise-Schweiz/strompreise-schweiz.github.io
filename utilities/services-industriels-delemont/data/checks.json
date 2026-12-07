@@ -4,7 +4,7 @@
   "slug": "services-industriels-delemont",
   "summary": {
     "errors": 0,
-    "warnings": 2,
+    "warnings": 3,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -90,45 +90,302 @@
       "year": 2026,
       "published": true,
       "online": true,
-      "repairs": [
-        {
-          "code": "minute_gap_closed",
-          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
-          "count": 72
-        }
-      ],
+      "repairs": [],
       "issues": [
         {
           "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "electricity"
+          },
+          "message": "no electricity tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
+        {
+          "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
-      "excluded": [],
+      "excluded": [
+        {
+          "id": "electricity-sid-double-topaze",
+          "tariffName": "SID DOUBLE TOPAZE",
+          "tariffType": "electricity",
+          "customerType": "Produits pour particuliers avec un prélèvement inférieur à 50'000kWh/an. La solution idéale pour les clients qui souhaitent un tarif de nuit avantageux",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-sid-double-ambre",
+          "tariffName": "SID DOUBLE AMBRE",
+          "tariffType": "electricity",
+          "customerType": "Produits pour particuliers avec un prélèvement inférieur à 50'000kWh/an. La solution idéale pour les clients qui souhaitent un tarif de nuit avantageux",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-sid-double-opale",
+          "tariffName": "SID DOUBLE OPALE",
+          "tariffType": "electricity",
+          "customerType": "Produits pour particuliers avec un prélèvement inférieur à 50'000kWh/an. La solution idéale pour les clients qui souhaitent un tarif de nuit avantageux",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-sid-interruptible-topaze",
+          "tariffName": "SID INTERRUPTIBLE TOPAZE",
+          "tariffType": "electricity",
+          "customerType": "Produits pour particuliers avec un prélèvement inférieur à 50'000kWh/an. La solution complémentaire destinée aux propriétaires d’appareils et d’installations fixes (tels que pompes à chaleur, chauffages électriques, chauffe-eau, fours industriels).",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-sid-interruptible-ambre",
+          "tariffName": "SID INTERRUPTIBLE AMBRE",
+          "tariffType": "electricity",
+          "customerType": "Produits pour particuliers avec un prélèvement inférieur à 50'000kWh/an. La solution complémentaire destinée aux propriétaires d’appareils et d’installations fixes (tels que pompes à chaleur, chauffages électriques, chauffe-eau, fours industriels).",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-sid-interruptible-opale",
+          "tariffName": "SID INTERRUPTIBLE OPALE",
+          "tariffType": "electricity",
+          "customerType": "Produits pour particuliers avec un prélèvement inférieur à 50'000kWh/an. La solution complémentaire destinée aux propriétaires d’appareils et d’installations fixes (tels que pompes à chaleur, chauffages électriques, chauffe-eau, fours industriels).",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-sid-double-ne7",
+          "tariffName": "SID DOUBLE",
+          "tariffType": "grid",
+          "customerType": "Produits pour particuliers avec un prélèvement inférieur à 50'000kWh/an. La solution idéale pour les clients qui souhaitent un tarif de nuit avantageux",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-sid-interruptible-ne7",
+          "tariffName": "SID INTERRUPTIBLE",
+          "tariffType": "grid",
+          "customerType": "Produits pour particuliers avec un prélèvement inférieur à 50'000kWh/an. La solution complémentaire destinée aux propriétaires d’appareils et d’installations fixes (tels que pompes à chaleur, chauffages électriques, chauffe-eau, fours industriels).",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-sid-pme-topaze",
+          "tariffName": "SID PME TOPAZE",
+          "tariffType": "electricity",
+          "customerType": "Produit pour les clients dont la consommation électrique annuelle est inférieure à 100’000 kWh/an, équipés avec un dispositif de mesure de la  puissance et alimentés en basse tension.",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-sid-pme-ambre",
+          "tariffName": "SID PME AMBRE",
+          "tariffType": "electricity",
+          "customerType": "Produit pour les clients dont la consommation électrique annuelle est inférieure à 100’000 kWh/an, équipés avec un dispositif de mesure de la  puissance et alimentés en basse tension.",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-sid-pme-opale",
+          "tariffName": "SID PME OPALE",
+          "tariffType": "electricity",
+          "customerType": "Produit pour les clients dont la consommation électrique annuelle est inférieure à 100’000 kWh/an, équipés avec un dispositif de mesure de la  puissance et alimentés en basse tension.",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-sid-pme-ne7",
+          "tariffName": "SID PME",
+          "tariffType": "grid",
+          "customerType": "Produit pour les clients dont la consommation électrique annuelle est inférieure à 100’000 kWh/an, équipés avec un dispositif de mesure de la  puissance et alimentés en basse tension.",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-sid-pro-topaze",
+          "tariffName": "SID PRO TOPAZE",
+          "tariffType": "electricity",
+          "customerType": "Produit pour les clients dont la consommation électrique annuelle est supérieure à 100’000 kWh/an, équipés avec un dispositif de mesure de la puissance.",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-sid-pro-ambre",
+          "tariffName": "SID PRO AMBRE",
+          "tariffType": "electricity",
+          "customerType": "Produit pour les clients dont la consommation électrique annuelle est supérieure à 100’000 kWh/an, équipés avec un dispositif de mesure de la puissance.",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-sid-pro-opale",
+          "tariffName": "SID PRO OPALE",
+          "tariffType": "electricity",
+          "customerType": "Produit pour les clients dont la consommation électrique annuelle est supérieure à 100’000 kWh/an, équipés avec un dispositif de mesure de la puissance.",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-sid-pro-bt1-ne7",
+          "tariffName": "SID PRO BT1",
+          "tariffType": "grid",
+          "customerType": "Produit pour les clients dont la consommation électrique annuelle est supérieure à 100’000 kWh/an et inférieure à 1'000'000 kWh/an, équipés avec un dispositif de mesure de la puissance.",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-sid-pro-bt-ne7",
+          "tariffName": "SID PRO BT",
+          "tariffType": "grid",
+          "customerType": "Produit pour les clients dont la consommation électrique annuelle est supérieure à 100’000 kWh/an et égale ou supérieure à 1'000'000 kWh/an,  équipés avec un dispositif de mesure de la puissance.",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-sid-pro-mt-ne5",
+          "tariffName": "SID PRO MT",
+          "tariffType": "grid",
+          "customerType": "Produit pour les clients dont la consommation électrique annuelle est supérieure à 100’000 kWh/an et équipés avec un dispositif de mesure de la puissance en moyenne tension.",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        }
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 83,
+          "errors": 9,
           "summary": [
-            {
-              "path": "tariffs/*/prices/energy/*/weekdays/*",
-              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 54
-            },
             {
               "path": "tariffs/*",
               "message": "must have required property 'customerVoltageLevel'",
-              "count": 20
-            },
-            {
-              "path": "tariffs/*/prices/power/*/weekdays/*",
-              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 4
-            },
-            {
-              "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
-              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 4
+              "count": 8
             },
             {
               "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
@@ -148,45 +405,277 @@
       "year": 2027,
       "published": true,
       "online": true,
-      "repairs": [
+      "repairs": [],
+      "issues": [],
+      "excluded": [
         {
-          "code": "minute_gap_closed",
-          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
-          "count": 72
+          "id": "electricity-sid-double-topaze",
+          "tariffName": "SID DOUBLE TOPAZE",
+          "tariffType": "electricity",
+          "customerType": "Produits pour particuliers avec un prélèvement inférieur à 50'000kWh/an. La solution idéale pour les clients qui souhaitent un tarif de nuit avantageux",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-sid-double-ambre",
+          "tariffName": "SID DOUBLE AMBRE",
+          "tariffType": "electricity",
+          "customerType": "Produits pour particuliers avec un prélèvement inférieur à 50'000kWh/an. La solution idéale pour les clients qui souhaitent un tarif de nuit avantageux",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-sid-double-opale",
+          "tariffName": "SID DOUBLE OPALE",
+          "tariffType": "electricity",
+          "customerType": "Produits pour particuliers avec un prélèvement inférieur à 50'000kWh/an. La solution idéale pour les clients qui souhaitent un tarif de nuit avantageux",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-sid-interruptible-topaze",
+          "tariffName": "SID INTERRUPTIBLE TOPAZE",
+          "tariffType": "electricity",
+          "customerType": "Produits pour particuliers avec un prélèvement inférieur à 50'000kWh/an. La solution complémentaire destinée aux propriétaires d’appareils et d’installations fixes (tels que pompes à chaleur, chauffages électriques, chauffe-eau, fours industriels).",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-sid-interruptible-ambre",
+          "tariffName": "SID INTERRUPTIBLE AMBRE",
+          "tariffType": "electricity",
+          "customerType": "Produits pour particuliers avec un prélèvement inférieur à 50'000kWh/an. La solution complémentaire destinée aux propriétaires d’appareils et d’installations fixes (tels que pompes à chaleur, chauffages électriques, chauffe-eau, fours industriels).",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-sid-interruptible-opale",
+          "tariffName": "SID INTERRUPTIBLE OPALE",
+          "tariffType": "electricity",
+          "customerType": "Produits pour particuliers avec un prélèvement inférieur à 50'000kWh/an. La solution complémentaire destinée aux propriétaires d’appareils et d’installations fixes (tels que pompes à chaleur, chauffages électriques, chauffe-eau, fours industriels).",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-sid-double-ne7",
+          "tariffName": "SID DOUBLE",
+          "tariffType": "grid",
+          "customerType": "Produits pour particuliers avec un prélèvement inférieur à 50'000kWh/an. La solution idéale pour les clients qui souhaitent un tarif de nuit avantageux",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-sid-interruptible-ne7",
+          "tariffName": "SID INTERRUPTIBLE",
+          "tariffType": "grid",
+          "customerType": "Produits pour particuliers avec un prélèvement inférieur à 50'000kWh/an. La solution complémentaire destinée aux propriétaires d’appareils et d’installations fixes (tels que pompes à chaleur, chauffages électriques, chauffe-eau, fours industriels).",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-sid-pme-topaze",
+          "tariffName": "SID PME TOPAZE",
+          "tariffType": "electricity",
+          "customerType": "Produit pour les clients dont la consommation électrique annuelle est inférieure à 100’000 kWh/an, équipés avec un dispositif de mesure de la  puissance et alimentés en basse tension.",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-sid-pme-ambre",
+          "tariffName": "SID PME AMBRE",
+          "tariffType": "electricity",
+          "customerType": "Produit pour les clients dont la consommation électrique annuelle est inférieure à 100’000 kWh/an, équipés avec un dispositif de mesure de la  puissance et alimentés en basse tension.",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-sid-pme-opale",
+          "tariffName": "SID PME OPALE",
+          "tariffType": "electricity",
+          "customerType": "Produit pour les clients dont la consommation électrique annuelle est inférieure à 100’000 kWh/an, équipés avec un dispositif de mesure de la  puissance et alimentés en basse tension.",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-sid-pme-ne7",
+          "tariffName": "SID PME",
+          "tariffType": "grid",
+          "customerType": "Produit pour les clients dont la consommation électrique annuelle est inférieure à 100’000 kWh/an, équipés avec un dispositif de mesure de la  puissance et alimentés en basse tension.",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-sid-pro-topaze",
+          "tariffName": "SID PRO TOPAZE",
+          "tariffType": "electricity",
+          "customerType": "Produit pour les clients dont la consommation électrique annuelle est supérieure à 100’000 kWh/an, équipés avec un dispositif de mesure de la puissance.",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-sid-pro-ambre",
+          "tariffName": "SID PRO AMBRE",
+          "tariffType": "electricity",
+          "customerType": "Produit pour les clients dont la consommation électrique annuelle est supérieure à 100’000 kWh/an, équipés avec un dispositif de mesure de la puissance.",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-sid-pro-opale",
+          "tariffName": "SID PRO OPALE",
+          "tariffType": "electricity",
+          "customerType": "Produit pour les clients dont la consommation électrique annuelle est supérieure à 100’000 kWh/an, équipés avec un dispositif de mesure de la puissance.",
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-sid-pro-bt1-ne7",
+          "tariffName": "SID PRO BT1",
+          "tariffType": "grid",
+          "customerType": "Produit pour les clients dont la consommation électrique annuelle est supérieure à 100’000 kWh/an et inférieure à 1'000'000 kWh/an, équipés avec un dispositif de mesure de la puissance.",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-sid-pro-bt-ne7",
+          "tariffName": "SID PRO BT",
+          "tariffType": "grid",
+          "customerType": "Produit pour les clients dont la consommation électrique annuelle est supérieure à 100’000 kWh/an et égale ou supérieure à 1'000'000 kWh/an,  équipés avec un dispositif de mesure de la puissance.",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-sid-pro-mt-ne5",
+          "tariffName": "SID PRO MT",
+          "tariffType": "grid",
+          "customerType": "Produit pour les clients dont la consommation électrique annuelle est supérieure à 100’000 kWh/an et équipés avec un dispositif de mesure de la puissance en moyenne tension.",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
         }
       ],
-      "issues": [
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
-        }
-      ],
-      "excluded": [],
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 83,
+          "errors": 9,
           "summary": [
-            {
-              "path": "tariffs/*/prices/energy/*/weekdays/*",
-              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 54
-            },
             {
               "path": "tariffs/*",
               "message": "must have required property 'customerVoltageLevel'",
-              "count": 20
-            },
-            {
-              "path": "tariffs/*/prices/power/*/weekdays/*",
-              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 4
-            },
-            {
-              "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
-              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 4
+              "count": 8
             },
             {
               "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
@@ -204,5 +693,21 @@
     }
   ],
   "days": [],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "year": 2027,
+      "default": true,
+      "missing": [
+        "metering"
+      ],
+      "dynamic": [],
+      "days": 0,
+      "incomplete": [],
+      "notes": [
+        "grid-sid-simple-ne7: reactive power is not included",
+        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+      ]
+    }
+  ]
 }

@@ -3,11 +3,11 @@
   "dsoName": "Elektrizitätswerk Obwalden",
   "dsoNumber": 10179012345,
   "_meta": {
-    "schemaVersion": "4.0",
+    "schemaVersion": "5.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "7.1.0",
+      "version": "8.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -1486,5 +1486,44 @@
       "id": "regional-fees-ewo-temporar-netz-ms-abgaben-an-gemeinwesen"
     }
   ],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "name": "EWO NaturStrom Basis + EWO Basis Netz",
+      "default": true,
+      "components": {
+        "electricity": {
+          "tariff": "electricity-ewo-naturstrom-basis",
+          "basis": "standardBasegroup"
+        },
+        "grid": {
+          "tariff": "grid-ewo-basis-netz-ne7",
+          "basis": "standardBasegroup"
+        },
+        "metering": {
+          "basis": "choice",
+          "options": [
+            "metering-ewo-basis-netz-messtarif",
+            "metering-ewo-gewerbe-netz-100-messtarif",
+            "metering-ewo-industrie-netz-ms-messtarif",
+            "metering-ewo-industrie-netz-hs-messtarif",
+            "metering-ewo-strassenbeleuchtung-netz-messtarif",
+            "metering-ewo-temporar-netz-ns-messtarif",
+            "metering-ewo-temporar-netz-ms-messtarif"
+          ]
+        }
+      },
+      "regionalFees": {
+        "tariffs": [
+          "regional-fees-ewo-basis-netz-abgaben-an-gemeinwesen",
+          "regional-fees-ewo-gewerbe-netz-100-abgaben-an-das-gemeinwesen",
+          "regional-fees-ewo-industrie-netz-ms-abgaben-an-das-gemeinwesen",
+          "regional-fees-ewo-industrie-netz-hs-abgaben-an-das-gemeinwesen",
+          "regional-fees-ewo-strassenbeleuchtung-netz-abgaben-an-gemeinwesen",
+          "regional-fees-ewo-temporar-netz-ns-abgaben-an-gemeinwesen",
+          "regional-fees-ewo-temporar-netz-ms-abgaben-an-gemeinwesen"
+        ]
+      }
+    }
+  ]
 }

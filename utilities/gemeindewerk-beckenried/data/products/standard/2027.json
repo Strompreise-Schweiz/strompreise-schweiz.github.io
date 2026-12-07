@@ -1,0 +1,168 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/product/v1.schema.json",
+  "id": "standard",
+  "name": "Basis GWB Standard + Basis",
+  "year": 2027,
+  "default": true,
+  "dsoName": "Gemeindewerk Beckenried",
+  "dsoNumber": 10302012345,
+  "pricesExcludeVat": true,
+  "total": {
+    "fixed": {
+      "electricity": [{"unit": "CHF_m", "value": 0}],
+      "grid": [{"unit": "CHF_m", "value": 0}],
+      "total": [{"unit": "CHF_m", "value": 0}]
+    },
+    "windows": [
+      {
+        "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+        "from": "00:00",
+        "to": "23:59",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.103}],
+        "grid": [{"unit": "CHF_kW_m", "value": 2.5}, {"unit": "CHF_kWh", "value": 0.0955}],
+        "total": [{"unit": "CHF_kW_m", "value": 2.5}, {"unit": "CHF_kWh", "value": 0.1985}]
+      }
+    ],
+    "dynamic": []
+  },
+  "missing": ["metering"],
+  "regionalFees": {
+    "tariffs": ["regional-fees-gemeindeabgabe-a199e5", "regional-fees-gemeindeabgabe-a199e5-2"],
+    "cantons": [],
+    "municipalities": [
+      {
+        "number": 1501,
+        "name": "Beckenried",
+        "entries": [
+          {
+            "tariff": "regional-fees-gemeindeabgabe-a199e5",
+            "name": "Gemeindeabgabe",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.005}]
+          },
+          {
+            "tariff": "regional-fees-gemeindeabgabe-a199e5-2",
+            "name": "Gemeindeabgabe",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.005}]
+          }
+        ]
+      }
+    ]
+  },
+  "components": {
+    "electricity": {
+      "basis": "standardBasegroup",
+      "tariff": {
+        "tariffName": "Basis GWB Standard",
+        "tariffType": "electricity",
+        "standardBasegroup": true,
+        "tariffForm": "constant",
+        "startDate": "2027-01-01",
+        "endDate": "2027-12-31",
+        "comment": "",
+        "customerType": "Kundinnen und Kunden mit einem Stromverbrauch bis maximal 50'000 kWh pro Jahr",
+        "prices": {
+          "base": {"price": 0, "priceUnit": "CHF/M"},
+          "energy": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0.103,
+              "priceUnit": "CHF/kWh",
+              "months": [],
+              "weekdays": []
+            }
+          ]
+        },
+        "id": "electricity-basis-gwb-standard"
+      }
+    },
+    "grid": {
+      "basis": "standardBasegroup",
+      "tariff": {
+        "customerVoltageLevel": 7,
+        "tariffName": "Basis",
+        "tariffType": "grid",
+        "standardBasegroup": true,
+        "tariffForm": "constant",
+        "startDate": "2027-01-01",
+        "endDate": "2027-12-31",
+        "comment": "",
+        "customerType": "Kundinnen und Kunden mit einem Stromverbrauch bis maximal 50'000 kWh pro Jahr",
+        "prices": {
+          "base": {"price": 0, "priceUnit": "CHF/M"},
+          "energy": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0.0955,
+              "priceUnit": "CHF/kWh",
+              "months": [],
+              "weekdays": []
+            }
+          ],
+          "power": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 2.5,
+              "priceUnit": "CHF/kW/M",
+              "months": [],
+              "weekdays": []
+            }
+          ],
+          "reactivePower": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0,
+              "priceUnit": "CHF/kVarh",
+              "months": [],
+              "weekdays": []
+            }
+          ],
+          "refundStorage": {"price": 0.0955, "priceUnit": "CHF/kWh"}
+        },
+        "id": "grid-basis-ne7"
+      }
+    },
+    "metering": {
+      "basis": "choice",
+      "options": [
+        {
+          "id": "metering-messtarif-ns",
+          "tariffName": "Messtarif NS",
+          "fixed": [{"unit": "CHF_m", "value": 5.5}]
+        },
+        {
+          "id": "metering-messtarif-ms",
+          "tariffName": "Messtarif MS",
+          "fixed": [{"unit": "CHF_m", "value": 9}]
+        },
+        {
+          "id": "metering-messtarif-virtueller-zahler",
+          "tariffName": "Messtarif virtueller Zähler",
+          "fixed": [{"unit": "CHF_m", "value": 2.5}]
+        }
+      ]
+    }
+  },
+  "_meta": {
+    "schemaVersion": "5.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "8.0.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "tariffs": "tariffs/2027.json",
+    "days": null,
+    "notes": [
+      "Beckenried (1501): 2 tariffs named Gemeindeabgabe (regional-fees-gemeindeabgabe-a199e5, regional-fees-gemeindeabgabe-a199e5-2), usually variants of one fee: mark those a household does not pay with regionalFees.optional",
+      "grid-basis-ne7: reactive power is not included",
+      "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+    ]
+  }
+}

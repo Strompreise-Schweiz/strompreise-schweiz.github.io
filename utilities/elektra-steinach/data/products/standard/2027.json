@@ -1,0 +1,183 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/product/v1.schema.json",
+  "id": "standard",
+  "name": "Naturstrom (Kundengruppe S) + Kundengruppe S (N)",
+  "year": 2027,
+  "default": true,
+  "dsoName": "Elektrizitätsversorgung Steinach",
+  "dsoNumber": 10224012345,
+  "pricesExcludeVat": true,
+  "total": {
+    "fixed": {
+      "electricity": [{"unit": "CHF_m", "value": 0}],
+      "grid": [{"unit": "CHF_m", "value": 10}],
+      "total": [{"unit": "CHF_m", "value": 10}]
+    },
+    "windows": [
+      {
+        "months": ["Jan", "Feb", "Mar", "Oct", "Nov", "Dec"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+        "from": "00:00",
+        "to": "23:59",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.1825}],
+        "grid": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.0836}],
+        "total": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.2661}]
+      },
+      {
+        "months": ["Apr", "May", "Jun", "Jul", "Aug", "Sep"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+        "from": "00:00",
+        "to": "23:59",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.1755}],
+        "grid": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.0836}],
+        "total": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.2591}]
+      }
+    ],
+    "dynamic": []
+  },
+  "missing": ["metering"],
+  "regionalFees": {
+    "tariffs": ["regional-fees-abgabe-an-das-gemeinwesen"],
+    "cantons": [],
+    "municipalities": [
+      {
+        "number": 3217,
+        "name": "Steinach",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgabe-an-das-gemeinwesen",
+            "name": "Abgabe an das Gemeinwesen",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.005}]
+          }
+        ]
+      }
+    ]
+  },
+  "components": {
+    "electricity": {
+      "basis": "standardBasegroup",
+      "tariff": {
+        "tariffName": "Naturstrom (Kundengruppe S)",
+        "tariffType": "electricity",
+        "standardBasegroup": true,
+        "tariffForm": "multilevel",
+        "startDate": "2027-01-01",
+        "endDate": "2027-12-31",
+        "comment": "",
+        "customerType": "Kundengruppe S Niederspannung bis 50'000 kWh Jahresverbrauch",
+        "prices": {
+          "base": {"price": 0, "priceUnit": "CHF/M"},
+          "energy": [
+            {
+              "months": ["Jan", "Feb", "Mar", "Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+              "from": "00:00",
+              "to": "23:59",
+              "price": 0.1825,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Apr", "May", "Jun", "Jul", "Aug", "Sep"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+              "from": "00:00",
+              "to": "23:59",
+              "price": 0.1755,
+              "priceUnit": "CHF/kWh"
+            }
+          ]
+        },
+        "id": "electricity-naturstrom-kundengruppe-s"
+      }
+    },
+    "grid": {
+      "basis": "standardBasegroup",
+      "tariff": {
+        "customerVoltageLevel": 7,
+        "tariffName": "Kundengruppe S (N)",
+        "tariffType": "grid",
+        "standardBasegroup": true,
+        "tariffForm": "constant",
+        "startDate": "2027-01-01",
+        "endDate": "2027-12-31",
+        "comment": "",
+        "customerType": "Kundengruppe S Niederspannung bis 50'000 kWh Jahresverbrauch",
+        "prices": {
+          "base": {"price": 10, "priceUnit": "CHF/M"},
+          "energy": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0.0836,
+              "priceUnit": "CHF/kWh",
+              "months": [],
+              "weekdays": []
+            }
+          ],
+          "power": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0,
+              "priceUnit": "CHF/kW/M",
+              "months": [],
+              "weekdays": []
+            }
+          ],
+          "reactivePower": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0,
+              "priceUnit": "CHF/kVarh",
+              "months": [],
+              "weekdays": []
+            }
+          ],
+          "refundStorage": {"price": 0, "priceUnit": "CHF/kWh"}
+        },
+        "id": "grid-kundengruppe-s-n-ne7"
+      }
+    },
+    "metering": {
+      "basis": "choice",
+      "options": [
+        {
+          "id": "metering-standardmessung-direktmessung",
+          "tariffName": "Standardmessung (Direktmessung)",
+          "fixed": [{"unit": "CHF_m", "value": 5.5}]
+        },
+        {
+          "id": "metering-grossanschlussmessung-wandlermessung-ns",
+          "tariffName": "Grossanschlussmessung (Wandlermessung NS)",
+          "fixed": [{"unit": "CHF_m", "value": 14.5}]
+        },
+        {
+          "id": "metering-grossanschlussmessung-wandlermessung-ms",
+          "tariffName": "Grossanschlussmessung (Wandlermessung MS)",
+          "fixed": [{"unit": "CHF_m", "value": 40.5}]
+        },
+        {
+          "id": "metering-virtuelle-messung",
+          "tariffName": "Virtuelle Messung",
+          "fixed": [{"unit": "CHF_m", "value": 2.2}]
+        }
+      ]
+    }
+  },
+  "_meta": {
+    "schemaVersion": "5.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "8.0.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "tariffs": "tariffs/2027.json",
+    "days": null,
+    "notes": [
+      "grid-kundengruppe-s-n-ne7: reactive power is not included",
+      "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+    ]
+  }
+}

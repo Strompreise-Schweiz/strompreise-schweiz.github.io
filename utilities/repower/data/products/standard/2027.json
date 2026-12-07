@@ -1,0 +1,632 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/product/v1.schema.json",
+  "id": "standard",
+  "name": "Grischunpower + Basis",
+  "year": 2027,
+  "default": true,
+  "dsoName": "Repower AG",
+  "dsoNumber": 10123012345,
+  "pricesExcludeVat": true,
+  "total": {
+    "fixed": {
+      "electricity": [{"unit": "CHF_m", "value": 0}],
+      "grid": [{"unit": "CHF_m", "value": 10}],
+      "total": [{"unit": "CHF_m", "value": 10}]
+    },
+    "windows": [
+      {
+        "months": ["Jan", "Feb", "Mar", "Oct", "Nov", "Dec"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+        "from": "00:00",
+        "to": "23:59",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.109}],
+        "grid": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.1475}],
+        "total": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.2565}]
+      },
+      {
+        "months": ["Apr", "May", "Jun", "Jul", "Aug", "Sep"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+        "from": "00:00",
+        "to": "23:59",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.076}],
+        "grid": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.1475}],
+        "total": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.2235}]
+      }
+    ],
+    "dynamic": []
+  },
+  "missing": ["metering"],
+  "regionalFees": {
+    "tariffs": [
+      "regional-fees-abgaben-an-gemeinwesen-gde-bever",
+      "regional-fees-abgaben-an-gemeinwesen-gde-breil-brigels",
+      "regional-fees-abgaben-an-gemeinwesen-gde-conters-im-prattigau",
+      "regional-fees-abgaben-an-gemeinwesen-gde-disentis-muster",
+      "regional-fees-abgaben-an-gemeinwesen-gde-falera",
+      "regional-fees-abgaben-an-gemeinwesen-gde-fideris",
+      "regional-fees-abgaben-an-gemeinwesen-gde-flasch",
+      "regional-fees-abgaben-an-gemeinwesen-gde-furna",
+      "regional-fees-abgaben-an-gemeinwesen-gde-grusch",
+      "regional-fees-abgaben-an-gemeinwesen-gde-ilanz-glion",
+      "regional-fees-abgaben-an-gemeinwesen-gde-jenaz",
+      "regional-fees-abgaben-an-gemeinwesen-gde-klosters-serneus",
+      "regional-fees-abgaben-an-gemeinwesen-gde-kublis",
+      "regional-fees-abgaben-an-gemeinwesen-gde-la-punt-chamues-ch",
+      "regional-fees-abgaben-an-gemeinwesen-gde-laax",
+      "regional-fees-abgaben-an-gemeinwesen-gde-landquart",
+      "regional-fees-abgaben-an-gemeinwesen-gde-lumnezia",
+      "regional-fees-abgaben-an-gemeinwesen-gde-luzein",
+      "regional-fees-abgaben-an-gemeinwesen-gde-madulain",
+      "regional-fees-abgaben-an-gemeinwesen-gde-malans",
+      "regional-fees-abgaben-an-gemeinwesen-gde-obersaxen-mundaun",
+      "regional-fees-abgaben-an-gemeinwesen-gde-pontresina",
+      "regional-fees-abgaben-an-gemeinwesen-gde-safiental",
+      "regional-fees-abgaben-an-gemeinwesen-gde-sagogn",
+      "regional-fees-abgaben-an-gemeinwesen-gde-samedan",
+      "regional-fees-abgaben-an-gemeinwesen-gde-schiers",
+      "regional-fees-abgaben-an-gemeinwesen-gde-schluein",
+      "regional-fees-abgaben-an-gemeinwesen-gde-seewis-im-prattigau",
+      "regional-fees-abgaben-an-gemeinwesen-gde-sils-im-engadin-segl",
+      "regional-fees-abgaben-an-gemeinwesen-gde-silvaplana",
+      "regional-fees-abgaben-an-gemeinwesen-gde-sumvitg",
+      "regional-fees-abgaben-an-gemeinwesen-gde-trun",
+      "regional-fees-abgaben-an-gemeinwesen-gde-zizers",
+      "regional-fees-abgaben-an-gemeinwesen-gde-zuoz"
+    ],
+    "cantons": [],
+    "municipalities": [
+      {
+        "number": 3781,
+        "name": "Bever",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgaben-an-gemeinwesen-gde-bever",
+            "name": "Abgaben an Gemeinwesen - Gde Bever",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.015}]
+          }
+        ]
+      },
+      {
+        "number": 3981,
+        "name": "Breil/Brigels",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgaben-an-gemeinwesen-gde-breil-brigels",
+            "name": "Abgaben an Gemeinwesen - Gde Breil/Brigels",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
+          }
+        ]
+      },
+      {
+        "number": 3881,
+        "name": "Conters im Prättigau",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgaben-an-gemeinwesen-gde-conters-im-prattigau",
+            "name": "Abgaben an Gemeinwesen - Gde Conters im Prättigau",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0}]
+          }
+        ]
+      },
+      {
+        "number": 3982,
+        "name": "Disentis/Mustér",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgaben-an-gemeinwesen-gde-disentis-muster",
+            "name": "Abgaben an Gemeinwesen - Gde Disentis/Mustér",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
+          }
+        ]
+      },
+      {
+        "number": 3572,
+        "name": "Falera",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgaben-an-gemeinwesen-gde-falera",
+            "name": "Abgaben an Gemeinwesen - Gde Falera",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
+          }
+        ]
+      },
+      {
+        "number": 3861,
+        "name": "Fideris",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgaben-an-gemeinwesen-gde-fideris",
+            "name": "Abgaben an Gemeinwesen - Gde Fideris",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.015}]
+          }
+        ]
+      },
+      {
+        "number": 3951,
+        "name": "Fläsch",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgaben-an-gemeinwesen-gde-flasch",
+            "name": "Abgaben an Gemeinwesen - Gde Fläsch",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.015}]
+          }
+        ]
+      },
+      {
+        "number": 3862,
+        "name": "Furna",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgaben-an-gemeinwesen-gde-furna",
+            "name": "Abgaben an Gemeinwesen - Gde Furna",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.015}]
+          }
+        ]
+      },
+      {
+        "number": 3961,
+        "name": "Grüsch",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgaben-an-gemeinwesen-gde-grusch",
+            "name": "Abgaben an Gemeinwesen - Gde Grüsch",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.015}]
+          }
+        ]
+      },
+      {
+        "number": 3619,
+        "name": "Ilanz/Glion",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgaben-an-gemeinwesen-gde-ilanz-glion",
+            "name": "Abgaben an Gemeinwesen - Gde Ilanz/Glion",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
+          }
+        ]
+      },
+      {
+        "number": 3863,
+        "name": "Jenaz",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgaben-an-gemeinwesen-gde-jenaz",
+            "name": "Abgaben an Gemeinwesen - Gde Jenaz",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.015}]
+          }
+        ]
+      },
+      {
+        "number": 3871,
+        "name": "Klosters",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgaben-an-gemeinwesen-gde-klosters-serneus",
+            "name": "Abgaben an Gemeinwesen - Gde Klosters-Serneus",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0}]
+          }
+        ]
+      },
+      {
+        "number": 3882,
+        "name": "Küblis",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgaben-an-gemeinwesen-gde-kublis",
+            "name": "Abgaben an Gemeinwesen - Gde Küblis",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0}]
+          }
+        ]
+      },
+      {
+        "number": 3785,
+        "name": "La Punt Chamues-ch",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgaben-an-gemeinwesen-gde-la-punt-chamues-ch",
+            "name": "Abgaben an Gemeinwesen - Gde La Punt Chamues-ch",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.017}]
+          }
+        ]
+      },
+      {
+        "number": 3575,
+        "name": "Laax",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgaben-an-gemeinwesen-gde-laax",
+            "name": "Abgaben an Gemeinwesen - Gde Laax",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
+          }
+        ]
+      },
+      {
+        "number": 3955,
+        "name": "Landquart",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgaben-an-gemeinwesen-gde-landquart",
+            "name": "Abgaben an Gemeinwesen - Gde Landquart",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.014}]
+          }
+        ]
+      },
+      {
+        "number": 3618,
+        "name": "Lumnezia",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgaben-an-gemeinwesen-gde-lumnezia",
+            "name": "Abgaben an Gemeinwesen - Gde Lumnezia",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
+          }
+        ]
+      },
+      {
+        "number": 3891,
+        "name": "Luzein",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgaben-an-gemeinwesen-gde-luzein",
+            "name": "Abgaben an Gemeinwesen - Gde Luzein",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0}]
+          }
+        ]
+      },
+      {
+        "number": 3783,
+        "name": "Madulain",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgaben-an-gemeinwesen-gde-madulain",
+            "name": "Abgaben an Gemeinwesen - Gde Madulain",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.017}]
+          }
+        ]
+      },
+      {
+        "number": 3954,
+        "name": "Malans",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgaben-an-gemeinwesen-gde-malans",
+            "name": "Abgaben an Gemeinwesen - Gde Malans",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.015}]
+          }
+        ]
+      },
+      {
+        "number": 3988,
+        "name": "Obersaxen Mundaun",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgaben-an-gemeinwesen-gde-obersaxen-mundaun",
+            "name": "Abgaben an Gemeinwesen - Gde Obersaxen Mundaun",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
+          }
+        ]
+      },
+      {
+        "number": 3784,
+        "name": "Pontresina",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgaben-an-gemeinwesen-gde-pontresina",
+            "name": "Abgaben an Gemeinwesen - Gde Pontresina",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0}]
+          }
+        ]
+      },
+      {
+        "number": 3672,
+        "name": "Safiental",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgaben-an-gemeinwesen-gde-safiental",
+            "name": "Abgaben an Gemeinwesen - Gde Safiental",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0}]
+          }
+        ]
+      },
+      {
+        "number": 3581,
+        "name": "Sagogn",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgaben-an-gemeinwesen-gde-sagogn",
+            "name": "Abgaben an Gemeinwesen - Gde Sagogn",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
+          }
+        ]
+      },
+      {
+        "number": 3786,
+        "name": "Samedan",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgaben-an-gemeinwesen-gde-samedan",
+            "name": "Abgaben an Gemeinwesen - Gde Samedan",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.015}]
+          }
+        ]
+      },
+      {
+        "number": 3962,
+        "name": "Schiers",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgaben-an-gemeinwesen-gde-schiers",
+            "name": "Abgaben an Gemeinwesen - Gde Schiers",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.015}]
+          }
+        ]
+      },
+      {
+        "number": 3582,
+        "name": "Schluein",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgaben-an-gemeinwesen-gde-schluein",
+            "name": "Abgaben an Gemeinwesen - Gde Schluein",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.015}]
+          }
+        ]
+      },
+      {
+        "number": 3972,
+        "name": "Seewis im Prättigau",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgaben-an-gemeinwesen-gde-seewis-im-prattigau",
+            "name": "Abgaben an Gemeinwesen - Gde Seewis im Prättigau",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.015}]
+          }
+        ]
+      },
+      {
+        "number": 3789,
+        "name": "Sils im Engadin/Segl",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgaben-an-gemeinwesen-gde-sils-im-engadin-segl",
+            "name": "Abgaben an Gemeinwesen - Gde Sils im Engadin/Segl",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.016}]
+          }
+        ]
+      },
+      {
+        "number": 3790,
+        "name": "Silvaplana",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgaben-an-gemeinwesen-gde-silvaplana",
+            "name": "Abgaben an Gemeinwesen - Gde Silvaplana",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.16}],
+            "implausible": true
+          }
+        ]
+      },
+      {
+        "number": 3985,
+        "name": "Sumvitg",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgaben-an-gemeinwesen-gde-sumvitg",
+            "name": "Abgaben an Gemeinwesen - Gde Sumvitg",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
+          }
+        ]
+      },
+      {
+        "number": 3987,
+        "name": "Trun",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgaben-an-gemeinwesen-gde-trun",
+            "name": "Abgaben an Gemeinwesen - Gde Trun",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
+          }
+        ]
+      },
+      {
+        "number": 3947,
+        "name": "Zizers",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgaben-an-gemeinwesen-gde-zizers",
+            "name": "Abgaben an Gemeinwesen - Gde Zizers",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.015}]
+          }
+        ]
+      },
+      {
+        "number": 3791,
+        "name": "Zuoz",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgaben-an-gemeinwesen-gde-zuoz",
+            "name": "Abgaben an Gemeinwesen - Gde Zuoz",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.015}]
+          }
+        ]
+      }
+    ]
+  },
+  "components": {
+    "electricity": {
+      "basis": "standardBasegroup",
+      "tariff": {
+        "tariffName": "Grischunpower",
+        "tariffType": "electricity",
+        "standardBasegroup": true,
+        "tariffForm": "multilevel",
+        "startDate": "2027-01-01",
+        "endDate": "2027-12-31",
+        "comment": "",
+        "customerType": "Standardkunden und Grosskunden ",
+        "prices": {
+          "base": {"price": 0, "priceUnit": "CHF/M"},
+          "energy": [
+            {
+              "months": ["Jan", "Feb", "Mar"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+              "from": "00:00",
+              "to": "23:59",
+              "price": 0.109,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Apr", "May", "Jun"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+              "from": "00:00",
+              "to": "23:59",
+              "price": 0.076,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Jul", "Aug", "Sep"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+              "from": "00:00",
+              "to": "23:59",
+              "price": 0.076,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+              "from": "00:00",
+              "to": "23:59",
+              "price": 0.109,
+              "priceUnit": "CHF/kWh"
+            }
+          ]
+        },
+        "id": "electricity-grischunpower"
+      }
+    },
+    "grid": {
+      "basis": "standardBasegroup",
+      "tariff": {
+        "customerVoltageLevel": 7,
+        "tariffName": "Basis",
+        "tariffType": "grid",
+        "standardBasegroup": true,
+        "tariffForm": "constant",
+        "startDate": "2027-01-01",
+        "endDate": "2027-12-31",
+        "comment": "Standardkunden von Repower mit einem Netzanschluss auf der Niederspannungsebene (Netzebene 7) und einem jährlichen Verbrauch unter 50’000 kWh",
+        "customerType": "Basis unter 50’000 kWh im Jahr",
+        "prices": {
+          "base": {"price": 10, "priceUnit": "CHF/M"},
+          "energy": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0.1475,
+              "priceUnit": "CHF/kWh",
+              "months": [],
+              "weekdays": []
+            }
+          ],
+          "power": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0,
+              "priceUnit": "CHF/kW/M",
+              "months": [],
+              "weekdays": []
+            }
+          ],
+          "reactivePower": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0.05,
+              "priceUnit": "CHF/kVarh",
+              "months": [],
+              "weekdays": []
+            }
+          ],
+          "refundStorage": {"price": 0.1475, "priceUnit": "CHF/kWh"}
+        },
+        "id": "grid-basis-ne7"
+      }
+    },
+    "metering": {
+      "basis": "choice",
+      "options": [
+        {
+          "id": "metering-physische-niederspannungsmessung-ns-ohne-wandlermessung",
+          "tariffName": "physische Niederspannungsmessung NS - ohne Wandlermessung ",
+          "fixed": [{"unit": "CHF_m", "value": 7.5}]
+        },
+        {
+          "id": "metering-physische-niederspannungsmessung-ns-mit-wandlermessung",
+          "tariffName": "physische Niederspannungsmessung NS - mit Wandlermessung ",
+          "fixed": [{"unit": "CHF_m", "value": 16}]
+        },
+        {
+          "id": "metering-physische-mittelspannungs-und-hochspannungsmessung-ms-hs-mit",
+          "tariffName": "physische Mittelspannungs- und Hochspannungsmessung (MS/HS) - mit Wandlermessung ",
+          "fixed": [{"unit": "CHF_m", "value": 45}]
+        },
+        {
+          "id": "metering-virtueller-messpunkt-im-nieder-mittel-ms-und-hochspannungsne",
+          "tariffName": "Virtueller Messpunkt im Nieder-, Mittel- (MS) und Hochspannungsnetz (HS)",
+          "fixed": [{"unit": "CHF_m", "value": 2}]
+        }
+      ]
+    }
+  },
+  "_meta": {
+    "schemaVersion": "5.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "8.0.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "tariffs": "tariffs/2027.json",
+    "days": null,
+    "notes": [
+      "Silvaplana (3790): 0.16 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh: do not add it to a total",
+      "grid-basis-ne7: reactive power is not included",
+      "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+    ]
+  }
+}

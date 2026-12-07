@@ -1,0 +1,461 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/product/v1.schema.json",
+  "id": "standard",
+  "name": "AEW Classic - Tarif E + AEW Classic - Tarif NN",
+  "year": 2027,
+  "default": true,
+  "dsoName": "AEW",
+  "dsoNumber": 10117012345,
+  "pricesExcludeVat": true,
+  "total": {
+    "fixed": {
+      "electricity": [{"unit": "CHF_m", "value": 0}],
+      "grid": [{"unit": "CHF_m", "value": 6}],
+      "total": [{"unit": "CHF_m", "value": 6}]
+    },
+    "windows": [
+      {
+        "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+        "from": "00:00",
+        "to": "23:59",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.1037}],
+        "grid": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.128}],
+        "total": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.2317}]
+      }
+    ],
+    "dynamic": []
+  },
+  "missing": ["metering"],
+  "regionalFees": {
+    "tariffs": [
+      "regional-fees-aew-classic-tarif-abgaben",
+      "regional-fees-aew-classic-naturstrom-tarif-abgaben",
+      "regional-fees-aew-comfort-tarif-abgaben",
+      "regional-fees-aew-comfort-naturstrom-tarif-abgaben",
+      "regional-fees-aew-power-tarif-abgaben",
+      "regional-fees-aew-power-naturstrom-tarif-abgaben",
+      "regional-fees-aew-pauschal-tarif-abgaben",
+      "regional-fees-aew-project-tarif-abgaben",
+      "regional-fees-aew-offentliche-beleuchtung-tarif-abgaben",
+      "regional-fees-aew-offentliche-beleuchtung-naturstrom-tarif-abgaben",
+      "regional-fees-aew-netz-n7-profil-a-tarif-abgaben",
+      "regional-fees-aew-netz-n7-profil-b-tarif-abgaben",
+      "regional-fees-aew-classic-dynamic-tarif-abgaben",
+      "regional-fees-aew-power-dynamic-tarif-abgaben"
+    ],
+    "cantons": [
+      {
+        "canton": "AG",
+        "entries": [
+          {
+            "tariff": "regional-fees-aew-classic-tarif-abgaben",
+            "name": "AEW Classic - Tarif Abgaben",
+            "tariffComment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW Umsatzes für die Netznutzung.",
+            "comment": "AEW Versorgungsgebiet",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0}]
+          },
+          {
+            "tariff": "regional-fees-aew-classic-dynamic-tarif-abgaben",
+            "name": "AEW Classic Dynamic - Tarif Abgaben",
+            "tariffComment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW Umsatzes für die Netznutzung.",
+            "comment": "AEW Versorgungsgebiet",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0}]
+          },
+          {
+            "tariff": "regional-fees-aew-classic-naturstrom-tarif-abgaben",
+            "name": "AEW Classic Naturstrom+ Tarif Abgaben ",
+            "tariffComment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW Umsatzes für die Netznutzung.",
+            "comment": "AEW Versorgungsgebiet",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0}]
+          },
+          {
+            "tariff": "regional-fees-aew-comfort-tarif-abgaben",
+            "name": "AEW Comfort - Tarif Abgaben",
+            "tariffComment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW Umsatzes für die Netznutzung.",
+            "comment": "AEW Versorgungsgebiet",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0}]
+          },
+          {
+            "tariff": "regional-fees-aew-comfort-naturstrom-tarif-abgaben",
+            "name": "AEW Comfort Naturstrom+ Tarif Abgaben",
+            "tariffComment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW Umsatzes für die Netznutzung.",
+            "comment": "AEW Versorgungsgebiet",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0}]
+          },
+          {
+            "tariff": "regional-fees-aew-netz-n7-profil-a-tarif-abgaben",
+            "name": "AEW Netz n7 Profil A - Tarif Abgaben",
+            "tariffComment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW Umsatzes für die Netznutzung.",
+            "comment": "AEW Versorgungsgebiet",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0}]
+          },
+          {
+            "tariff": "regional-fees-aew-netz-n7-profil-b-tarif-abgaben",
+            "name": "AEW Netz n7 Profil B - Tarif Abgaben ",
+            "tariffComment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW Umsatzes für die Netznutzung.",
+            "comment": "AEW Versorgungsgebiet",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0}]
+          },
+          {
+            "tariff": "regional-fees-aew-pauschal-tarif-abgaben",
+            "name": "AEW Pauschal - Tarif Abgaben",
+            "tariffComment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW Umsatzes für die Netznutzung.",
+            "comment": "AEW Versorgungsgebiet",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0}]
+          },
+          {
+            "tariff": "regional-fees-aew-power-tarif-abgaben",
+            "name": "AEW Power -Tarif Abgaben",
+            "tariffComment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW Umsatzes für die Netznutzung.",
+            "comment": "AEW Versorgungsgebiet",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0}]
+          },
+          {
+            "tariff": "regional-fees-aew-power-dynamic-tarif-abgaben",
+            "name": "AEW Power Dynamic - Tarif Abgaben",
+            "tariffComment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW Umsatzes für die Netznutzung.",
+            "comment": "AEW Versorgungsgebiet",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0}]
+          },
+          {
+            "tariff": "regional-fees-aew-power-naturstrom-tarif-abgaben",
+            "name": "AEW Power Naturstrom+ Tarif Abgaben",
+            "tariffComment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW Umsatzes für die Netznutzung.",
+            "comment": "AEW Versorgungsgebiet",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0}]
+          },
+          {
+            "tariff": "regional-fees-aew-project-tarif-abgaben",
+            "name": "AEW Project - Tarif Abgaben",
+            "tariffComment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW Umsatzes für die Netznutzung.",
+            "comment": "AEW Versorgungsgebiet",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0}]
+          },
+          {
+            "tariff": "regional-fees-aew-offentliche-beleuchtung-tarif-abgaben",
+            "name": "AEW Öffentliche Beleuchtung - Tarif Abgaben",
+            "tariffComment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW Umsatzes für die Netznutzung.",
+            "comment": "AEW Versorgungsgebiet",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0}]
+          },
+          {
+            "tariff": "regional-fees-aew-offentliche-beleuchtung-naturstrom-tarif-abgaben",
+            "name": "AEW Öffentliche Beleuchtung Naturstrom+ Tarif Abgaben ",
+            "tariffComment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW Umsatzes für die Netznutzung.",
+            "comment": "AEW Versorgungsgebiet",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0}]
+          }
+        ]
+      }
+    ],
+    "municipalities": [
+      {
+        "number": 19,
+        "name": "Aargau",
+        "entries": [
+          {
+            "tariff": "regional-fees-aew-classic-tarif-abgaben",
+            "name": "AEW Classic - Tarif Abgaben",
+            "tariffComment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW Umsatzes für die Netznutzung.",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0}]
+          },
+          {
+            "tariff": "regional-fees-aew-classic-dynamic-tarif-abgaben",
+            "name": "AEW Classic Dynamic - Tarif Abgaben",
+            "tariffComment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW Umsatzes für die Netznutzung.",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0}]
+          },
+          {
+            "tariff": "regional-fees-aew-classic-naturstrom-tarif-abgaben",
+            "name": "AEW Classic Naturstrom+ Tarif Abgaben ",
+            "tariffComment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW Umsatzes für die Netznutzung.",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0}]
+          },
+          {
+            "tariff": "regional-fees-aew-comfort-tarif-abgaben",
+            "name": "AEW Comfort - Tarif Abgaben",
+            "tariffComment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW Umsatzes für die Netznutzung.",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0}]
+          },
+          {
+            "tariff": "regional-fees-aew-comfort-naturstrom-tarif-abgaben",
+            "name": "AEW Comfort Naturstrom+ Tarif Abgaben",
+            "tariffComment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW Umsatzes für die Netznutzung.",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0}]
+          },
+          {
+            "tariff": "regional-fees-aew-netz-n7-profil-a-tarif-abgaben",
+            "name": "AEW Netz n7 Profil A - Tarif Abgaben",
+            "tariffComment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW Umsatzes für die Netznutzung.",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0}]
+          },
+          {
+            "tariff": "regional-fees-aew-netz-n7-profil-b-tarif-abgaben",
+            "name": "AEW Netz n7 Profil B - Tarif Abgaben ",
+            "tariffComment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW Umsatzes für die Netznutzung.",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0}]
+          },
+          {
+            "tariff": "regional-fees-aew-pauschal-tarif-abgaben",
+            "name": "AEW Pauschal - Tarif Abgaben",
+            "tariffComment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW Umsatzes für die Netznutzung.",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0}]
+          },
+          {
+            "tariff": "regional-fees-aew-power-tarif-abgaben",
+            "name": "AEW Power -Tarif Abgaben",
+            "tariffComment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW Umsatzes für die Netznutzung.",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0}]
+          },
+          {
+            "tariff": "regional-fees-aew-power-dynamic-tarif-abgaben",
+            "name": "AEW Power Dynamic - Tarif Abgaben",
+            "tariffComment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW Umsatzes für die Netznutzung.",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0}]
+          },
+          {
+            "tariff": "regional-fees-aew-power-naturstrom-tarif-abgaben",
+            "name": "AEW Power Naturstrom+ Tarif Abgaben",
+            "tariffComment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW Umsatzes für die Netznutzung.",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0}]
+          },
+          {
+            "tariff": "regional-fees-aew-project-tarif-abgaben",
+            "name": "AEW Project - Tarif Abgaben",
+            "tariffComment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW Umsatzes für die Netznutzung.",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0}]
+          },
+          {
+            "tariff": "regional-fees-aew-offentliche-beleuchtung-tarif-abgaben",
+            "name": "AEW Öffentliche Beleuchtung - Tarif Abgaben",
+            "tariffComment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW Umsatzes für die Netznutzung.",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0}]
+          },
+          {
+            "tariff": "regional-fees-aew-offentliche-beleuchtung-naturstrom-tarif-abgaben",
+            "name": "AEW Öffentliche Beleuchtung Naturstrom+ Tarif Abgaben ",
+            "tariffComment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW Umsatzes für die Netznutzung.",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0}]
+          }
+        ]
+      }
+    ]
+  },
+  "components": {
+    "electricity": {
+      "basis": "standardBasegroup",
+      "tariff": {
+        "tariffName": "AEW Classic - Tarif E",
+        "tariffType": "electricity",
+        "standardBasegroup": true,
+        "tariffForm": "constant",
+        "startDate": "2027-01-01",
+        "endDate": "2027-12-31",
+        "comment": "",
+        "customerType": "Privat- und Gewerbekunden bis 50'000 kWh/a.",
+        "prices": {
+          "base": {"price": 0, "priceUnit": "CHF/M"},
+          "energy": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0.1037,
+              "priceUnit": "CHF/kWh",
+              "months": [],
+              "weekdays": []
+            }
+          ]
+        },
+        "id": "electricity-aew-classic-tarif-e"
+      }
+    },
+    "grid": {
+      "basis": "standardBasegroup",
+      "tariff": {
+        "customerVoltageLevel": 7,
+        "tariffName": "AEW Classic - Tarif NN",
+        "tariffType": "grid",
+        "standardBasegroup": true,
+        "tariffForm": "constant",
+        "startDate": "2027-01-01",
+        "endDate": "2027-12-31",
+        "comment": "",
+        "customerType": "Privat- und Gewerbekunden bis 50'000 kWh/a.",
+        "prices": {
+          "base": {"price": 6, "priceUnit": "CHF/M"},
+          "energy": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0.128,
+              "priceUnit": "CHF/kWh",
+              "months": [],
+              "weekdays": []
+            }
+          ],
+          "power": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0,
+              "priceUnit": "CHF/kW/M",
+              "months": [],
+              "weekdays": []
+            }
+          ],
+          "reactivePower": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0,
+              "priceUnit": "CHF/kVarh",
+              "months": [],
+              "weekdays": []
+            }
+          ],
+          "refundStorage": {"price": 0, "priceUnit": "CHF/kWh"}
+        },
+        "id": "grid-aew-classic-tarif-nn-ne7"
+      }
+    },
+    "metering": {
+      "basis": "choice",
+      "options": [
+        {
+          "id": "metering-aew-classic-direkte-messung",
+          "tariffName": "AEW Classic - Direkte Messung",
+          "fixed": [{"unit": "CHF_m", "value": 4.85}]
+        },
+        {
+          "id": "metering-aew-classic-naturstrom-direkte-messung",
+          "tariffName": "AEW Classic Naturstrom+ Direkte Messung ",
+          "fixed": [{"unit": "CHF_m", "value": 4.85}]
+        },
+        {
+          "id": "metering-aew-comfort-tarif-messung-direkte-messung",
+          "tariffName": "AEW Comfort - Tarif Messung - Direkte Messung ",
+          "fixed": [{"unit": "CHF_m", "value": 4.85}]
+        },
+        {
+          "id": "metering-aew-comfort-naturstrom-tarif-messung-direkte-messung",
+          "tariffName": "AEW Comfort Naturstrom+ Tarif Messung - Direkte Messung",
+          "fixed": [{"unit": "CHF_m", "value": 4.85}]
+        },
+        {
+          "id": "metering-aew-power-tarif-messung-direkte-messung",
+          "tariffName": "AEW Power -Tarif Messung - Direkte Messung",
+          "fixed": [{"unit": "CHF_m", "value": 4.85}]
+        },
+        {
+          "id": "metering-aew-power-tarif-messung-wandlermessung",
+          "tariffName": "AEW Power Tarif Messung - Wandlermessung",
+          "fixed": [{"unit": "CHF_m", "value": 30}]
+        },
+        {
+          "id": "metering-aew-power-naturstrom-tarif-messung-direkte-messung",
+          "tariffName": "AEW Power Naturstrom+ Tarif Messung - Direkte Messung",
+          "fixed": [{"unit": "CHF_m", "value": 4.85}]
+        },
+        {
+          "id": "metering-aew-power-naturstrom-tarif-messung-wandlermessung",
+          "tariffName": "AEW Power Naturstrom+  Tarif Messung - Wandlermessung",
+          "fixed": [{"unit": "CHF_m", "value": 30}]
+        },
+        {
+          "id": "metering-aew-project-tarif-direkte-messung",
+          "tariffName": "AEW Project - Tarif Direkte Messung",
+          "fixed": [{"unit": "CHF_m", "value": 4.85}]
+        },
+        {
+          "id": "metering-aew-offentliche-beleuchtung-tarif-messung",
+          "tariffName": "AEW Öffentliche Beleuchtung - Tarif Messung",
+          "fixed": [{"unit": "CHF_m", "value": 4.85}]
+        },
+        {
+          "id": "metering-aew-offentliche-beleuchtung-naturstrom-tarif-messung",
+          "tariffName": "AEW Öffentliche Beleuchtung Naturstrom+ Tarif Messung",
+          "fixed": [{"unit": "CHF_m", "value": 4.85}]
+        },
+        {
+          "id": "metering-aew-netz-n7-profil-a-tarif-direkte-messung",
+          "tariffName": "AEW Netz n7 Profil A - Tarif Direkte Messung ",
+          "fixed": [{"unit": "CHF_m", "value": 4.85}]
+        },
+        {
+          "id": "metering-aew-netz-n7-profil-a-tarif-wandlermessung",
+          "tariffName": "AEW Netz n7 Profil A - Tarif Wandlermessung",
+          "fixed": [{"unit": "CHF_m", "value": 30}]
+        },
+        {
+          "id": "metering-aew-netz-n7-profil-b-tarif-direkte-messung",
+          "tariffName": "AEW Netz n7 Profil B - Tarif Direkte Messung ",
+          "fixed": [{"unit": "CHF_m", "value": 4.85}]
+        },
+        {
+          "id": "metering-aew-netz-n7-profil-b-tarif-wandlermessung",
+          "tariffName": "AEW Netz n7 Profil B - Tarif Wandlermessung",
+          "fixed": [{"unit": "CHF_m", "value": 30}]
+        },
+        {
+          "id": "metering-aew-classic-dynamic-direkte-messung",
+          "tariffName": "AEW Classic Dynamic - Direkte Messung ",
+          "fixed": [{"unit": "CHF_m", "value": 4.85}]
+        },
+        {
+          "id": "metering-aew-power-dynamic-direkte-messung",
+          "tariffName": "AEW Power Dynamic - Direkte Messung ",
+          "fixed": [{"unit": "CHF_m", "value": 4.85}]
+        },
+        {
+          "id": "metering-aew-power-dynamic-tarif-messung-wandlermessung",
+          "tariffName": "AEW Power Dynamic Tarif Messung - Wandlermessung",
+          "fixed": [{"unit": "CHF_m", "value": 30}]
+        }
+      ]
+    }
+  },
+  "_meta": {
+    "schemaVersion": "5.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "8.0.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "tariffs": "tariffs/2027.json",
+    "days": null,
+    "notes": [
+      "grid-aew-classic-tarif-nn-ne7: reactive power is not included",
+      "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+    ]
+  }
+}

@@ -3,11 +3,11 @@
   "dsoName": "Elektra Horn AG",
   "dsoNumber": 10839012345,
   "_meta": {
-    "schemaVersion": "4.0",
+    "schemaVersion": "5.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "7.1.0",
+      "version": "8.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -2180,5 +2180,31 @@
       "id": "electricity-temporaranschlusse-horn-classic-ne7"
     }
   ],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "name": "Basisstrom Horn ECO + Basisstrom",
+      "default": true,
+      "components": {
+        "electricity": {
+          "tariff": "electricity-basisstrom-horn-eco-ne7-b87fb1",
+          "basis": "standardBasegroup"
+        },
+        "grid": {
+          "tariff": "grid-basisstrom-ne7",
+          "basis": "standardBasegroup"
+        },
+        "metering": {
+          "basis": "choice",
+          "options": [
+            "metering-niederspannung-ns-direktmessung-ne7",
+            "metering-niederspannung-ns-wandlermessung-ne7"
+          ]
+        }
+      },
+      "regionalFees": {
+        "tariffs": []
+      }
+    }
+  ]
 }

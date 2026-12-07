@@ -3,11 +3,11 @@
   "dsoName": "EV Energieversorgung Biberist",
   "dsoNumber": 10854012345,
   "_meta": {
-    "schemaVersion": "4.0",
+    "schemaVersion": "5.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "7.1.0",
+      "version": "8.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -341,5 +341,32 @@
       "id": "metering-messung-niederspannung-mit-virtuellem-messpunkt-2027"
     }
   ],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "name": "Biberstrom 2027 + Netznutzung Basistarif < 50'000 kWh 2027",
+      "default": true,
+      "components": {
+        "electricity": {
+          "tariff": "electricity-biberstrom-2027",
+          "basis": "standardBasegroup"
+        },
+        "grid": {
+          "tariff": "grid-netznutzung-basistarif-50-000-kwh-2027-ne7",
+          "basis": "standardBasegroup"
+        },
+        "metering": {
+          "basis": "choice",
+          "options": [
+            "metering-messung-niederspannung-direkt-2027",
+            "metering-messung-niederspannung-indirekt-wandlermessung-2027",
+            "metering-messung-niederspannung-mit-virtuellem-messpunkt-2027"
+          ]
+        }
+      },
+      "regionalFees": {
+        "tariffs": []
+      }
+    }
+  ]
 }

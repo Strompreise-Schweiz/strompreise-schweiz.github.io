@@ -4,7 +4,7 @@
   "slug": "dorfkorporation-schwarzenbach",
   "summary": {
     "errors": 0,
-    "warnings": 12,
+    "warnings": 14,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -118,36 +118,56 @@
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-e-ladestationen-n-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "E-Ladestationen (N)"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messung-niederspannung-direkt-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messung Niederspannung Direkt"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messung-niederspannung-wandler-h1-g1-und-es-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messung Niederspannung Wandler H1, G1 und ES"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messung-mittelspannung-wandler-ne5",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messung Mittelspannung Wandler "
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messung-niederspannung-wandler-g2-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messung Niederspannung Wandler G2"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
         },
         {
           "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [
@@ -159,6 +179,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         },
         {
@@ -169,6 +196,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         },
         {
@@ -179,6 +213,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         },
         {
@@ -189,6 +230,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         },
         {
@@ -199,6 +247,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         }
       ],
@@ -257,36 +312,56 @@
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-e-ladestationen-n-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "E-Ladestationen (N)"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messung-niederspannung-direkt-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messung Niederspannung Direkt"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messung-niederspannung-wandler-h1-g1-und-es-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messung Niederspannung Wandler H1, G1 und ES"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messung-mittelspannung-wandler-ne5",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messung Mittelspannung Wandler "
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messung-niederspannung-wandler-g2-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messung Niederspannung Wandler G2"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
         },
         {
           "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [
@@ -298,6 +373,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         },
         {
@@ -308,6 +390,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         },
         {
@@ -318,6 +407,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         },
         {
@@ -328,6 +424,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         },
         {
@@ -338,6 +441,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         }
       ],

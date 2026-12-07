@@ -3,11 +3,11 @@
   "dsoName": "Elektra Oberegg",
   "dsoNumber": 10337012345,
   "_meta": {
-    "schemaVersion": "4.0",
+    "schemaVersion": "5.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "7.1.0",
+      "version": "8.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -19,13 +19,7 @@
         "sha256": "5f7436b667db9f5f42bc5e0e7b46e76156a0f638bd729bc32e54fbaaacf7de4e"
       }
     ],
-    "repairs": [
-      {
-        "code": "minute_gap_closed",
-        "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
-        "count": 9
-      }
-    ],
+    "repairs": [],
     "corrections": []
   },
   "tariffs": [
@@ -346,5 +340,33 @@
       "id": "metering-virtuelle-messung"
     }
   ],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "name": "100% erneuerbare Energie (Niederspannung) + Niederspannung I (N)",
+      "default": true,
+      "components": {
+        "electricity": {
+          "tariff": "electricity-100-erneuerbare-energie-niederspannung",
+          "basis": "standardBasegroup"
+        },
+        "grid": {
+          "tariff": "grid-niederspannung-i-n-ne7",
+          "basis": "standardBasegroup"
+        },
+        "metering": {
+          "basis": "choice",
+          "options": [
+            "metering-direktmessung",
+            "metering-wandlermessung",
+            "metering-wandlermessung-20kv",
+            "metering-virtuelle-messung"
+          ]
+        }
+      },
+      "regionalFees": {
+        "tariffs": []
+      }
+    }
+  ]
 }

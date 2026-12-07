@@ -3,11 +3,11 @@
   "dsoName": "Kantonales Elektrizitätswerk Nidwalden",
   "dsoNumber": 10038012345,
   "_meta": {
-    "schemaVersion": "4.0",
+    "schemaVersion": "5.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "7.1.0",
+      "version": "8.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -19,13 +19,7 @@
         "sha256": "9d4808a40923a75ce5022dcf3827fd8c685e02cc43cc60be775b6bc002f96be6"
       }
     ],
-    "repairs": [
-      {
-        "code": "minute_gap_closed",
-        "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
-        "count": 7
-      }
-    ],
+    "repairs": [],
     "corrections": []
   },
   "tariffs": [
@@ -1043,5 +1037,37 @@
       "id": "grid-2027-nn-netzebene-3-ne3"
     }
   ],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "name": "2027 Standardstrom 50 + 2027 NN Netzebene 7 Standardstrom 50 / Naturstrom 50",
+      "default": true,
+      "components": {
+        "electricity": {
+          "tariff": "electricity-2027-standardstrom-50",
+          "basis": "standardBasegroup"
+        },
+        "grid": {
+          "tariff": "grid-2027-nn-netzebene-7-standardstrom-50-naturstrom-50-ne7",
+          "basis": "standardBasegroup"
+        },
+        "metering": {
+          "basis": "choice",
+          "options": [
+            "metering-2027-direktmessung-ne7-bis-80-ampere",
+            "metering-2027-wandlermessung-ne7-ab-80-ampere",
+            "metering-2027-messtarif-ne-5",
+            "metering-2027-messtarif-ne-3"
+          ]
+        }
+      },
+      "regionalFees": {
+        "tariffs": [
+          "regional-fees-2027-konzessionsabgaben-kanton-nidwalden-ne7",
+          "regional-fees-2027-konzessionsabgaben-kanton-nidwalden-ne5",
+          "regional-fees-2027-konzessionsabgaben-kanton-nidwalden-ne3"
+        ]
+      }
+    }
+  ]
 }

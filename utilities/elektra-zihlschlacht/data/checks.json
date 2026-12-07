@@ -4,7 +4,7 @@
   "slug": "elektra-zihlschlacht",
   "summary": {
     "errors": 0,
-    "warnings": 2,
+    "warnings": 0,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -57,13 +57,7 @@
       "published": true,
       "online": true,
       "repairs": [],
-      "issues": [
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
-        }
-      ],
+      "issues": [],
       "excluded": [],
       "vse": {
         "1.0.0": {
@@ -83,13 +77,7 @@
       "published": true,
       "online": true,
       "repairs": [],
-      "issues": [
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
-        }
-      ],
+      "issues": [],
       "excluded": [
         {
           "id": "regional-fees-abgaben-an-das-gemeinwesen-ne0",
@@ -99,6 +87,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         },
         {
@@ -109,6 +104,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         }
       ],
@@ -127,5 +129,34 @@
     }
   ],
   "days": [],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "year": 2026,
+      "default": true,
+      "missing": [
+        "metering"
+      ],
+      "dynamic": [],
+      "days": 0,
+      "incomplete": [],
+      "notes": [
+        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+      ]
+    },
+    {
+      "id": "standard",
+      "year": 2027,
+      "default": true,
+      "missing": [
+        "metering"
+      ],
+      "dynamic": [],
+      "days": 0,
+      "incomplete": [],
+      "notes": [
+        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+      ]
+    }
+  ]
 }

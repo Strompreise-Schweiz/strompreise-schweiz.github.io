@@ -4,7 +4,7 @@
   "slug": "elektrizitaetswerk-hohentannen",
   "summary": {
     "errors": 0,
-    "warnings": 1,
+    "warnings": 2,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -65,37 +65,106 @@
       "year": 2027,
       "published": true,
       "online": true,
-      "repairs": [
-        {
-          "code": "minute_gap_closed",
-          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
-          "count": 10
-        }
-      ],
+      "repairs": [],
       "issues": [
         {
           "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
+        {
+          "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
-      "excluded": [],
-      "vse": {
-        "1.0.0": {
-          "valid": false,
-          "errors": 16,
-          "summary": [
+      "excluded": [
+        {
+          "id": "electricity-grundpreistarif-energie-ne2",
+          "tariffName": "Grundpreistarif Energie",
+          "tariffType": "electricity",
+          "customerType": "Grundpreistarif",
+          "customerVoltageLevel": 2,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
             {
-              "path": "tariffs/*/prices/energy/*/weekdays/*",
-              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 15
-            },
-            {
-              "path": "tariffs/*/prices/power/*/weekdays/*",
-              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 1
+              "code": "energy_time_gap"
             }
           ]
+        },
+        {
+          "id": "grid-grundpreistarif-netznutzung-ne7",
+          "tariffName": "Grundpreistarif Netznutzung",
+          "tariffType": "grid",
+          "customerType": "Grundpreistarif",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-leistungspreistarif-netznutzung-ne7",
+          "tariffName": "Leistungspreistarif Netznutzung",
+          "tariffType": "grid",
+          "customerType": "Leistungspreistarif",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-leistungspreistarif-energie-ne2",
+          "tariffName": "Leistungspreistarif Energie",
+          "tariffType": "electricity",
+          "customerType": "Leistungspreistarif",
+          "customerVoltageLevel": 2,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-temporar-energie-ne2",
+          "tariffName": "Temporär Energie",
+          "tariffType": "electricity",
+          "customerType": "Temporär",
+          "customerVoltageLevel": 2,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        }
+      ],
+      "vse": {
+        "1.0.0": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
         },
         "1.0.1": {
           "valid": true,

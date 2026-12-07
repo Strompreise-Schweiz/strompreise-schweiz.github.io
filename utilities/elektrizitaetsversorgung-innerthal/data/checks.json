@@ -4,7 +4,7 @@
   "slug": "elektrizitaetsversorgung-innerthal",
   "summary": {
     "errors": 0,
-    "warnings": 8,
+    "warnings": 12,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -93,24 +93,49 @@
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messung-niederspannung-direkt-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messung Niederspannung Direkt"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messung-niederspannung-wandler-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messung Niederspannung Wandler"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messung-virtuell-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messung Virtuell"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "electricity"
+          },
+          "message": "no electricity tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
         },
         {
           "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [
@@ -121,6 +146,11 @@
           "customerType": "---",
           "problems": [
             "[energy_time_overlap] several prices for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_overlap"
+            }
           ]
         },
         {
@@ -130,6 +160,11 @@
           "customerType": "---",
           "problems": [
             "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_overlap"
+            }
           ]
         },
         {
@@ -140,6 +175,11 @@
           "customerVoltageLevel": 7,
           "problems": [
             "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_overlap"
+            }
           ]
         },
         {
@@ -150,6 +190,11 @@
           "customerVoltageLevel": 7,
           "problems": [
             "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_overlap"
+            }
           ]
         }
       ],
@@ -213,24 +258,49 @@
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messung-niederspannung-direkt-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messung Niederspannung Direkt"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messung-niederspannung-wandler-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messung Niederspannung Wandler"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messung-virtuell-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messung Virtuell"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "electricity"
+          },
+          "message": "no electricity tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
         },
         {
           "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [
@@ -241,6 +311,11 @@
           "customerType": "---",
           "problems": [
             "[energy_time_overlap] several prices for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_overlap"
+            }
           ]
         },
         {
@@ -250,6 +325,11 @@
           "customerType": "---",
           "problems": [
             "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_overlap"
+            }
           ]
         },
         {
@@ -260,6 +340,11 @@
           "customerVoltageLevel": 7,
           "problems": [
             "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_overlap"
+            }
           ]
         },
         {
@@ -270,6 +355,11 @@
           "customerVoltageLevel": 7,
           "problems": [
             "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_overlap"
+            }
           ]
         }
       ],

@@ -1,0 +1,167 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/product/v1.schema.json",
+  "id": "standard",
+  "name": "small + private",
+  "year": 2027,
+  "default": true,
+  "dsoName": "tba energie ag",
+  "dsoNumber": 10303012345,
+  "pricesExcludeVat": true,
+  "total": {
+    "fixed": {
+      "electricity": [{"unit": "CHF_m", "value": 0}],
+      "grid": [{"unit": "CHF_m", "value": 10}],
+      "total": [{"unit": "CHF_m", "value": 10}]
+    },
+    "windows": [
+      {
+        "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+        "from": "00:00",
+        "to": "23:59",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.114}],
+        "grid": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.079}],
+        "total": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.193}]
+      }
+    ],
+    "dynamic": []
+  },
+  "missing": ["metering"],
+  "regionalFees": {
+    "tariffs": ["regional-fees-abgaben-und-leistungen-am-gemeinwesen"],
+    "cantons": [],
+    "municipalities": [
+      {
+        "number": 4271,
+        "name": "Aarburg",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgaben-und-leistungen-am-gemeinwesen",
+            "name": "Abgaben und Leistungen am Gemeinwesen",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.006}]
+          }
+        ]
+      }
+    ]
+  },
+  "components": {
+    "electricity": {
+      "basis": "standardBasegroup",
+      "tariff": {
+        "tariffName": "small",
+        "tariffType": "electricity",
+        "standardBasegroup": true,
+        "tariffForm": "constant",
+        "startDate": "2027-01-01",
+        "endDate": "2027-12-31",
+        "comment": "",
+        "customerType": "Verbrauch <50'000 kWh",
+        "prices": {
+          "base": {"price": 0, "priceUnit": "CHF/M"},
+          "energy": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0.114,
+              "priceUnit": "CHF/kWh",
+              "months": [],
+              "weekdays": []
+            }
+          ]
+        },
+        "id": "electricity-small"
+      }
+    },
+    "grid": {
+      "basis": "standardBasegroup",
+      "tariff": {
+        "customerVoltageLevel": 7,
+        "tariffName": "private",
+        "tariffType": "grid",
+        "standardBasegroup": true,
+        "tariffForm": "constant",
+        "startDate": "2027-01-01",
+        "endDate": "2027-12-31",
+        "comment": "",
+        "customerType": "Verbrauch <50'000 kWh",
+        "prices": {
+          "base": {"price": 10, "priceUnit": "CHF/M"},
+          "energy": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0.079,
+              "priceUnit": "CHF/kWh",
+              "months": [],
+              "weekdays": []
+            }
+          ],
+          "power": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0,
+              "priceUnit": "CHF/kW/M",
+              "months": [],
+              "weekdays": []
+            }
+          ],
+          "reactivePower": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0,
+              "priceUnit": "CHF/kVarh",
+              "months": [],
+              "weekdays": []
+            }
+          ],
+          "refundStorage": {"price": 0.116, "priceUnit": "CHF/kWh"}
+        },
+        "id": "grid-private-ne7"
+      }
+    },
+    "metering": {
+      "basis": "choice",
+      "options": [
+        {
+          "id": "metering-wandlermessrung-ne5",
+          "tariffName": "Wandlermessrung NE5",
+          "fixed": [{"unit": "CHF_m", "value": 3}]
+        },
+        {"id": "metering-virtuelle-messung-ne5", "tariffName": "virtuelle Messung NE5", "fixed": []},
+        {
+          "id": "metering-virtuelle-messung-ne7",
+          "tariffName": "virtuelle Messung NE7",
+          "fixed": [{"unit": "CHF_m", "value": 3}]
+        },
+        {
+          "id": "metering-wandlermessung-ne7",
+          "tariffName": "Wandlermessung NE7",
+          "fixed": [{"unit": "CHF_m", "value": 12}]
+        },
+        {
+          "id": "metering-direktmessung-ne7",
+          "tariffName": "Direktmessung NE7",
+          "fixed": [{"unit": "CHF_m", "value": 5}]
+        }
+      ]
+    }
+  },
+  "_meta": {
+    "schemaVersion": "5.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "8.0.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "tariffs": "tariffs/2027.json",
+    "days": null,
+    "notes": [
+      "grid-private-ne7: reactive power is not included",
+      "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+    ]
+  }
+}

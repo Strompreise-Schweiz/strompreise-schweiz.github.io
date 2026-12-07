@@ -4,7 +4,7 @@
   "slug": "technische-betriebe-goldach",
   "summary": {
     "errors": 0,
-    "warnings": 2,
+    "warnings": 3,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -89,8 +89,27 @@
       "issues": [
         {
           "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "electricity"
+          },
+          "message": "no electricity tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
+        {
+          "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [
@@ -101,6 +120,11 @@
           "customerType": "NS Verbrauchsstellen 100'000 kWh - 1'000'000 kWh",
           "problems": [
             "[energy_time_overlap] several prices for parts of 5 month/weekday pairs, e.g. Mar/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_overlap"
+            }
           ]
         }
       ],
@@ -143,13 +167,7 @@
       "published": true,
       "online": true,
       "repairs": [],
-      "issues": [
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
-        }
-      ],
+      "issues": [],
       "excluded": [
         {
           "id": "electricity-industrie-niederspannung-ns-energietarif",
@@ -158,6 +176,11 @@
           "customerType": "NS Verbrauchsstellen 100'000 kWh - 1'000'000 kWh",
           "problems": [
             "[energy_time_overlap] several prices for parts of 5 month/weekday pairs, e.g. Mar/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_overlap"
+            }
           ]
         }
       ],
@@ -197,5 +220,20 @@
     }
   ],
   "days": [],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "year": 2027,
+      "default": true,
+      "missing": [
+        "metering"
+      ],
+      "dynamic": [],
+      "days": 0,
+      "incomplete": [],
+      "notes": [
+        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+      ]
+    }
+  ]
 }

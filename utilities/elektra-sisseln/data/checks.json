@@ -4,7 +4,7 @@
   "slug": "elektra-sisseln",
   "summary": {
     "errors": 0,
-    "warnings": 2,
+    "warnings": 3,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -85,49 +85,135 @@
       "year": 2026,
       "published": true,
       "online": true,
-      "repairs": [
-        {
-          "code": "minute_gap_closed",
-          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
-          "count": 12
-        }
-      ],
+      "repairs": [],
       "issues": [
         {
           "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "electricity"
+          },
+          "message": "no electricity tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
+        {
+          "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
-      "excluded": [],
+      "excluded": [
+        {
+          "id": "grid-ms-2026-n-ne5",
+          "tariffName": "MS 2026 (N) ",
+          "tariffType": "grid",
+          "customerType": "Kunden mit Anschluss an der Mittelspannung (Netzebene 5) ",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-nsl-2026-n-ne7",
+          "tariffName": "NSL 2026 (N)",
+          "tariffType": "grid",
+          "customerType": "Kunden mit einem Anschluss an der Niederspannung (Netzebene 7) und einem Jahresverbrauch ab 50'000 kWh.",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-ns0-2026-n-ne7",
+          "tariffName": "NS0 2026 (N)",
+          "tariffType": "grid",
+          "customerType": "Kunden mit einem Anschluss an der Niederspannung (Netzebene 7) und einem Jahresverbrauch bis 50'000 kWh.",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-ms-2026-e",
+          "tariffName": "MS 2026 (E)",
+          "tariffType": "electricity",
+          "customerType": "Kunden mit Anschluss an der Mittelspannung (Netzebene 5) ",
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-nsl-2026-e",
+          "tariffName": "NSL 2026 (E)",
+          "tariffType": "electricity",
+          "customerType": "Kunden mit einem Anschluss an der Niederspannung (Netzebene 7) und einem Jahresverbrauch ab 50'000 kWh.",
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-ns0-2026-e",
+          "tariffName": "NS0 2026 (E)",
+          "tariffType": "electricity",
+          "customerType": "Kunden mit einem Anschluss an der Niederspannung (Netzebene 7) und einem Jahresverbrauch bis 50'000 kWh.",
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        }
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 18,
+          "errors": 6,
           "summary": [
             {
               "path": "tariffs/*",
               "message": "must have required property 'customerVoltageLevel'",
-              "count": 8
-            },
-            {
-              "path": "tariffs/*/prices/energy/*/weekdays/*",
-              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 6
-            },
-            {
-              "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
-              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 2
+              "count": 5
             },
             {
               "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
               "message": "must be >= 10000",
-              "count": 1
-            },
-            {
-              "path": "tariffs/*/prices/power/*/weekdays/*",
-              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
               "count": 1
             }
           ]
@@ -143,20 +229,8 @@
       "year": 2027,
       "published": true,
       "online": true,
-      "repairs": [
-        {
-          "code": "minute_gap_closed",
-          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
-          "count": 12
-        }
-      ],
-      "issues": [
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
-        }
-      ],
+      "repairs": [],
+      "issues": [],
       "excluded": [],
       "vse": {
         "1.0.0": {
@@ -184,5 +258,21 @@
     }
   ],
   "days": [],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "year": 2027,
+      "default": true,
+      "missing": [
+        "metering"
+      ],
+      "dynamic": [],
+      "days": 0,
+      "incomplete": [],
+      "notes": [
+        "grid-nso-2027-n-ne7: reactive power is not included",
+        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+      ]
+    }
+  ]
 }

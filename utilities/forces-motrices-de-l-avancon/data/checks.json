@@ -4,7 +4,7 @@
   "slug": "forces-motrices-de-l-avancon",
   "summary": {
     "errors": 0,
-    "warnings": 1,
+    "warnings": 0,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -86,13 +86,7 @@
       "published": true,
       "online": true,
       "repairs": [],
-      "issues": [
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
-        }
-      ],
+      "issues": [],
       "excluded": [],
       "vse": {
         "1.0.0": {
@@ -130,5 +124,23 @@
     }
   ],
   "days": [],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "year": 2027,
+      "default": true,
+      "missing": [
+        "metering"
+      ],
+      "dynamic": [],
+      "days": 0,
+      "incomplete": [],
+      "notes": [
+        "VD: 2 tariffs named Taxes Communales et cantonales NR5 (regional-fees-taxes-communales-et-cantonales-nr5, regional-fees-taxes-communales-et-cantonales-nr5), usually variants of one fee: mark those a household does not pay with regionalFees.optional",
+        "VD: 2 tariffs named Taxes Communales et cantonales NR7 (regional-fees-taxes-communales-et-cantonales-nr7, regional-fees-taxes-communales-et-cantonales-nr7), usually variants of one fee: mark those a household does not pay with regionalFees.optional",
+        "grid-simple-m1-ne7: reactive power is not included",
+        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+      ]
+    }
+  ]
 }

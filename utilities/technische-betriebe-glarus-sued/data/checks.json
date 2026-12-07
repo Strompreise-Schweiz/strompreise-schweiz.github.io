@@ -70,40 +70,142 @@
       "year": 2027,
       "published": true,
       "online": true,
-      "repairs": [
-        {
-          "code": "minute_gap_closed",
-          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
-          "count": 32
-        }
-      ],
+      "repairs": [],
       "issues": [
         {
           "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
-      "excluded": [],
+      "excluded": [
+        {
+          "id": "electricity-basis-energie",
+          "tariffName": "basis (Energie)",
+          "tariffType": "electricity",
+          "customerType": "Haushalt (<50'000 kWh / Jahr)",
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-basis-netznutzung-ne7",
+          "tariffName": "basis (Netznutzung)",
+          "tariffType": "grid",
+          "customerType": "Haushalt (<50'000 kWh / Jahr)",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-power-energie",
+          "tariffName": "power (Energie)",
+          "tariffType": "electricity",
+          "customerType": "Gewerbe, Industrie (> 50'000 kWh/Jahr)",
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-power-netznutzung-ne7",
+          "tariffName": "power (Netznutzung)",
+          "tariffType": "grid",
+          "customerType": "Gewerbe, Industrie (> 50'000 kWh/Jahr)",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-profi-energie-afba32",
+          "tariffName": "profi (Energie)",
+          "tariffType": "electricity",
+          "customerType": "Gewerbe, Industrie (> 50'000 kWh/Jahr)",
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-profi-netznutzung-ne5-afba32",
+          "tariffName": "profi (Netznutzung)",
+          "tariffType": "grid",
+          "customerType": "Gewerbe, Industrie (> 50'000 kWh/Jahr)",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-profi-energie-afba32-2",
+          "tariffName": "profi+ (Energie)",
+          "tariffType": "electricity",
+          "customerType": "Gewerbe, Industrie (> 50'000 kWh/Jahr)",
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-profi-netznutzung-ne5-afba32-2",
+          "tariffName": "profi+ (Netznutzung)",
+          "tariffType": "grid",
+          "customerType": "Gewerbe, Industrie (> 50'000 kWh/Jahr)",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        }
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 20,
+          "errors": 5,
           "summary": [
             {
               "path": "tariffs/*",
               "message": "must have required property 'customerVoltageLevel'",
-              "count": 9
-            },
-            {
-              "path": "tariffs/*/prices/energy/*/weekdays/*",
-              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 8
-            },
-            {
-              "path": "tariffs/*/prices/power/*/weekdays/*",
-              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 3
+              "count": 5
             }
           ]
         },

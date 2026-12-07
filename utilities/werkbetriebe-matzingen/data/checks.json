@@ -4,7 +4,7 @@
   "slug": "werkbetriebe-matzingen",
   "summary": {
     "errors": 0,
-    "warnings": 9,
+    "warnings": 10,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -113,54 +113,80 @@
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-haushalt-n-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Haushalt (N)"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-oeb-n-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "OEB (N)"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messtarif-haushalt-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messtarif Haushalt"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messtarif-gewerbe-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messtarif Gewerbe"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messtarif-industrie-ns-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messtarif Industrie NS"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messtarif-oeb-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messtarif OEB"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messtarif-baustrom-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messtarif Baustrom"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messtarif-industrie-ms-ne5",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messtarif Industrie MS"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
         },
         {
           "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [
@@ -172,6 +198,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         },
         {
@@ -182,6 +215,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         },
         {
@@ -192,6 +232,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         },
         {
@@ -202,6 +249,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         },
         {
@@ -212,6 +266,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         },
         {
@@ -222,6 +283,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         },
         {
@@ -232,6 +300,11 @@
           "customerVoltageLevel": 7,
           "problems": [
             "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
           ]
         }
       ],

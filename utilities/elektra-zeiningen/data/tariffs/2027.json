@@ -3,11 +3,11 @@
   "dsoName": "EV Zeiningen",
   "dsoNumber": 10828012345,
   "_meta": {
-    "schemaVersion": "4.0",
+    "schemaVersion": "5.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "7.1.0",
+      "version": "8.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -19,13 +19,7 @@
         "sha256": "992df42956e264b0d5abd5c14d5eff6b63905ef59e88a444d4a86189fd2b5254"
       }
     ],
-    "repairs": [
-      {
-        "code": "minute_gap_closed",
-        "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
-        "count": 24
-      }
-    ],
+    "repairs": [],
     "corrections": []
   },
   "tariffs": [
@@ -510,5 +504,34 @@
       "id": "electricity-gn-2027-basic-energie"
     }
   ],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "name": "KN-2027-Basic-Energie + KN-2027-Basic-Netz",
+      "default": true,
+      "components": {
+        "electricity": {
+          "tariff": "electricity-kn-2027-basic-energie",
+          "basis": "standardBasegroup"
+        },
+        "grid": {
+          "tariff": "grid-kn-2027-basic-netz-ne7",
+          "basis": "standardBasegroup"
+        },
+        "metering": {
+          "basis": "choice",
+          "options": [
+            "metering-bt-2027-basic-messtarif",
+            "metering-kn-2027-basic-messtarif",
+            "metering-kn-2027-water-messtarif",
+            "metering-ms-2027-basic-messtarif",
+            "metering-gn-2027-basic-messtarif"
+          ]
+        }
+      },
+      "regionalFees": {
+        "tariffs": []
+      }
+    }
+  ]
 }

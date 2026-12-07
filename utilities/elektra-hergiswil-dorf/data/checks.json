@@ -4,7 +4,7 @@
   "slug": "elektra-hergiswil-dorf",
   "summary": {
     "errors": 0,
-    "warnings": 14,
+    "warnings": 16,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -88,42 +88,64 @@
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-basistarif-n-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Basistarif (N)"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-lg-n-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "LG (N)"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-s-n-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "S (N)"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messung-niederspannung-direkt-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messung Niederspannung Direkt"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messung-niederspannung-wandler-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messung Niederspannung Wandler"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messung-virtuell-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messung Virtuell"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
         },
         {
           "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [
@@ -134,6 +156,14 @@
           "customerType": "---",
           "problems": [
             "[constant_with_time_window] energy applies only part of the time"
+          ],
+          "issues": [
+            {
+              "code": "constant_with_time_window",
+              "params": {
+                "field": "energy"
+              }
+            }
           ]
         },
         {
@@ -143,6 +173,14 @@
           "customerType": "---",
           "problems": [
             "[constant_with_time_window] energy applies only part of the time"
+          ],
+          "issues": [
+            {
+              "code": "constant_with_time_window",
+              "params": {
+                "field": "energy"
+              }
+            }
           ]
         },
         {
@@ -152,6 +190,14 @@
           "customerType": "---",
           "problems": [
             "[constant_with_time_window] energy applies only part of the time"
+          ],
+          "issues": [
+            {
+              "code": "constant_with_time_window",
+              "params": {
+                "field": "energy"
+              }
+            }
           ]
         }
       ],
@@ -205,42 +251,64 @@
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-basistarif-n-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Basistarif (N)"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-lg-n-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "LG (N)"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-s-n-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "S (N)"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messung-niederspannung-direkt-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messung Niederspannung Direkt"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messung-niederspannung-wandler-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messung Niederspannung Wandler"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messung-virtuell-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messung Virtuell"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
         },
         {
           "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [
@@ -251,6 +319,14 @@
           "customerType": "---",
           "problems": [
             "[constant_with_time_window] energy applies only part of the time"
+          ],
+          "issues": [
+            {
+              "code": "constant_with_time_window",
+              "params": {
+                "field": "energy"
+              }
+            }
           ]
         },
         {
@@ -260,6 +336,14 @@
           "customerType": "---",
           "problems": [
             "[constant_with_time_window] energy applies only part of the time"
+          ],
+          "issues": [
+            {
+              "code": "constant_with_time_window",
+              "params": {
+                "field": "energy"
+              }
+            }
           ]
         },
         {
@@ -269,6 +353,14 @@
           "customerType": "---",
           "problems": [
             "[constant_with_time_window] energy applies only part of the time"
+          ],
+          "issues": [
+            {
+              "code": "constant_with_time_window",
+              "params": {
+                "field": "energy"
+              }
+            }
           ]
         }
       ],

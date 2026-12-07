@@ -4,7 +4,7 @@
   "slug": "regio-energie-amriswil",
   "summary": {
     "errors": 0,
-    "warnings": 2,
+    "warnings": 5,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -74,8 +74,27 @@
       "issues": [
         {
           "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "electricity"
+          },
+          "message": "no electricity tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
+        {
+          "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [],
@@ -111,8 +130,27 @@
       "issues": [
         {
           "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "code": "ambiguous_regional_fee",
+          "tariff": "regional-fees-strom-large-ns-abgaben-27",
+          "params": {
+            "place": "Hefenhofen (4416)",
+            "count": 2
+          },
+          "message": "Hefenhofen (4416): 2 entries of Strom Large NS (Abgaben) 27 differ only in the price: which one applies?",
+          "owner": "utility",
+          "tariffName": "Strom Large NS (Abgaben) 27"
+        },
+        {
+          "severity": "warning",
+          "code": "ambiguous_regional_fee",
+          "tariff": "regional-fees-strom-large-ms-abgaben-27",
+          "params": {
+            "place": "Hefenhofen (4416)",
+            "count": 2
+          },
+          "message": "Hefenhofen (4416): 2 entries of Strom Large MS (Abgaben) 27 differ only in the price: which one applies?",
+          "owner": "utility",
+          "tariffName": "Strom Large MS (Abgaben) 27"
         }
       ],
       "excluded": [],
@@ -142,5 +180,23 @@
     }
   ],
   "days": [],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "year": 2027,
+      "default": true,
+      "missing": [
+        "metering"
+      ],
+      "dynamic": [],
+      "days": 0,
+      "incomplete": [],
+      "notes": [
+        "Hefenhofen (4416): 2 tariffs named Strom Large MS (Abgaben) 27 (regional-fees-strom-large-ms-abgaben-27, regional-fees-strom-large-ms-abgaben-27), usually variants of one fee: mark those a household does not pay with regionalFees.optional",
+        "Hefenhofen (4416): 2 tariffs named Strom Large NS (Abgaben) 27 (regional-fees-strom-large-ns-abgaben-27, regional-fees-strom-large-ns-abgaben-27), usually variants of one fee: mark those a household does not pay with regionalFees.optional",
+        "grid-strom-small-standard-27-ne7: reactive power is not included",
+        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+      ]
+    }
+  ]
 }

@@ -1,0 +1,272 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/product/v1.schema.json",
+  "id": "standard",
+  "name": "EMN 050 + EMN 050",
+  "year": 2027,
+  "default": true,
+  "dsoName": "Gemeindewerke Schübelbach",
+  "dsoNumber": 10039012345,
+  "pricesExcludeVat": true,
+  "total": {
+    "fixed": {
+      "electricity": [{"unit": "CHF_m", "value": 0}],
+      "grid": [{"unit": "CHF_m", "value": 8}],
+      "total": [{"unit": "CHF_m", "value": 8}]
+    },
+    "windows": [
+      {
+        "months": ["Jan", "Feb", "Mar", "Oct", "Nov", "Dec"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+        "from": "00:00",
+        "to": "23:59",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.2}],
+        "grid": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.0901}],
+        "total": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.2901}]
+      },
+      {
+        "months": ["Apr", "May", "Jun", "Jul", "Aug", "Sep"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+        "from": "00:00",
+        "to": "23:59",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.103}],
+        "grid": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.0901}],
+        "total": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.1931}]
+      }
+    ],
+    "dynamic": []
+  },
+  "missing": ["metering"],
+  "regionalFees": {
+    "tariffs": [
+      "regional-fees-emn-050",
+      "regional-fees-emn-100",
+      "regional-fees-emn-100-ns",
+      "regional-fees-emn-100-hs",
+      "regional-fees-emn-t",
+      "regional-fees-emn-ul"
+    ],
+    "cantons": [],
+    "municipalities": [
+      {
+        "number": 1346,
+        "name": "Schübelbach",
+        "entries": [
+          {
+            "tariff": "regional-fees-emn-050",
+            "name": "EMN 050",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.004}]
+          },
+          {
+            "tariff": "regional-fees-emn-100",
+            "name": "EMN 100",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.004}]
+          },
+          {
+            "tariff": "regional-fees-emn-100-hs",
+            "name": "EMN 100 HS",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.004}]
+          },
+          {
+            "tariff": "regional-fees-emn-100-ns",
+            "name": "EMN 100 NS",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.004}]
+          },
+          {
+            "tariff": "regional-fees-emn-t",
+            "name": "EMN T",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.004}]
+          },
+          {
+            "tariff": "regional-fees-emn-ul",
+            "name": "EMN UL",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.004}]
+          }
+        ]
+      }
+    ]
+  },
+  "components": {
+    "electricity": {
+      "basis": "standardBasegroup",
+      "tariff": {
+        "tariffName": "EMN 050",
+        "tariffType": "electricity",
+        "standardBasegroup": true,
+        "tariffForm": "multilevel",
+        "startDate": "2027-01-01",
+        "endDate": "2027-12-31",
+        "comment": "",
+        "customerType": "Haushalt",
+        "prices": {
+          "base": {"price": 0, "priceUnit": "CHF/M"},
+          "energy": [
+            {
+              "months": ["Jan", "Feb", "Mar", "Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+              "from": "00:00",
+              "to": "23:59",
+              "price": 0.2,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Apr", "May", "Jun", "Jul", "Aug", "Sep"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+              "from": "00:00",
+              "to": "23:59",
+              "price": 0.103,
+              "priceUnit": "CHF/kWh"
+            }
+          ]
+        },
+        "id": "electricity-emn-050"
+      }
+    },
+    "grid": {
+      "basis": "standardBasegroup",
+      "tariff": {
+        "customerVoltageLevel": 7,
+        "tariffName": "EMN 050",
+        "tariffType": "grid",
+        "standardBasegroup": true,
+        "tariffForm": "constant",
+        "startDate": "2027-01-01",
+        "endDate": "2027-12-31",
+        "comment": "",
+        "customerType": "Haushalt",
+        "prices": {
+          "base": {"price": 8, "priceUnit": "CHF/M"},
+          "energy": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0.0901,
+              "priceUnit": "CHF/kWh",
+              "months": [],
+              "weekdays": []
+            }
+          ],
+          "power": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0,
+              "priceUnit": "CHF/kW/M",
+              "months": [],
+              "weekdays": []
+            }
+          ],
+          "reactivePower": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0,
+              "priceUnit": "CHF/kVarh",
+              "months": [],
+              "weekdays": []
+            }
+          ],
+          "refundStorage": {"price": 0, "priceUnit": "CHF/kWh"}
+        },
+        "id": "grid-emn-050-ne7"
+      }
+    },
+    "metering": {
+      "basis": "choice",
+      "options": [
+        {
+          "id": "metering-emn-050-c664e3",
+          "tariffName": "EMN 050",
+          "comment": "Direktmessung",
+          "fixed": [{"unit": "CHF_m", "value": 6.5}]
+        },
+        {
+          "id": "metering-emn-050-db8941",
+          "tariffName": "EMN 050",
+          "comment": "Wandlermessung",
+          "fixed": [{"unit": "CHF_m", "value": 12.5}]
+        },
+        {
+          "id": "metering-emn-100-bb803b",
+          "tariffName": "EMN 100",
+          "comment": "Direktmessung",
+          "fixed": [{"unit": "CHF_m", "value": 6.5}]
+        },
+        {
+          "id": "metering-emn-100-fca876",
+          "tariffName": "EMN 100",
+          "comment": "Wandlermessung",
+          "fixed": [{"unit": "CHF_m", "value": 12.5}]
+        },
+        {
+          "id": "metering-emn-100-ns-78c7f4",
+          "tariffName": "EMN 100 NS",
+          "comment": "Direktmessung",
+          "fixed": [{"unit": "CHF_m", "value": 6.5}]
+        },
+        {
+          "id": "metering-emn-100-ns-88111e",
+          "tariffName": "EMN 100 NS",
+          "comment": "Wandlermessung",
+          "fixed": [{"unit": "CHF_m", "value": 12.5}]
+        },
+        {
+          "id": "metering-emn-100-hs-4964dd",
+          "tariffName": "EMN 100 HS",
+          "comment": "Direktmessung",
+          "fixed": [{"unit": "CHF_m", "value": 6.5}]
+        },
+        {
+          "id": "metering-emn-100-hs-5dc3e9",
+          "tariffName": "EMN 100 HS",
+          "comment": "Wandlermessung",
+          "fixed": [{"unit": "CHF_m", "value": 12.5}]
+        },
+        {
+          "id": "metering-emn-t-2745c8",
+          "tariffName": "EMN T",
+          "comment": "Direktmessung",
+          "fixed": [{"unit": "CHF_m", "value": 6.5}]
+        },
+        {
+          "id": "metering-emn-t-94d0c2",
+          "tariffName": "EMN T",
+          "comment": "Wandlermessung",
+          "fixed": [{"unit": "CHF_m", "value": 12.5}]
+        },
+        {
+          "id": "metering-emn-ul-c664e3",
+          "tariffName": "EMN UL",
+          "comment": "Direktmessung",
+          "fixed": [{"unit": "CHF_m", "value": 6.5}]
+        },
+        {
+          "id": "metering-emn-ul-db8941",
+          "tariffName": "EMN UL",
+          "comment": "Wandlermessung",
+          "fixed": [{"unit": "CHF_m", "value": 12.5}]
+        }
+      ]
+    }
+  },
+  "_meta": {
+    "schemaVersion": "5.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "8.0.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "tariffs": "tariffs/2027.json",
+    "days": null,
+    "notes": [
+      "grid-emn-050-ne7: reactive power is not included",
+      "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+    ]
+  }
+}

@@ -3,11 +3,11 @@
   "dsoName": "Services Industriels de Genève (SIG)",
   "dsoNumber": 10225012345,
   "_meta": {
-    "schemaVersion": "4.0",
+    "schemaVersion": "5.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "7.1.0",
+      "version": "8.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -5257,5 +5257,42 @@
       "id": "electricity-vitale-geneve-nature-profil-ip"
     }
   ],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "name": "Vitale Standard - Profil Double + Utilisation du réseau - Profil Double",
+      "default": true,
+      "components": {
+        "electricity": {
+          "tariff": "electricity-vitale-standard-profil-double",
+          "basis": "standardBasegroup"
+        },
+        "grid": {
+          "tariff": "grid-utilisation-du-reseau-profil-double-ne7",
+          "basis": "standardBasegroup"
+        },
+        "metering": {
+          "basis": "choice",
+          "options": [
+            "metering-comptage-basse-tension-avec-mesure-directe",
+            "metering-comptage-basse-tension-avec-mesure-indirecte",
+            "metering-comptage-moyenne-tension-avec-mesure-directe"
+          ]
+        }
+      },
+      "regionalFees": {
+        "tariffs": [
+          "regional-fees-redevances-cantonales-profil-simple",
+          "regional-fees-redevances-cantonales-profil-double",
+          "regional-fees-redevances-cantonales-profil-probt-a",
+          "regional-fees-redevances-cantonales-profil-probt-b",
+          "regional-fees-redevances-cantonales-profil-promt6-a",
+          "regional-fees-redevances-cantonales-profil-promt6-b",
+          "regional-fees-redevances-cantonales-profil-promt5-a",
+          "regional-fees-redevances-cantonales-profil-promt5-b",
+          "regional-fees-redevances-cantonales-profil-promt4"
+        ]
+      }
+    }
+  ]
 }

@@ -3,11 +3,11 @@
   "dsoName": "CEF, Faido",
   "dsoNumber": 10251012345,
   "_meta": {
-    "schemaVersion": "4.0",
+    "schemaVersion": "5.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "7.1.0",
+      "version": "8.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -1073,5 +1073,40 @@
       "id": "regional-fees-pmi-ne5-contributi-2027"
     }
   ],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "name": "CASA NE7 Energia 2027 + CASA NE7 Rete 2027",
+      "default": true,
+      "components": {
+        "electricity": {
+          "tariff": "electricity-casa-ne7-energia-2027",
+          "basis": "standardBasegroup"
+        },
+        "grid": {
+          "tariff": "grid-casa-ne7-rete-2027-ne7",
+          "basis": "standardBasegroup"
+        },
+        "metering": {
+          "basis": "choice",
+          "options": [
+            "metering-casa-ne7-misurazione-2027",
+            "metering-elle-ne7-misurazione-2027",
+            "metering-elle-ne5-misurazione-2027",
+            "metering-pmi-ne7-misurazione-2027",
+            "metering-pmi-ne5-misurazione-2027"
+          ]
+        }
+      },
+      "regionalFees": {
+        "tariffs": [
+          "regional-fees-casa-ne7-contributi-2027",
+          "regional-fees-elle-ne7-contributi-2027",
+          "regional-fees-elle-ne5-contributi-2027",
+          "regional-fees-pmi-ne7-contributi-2027",
+          "regional-fees-pmi-ne5-contributi-2027"
+        ]
+      }
+    }
+  ]
 }

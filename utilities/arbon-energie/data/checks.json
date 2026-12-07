@@ -4,7 +4,7 @@
   "slug": "arbon-energie",
   "summary": {
     "errors": 0,
-    "warnings": 4,
+    "warnings": 6,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -86,12 +86,32 @@
         {
           "severity": "warning",
           "code": "indistinguishable_tariffs",
-          "message": "2 tariffs share grid / Industrie Mittelspannung / 5 / Industrie / 2026-01-01"
+          "message": "2 tariffs share grid / Industrie Mittelspannung / 5 / Industrie / 2026-01-01",
+          "owner": "none"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "electricity"
+          },
+          "message": "no electricity tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
         },
         {
           "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [
@@ -103,6 +123,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         },
         {
@@ -113,6 +140,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         },
         {
@@ -123,6 +157,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         },
         {
@@ -133,6 +174,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         },
         {
@@ -143,6 +191,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         },
         {
@@ -153,6 +208,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         },
         {
@@ -163,6 +225,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         },
         {
@@ -173,6 +242,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         },
         {
@@ -183,6 +259,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         },
         {
@@ -193,6 +276,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         },
         {
@@ -203,6 +293,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         }
       ],
@@ -249,12 +346,14 @@
         {
           "severity": "warning",
           "code": "indistinguishable_tariffs",
-          "message": "2 tariffs share grid / Industrie Mittelspannung / 5 / Industrie / 2027-01-01"
+          "message": "2 tariffs share grid / Industrie Mittelspannung / 5 / Industrie / 2027-01-01",
+          "owner": "none"
         },
         {
           "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [
@@ -266,6 +365,13 @@
           "customerVoltageLevel": 7,
           "problems": [
             "prices/reactivePower/0/priceUnit: must be equal to one of the allowed values: [\"CHF/kWh\",\"CHF/kW\",\"CHF/kW/M\",\"CHF/kW/Y\",\"CHF/kVarh\",\"CHF/M\",\"CHF\"], is \"Rp./kVarh\""
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "prices/reactivePower/0/priceUnit",
+              "value": "\"Rp./kVarh\""
+            }
           ]
         },
         {
@@ -276,6 +382,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         },
         {
@@ -286,6 +399,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         },
         {
@@ -296,6 +416,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         },
         {
@@ -306,6 +433,13 @@
           "customerVoltageLevel": 7,
           "problems": [
             "prices/reactivePower/0/priceUnit: must be equal to one of the allowed values: [\"CHF/kWh\",\"CHF/kW\",\"CHF/kW/M\",\"CHF/kW/Y\",\"CHF/kVarh\",\"CHF/M\",\"CHF\"], is \"Rp./kVarh\""
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "prices/reactivePower/0/priceUnit",
+              "value": "\"Rp./kVarh\""
+            }
           ]
         },
         {
@@ -316,6 +450,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         },
         {
@@ -326,6 +467,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         },
         {
@@ -336,6 +484,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         },
         {
@@ -346,6 +501,13 @@
           "customerVoltageLevel": 7,
           "problems": [
             "prices/reactivePower/0/priceUnit: must be equal to one of the allowed values: [\"CHF/kWh\",\"CHF/kW\",\"CHF/kW/M\",\"CHF/kW/Y\",\"CHF/kVarh\",\"CHF/M\",\"CHF\"], is \"Rp./kVarh\""
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "prices/reactivePower/0/priceUnit",
+              "value": "\"Rp./kVarh\""
+            }
           ]
         },
         {
@@ -356,6 +518,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         },
         {
@@ -366,6 +535,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         },
         {
@@ -376,6 +552,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         },
         {
@@ -386,6 +569,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         },
         {
@@ -396,6 +586,13 @@
           "customerVoltageLevel": 0,
           "problems": [
             "customerVoltageLevel: must be >= 2, is 0"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "customerVoltageLevel",
+              "value": "0"
+            }
           ]
         }
       ],

@@ -4,7 +4,7 @@
   "slug": "sig",
   "summary": {
     "errors": 0,
-    "warnings": 9,
+    "warnings": 8,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -91,54 +91,65 @@
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "regional-fees-redevances-cantonales-profil-double",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Redevances cantonales - Profil Double"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "regional-fees-redevances-cantonales-profil-probt-a",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Redevances cantonales - Profil ProBT A"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "regional-fees-redevances-cantonales-profil-probt-b",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Redevances cantonales - Profil ProBT B"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "regional-fees-redevances-cantonales-profil-promt6-a",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Redevances cantonales - Profil ProMT6 A"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "regional-fees-redevances-cantonales-profil-promt6-b",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Redevances cantonales - Profil ProMT6 B"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "regional-fees-redevances-cantonales-profil-promt5-a",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Redevances cantonales - Profil ProMT5 A"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "regional-fees-redevances-cantonales-profil-promt5-b",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Redevances cantonales - Profil ProMT5 B"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "regional-fees-redevances-cantonales-profil-promt4",
-          "message": "only one price level: should this be constant?"
-        },
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Redevances cantonales - Profil ProMT4"
         }
       ],
       "excluded": [],
@@ -183,5 +194,20 @@
     }
   ],
   "days": [],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "year": 2027,
+      "default": true,
+      "missing": [
+        "metering"
+      ],
+      "dynamic": [],
+      "days": 0,
+      "incomplete": [],
+      "notes": [
+        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+      ]
+    }
+  ]
 }

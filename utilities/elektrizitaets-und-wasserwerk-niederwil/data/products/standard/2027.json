@@ -1,0 +1,177 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/product/v1.schema.json",
+  "id": "standard",
+  "name": "Kleinbezüger (E) + Kleinbezüger (N)",
+  "year": 2027,
+  "default": true,
+  "dsoName": "Elektrizitäts- und Wasserwerk Niederwil (EWN)",
+  "dsoNumber": 10901012345,
+  "pricesExcludeVat": true,
+  "total": {
+    "fixed": {
+      "electricity": [{"unit": "CHF_m", "value": 0}],
+      "grid": [{"unit": "CHF_m", "value": 4}],
+      "total": [{"unit": "CHF_m", "value": 4}]
+    },
+    "windows": [
+      {
+        "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+        "from": "00:00",
+        "to": "23:59",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.108}],
+        "grid": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.064}],
+        "total": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.172}]
+      }
+    ],
+    "dynamic": []
+  },
+  "missing": ["metering"],
+  "regionalFees": {
+    "tariffs": [
+      "regional-fees-kleinbezuger-a",
+      "regional-fees-grossbezuger-a",
+      "regional-fees-grossbezuger-mit-eigener-trafostation-a"
+    ],
+    "cantons": [],
+    "municipalities": [
+      {
+        "number": 4072,
+        "name": "Niederwil (AG)",
+        "entries": [
+          {
+            "tariff": "regional-fees-grossbezuger-a",
+            "name": "Grossbezüger (A)",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.008}]
+          },
+          {
+            "tariff": "regional-fees-grossbezuger-mit-eigener-trafostation-a",
+            "name": "Grossbezüger mit eigener Trafostation (A)",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.008}]
+          },
+          {
+            "tariff": "regional-fees-kleinbezuger-a",
+            "name": "Kleinbezüger (A)",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.008}]
+          }
+        ]
+      }
+    ]
+  },
+  "components": {
+    "electricity": {
+      "basis": "standardBasegroup",
+      "tariff": {
+        "tariffName": "Kleinbezüger (E)",
+        "tariffType": "electricity",
+        "standardBasegroup": true,
+        "tariffForm": "constant",
+        "startDate": "2027-01-01",
+        "endDate": "2027-12-31",
+        "comment": "",
+        "customerType": "Privat- und Firmenkunden in der Grundversorgung mit einem Verbrauch unter 50‘000 kWh  sowie OeB (Öffentliche Beleuchtung).",
+        "prices": {
+          "base": {"price": 0, "priceUnit": "CHF/M"},
+          "energy": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0.108,
+              "priceUnit": "CHF/kWh",
+              "months": [],
+              "weekdays": []
+            }
+          ]
+        },
+        "id": "electricity-kleinbezuger-e"
+      }
+    },
+    "grid": {
+      "basis": "standardBasegroup",
+      "tariff": {
+        "customerVoltageLevel": 7,
+        "tariffName": "Kleinbezüger (N)",
+        "tariffType": "grid",
+        "standardBasegroup": true,
+        "tariffForm": "constant",
+        "startDate": "2027-01-01",
+        "endDate": "2027-12-31",
+        "comment": "",
+        "customerType": "Privat- und Firmenkunden in der Grundversorgung mit einem Verbrauch unter 50‘000 kWh  sowie OeB (Öffentliche Beleuchtung)",
+        "prices": {
+          "base": {"price": 4, "priceUnit": "CHF/M"},
+          "energy": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0.064,
+              "priceUnit": "CHF/kWh",
+              "months": [],
+              "weekdays": []
+            }
+          ],
+          "power": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0,
+              "priceUnit": "CHF/kW/M",
+              "months": [],
+              "weekdays": []
+            }
+          ],
+          "reactivePower": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0,
+              "priceUnit": "CHF/kVarh",
+              "months": [],
+              "weekdays": []
+            }
+          ],
+          "refundStorage": {"price": 0, "priceUnit": "CHF/kWh"}
+        },
+        "id": "grid-kleinbezuger-n-ne7"
+      }
+    },
+    "metering": {
+      "basis": "choice",
+      "options": [
+        {
+          "id": "metering-kleinbezuger-m",
+          "tariffName": "Kleinbezüger (M)",
+          "fixed": [{"unit": "CHF_m", "value": 5}]
+        },
+        {
+          "id": "metering-grossbezuger-m",
+          "tariffName": "Grossbezüger (M)",
+          "fixed": [{"unit": "CHF_m", "value": 5}]
+        },
+        {
+          "id": "metering-grossbezuger-mit-eigener-trafostation-m",
+          "tariffName": "Grossbezüger mit eigener Trafostation (M)",
+          "fixed": [{"unit": "CHF_m", "value": 12.5}]
+        }
+      ]
+    }
+  },
+  "_meta": {
+    "schemaVersion": "5.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "8.0.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "tariffs": "tariffs/2027.json",
+    "days": null,
+    "notes": [
+      "grid-kleinbezuger-n-ne7: reactive power is not included",
+      "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+    ]
+  }
+}

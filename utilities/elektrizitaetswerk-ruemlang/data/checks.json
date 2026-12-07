@@ -4,7 +4,7 @@
   "slug": "elektrizitaetswerk-ruemlang",
   "summary": {
     "errors": 0,
-    "warnings": 8,
+    "warnings": 11,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -96,8 +96,18 @@
       "issues": [
         {
           "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
+        {
+          "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [
@@ -111,6 +121,30 @@
             "[constant_with_time_window] energy applies only part of the time",
             "[constant_with_time_window] energy applies only part of the time",
             "[energy_time_gap] no price for parts of 12 month/weekday pairs, e.g. Apr/Sa"
+          ],
+          "issues": [
+            {
+              "code": "constant_with_several_prices",
+              "params": {
+                "field": "energy",
+                "count": 2
+              }
+            },
+            {
+              "code": "constant_with_time_window",
+              "params": {
+                "field": "energy"
+              }
+            },
+            {
+              "code": "constant_with_time_window",
+              "params": {
+                "field": "energy"
+              }
+            },
+            {
+              "code": "energy_time_gap"
+            }
           ]
         },
         {
@@ -122,6 +156,27 @@
             "[constant_with_several_prices] energy has 2 entries",
             "[constant_with_time_window] energy applies only part of the time",
             "[constant_with_time_window] energy applies only part of the time"
+          ],
+          "issues": [
+            {
+              "code": "constant_with_several_prices",
+              "params": {
+                "field": "energy",
+                "count": 2
+              }
+            },
+            {
+              "code": "constant_with_time_window",
+              "params": {
+                "field": "energy"
+              }
+            },
+            {
+              "code": "constant_with_time_window",
+              "params": {
+                "field": "energy"
+              }
+            }
           ]
         },
         {
@@ -133,6 +188,27 @@
             "[constant_with_several_prices] energy has 2 entries",
             "[constant_with_time_window] energy applies only part of the time",
             "[constant_with_time_window] energy applies only part of the time"
+          ],
+          "issues": [
+            {
+              "code": "constant_with_several_prices",
+              "params": {
+                "field": "energy",
+                "count": 2
+              }
+            },
+            {
+              "code": "constant_with_time_window",
+              "params": {
+                "field": "energy"
+              }
+            },
+            {
+              "code": "constant_with_time_window",
+              "params": {
+                "field": "energy"
+              }
+            }
           ]
         }
       ],
@@ -181,42 +257,73 @@
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-ewr-s-netz-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "EWR-S-Netz"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-ewr-m-netz-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "EWR-M-Netz"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-ewr-b-netz-ne5",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "EWR-B-Netz"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-ewr-direktmessung-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "EWR-Direktmessung"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-ewr-wandlermessung-ne7-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "EWR-Wandlermessung NE7"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-ewr-wandlermessung-ne5-ne5",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "EWR-Wandlermessung NE5"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "electricity"
+          },
+          "message": "no electricity tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
         },
         {
           "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [],

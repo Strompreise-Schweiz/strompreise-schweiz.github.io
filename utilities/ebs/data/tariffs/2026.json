@@ -3,11 +3,11 @@
   "dsoName": "ebs Energie AG",
   "dsoNumber": 10203012345,
   "_meta": {
-    "schemaVersion": "4.0",
+    "schemaVersion": "5.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "7.1.0",
+      "version": "8.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2026,
@@ -19,13 +19,7 @@
         "sha256": "eba5b8035bc8b953ff7751dad2b1f8b01f06a60e0d2b6875f69edf804803dcbd"
       }
     ],
-    "repairs": [
-      {
-        "code": "minute_gap_closed",
-        "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
-        "count": 70
-      }
-    ],
+    "repairs": [],
     "corrections": []
   },
   "tariffs": [
@@ -2871,5 +2865,33 @@
       "id": "regional-fees-gemeindesteuer-ne7"
     }
   ],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "name": "E-Casa_Muotastrom + N-Casa",
+      "default": true,
+      "components": {
+        "electricity": {
+          "tariff": "electricity-e-casa-muotastrom-ne7",
+          "basis": "standardBasegroup"
+        },
+        "grid": {
+          "tariff": "grid-n-casa-ne7",
+          "basis": "standardBasegroup"
+        },
+        "metering": {
+          "basis": "choice",
+          "options": [
+            "metering-niederspannung-direktmessung-ne7",
+            "metering-niederspannung-wandlermessung-ne7"
+          ]
+        }
+      },
+      "regionalFees": {
+        "tariffs": [
+          "regional-fees-gemeindesteuer-ne7"
+        ]
+      }
+    }
+  ]
 }

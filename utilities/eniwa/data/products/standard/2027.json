@@ -1,0 +1,617 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/product/v1.schema.json",
+  "id": "standard",
+  "name": "Eniwa Naturstrom Schweiz (NE7) 2027 + Netznutzung NE7 < 50'000 kWh 2027",
+  "year": 2027,
+  "default": true,
+  "dsoName": "Eniwa AG",
+  "dsoNumber": 10242012345,
+  "pricesExcludeVat": true,
+  "total": {
+    "fixed": {
+      "electricity": [{"unit": "CHF_m", "value": 0}],
+      "grid": [{"unit": "CHF_m", "value": 5}],
+      "total": [{"unit": "CHF_m", "value": 5}]
+    },
+    "windows": [
+      {
+        "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr"],
+        "from": "00:00",
+        "to": "07:00",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.09}],
+        "grid": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.1045}],
+        "total": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.1945}]
+      },
+      {
+        "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr"],
+        "from": "07:00",
+        "to": "12:00",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.108}],
+        "grid": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.1415}],
+        "total": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.2495}]
+      },
+      {
+        "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr"],
+        "from": "12:00",
+        "to": "17:00",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.09}],
+        "grid": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.1045}],
+        "total": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.1945}]
+      },
+      {
+        "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr"],
+        "from": "17:00",
+        "to": "22:00",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.108}],
+        "grid": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.1415}],
+        "total": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.2495}]
+      },
+      {
+        "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr"],
+        "from": "22:00",
+        "to": "23:59",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.09}],
+        "grid": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.1045}],
+        "total": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.1945}]
+      },
+      {
+        "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "weekdays": ["Sa", "Su"],
+        "from": "00:00",
+        "to": "23:59",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.09}],
+        "grid": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.1045}],
+        "total": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.1945}]
+      }
+    ],
+    "dynamic": []
+  },
+  "missing": ["metering"],
+  "regionalFees": {
+    "tariffs": ["regional-fees-kommunale-abgaben-ne7-2027", "regional-fees-kommunale-abgaben-ne5-2027"],
+    "cantons": [],
+    "municipalities": [
+      {
+        "number": 4001,
+        "name": "Aarau",
+        "entries": [
+          {
+            "tariff": "regional-fees-kommunale-abgaben-ne5-2027",
+            "name": "Kommunale Abgaben NE5 2027",
+            "tariffComment": "Konzessionsabgabe an die Gemeinde",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
+          },
+          {
+            "tariff": "regional-fees-kommunale-abgaben-ne7-2027",
+            "name": "Kommunale Abgaben NE7 2027",
+            "tariffComment": "Konzessionsabgabe an die Gemeinde",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0085}]
+          }
+        ]
+      },
+      {
+        "number": 4002,
+        "name": "Biberstein",
+        "entries": [
+          {
+            "tariff": "regional-fees-kommunale-abgaben-ne5-2027",
+            "name": "Kommunale Abgaben NE5 2027",
+            "tariffComment": "Konzessionsabgabe an die Gemeinde",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
+          },
+          {
+            "tariff": "regional-fees-kommunale-abgaben-ne7-2027",
+            "name": "Kommunale Abgaben NE7 2027",
+            "tariffComment": "Konzessionsabgabe an die Gemeinde",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0085}]
+          }
+        ]
+      },
+      {
+        "number": 4273,
+        "name": "Bottenwil",
+        "entries": [
+          {
+            "tariff": "regional-fees-kommunale-abgaben-ne5-2027",
+            "name": "Kommunale Abgaben NE5 2027",
+            "tariffComment": "Konzessionsabgabe an die Gemeinde",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
+          },
+          {
+            "tariff": "regional-fees-kommunale-abgaben-ne7-2027",
+            "name": "Kommunale Abgaben NE7 2027",
+            "tariffComment": "Konzessionsabgabe an die Gemeinde",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0085}]
+          }
+        ]
+      },
+      {
+        "number": 4003,
+        "name": "Buchs (AG)",
+        "entries": [
+          {
+            "tariff": "regional-fees-kommunale-abgaben-ne5-2027",
+            "name": "Kommunale Abgaben NE5 2027",
+            "tariffComment": "Konzessionsabgabe an die Gemeinde",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
+          },
+          {
+            "tariff": "regional-fees-kommunale-abgaben-ne7-2027",
+            "name": "Kommunale Abgaben NE7 2027",
+            "tariffComment": "Konzessionsabgabe an die Gemeinde",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0085}]
+          }
+        ]
+      },
+      {
+        "number": 4004,
+        "name": "Densbüren",
+        "entries": [
+          {
+            "tariff": "regional-fees-kommunale-abgaben-ne5-2027",
+            "name": "Kommunale Abgaben NE5 2027",
+            "tariffComment": "Konzessionsabgabe an die Gemeinde",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
+          },
+          {
+            "tariff": "regional-fees-kommunale-abgaben-ne7-2027",
+            "name": "Kommunale Abgaben NE7 2027",
+            "tariffComment": "Konzessionsabgabe an die Gemeinde",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0085}]
+          }
+        ]
+      },
+      {
+        "number": 2574,
+        "name": "Eppenberg-Wöschnau",
+        "entries": [
+          {
+            "tariff": "regional-fees-kommunale-abgaben-ne5-2027",
+            "name": "Kommunale Abgaben NE5 2027",
+            "tariffComment": "Konzessionsabgabe an die Gemeinde",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
+          },
+          {
+            "tariff": "regional-fees-kommunale-abgaben-ne7-2027",
+            "name": "Kommunale Abgaben NE7 2027",
+            "tariffComment": "Konzessionsabgabe an die Gemeinde",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0085}]
+          }
+        ]
+      },
+      {
+        "number": 4005,
+        "name": "Erlinsbach (AG)",
+        "entries": [
+          {
+            "tariff": "regional-fees-kommunale-abgaben-ne5-2027",
+            "name": "Kommunale Abgaben NE5 2027",
+            "tariffComment": "Konzessionsabgabe an die Gemeinde",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
+          },
+          {
+            "tariff": "regional-fees-kommunale-abgaben-ne7-2027",
+            "name": "Kommunale Abgaben NE7 2027",
+            "tariffComment": "Konzessionsabgabe an die Gemeinde",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0085}]
+          }
+        ]
+      },
+      {
+        "number": 2503,
+        "name": "Erlinsbach (SO)",
+        "entries": [
+          {
+            "tariff": "regional-fees-kommunale-abgaben-ne5-2027",
+            "name": "Kommunale Abgaben NE5 2027",
+            "tariffComment": "Konzessionsabgabe an die Gemeinde",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
+          },
+          {
+            "tariff": "regional-fees-kommunale-abgaben-ne7-2027",
+            "name": "Kommunale Abgaben NE7 2027",
+            "tariffComment": "Konzessionsabgabe an die Gemeinde",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0085}]
+          }
+        ]
+      },
+      {
+        "number": 4007,
+        "name": "Hirschthal",
+        "entries": [
+          {
+            "tariff": "regional-fees-kommunale-abgaben-ne5-2027",
+            "name": "Kommunale Abgaben NE5 2027",
+            "tariffComment": "Konzessionsabgabe an die Gemeinde",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
+          },
+          {
+            "tariff": "regional-fees-kommunale-abgaben-ne7-2027",
+            "name": "Kommunale Abgaben NE7 2027",
+            "tariffComment": "Konzessionsabgabe an die Gemeinde",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0085}]
+          }
+        ]
+      },
+      {
+        "number": 4136,
+        "name": "Holziken",
+        "entries": [
+          {
+            "tariff": "regional-fees-kommunale-abgaben-ne5-2027",
+            "name": "Kommunale Abgaben NE5 2027",
+            "tariffComment": "Konzessionsabgabe an die Gemeinde",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
+          },
+          {
+            "tariff": "regional-fees-kommunale-abgaben-ne7-2027",
+            "name": "Kommunale Abgaben NE7 2027",
+            "tariffComment": "Konzessionsabgabe an die Gemeinde",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0085}]
+          }
+        ]
+      },
+      {
+        "number": 4275,
+        "name": "Kirchleerau",
+        "entries": [
+          {
+            "tariff": "regional-fees-kommunale-abgaben-ne5-2027",
+            "name": "Kommunale Abgaben NE5 2027",
+            "tariffComment": "Konzessionsabgabe an die Gemeinde",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
+          },
+          {
+            "tariff": "regional-fees-kommunale-abgaben-ne7-2027",
+            "name": "Kommunale Abgaben NE7 2027",
+            "tariffComment": "Konzessionsabgabe an die Gemeinde",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0085}]
+          }
+        ]
+      },
+      {
+        "number": 4008,
+        "name": "Küttigen",
+        "entries": [
+          {
+            "tariff": "regional-fees-kommunale-abgaben-ne5-2027",
+            "name": "Kommunale Abgaben NE5 2027",
+            "tariffComment": "Konzessionsabgabe an die Gemeinde",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
+          },
+          {
+            "tariff": "regional-fees-kommunale-abgaben-ne7-2027",
+            "name": "Kommunale Abgaben NE7 2027",
+            "tariffComment": "Konzessionsabgabe an die Gemeinde",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0085}]
+          }
+        ]
+      },
+      {
+        "number": 4277,
+        "name": "Moosleerau",
+        "entries": [
+          {
+            "tariff": "regional-fees-kommunale-abgaben-ne5-2027",
+            "name": "Kommunale Abgaben NE5 2027",
+            "tariffComment": "Konzessionsabgabe an die Gemeinde",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
+          },
+          {
+            "tariff": "regional-fees-kommunale-abgaben-ne7-2027",
+            "name": "Kommunale Abgaben NE7 2027",
+            "tariffComment": "Konzessionsabgabe an die Gemeinde",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0085}]
+          }
+        ]
+      },
+      {
+        "number": 4281,
+        "name": "Reitnau",
+        "entries": [
+          {
+            "tariff": "regional-fees-kommunale-abgaben-ne5-2027",
+            "name": "Kommunale Abgaben NE5 2027",
+            "tariffComment": "Konzessionsabgabe an die Gemeinde",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
+          },
+          {
+            "tariff": "regional-fees-kommunale-abgaben-ne7-2027",
+            "name": "Kommunale Abgaben NE7 2027",
+            "tariffComment": "Konzessionsabgabe an die Gemeinde",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0085}]
+          }
+        ]
+      },
+      {
+        "number": 4284,
+        "name": "Staffelbach",
+        "entries": [
+          {
+            "tariff": "regional-fees-kommunale-abgaben-ne5-2027",
+            "name": "Kommunale Abgaben NE5 2027",
+            "tariffComment": "Konzessionsabgabe an die Gemeinde",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
+          },
+          {
+            "tariff": "regional-fees-kommunale-abgaben-ne7-2027",
+            "name": "Kommunale Abgaben NE7 2027",
+            "tariffComment": "Konzessionsabgabe an die Gemeinde",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0085}]
+          }
+        ]
+      },
+      {
+        "number": 4013,
+        "name": "Unterentfelden",
+        "entries": [
+          {
+            "tariff": "regional-fees-kommunale-abgaben-ne5-2027",
+            "name": "Kommunale Abgaben NE5 2027",
+            "tariffComment": "Konzessionsabgabe an die Gemeinde",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
+          },
+          {
+            "tariff": "regional-fees-kommunale-abgaben-ne7-2027",
+            "name": "Kommunale Abgaben NE7 2027",
+            "tariffComment": "Konzessionsabgabe an die Gemeinde",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0085}]
+          }
+        ]
+      },
+      {
+        "number": 4288,
+        "name": "Wiliberg",
+        "entries": [
+          {
+            "tariff": "regional-fees-kommunale-abgaben-ne5-2027",
+            "name": "Kommunale Abgaben NE5 2027",
+            "tariffComment": "Konzessionsabgabe an die Gemeinde",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
+          },
+          {
+            "tariff": "regional-fees-kommunale-abgaben-ne7-2027",
+            "name": "Kommunale Abgaben NE7 2027",
+            "tariffComment": "Konzessionsabgabe an die Gemeinde",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0085}]
+          }
+        ]
+      }
+    ]
+  },
+  "components": {
+    "electricity": {
+      "basis": "standardBasegroup",
+      "tariff": {
+        "tariffName": "Eniwa Naturstrom Schweiz (NE7) 2027",
+        "tariffType": "electricity",
+        "standardBasegroup": true,
+        "tariffForm": "multilevel",
+        "startDate": "2027-01-01",
+        "endDate": "2027-12-31",
+        "comment": "",
+        "customerType": "alle Kunden NE7",
+        "prices": {
+          "base": {"price": 0, "priceUnit": "CHF/M"},
+          "energy": [
+            {
+              "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr"],
+              "from": "00:00",
+              "to": "07:00",
+              "price": 0.09,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr"],
+              "from": "07:00",
+              "to": "12:00",
+              "price": 0.108,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr"],
+              "from": "12:00",
+              "to": "17:00",
+              "price": 0.09,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr"],
+              "from": "17:00",
+              "to": "22:00",
+              "price": 0.108,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr"],
+              "from": "22:00",
+              "to": "23:59",
+              "price": 0.09,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+              "weekdays": ["Sa", "Su"],
+              "from": "00:00",
+              "to": "23:59",
+              "price": 0.09,
+              "priceUnit": "CHF/kWh"
+            }
+          ]
+        },
+        "id": "electricity-eniwa-naturstrom-schweiz-ne7-2027"
+      }
+    },
+    "grid": {
+      "basis": "standardBasegroup",
+      "tariff": {
+        "customerVoltageLevel": 7,
+        "tariffName": "Netznutzung NE7 < 50'000 kWh 2027",
+        "tariffType": "grid",
+        "standardBasegroup": true,
+        "tariffForm": "multilevel",
+        "startDate": "2027-01-01",
+        "endDate": "2027-12-31",
+        "comment": "< 50 MWh",
+        "customerType": "S3000 Haushalte und Gewerbe < 50'000 kWh",
+        "prices": {
+          "base": {"price": 5, "priceUnit": "CHF/M"},
+          "energy": [
+            {
+              "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr"],
+              "from": "00:00",
+              "to": "07:00",
+              "price": 0.1045,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr"],
+              "from": "07:00",
+              "to": "12:00",
+              "price": 0.1415,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr"],
+              "from": "12:00",
+              "to": "17:00",
+              "price": 0.1045,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr"],
+              "from": "17:00",
+              "to": "22:00",
+              "price": 0.1415,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr"],
+              "from": "22:00",
+              "to": "23:59",
+              "price": 0.1045,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+              "weekdays": ["Sa", "Su"],
+              "from": "00:00",
+              "to": "23:59",
+              "price": 0.1045,
+              "priceUnit": "CHF/kWh"
+            }
+          ],
+          "power": [
+            {
+              "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+              "from": "00:00",
+              "to": "23:59",
+              "price": 0,
+              "priceUnit": "CHF/kW/M"
+            }
+          ],
+          "reactivePower": [
+            {
+              "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+              "from": "00:00",
+              "to": "23:59",
+              "price": 0,
+              "priceUnit": "CHF/kVarh"
+            }
+          ],
+          "refundStorage": {"price": 0, "priceUnit": "CHF/kWh"}
+        },
+        "id": "grid-netznutzung-ne7-50-000-kwh-2027-ne7-292960"
+      }
+    },
+    "metering": {
+      "basis": "choice",
+      "options": [
+        {
+          "id": "metering-direkte-messung-ne7-2027",
+          "tariffName": "Direkte Messung NE7 2027",
+          "comment": "ohne Messwandler",
+          "fixed": [{"unit": "CHF_m", "value": 6.2}]
+        },
+        {
+          "id": "metering-indirekte-messung-ne7-2027",
+          "tariffName": "Indirekte Messung NE7 2027",
+          "comment": "mit Messwandler",
+          "fixed": [{"unit": "CHF_m", "value": 14}]
+        },
+        {
+          "id": "metering-indirekte-messung-ne5-2027",
+          "tariffName": "Indirekte Messung NE5 2027",
+          "comment": "alle Kunden NE5",
+          "fixed": [{"unit": "CHF_m", "value": 54.5}]
+        }
+      ]
+    }
+  },
+  "_meta": {
+    "schemaVersion": "5.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "8.0.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "tariffs": "tariffs/2027.json",
+    "days": null,
+    "notes": [
+      "grid-netznutzung-ne7-50-000-kwh-2027-ne7-292960: reactive power is not included",
+      "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+    ]
+  }
+}

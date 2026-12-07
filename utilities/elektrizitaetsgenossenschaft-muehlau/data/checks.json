@@ -107,12 +107,14 @@
         {
           "severity": "error",
           "code": "dso_number_mismatch",
-          "message": "file has 12345101350, config has CH10135012345"
+          "message": "file has 12345101350, config has CH10135012345",
+          "owner": "project"
         },
         {
           "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [
@@ -126,6 +128,28 @@
             "prices/energy/1/months/0: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Okt\"",
             "prices/energy/1/months/2: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Dez\"",
             "prices/energy/1/months/5: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mär\""
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "prices/energy/0/months/1",
+              "value": "\"Mai\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/1/months/0",
+              "value": "\"Okt\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/1/months/2",
+              "value": "\"Dez\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/1/months/5",
+              "value": "\"Mär\""
+            }
           ]
         },
         {
@@ -155,6 +179,108 @@
             "prices/energy/7/months/1: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mai\"",
             "prices/energy/8/months/1: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mai\"",
             "prices/energy/9/months/1: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mai\""
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "prices/energy/0/months/0",
+              "value": "\"Okt\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/0/months/2",
+              "value": "\"Dez\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/0/months/5",
+              "value": "\"Mär\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/1/months/0",
+              "value": "\"Okt\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/1/months/2",
+              "value": "\"Dez\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/1/months/5",
+              "value": "\"Mär\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/2/months/0",
+              "value": "\"Okt\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/2/months/2",
+              "value": "\"Dez\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/2/months/5",
+              "value": "\"Mär\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/3/months/0",
+              "value": "\"Okt\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/3/months/2",
+              "value": "\"Dez\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/3/months/5",
+              "value": "\"Mär\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/4/months/0",
+              "value": "\"Okt\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/4/months/2",
+              "value": "\"Dez\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/4/months/5",
+              "value": "\"Mär\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/5/months/1",
+              "value": "\"Mai\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/6/months/1",
+              "value": "\"Mai\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/7/months/1",
+              "value": "\"Mai\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/8/months/1",
+              "value": "\"Mai\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/9/months/1",
+              "value": "\"Mai\""
+            }
           ]
         },
         {
@@ -184,6 +310,108 @@
             "prices/energy/7/months/5: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mär\"",
             "prices/energy/8/months/1: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mai\"",
             "prices/energy/9/months/1: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mai\""
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "prices/energy/0/months/0",
+              "value": "\"Okt\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/0/months/2",
+              "value": "\"Dez\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/0/months/5",
+              "value": "\"Mär\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/1/months/0",
+              "value": "\"Okt\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/1/months/2",
+              "value": "\"Dez\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/1/months/5",
+              "value": "\"Mär\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/2/months/0",
+              "value": "\"Okt\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/2/months/2",
+              "value": "\"Dez\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/2/months/5",
+              "value": "\"Mär\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/3/months/1",
+              "value": "\"Mai\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/4/months/1",
+              "value": "\"Mai\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/5/months/1",
+              "value": "\"Mai\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/6/months/0",
+              "value": "\"Okt\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/6/months/2",
+              "value": "\"Dez\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/6/months/5",
+              "value": "\"Mär\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/7/months/0",
+              "value": "\"Okt\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/7/months/2",
+              "value": "\"Dez\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/7/months/5",
+              "value": "\"Mär\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/8/months/1",
+              "value": "\"Mai\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/9/months/1",
+              "value": "\"Mai\""
+            }
           ]
         },
         {
@@ -196,6 +424,28 @@
             "prices/energy/1/months/0: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Okt\"",
             "prices/energy/1/months/2: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Dez\"",
             "prices/energy/1/months/5: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mär\""
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "prices/energy/0/months/1",
+              "value": "\"Mai\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/1/months/0",
+              "value": "\"Okt\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/1/months/2",
+              "value": "\"Dez\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/1/months/5",
+              "value": "\"Mär\""
+            }
           ]
         }
       ]
@@ -220,12 +470,14 @@
         {
           "severity": "error",
           "code": "dso_number_mismatch",
-          "message": "file has 12345101350, config has CH10135012345"
+          "message": "file has 12345101350, config has CH10135012345",
+          "owner": "project"
         },
         {
           "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [
@@ -239,6 +491,28 @@
             "prices/energy/1/months/0: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Okt\"",
             "prices/energy/1/months/2: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Dez\"",
             "prices/energy/1/months/5: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mär\""
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "prices/energy/0/months/1",
+              "value": "\"Mai\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/1/months/0",
+              "value": "\"Okt\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/1/months/2",
+              "value": "\"Dez\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/1/months/5",
+              "value": "\"Mär\""
+            }
           ]
         },
         {
@@ -268,6 +542,108 @@
             "prices/energy/7/months/1: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mai\"",
             "prices/energy/8/months/1: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mai\"",
             "prices/energy/9/months/1: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mai\""
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "prices/energy/0/months/0",
+              "value": "\"Okt\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/0/months/2",
+              "value": "\"Dez\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/0/months/5",
+              "value": "\"Mär\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/1/months/0",
+              "value": "\"Okt\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/1/months/2",
+              "value": "\"Dez\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/1/months/5",
+              "value": "\"Mär\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/2/months/0",
+              "value": "\"Okt\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/2/months/2",
+              "value": "\"Dez\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/2/months/5",
+              "value": "\"Mär\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/3/months/0",
+              "value": "\"Okt\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/3/months/2",
+              "value": "\"Dez\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/3/months/5",
+              "value": "\"Mär\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/4/months/0",
+              "value": "\"Okt\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/4/months/2",
+              "value": "\"Dez\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/4/months/5",
+              "value": "\"Mär\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/5/months/1",
+              "value": "\"Mai\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/6/months/1",
+              "value": "\"Mai\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/7/months/1",
+              "value": "\"Mai\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/8/months/1",
+              "value": "\"Mai\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/9/months/1",
+              "value": "\"Mai\""
+            }
           ]
         },
         {
@@ -297,6 +673,108 @@
             "prices/energy/7/months/5: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mär\"",
             "prices/energy/8/months/1: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mai\"",
             "prices/energy/9/months/1: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mai\""
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "prices/energy/0/months/0",
+              "value": "\"Okt\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/0/months/2",
+              "value": "\"Dez\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/0/months/5",
+              "value": "\"Mär\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/1/months/0",
+              "value": "\"Okt\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/1/months/2",
+              "value": "\"Dez\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/1/months/5",
+              "value": "\"Mär\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/2/months/0",
+              "value": "\"Okt\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/2/months/2",
+              "value": "\"Dez\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/2/months/5",
+              "value": "\"Mär\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/3/months/1",
+              "value": "\"Mai\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/4/months/1",
+              "value": "\"Mai\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/5/months/1",
+              "value": "\"Mai\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/6/months/0",
+              "value": "\"Okt\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/6/months/2",
+              "value": "\"Dez\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/6/months/5",
+              "value": "\"Mär\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/7/months/0",
+              "value": "\"Okt\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/7/months/2",
+              "value": "\"Dez\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/7/months/5",
+              "value": "\"Mär\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/8/months/1",
+              "value": "\"Mai\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/9/months/1",
+              "value": "\"Mai\""
+            }
           ]
         },
         {
@@ -309,6 +787,28 @@
             "prices/energy/1/months/0: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Okt\"",
             "prices/energy/1/months/2: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Dez\"",
             "prices/energy/1/months/5: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mär\""
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "prices/energy/0/months/1",
+              "value": "\"Mai\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/1/months/0",
+              "value": "\"Okt\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/1/months/2",
+              "value": "\"Dez\""
+            },
+            {
+              "code": "schema",
+              "path": "prices/energy/1/months/5",
+              "value": "\"Mär\""
+            }
           ]
         }
       ]

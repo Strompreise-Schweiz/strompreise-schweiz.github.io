@@ -3,11 +3,11 @@
   "dsoName": "Elektrizitäts- und Wasserwerk Niederwil (EWN)",
   "dsoNumber": 10901012345,
   "_meta": {
-    "schemaVersion": "4.0",
+    "schemaVersion": "5.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "7.1.0",
+      "version": "8.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -414,5 +414,36 @@
       "id": "regional-fees-grossbezuger-mit-eigener-trafostation-a"
     }
   ],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "name": "Kleinbezüger (E) + Kleinbezüger (N)",
+      "default": true,
+      "components": {
+        "electricity": {
+          "tariff": "electricity-kleinbezuger-e",
+          "basis": "standardBasegroup"
+        },
+        "grid": {
+          "tariff": "grid-kleinbezuger-n-ne7",
+          "basis": "standardBasegroup"
+        },
+        "metering": {
+          "basis": "choice",
+          "options": [
+            "metering-kleinbezuger-m",
+            "metering-grossbezuger-m",
+            "metering-grossbezuger-mit-eigener-trafostation-m"
+          ]
+        }
+      },
+      "regionalFees": {
+        "tariffs": [
+          "regional-fees-kleinbezuger-a",
+          "regional-fees-grossbezuger-a",
+          "regional-fees-grossbezuger-mit-eigener-trafostation-a"
+        ]
+      }
+    }
+  ]
 }

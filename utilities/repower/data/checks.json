@@ -4,7 +4,7 @@
   "slug": "repower",
   "summary": {
     "errors": 0,
-    "warnings": 2,
+    "warnings": 1,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -86,12 +86,13 @@
           "severity": "warning",
           "code": "implausible_regional_fee",
           "tariff": "regional-fees-abgaben-an-gemeinwesen-gde-silvaplana",
-          "message": "Silvaplana (3790): 0.16 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh: check the source, a customer would pay this on top of the total"
-        },
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "params": {
+            "place": "Silvaplana (3790)",
+            "price": 0.16
+          },
+          "message": "Silvaplana (3790): 0.16 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh: check the source, a customer would pay this on top of the total",
+          "owner": "utility",
+          "tariffName": "Abgaben an Gemeinwesen - Gde Silvaplana"
         }
       ],
       "excluded": [],
@@ -131,5 +132,22 @@
     }
   ],
   "days": [],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "year": 2027,
+      "default": true,
+      "missing": [
+        "metering"
+      ],
+      "dynamic": [],
+      "days": 0,
+      "incomplete": [],
+      "notes": [
+        "Silvaplana (3790): 0.16 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh: do not add it to a total",
+        "grid-basis-ne7: reactive power is not included",
+        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+      ]
+    }
+  ]
 }

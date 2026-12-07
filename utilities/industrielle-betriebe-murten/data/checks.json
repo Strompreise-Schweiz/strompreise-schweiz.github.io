@@ -4,7 +4,7 @@
   "slug": "industrielle-betriebe-murten",
   "summary": {
     "errors": 0,
-    "warnings": 11,
+    "warnings": 12,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -76,42 +76,64 @@
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-basis-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Basis"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-gewerbe-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Gewerbe"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-industrie-ne5",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Industrie"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-provisorium-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Provisorium"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-pp4500-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "PP4500"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-pp-dauer-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "PP Dauer"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
         },
         {
           "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [],
@@ -154,24 +176,43 @@
           "severity": "warning",
           "code": "implausible_regional_fee",
           "tariff": "regional-fees-abgabe-an-die-gemeinde-basis",
-          "message": "Murten (2275): 0.56 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh: check the source, a customer would pay this on top of the total"
+          "params": {
+            "place": "Murten (2275)",
+            "price": 0.56
+          },
+          "message": "Murten (2275): 0.56 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh: check the source, a customer would pay this on top of the total",
+          "owner": "utility",
+          "tariffName": "Abgabe an die Gemeinde -  Basis"
         },
         {
           "severity": "warning",
           "code": "implausible_regional_fee",
           "tariff": "regional-fees-abgabe-an-die-gemeinde-gewerbe",
-          "message": "Murten (2275): 0.34 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh: check the source, a customer would pay this on top of the total"
+          "params": {
+            "place": "Murten (2275)",
+            "price": 0.34
+          },
+          "message": "Murten (2275): 0.34 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh: check the source, a customer would pay this on top of the total",
+          "owner": "utility",
+          "tariffName": "Abgabe an die Gemeinde -  Gewerbe"
         },
         {
           "severity": "warning",
           "code": "implausible_regional_fee",
           "tariff": "regional-fees-abgabe-an-die-gemeinde-industrie",
-          "message": "Murten (2275): 0.34 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh: check the source, a customer would pay this on top of the total"
+          "params": {
+            "place": "Murten (2275)",
+            "price": 0.34
+          },
+          "message": "Murten (2275): 0.34 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh: check the source, a customer would pay this on top of the total",
+          "owner": "utility",
+          "tariffName": "Abgabe an die Gemeinde -  Industrie"
         },
         {
           "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [],

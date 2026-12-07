@@ -102,7 +102,8 @@
         {
           "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [
@@ -114,6 +115,13 @@
           "customerVoltageLevel": 7,
           "problems": [
             "prices/municipalityTaxes/1/municipalityEnergy/0/price: must be >= 0, is -0.02"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "prices/municipalityTaxes/1/municipalityEnergy/0/price",
+              "value": "-0.02"
+            }
           ]
         },
         {
@@ -124,6 +132,13 @@
           "customerVoltageLevel": 7,
           "problems": [
             "prices/municipalityTaxes/1/municipalityEnergy/0/price: must be >= 0, is -0.035"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "prices/municipalityTaxes/1/municipalityEnergy/0/price",
+              "value": "-0.035"
+            }
           ]
         },
         {
@@ -134,6 +149,13 @@
           "customerVoltageLevel": 7,
           "problems": [
             "prices/municipalityTaxes/1/municipalityEnergy/0/price: must be >= 0, is -0.01"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "prices/municipalityTaxes/1/municipalityEnergy/0/price",
+              "value": "-0.01"
+            }
           ]
         },
         {
@@ -144,6 +166,13 @@
           "customerVoltageLevel": 7,
           "problems": [
             "prices/municipalityTaxes/1/municipalityEnergy/0/price: must be >= 0, is -0.015"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "prices/municipalityTaxes/1/municipalityEnergy/0/price",
+              "value": "-0.015"
+            }
           ]
         },
         {
@@ -154,6 +183,13 @@
           "customerVoltageLevel": 7,
           "problems": [
             "prices/municipalityTaxes/1/municipalityEnergy/0/price: must be >= 0, is -0.01"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "prices/municipalityTaxes/1/municipalityEnergy/0/price",
+              "value": "-0.01"
+            }
           ]
         },
         {
@@ -165,6 +201,18 @@
           "problems": [
             "prices/municipalityTaxes/1/municipalityEnergy/0/price: must be >= 0, is -0.02",
             "prices/municipalityTaxes/1/municipalityEnergy/1/price: must be >= 0, is -0.02"
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "prices/municipalityTaxes/1/municipalityEnergy/0/price",
+              "value": "-0.02"
+            },
+            {
+              "code": "schema",
+              "path": "prices/municipalityTaxes/1/municipalityEnergy/1/price",
+              "value": "-0.02"
+            }
           ]
         }
       ],
@@ -202,37 +250,43 @@
           "severity": "error",
           "code": "schema",
           "path": "tariffs/0/prices/municipalityTaxes/1/municipalityEnergy/0/price",
-          "message": "must be >= 0"
+          "message": "must be >= 0",
+          "owner": "utility"
         },
         {
           "severity": "error",
           "code": "schema",
           "path": "tariffs/1/prices/municipalityTaxes/1/municipalityEnergy/0/price",
-          "message": "must be >= 0"
+          "message": "must be >= 0",
+          "owner": "utility"
         },
         {
           "severity": "error",
           "code": "schema",
           "path": "tariffs/2/prices/municipalityTaxes/1/municipalityEnergy/0/price",
-          "message": "must be >= 0"
+          "message": "must be >= 0",
+          "owner": "utility"
         },
         {
           "severity": "error",
           "code": "schema",
           "path": "tariffs/3/prices/municipalityTaxes/1/municipalityEnergy/0/price",
-          "message": "must be >= 0"
+          "message": "must be >= 0",
+          "owner": "utility"
         },
         {
           "severity": "error",
           "code": "schema",
           "path": "tariffs/4/prices/municipalityTaxes/1/municipalityEnergy/0/price",
-          "message": "must be >= 0"
+          "message": "must be >= 0",
+          "owner": "utility"
         },
         {
           "severity": "error",
           "code": "schema",
           "path": "tariffs/5/prices/municipalityTaxes/1/municipalityEnergy/0/price",
-          "message": "must be >= 0"
+          "message": "must be >= 0",
+          "owner": "utility"
         }
       ],
       "excluded": []

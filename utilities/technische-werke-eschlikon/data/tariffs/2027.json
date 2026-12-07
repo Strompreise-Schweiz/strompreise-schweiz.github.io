@@ -3,11 +3,11 @@
   "dsoName": "Technische Werke Eschlikon",
   "dsoNumber": 10011012345,
   "_meta": {
-    "schemaVersion": "4.0",
+    "schemaVersion": "5.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "7.1.0",
+      "version": "8.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -1406,5 +1406,31 @@
       "id": "metering-messung-mittelspannung-ne5"
     }
   ],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "name": "Basis – Energie Blau – Standard + Basis – Netznutzung",
+      "default": true,
+      "components": {
+        "electricity": {
+          "tariff": "electricity-basis-energie-blau-standard-ne7",
+          "basis": "standardBasegroup"
+        },
+        "grid": {
+          "tariff": "grid-basis-netznutzung-ne7",
+          "basis": "standardBasegroup"
+        },
+        "metering": {
+          "basis": "choice",
+          "options": [
+            "metering-messung-direktmessung-ns-ne7",
+            "metering-messung-wandler-ns-ne7"
+          ]
+        }
+      },
+      "regionalFees": {
+        "tariffs": []
+      }
+    }
+  ]
 }

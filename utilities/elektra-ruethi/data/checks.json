@@ -80,40 +80,202 @@
       "year": 2026,
       "published": true,
       "online": true,
-      "repairs": [
-        {
-          "code": "minute_gap_closed",
-          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
-          "count": 52
-        }
-      ],
+      "repairs": [],
       "issues": [
         {
           "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
-      "excluded": [],
+      "excluded": [
+        {
+          "id": "electricity-premium",
+          "tariffName": "Premium",
+          "tariffType": "electricity",
+          "customerType": "< 50'000 Basiskundengruppe",
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-comfort",
+          "tariffName": "Comfort",
+          "tariffType": "electricity",
+          "customerType": "Kunden mit steuerbaren Lieferanteilen ",
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-expert",
+          "tariffName": "Expert",
+          "tariffType": "electricity",
+          "customerType": "Gewerbekunden 50'000-100'000 kWh",
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-top",
+          "tariffName": "Top",
+          "tariffType": "electricity",
+          "customerType": "Industriekunden > 100'000 kWh",
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-rdn400-ne7",
+          "tariffName": "RDN400",
+          "tariffType": "grid",
+          "customerType": "< 50'000 Basiskundengruppe",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-rcn400-ne7",
+          "tariffName": "RCN400",
+          "tariffType": "grid",
+          "customerType": "Kunden mit steuerbaren Lieferanteilen",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-rpn400a-ne7",
+          "tariffName": "RPN400a",
+          "tariffType": "grid",
+          "customerType": "Gewerbekunden 50'000-100'000 kWh und Benutzungsdauer < 3'000h",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-rpn400b-ne7",
+          "tariffName": "RPN400b",
+          "tariffType": "grid",
+          "customerType": "Gewerbekunden 50'000-100'000 kWh und Benutzungsdauer >= 3'000h",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-rpn400pa-ne7",
+          "tariffName": "RPN400Pa",
+          "tariffType": "grid",
+          "customerType": "Industriekunden >= 100'000 kWh und Benutzungsdauer < 3'000h",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-rpn400pb-ne7",
+          "tariffName": "RPN400Pb",
+          "tariffType": "grid",
+          "customerType": "Industriekunden >= 100'000 kWh und Benutzungsdauer >= 3'000h",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-rpn20a-ne5",
+          "tariffName": "RPN20a",
+          "tariffType": "grid",
+          "customerType": "Industriekunden Benutzungsdauer < 3'000h",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-rpn20b-ne5",
+          "tariffName": "RPN20b",
+          "tariffType": "grid",
+          "customerType": "Industriekunden Benutzungsdauer >= 3'000h",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        }
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 33,
+          "errors": 10,
           "summary": [
-            {
-              "path": "tariffs/*/prices/energy/*/weekdays/*",
-              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 13
-            },
             {
               "path": "tariffs/*",
               "message": "must have required property 'customerVoltageLevel'",
-              "count": 12
-            },
-            {
-              "path": "tariffs/*/prices/power/*/weekdays/*",
-              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 6
+              "count": 8
             },
             {
               "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
@@ -133,40 +295,202 @@
       "year": 2027,
       "published": true,
       "online": true,
-      "repairs": [
-        {
-          "code": "minute_gap_closed",
-          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
-          "count": 52
-        }
-      ],
+      "repairs": [],
       "issues": [
         {
           "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
-      "excluded": [],
+      "excluded": [
+        {
+          "id": "electricity-premium",
+          "tariffName": "Premium",
+          "tariffType": "electricity",
+          "customerType": "< 50'000 Basiskundengruppe",
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-comfort",
+          "tariffName": "Comfort",
+          "tariffType": "electricity",
+          "customerType": "Kunden mit steuerbaren Lieferanteilen ",
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-expert",
+          "tariffName": "Expert",
+          "tariffType": "electricity",
+          "customerType": "Gewerbekunden 50'000-100'000 kWh",
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-top",
+          "tariffName": "Top",
+          "tariffType": "electricity",
+          "customerType": "Industriekunden > 100'000 kWh",
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-rdn400-ne7",
+          "tariffName": "RDN400",
+          "tariffType": "grid",
+          "customerType": "< 50'000 Basiskundengruppe",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-rcn400-ne7",
+          "tariffName": "RCN400",
+          "tariffType": "grid",
+          "customerType": "Kunden mit steuerbaren Lieferanteilen",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-rpn400a-ne7",
+          "tariffName": "RPN400a",
+          "tariffType": "grid",
+          "customerType": "Gewerbekunden 50'000-100'000 kWh und Benutzungsdauer < 3'000h",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-rpn400b-ne7",
+          "tariffName": "RPN400b",
+          "tariffType": "grid",
+          "customerType": "Gewerbekunden 50'000-100'000 kWh und Benutzungsdauer >= 3'000h",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-rpn400pa-ne7",
+          "tariffName": "RPN400Pa",
+          "tariffType": "grid",
+          "customerType": "Industriekunden >= 100'000 kWh und Benutzungsdauer < 3'000h",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-rpn400pb-ne7",
+          "tariffName": "RPN400Pb",
+          "tariffType": "grid",
+          "customerType": "Industriekunden >= 100'000 kWh und Benutzungsdauer >= 3'000h",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-rpn20a-ne5",
+          "tariffName": "RPN20a",
+          "tariffType": "grid",
+          "customerType": "Industriekunden Benutzungsdauer < 3'000h",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-rpn20b-ne5",
+          "tariffName": "RPN20b",
+          "tariffType": "grid",
+          "customerType": "Industriekunden Benutzungsdauer >= 3'000h",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        }
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 33,
+          "errors": 10,
           "summary": [
-            {
-              "path": "tariffs/*/prices/energy/*/weekdays/*",
-              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 13
-            },
             {
               "path": "tariffs/*",
               "message": "must have required property 'customerVoltageLevel'",
-              "count": 12
-            },
-            {
-              "path": "tariffs/*/prices/power/*/weekdays/*",
-              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 6
+              "count": 8
             },
             {
               "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",

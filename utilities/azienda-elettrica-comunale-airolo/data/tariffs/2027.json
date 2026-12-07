@@ -3,11 +3,11 @@
   "dsoName": "ACA Airolo",
   "dsoNumber": 10682012345,
   "_meta": {
-    "schemaVersion": "4.0",
+    "schemaVersion": "5.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "7.1.0",
+      "version": "8.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -710,5 +710,38 @@
       "id": "electricity-tariffa-per-clienti-media-tensione-energia-2027"
     }
   ],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "name": "Tariffa per consumo permanente Energia 2027 + Tariffa per consumo permanente Rete 2027",
+      "default": true,
+      "components": {
+        "electricity": {
+          "tariff": "electricity-tariffa-per-consumo-permanente-energia-2027",
+          "basis": "standardBasegroup"
+        },
+        "grid": {
+          "tariff": "grid-tariffa-per-consumo-permanente-rete-2027-ne7",
+          "basis": "standardBasegroup"
+        },
+        "metering": {
+          "basis": "choice",
+          "options": [
+            "metering-tariffa-per-consumo-permanente-misurazione-2027",
+            "metering-tariffa-per-consumo-saltuario-misurazione-2027",
+            "metering-tariffa-per-grandi-consumatori-misurazione-2027",
+            "metering-tariffa-per-clienti-media-tensione-misurazione-2027"
+          ]
+        }
+      },
+      "regionalFees": {
+        "tariffs": [
+          "regional-fees-tariffa-per-consumo-permanente-contributi-2027",
+          "regional-fees-tariffa-per-consumo-saltuario-contributi-2027",
+          "regional-fees-tariffa-per-grandi-consumatori-contributi-2027",
+          "regional-fees-tariffa-per-clienti-media-tensione-contributi-2027"
+        ]
+      }
+    }
+  ]
 }

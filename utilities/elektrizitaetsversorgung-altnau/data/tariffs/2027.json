@@ -3,11 +3,11 @@
   "dsoName": "Politische Gemeinde Altnau, Elektrizitaetsversorgung",
   "dsoNumber": 10356012345,
   "_meta": {
-    "schemaVersion": "4.0",
+    "schemaVersion": "5.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "7.1.0",
+      "version": "8.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -1044,5 +1044,32 @@
       "id": "metering-messung-virtuell-2027"
     }
   ],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "name": "NS_Haushalt_Kleingewerbe_Energie_2027 + NS_Haushalt_Kleingewerbe_Netz_2027",
+      "default": true,
+      "components": {
+        "electricity": {
+          "tariff": "electricity-ns-haushalt-kleingewerbe-energie-2027",
+          "basis": "standardBasegroup"
+        },
+        "grid": {
+          "tariff": "grid-ns-haushalt-kleingewerbe-netz-2027-ne7",
+          "basis": "standardBasegroup"
+        },
+        "metering": {
+          "basis": "choice",
+          "options": [
+            "metering-messung-direktmessung-2027",
+            "metering-messung-wandlermessung-2027",
+            "metering-messung-virtuell-2027"
+          ]
+        }
+      },
+      "regionalFees": {
+        "tariffs": []
+      }
+    }
+  ]
 }

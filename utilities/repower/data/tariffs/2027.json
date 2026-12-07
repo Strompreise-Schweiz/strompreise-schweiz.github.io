@@ -3,11 +3,11 @@
   "dsoName": "Repower AG",
   "dsoNumber": 10123012345,
   "_meta": {
-    "schemaVersion": "4.0",
+    "schemaVersion": "5.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "7.1.0",
+      "version": "8.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -3176,5 +3176,68 @@
       "id": "grid-optima-ne7"
     }
   ],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "name": "Grischunpower + Basis",
+      "default": true,
+      "components": {
+        "electricity": {
+          "tariff": "electricity-grischunpower",
+          "basis": "standardBasegroup"
+        },
+        "grid": {
+          "tariff": "grid-basis-ne7",
+          "basis": "standardBasegroup"
+        },
+        "metering": {
+          "basis": "choice",
+          "options": [
+            "metering-physische-niederspannungsmessung-ns-ohne-wandlermessung",
+            "metering-physische-niederspannungsmessung-ns-mit-wandlermessung",
+            "metering-physische-mittelspannungs-und-hochspannungsmessung-ms-hs-mit",
+            "metering-virtueller-messpunkt-im-nieder-mittel-ms-und-hochspannungsne"
+          ]
+        }
+      },
+      "regionalFees": {
+        "tariffs": [
+          "regional-fees-abgaben-an-gemeinwesen-gde-bever",
+          "regional-fees-abgaben-an-gemeinwesen-gde-breil-brigels",
+          "regional-fees-abgaben-an-gemeinwesen-gde-conters-im-prattigau",
+          "regional-fees-abgaben-an-gemeinwesen-gde-disentis-muster",
+          "regional-fees-abgaben-an-gemeinwesen-gde-falera",
+          "regional-fees-abgaben-an-gemeinwesen-gde-fideris",
+          "regional-fees-abgaben-an-gemeinwesen-gde-flasch",
+          "regional-fees-abgaben-an-gemeinwesen-gde-furna",
+          "regional-fees-abgaben-an-gemeinwesen-gde-grusch",
+          "regional-fees-abgaben-an-gemeinwesen-gde-ilanz-glion",
+          "regional-fees-abgaben-an-gemeinwesen-gde-jenaz",
+          "regional-fees-abgaben-an-gemeinwesen-gde-klosters-serneus",
+          "regional-fees-abgaben-an-gemeinwesen-gde-kublis",
+          "regional-fees-abgaben-an-gemeinwesen-gde-la-punt-chamues-ch",
+          "regional-fees-abgaben-an-gemeinwesen-gde-laax",
+          "regional-fees-abgaben-an-gemeinwesen-gde-landquart",
+          "regional-fees-abgaben-an-gemeinwesen-gde-lumnezia",
+          "regional-fees-abgaben-an-gemeinwesen-gde-luzein",
+          "regional-fees-abgaben-an-gemeinwesen-gde-madulain",
+          "regional-fees-abgaben-an-gemeinwesen-gde-malans",
+          "regional-fees-abgaben-an-gemeinwesen-gde-obersaxen-mundaun",
+          "regional-fees-abgaben-an-gemeinwesen-gde-pontresina",
+          "regional-fees-abgaben-an-gemeinwesen-gde-safiental",
+          "regional-fees-abgaben-an-gemeinwesen-gde-sagogn",
+          "regional-fees-abgaben-an-gemeinwesen-gde-samedan",
+          "regional-fees-abgaben-an-gemeinwesen-gde-schiers",
+          "regional-fees-abgaben-an-gemeinwesen-gde-schluein",
+          "regional-fees-abgaben-an-gemeinwesen-gde-seewis-im-prattigau",
+          "regional-fees-abgaben-an-gemeinwesen-gde-sils-im-engadin-segl",
+          "regional-fees-abgaben-an-gemeinwesen-gde-silvaplana",
+          "regional-fees-abgaben-an-gemeinwesen-gde-sumvitg",
+          "regional-fees-abgaben-an-gemeinwesen-gde-trun",
+          "regional-fees-abgaben-an-gemeinwesen-gde-zizers",
+          "regional-fees-abgaben-an-gemeinwesen-gde-zuoz"
+        ]
+      }
+    }
+  ]
 }

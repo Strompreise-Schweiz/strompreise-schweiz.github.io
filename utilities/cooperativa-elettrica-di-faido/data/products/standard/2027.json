@@ -1,0 +1,214 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/product/v1.schema.json",
+  "id": "standard",
+  "name": "CASA NE7 Energia 2027 + CASA NE7 Rete 2027",
+  "year": 2027,
+  "default": true,
+  "dsoName": "CEF, Faido",
+  "dsoNumber": 10251012345,
+  "pricesExcludeVat": true,
+  "total": {
+    "fixed": {
+      "electricity": [{"unit": "CHF_m", "value": 0}],
+      "grid": [{"unit": "CHF_m", "value": 12.47}],
+      "total": [{"unit": "CHF_m", "value": 12.47}]
+    },
+    "windows": [
+      {
+        "months": ["Jan", "Feb", "Mar", "Oct", "Nov", "Dec"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+        "from": "00:00",
+        "to": "23:59",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.1035}],
+        "grid": [{"unit": "CHF_kWh", "value": 0.1115}],
+        "total": [{"unit": "CHF_kWh", "value": 0.215}]
+      },
+      {
+        "months": ["Apr", "May", "Jun", "Jul", "Aug", "Sep"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+        "from": "00:00",
+        "to": "23:59",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.065}],
+        "grid": [{"unit": "CHF_kWh", "value": 0.0985}],
+        "total": [{"unit": "CHF_kWh", "value": 0.1635}]
+      }
+    ],
+    "dynamic": []
+  },
+  "missing": ["metering"],
+  "regionalFees": {
+    "tariffs": [
+      "regional-fees-casa-ne7-contributi-2027",
+      "regional-fees-elle-ne7-contributi-2027",
+      "regional-fees-elle-ne5-contributi-2027",
+      "regional-fees-pmi-ne7-contributi-2027",
+      "regional-fees-pmi-ne5-contributi-2027"
+    ],
+    "cantons": [
+      {
+        "canton": "TI",
+        "entries": [
+          {
+            "tariff": "regional-fees-casa-ne7-contributi-2027",
+            "name": "CASA NE7 Contributi 2027",
+            "tariffComment": "Consumatori <= 50 MWh / anno",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0222}]
+          },
+          {
+            "tariff": "regional-fees-elle-ne5-contributi-2027",
+            "name": "ELLE NE5 Contributi 2027",
+            "tariffComment": "Consumatori >= 50 MWh <= 100 MWh / anno",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0222}]
+          },
+          {
+            "tariff": "regional-fees-elle-ne7-contributi-2027",
+            "name": "ELLE NE7 Contributi 2027",
+            "tariffComment": "Consumatori  >= 50 MWh  <= 100 MWh / anno",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0222}]
+          },
+          {
+            "tariff": "regional-fees-pmi-ne5-contributi-2027",
+            "name": "PMI NE5 Contributi 2027",
+            "tariffComment": "Consumatori >= 100 MWh / anno",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0222}]
+          },
+          {
+            "tariff": "regional-fees-pmi-ne7-contributi-2027",
+            "name": "PMI NE7 Contributi 2027",
+            "tariffComment": "Consumatori >= 100 MWh / anno",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0222}]
+          }
+        ]
+      }
+    ],
+    "municipalities": []
+  },
+  "components": {
+    "electricity": {
+      "basis": "standardBasegroup",
+      "tariff": {
+        "tariffName": "CASA NE7 Energia 2027",
+        "tariffType": "electricity",
+        "standardBasegroup": true,
+        "tariffForm": "multilevel",
+        "startDate": "2027-01-01",
+        "endDate": "2027-12-31",
+        "comment": "Consumatori <= 50 MWh / anno",
+        "customerType": "CASA NE7",
+        "prices": {
+          "base": {"price": 0, "priceUnit": "CHF/M"},
+          "energy": [
+            {
+              "months": ["Apr", "May", "Jun", "Jul", "Aug", "Sep"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+              "from": "00:00",
+              "to": "23:59",
+              "price": 0.065,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Jan", "Feb", "Mar", "Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+              "from": "00:00",
+              "to": "23:59",
+              "price": 0.1035,
+              "priceUnit": "CHF/kWh"
+            }
+          ]
+        },
+        "id": "electricity-casa-ne7-energia-2027"
+      }
+    },
+    "grid": {
+      "basis": "standardBasegroup",
+      "tariff": {
+        "customerVoltageLevel": 7,
+        "tariffName": "CASA NE7 Rete 2027",
+        "tariffType": "grid",
+        "standardBasegroup": true,
+        "tariffForm": "multilevel",
+        "startDate": "2027-01-01",
+        "endDate": "2027-12-31",
+        "comment": "Consumatori <= 50 MWh / anno",
+        "customerType": "CASA NE7",
+        "prices": {
+          "base": {"price": 12.47, "priceUnit": "CHF/M"},
+          "energy": [
+            {
+              "months": ["Apr", "May", "Jun", "Jul", "Aug", "Sep"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+              "from": "00:00",
+              "to": "23:59",
+              "price": 0.0985,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Jan", "Feb", "Mar", "Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+              "from": "00:00",
+              "to": "23:59",
+              "price": 0.1115,
+              "priceUnit": "CHF/kWh"
+            }
+          ],
+          "refundStorage": {"price": 0, "priceUnit": "CHF/kWh"}
+        },
+        "id": "grid-casa-ne7-rete-2027-ne7"
+      }
+    },
+    "metering": {
+      "basis": "choice",
+      "options": [
+        {
+          "id": "metering-casa-ne7-misurazione-2027",
+          "tariffName": "CASA NE7 Misurazione 2027",
+          "comment": "Consumatori <= 50 MWh / anno",
+          "fixed": [{"unit": "CHF_m", "value": 6}]
+        },
+        {
+          "id": "metering-elle-ne7-misurazione-2027",
+          "tariffName": "ELLE NE7 Misurazione 2027",
+          "comment": "Consumatori  >= 50 MWh  <= 100 MWh / anno",
+          "fixed": [{"unit": "CHF_m", "value": 6}]
+        },
+        {
+          "id": "metering-elle-ne5-misurazione-2027",
+          "tariffName": "ELLE NE5 Misurazione 2027",
+          "comment": "Consumatori >= 50 MWh <= 100 MWh / anno",
+          "fixed": [{"unit": "CHF_m", "value": 24}]
+        },
+        {
+          "id": "metering-pmi-ne7-misurazione-2027",
+          "tariffName": "PMI NE7 Misurazione 2027",
+          "comment": "Consumatori >= 100 MWh / anno",
+          "fixed": [{"unit": "CHF_m", "value": 24}]
+        },
+        {
+          "id": "metering-pmi-ne5-misurazione-2027",
+          "tariffName": "PMI NE5 Misurazione 2027",
+          "comment": "Consumatori >= 100 MWh / anno",
+          "fixed": [{"unit": "CHF_m", "value": 24}]
+        }
+      ]
+    }
+  },
+  "_meta": {
+    "schemaVersion": "5.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "8.0.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "tariffs": "tariffs/2027.json",
+    "days": null,
+    "notes": [
+      "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+    ]
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/product/v1.schema.json",
+  "id": "standard",
+  "name": "Haushalte und Kleingewerbe - so regional + NST 1 - Netz",
+  "year": 2027,
+  "default": true,
+  "dsoName": "Regio Energie Solothurn",
+  "dsoNumber": 10072012345,
+  "pricesExcludeVat": true,
+  "total": {
+    "fixed": {
+      "electricity": [{"unit": "CHF_m", "value": 0}],
+      "grid": [{"unit": "CHF_m", "value": 7}],
+      "total": [{"unit": "CHF_m", "value": 7}]
+    },
+    "windows": [
+      {
+        "months": ["Jan", "Feb", "Mar", "Oct", "Nov", "Dec"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+        "from": "00:00",
+        "to": "23:59",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.1435}],
+        "grid": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.1175}],
+        "total": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.261}]
+      },
+      {
+        "months": ["Apr", "May", "Jun", "Jul", "Aug", "Sep"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+        "from": "00:00",
+        "to": "23:59",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.091}],
+        "grid": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.1175}],
+        "total": [{"unit": "CHF_kW_m", "value": 0}, {"unit": "CHF_kWh", "value": 0.2085}]
+      }
+    ],
+    "dynamic": []
+  },
+  "missing": ["metering"],
+  "regionalFees": {
+    "tariffs": ["regional-fees-ne-7-gemeindeabgaben", "regional-fees-ne-5-gemeindeabgaben"],
+    "cantons": [],
+    "municipalities": [
+      {
+        "number": 381,
+        "name": "Arch",
+        "entries": [
+          {
+            "tariff": "regional-fees-ne-7-gemeindeabgaben",
+            "name": "NE 7 - Gemeindeabgaben",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
+          }
+        ]
+      },
+      {
+        "number": 2517,
+        "name": "Derendingen",
+        "entries": [
+          {
+            "tariff": "regional-fees-ne-7-gemeindeabgaben",
+            "name": "NE 7 - Gemeindeabgaben",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0065}]
+          }
+        ]
+      },
+      {
+        "number": 2550,
+        "name": "Langendorf",
+        "entries": [
+          {
+            "tariff": "regional-fees-ne-7-gemeindeabgaben",
+            "name": "NE 7 - Gemeindeabgaben",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
+          }
+        ]
+      },
+      {
+        "number": 388,
+        "name": "Leuzigen",
+        "entries": [
+          {
+            "tariff": "regional-fees-ne-7-gemeindeabgaben",
+            "name": "NE 7 - Gemeindeabgaben",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
+          }
+        ]
+      },
+      {
+        "number": 2551,
+        "name": "Lommiswil",
+        "entries": [
+          {
+            "tariff": "regional-fees-ne-7-gemeindeabgaben",
+            "name": "NE 7 - Gemeindeabgaben",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
+          }
+        ]
+      },
+      {
+        "number": 393,
+        "name": "Rüti bei Büren",
+        "entries": [
+          {
+            "tariff": "regional-fees-ne-7-gemeindeabgaben",
+            "name": "NE 7 - Gemeindeabgaben",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.02}]
+          }
+        ]
+      },
+      {
+        "number": 2601,
+        "name": "Solothurn",
+        "entries": [
+          {
+            "tariff": "regional-fees-ne-5-gemeindeabgaben",
+            "name": "NE 5 - Gemeindeabgaben",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.014}]
+          },
+          {
+            "tariff": "regional-fees-ne-7-gemeindeabgaben",
+            "name": "NE 7 - Gemeindeabgaben",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.014}]
+          }
+        ]
+      },
+      {
+        "number": 2532,
+        "name": "Subingen",
+        "entries": [
+          {
+            "tariff": "regional-fees-ne-7-gemeindeabgaben",
+            "name": "NE 7 - Gemeindeabgaben",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
+          }
+        ]
+      },
+      {
+        "number": 2534,
+        "name": "Zuchwil",
+        "entries": [
+          {
+            "tariff": "regional-fees-ne-7-gemeindeabgaben",
+            "name": "NE 7 - Gemeindeabgaben",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.06}]
+          }
+        ]
+      }
+    ]
+  },
+  "components": {
+    "electricity": {
+      "basis": "standardBasegroup",
+      "tariff": {
+        "tariffName": "Haushalte und Kleingewerbe - so regional",
+        "tariffType": "electricity",
+        "standardBasegroup": true,
+        "tariffForm": "multilevel",
+        "startDate": "2027-01-01",
+        "endDate": "2027-12-31",
+        "comment": "",
+        "customerType": "Bezug bis 50 MWh/a",
+        "prices": {
+          "base": {"price": 0, "priceUnit": "CHF/M"},
+          "energy": [
+            {
+              "months": ["Jan", "Feb", "Mar", "Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+              "from": "00:00",
+              "to": "23:59",
+              "price": 0.1435,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Apr", "May", "Jun", "Jul", "Aug", "Sep"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+              "from": "00:00",
+              "to": "23:59",
+              "price": 0.091,
+              "priceUnit": "CHF/kWh"
+            }
+          ]
+        },
+        "id": "electricity-haushalte-und-kleingewerbe-so-regional"
+      }
+    },
+    "grid": {
+      "basis": "standardBasegroup",
+      "tariff": {
+        "customerVoltageLevel": 7,
+        "tariffName": "NST 1 - Netz",
+        "tariffType": "grid",
+        "standardBasegroup": true,
+        "tariffForm": "constant",
+        "startDate": "2027-01-01",
+        "endDate": "2027-12-31",
+        "comment": "",
+        "customerType": "Bezug bis 50 MWh/a",
+        "prices": {
+          "base": {"price": 7, "priceUnit": "CHF/M"},
+          "energy": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0.1175,
+              "priceUnit": "CHF/kWh",
+              "months": [],
+              "weekdays": []
+            }
+          ],
+          "power": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0,
+              "priceUnit": "CHF/kW/M",
+              "months": [],
+              "weekdays": []
+            }
+          ],
+          "reactivePower": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0.041,
+              "priceUnit": "CHF/kVarh",
+              "months": [],
+              "weekdays": []
+            }
+          ],
+          "refundStorage": {"price": 0.1175, "priceUnit": "CHF/kWh"}
+        },
+        "id": "grid-nst-1-netz-ne7"
+      }
+    },
+    "metering": {
+      "basis": "choice",
+      "options": [
+        {
+          "id": "metering-ne-7-direktmessung",
+          "tariffName": "NE 7 - Direktmessung",
+          "fixed": [{"unit": "CHF_m", "value": 5}]
+        },
+        {
+          "id": "metering-ne-7-wandlermessung",
+          "tariffName": "NE 7 - Wandlermessung",
+          "fixed": [{"unit": "CHF_m", "value": 9.5}]
+        },
+        {
+          "id": "metering-ne-5-messung",
+          "tariffName": "NE 5 - Messung",
+          "fixed": [{"unit": "CHF_m", "value": 48.5}]
+        }
+      ]
+    }
+  },
+  "_meta": {
+    "schemaVersion": "5.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "8.0.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "tariffs": "tariffs/2027.json",
+    "days": null,
+    "notes": [
+      "grid-nst-1-netz-ne7: reactive power is not included",
+      "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+    ]
+  }
+}

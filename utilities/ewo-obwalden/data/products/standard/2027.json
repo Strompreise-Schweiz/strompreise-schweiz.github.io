@@ -1,0 +1,401 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/product/v1.schema.json",
+  "id": "standard",
+  "name": "EWO NaturStrom Basis + EWO Basis Netz",
+  "year": 2027,
+  "default": true,
+  "dsoName": "Elektrizitätswerk Obwalden",
+  "dsoNumber": 10179012345,
+  "pricesExcludeVat": true,
+  "total": {
+    "fixed": {
+      "electricity": [{"unit": "CHF_m", "value": 0}],
+      "grid": [{"unit": "CHF_m", "value": 0}],
+      "total": [{"unit": "CHF_m", "value": 0}]
+    },
+    "windows": [
+      {
+        "months": ["Jan", "Feb", "Mar", "Oct", "Nov", "Dec"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+        "from": "00:00",
+        "to": "06:00",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.0975}],
+        "grid": [{"unit": "CHF_kWh", "value": 0.101}],
+        "total": [{"unit": "CHF_kWh", "value": 0.1985}]
+      },
+      {
+        "months": ["Jan", "Feb", "Mar", "Oct", "Nov", "Dec"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+        "from": "06:00",
+        "to": "10:00",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.1315}],
+        "grid": [{"unit": "CHF_kWh", "value": 0.11}],
+        "total": [{"unit": "CHF_kWh", "value": 0.2415}]
+      },
+      {
+        "months": ["Jan", "Feb", "Mar", "Oct", "Nov", "Dec"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+        "from": "10:00",
+        "to": "18:00",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.0975}],
+        "grid": [{"unit": "CHF_kWh", "value": 0.101}],
+        "total": [{"unit": "CHF_kWh", "value": 0.1985}]
+      },
+      {
+        "months": ["Jan", "Feb", "Mar", "Oct", "Nov", "Dec"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+        "from": "18:00",
+        "to": "22:00",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.1315}],
+        "grid": [{"unit": "CHF_kWh", "value": 0.11}],
+        "total": [{"unit": "CHF_kWh", "value": 0.2415}]
+      },
+      {
+        "months": ["Jan", "Feb", "Mar", "Oct", "Nov", "Dec"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+        "from": "22:00",
+        "to": "23:59",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.0975}],
+        "grid": [{"unit": "CHF_kWh", "value": 0.101}],
+        "total": [{"unit": "CHF_kWh", "value": 0.1985}]
+      },
+      {
+        "months": ["Apr", "May", "Jun", "Jul", "Aug", "Sep"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+        "from": "00:00",
+        "to": "06:00",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.064}],
+        "grid": [{"unit": "CHF_kWh", "value": 0.101}],
+        "total": [{"unit": "CHF_kWh", "value": 0.165}]
+      },
+      {
+        "months": ["Apr", "May", "Jun", "Jul", "Aug", "Sep"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+        "from": "06:00",
+        "to": "10:00",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.0975}],
+        "grid": [{"unit": "CHF_kWh", "value": 0.11}],
+        "total": [{"unit": "CHF_kWh", "value": 0.2075}]
+      },
+      {
+        "months": ["Apr", "May", "Jun", "Jul", "Aug", "Sep"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+        "from": "10:00",
+        "to": "18:00",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.064}],
+        "grid": [{"unit": "CHF_kWh", "value": 0.101}],
+        "total": [{"unit": "CHF_kWh", "value": 0.165}]
+      },
+      {
+        "months": ["Apr", "May", "Jun", "Jul", "Aug", "Sep"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+        "from": "18:00",
+        "to": "22:00",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.0975}],
+        "grid": [{"unit": "CHF_kWh", "value": 0.11}],
+        "total": [{"unit": "CHF_kWh", "value": 0.2075}]
+      },
+      {
+        "months": ["Apr", "May", "Jun", "Jul", "Aug", "Sep"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+        "from": "22:00",
+        "to": "23:59",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.064}],
+        "grid": [{"unit": "CHF_kWh", "value": 0.101}],
+        "total": [{"unit": "CHF_kWh", "value": 0.165}]
+      }
+    ],
+    "dynamic": []
+  },
+  "missing": ["metering"],
+  "regionalFees": {
+    "tariffs": [
+      "regional-fees-ewo-basis-netz-abgaben-an-gemeinwesen",
+      "regional-fees-ewo-gewerbe-netz-100-abgaben-an-das-gemeinwesen",
+      "regional-fees-ewo-industrie-netz-ms-abgaben-an-das-gemeinwesen",
+      "regional-fees-ewo-industrie-netz-hs-abgaben-an-das-gemeinwesen",
+      "regional-fees-ewo-strassenbeleuchtung-netz-abgaben-an-gemeinwesen",
+      "regional-fees-ewo-temporar-netz-ns-abgaben-an-gemeinwesen",
+      "regional-fees-ewo-temporar-netz-ms-abgaben-an-gemeinwesen"
+    ],
+    "cantons": [],
+    "municipalities": [
+      {
+        "number": 6,
+        "name": "Obwalden",
+        "entries": [
+          {
+            "tariff": "regional-fees-ewo-basis-netz-abgaben-an-gemeinwesen",
+            "name": "EWO Basis Netz Abgaben an Gemeinwesen",
+            "tariffComment": "ohne MwSt.",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.014}]
+          },
+          {
+            "tariff": "regional-fees-ewo-gewerbe-netz-100-abgaben-an-das-gemeinwesen",
+            "name": "EWO Gewerbe Netz 100 Abgaben an das Gemeinwesen",
+            "tariffComment": "ohne MwSt.",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.014}]
+          },
+          {
+            "tariff": "regional-fees-ewo-industrie-netz-hs-abgaben-an-das-gemeinwesen",
+            "name": "EWO Industrie Netz HS Abgaben an das Gemeinwesen",
+            "tariffComment": "ohne MwSt.",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.002}]
+          },
+          {
+            "tariff": "regional-fees-ewo-industrie-netz-ms-abgaben-an-das-gemeinwesen",
+            "name": "EWO Industrie Netz MS Abgaben an das Gemeinwesen",
+            "tariffComment": "ohne MwSt.",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.009}]
+          },
+          {
+            "tariff": "regional-fees-ewo-strassenbeleuchtung-netz-abgaben-an-gemeinwesen",
+            "name": "EWO Strassenbeleuchtung Netz Abgaben an Gemeinwesen",
+            "tariffComment": "ohne MwSt.",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.014}]
+          },
+          {
+            "tariff": "regional-fees-ewo-temporar-netz-ms-abgaben-an-gemeinwesen",
+            "name": "EWO Temporär Netz MS Abgaben an Gemeinwesen ",
+            "tariffComment": "ohne MwSt.",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.009}]
+          },
+          {
+            "tariff": "regional-fees-ewo-temporar-netz-ns-abgaben-an-gemeinwesen",
+            "name": "EWO Temporär Netz NS Abgaben an Gemeinwesen",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.014}]
+          }
+        ]
+      }
+    ]
+  },
+  "components": {
+    "electricity": {
+      "basis": "standardBasegroup",
+      "tariff": {
+        "tariffName": "EWO NaturStrom Basis",
+        "tariffType": "electricity",
+        "standardBasegroup": true,
+        "tariffForm": "multilevel",
+        "startDate": "2027-01-01",
+        "endDate": "2027-12-31",
+        "comment": "ohne MwSt.",
+        "customerType": "Der Elektrizitätspreis «EWO NaturStrom» Basis gilt für Kunden auf der Niederspannungsebene mit einem jährlichen Gesamtverbrauch bis 100’000 kWh. ",
+        "prices": {
+          "base": {"price": 0, "priceUnit": "CHF/M"},
+          "energy": [
+            {
+              "months": ["Jan", "Feb", "Mar", "Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+              "from": "00:00",
+              "to": "06:00",
+              "price": 0.0975,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Jan", "Feb", "Mar", "Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+              "from": "06:00",
+              "to": "10:00",
+              "price": 0.1315,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Jan", "Feb", "Mar", "Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+              "from": "10:00",
+              "to": "18:00",
+              "price": 0.0975,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Jan", "Feb", "Mar", "Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+              "from": "18:00",
+              "to": "22:00",
+              "price": 0.1315,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Jan", "Feb", "Mar", "Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+              "from": "22:00",
+              "to": "23:59",
+              "price": 0.0975,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Apr", "May", "Jun", "Jul", "Aug", "Sep"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+              "from": "00:00",
+              "to": "06:00",
+              "price": 0.064,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Apr", "May", "Jun", "Jul", "Aug", "Sep"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+              "from": "06:00",
+              "to": "10:00",
+              "price": 0.0975,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Apr", "May", "Jun", "Jul", "Aug", "Sep"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+              "from": "10:00",
+              "to": "18:00",
+              "price": 0.064,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Apr", "May", "Jun", "Jul", "Aug", "Sep"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+              "from": "18:00",
+              "to": "22:00",
+              "price": 0.0975,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Apr", "May", "Jun", "Jul", "Aug", "Sep"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+              "from": "22:00",
+              "to": "23:59",
+              "price": 0.064,
+              "priceUnit": "CHF/kWh"
+            }
+          ]
+        },
+        "id": "electricity-ewo-naturstrom-basis"
+      }
+    },
+    "grid": {
+      "basis": "standardBasegroup",
+      "tariff": {
+        "customerVoltageLevel": 7,
+        "tariffName": "EWO Basis Netz",
+        "tariffType": "grid",
+        "standardBasegroup": true,
+        "tariffForm": "multilevel",
+        "startDate": "2027-01-01",
+        "endDate": "2027-12-31",
+        "comment": "ohne SDL, WResV, Zuschlag für solidarisierte Kosten, gesetzliche Bundesabgaben (alle ohne MwSt)",
+        "customerType": "Der Netznutzungspreis «EWO BasisNetz» gilt für Kunden auf der Niederspannungsebene mit einem jährlichen Gesamtverbrauch bis 100’000 kWh",
+        "prices": {
+          "base": {"price": 0, "priceUnit": "CHF/M"},
+          "energy": [
+            {
+              "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+              "from": "00:00",
+              "to": "06:00",
+              "price": 0.101,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+              "from": "06:00",
+              "to": "10:00",
+              "price": 0.11,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+              "from": "10:00",
+              "to": "18:00",
+              "price": 0.101,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+              "from": "18:00",
+              "to": "22:00",
+              "price": 0.11,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+              "from": "22:00",
+              "to": "23:59",
+              "price": 0.101,
+              "priceUnit": "CHF/kWh"
+            }
+          ],
+          "refundStorage": {"price": 0.104, "priceUnit": "CHF/kWh"}
+        },
+        "id": "grid-ewo-basis-netz-ne7"
+      }
+    },
+    "metering": {
+      "basis": "choice",
+      "options": [
+        {
+          "id": "metering-ewo-basis-netz-messtarif",
+          "tariffName": "EWO Basis Netz Messtarif",
+          "comment": "ohne MwSt.",
+          "fixed": [{"unit": "CHF_m", "value": 5.9}]
+        },
+        {
+          "id": "metering-ewo-gewerbe-netz-100-messtarif",
+          "tariffName": "EWO Gewerbe Netz 100 Messtarif",
+          "comment": "ohne MwSt.",
+          "fixed": [{"unit": "CHF_m", "value": 11.8}]
+        },
+        {
+          "id": "metering-ewo-industrie-netz-ms-messtarif",
+          "tariffName": "EWO Industrie Netz MS Messtarif",
+          "comment": "ohne MwSt.",
+          "fixed": [{"unit": "CHF_m", "value": 62}]
+        },
+        {
+          "id": "metering-ewo-industrie-netz-hs-messtarif",
+          "tariffName": "EWO Industrie Netz HS Messtarif",
+          "fixed": [{"unit": "CHF_m", "value": 284}]
+        },
+        {
+          "id": "metering-ewo-strassenbeleuchtung-netz-messtarif",
+          "tariffName": "EWO Strassenbeleuchtung Netz Messtarif",
+          "comment": "ohne MwSt.",
+          "fixed": [{"unit": "CHF_m", "value": 5.9}]
+        },
+        {
+          "id": "metering-ewo-temporar-netz-ns-messtarif",
+          "tariffName": "EWO Temporär Netz NS Messtarif",
+          "comment": "ohne MwSt.",
+          "fixed": [{"unit": "CHF_m", "value": 5.9}]
+        },
+        {
+          "id": "metering-ewo-temporar-netz-ms-messtarif",
+          "tariffName": "EWO Temporär Netz MS Messtarif ",
+          "comment": "ohne MwSt.",
+          "fixed": [{"unit": "CHF_m", "value": 62}]
+        }
+      ]
+    }
+  },
+  "_meta": {
+    "schemaVersion": "5.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "8.0.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "tariffs": "tariffs/2027.json",
+    "days": null,
+    "notes": [
+      "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+    ]
+  }
+}

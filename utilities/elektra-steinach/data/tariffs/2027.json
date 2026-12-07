@@ -3,11 +3,11 @@
   "dsoName": "Elektrizitätsversorgung Steinach",
   "dsoNumber": 10224012345,
   "_meta": {
-    "schemaVersion": "4.0",
+    "schemaVersion": "5.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "7.1.0",
+      "version": "8.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -672,5 +672,35 @@
       "id": "regional-fees-abgabe-an-das-gemeinwesen"
     }
   ],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "name": "Naturstrom (Kundengruppe S) + Kundengruppe S (N)",
+      "default": true,
+      "components": {
+        "electricity": {
+          "tariff": "electricity-naturstrom-kundengruppe-s",
+          "basis": "standardBasegroup"
+        },
+        "grid": {
+          "tariff": "grid-kundengruppe-s-n-ne7",
+          "basis": "standardBasegroup"
+        },
+        "metering": {
+          "basis": "choice",
+          "options": [
+            "metering-standardmessung-direktmessung",
+            "metering-grossanschlussmessung-wandlermessung-ns",
+            "metering-grossanschlussmessung-wandlermessung-ms",
+            "metering-virtuelle-messung"
+          ]
+        }
+      },
+      "regionalFees": {
+        "tariffs": [
+          "regional-fees-abgabe-an-das-gemeinwesen"
+        ]
+      }
+    }
+  ]
 }

@@ -1,0 +1,294 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/product/v1.schema.json",
+  "id": "standard",
+  "name": "NS_Haushalt_Kleingewerbe_Energie_2027 + NS_Haushalt_Kleingewerbe_Netz_2027",
+  "year": 2027,
+  "default": true,
+  "dsoName": "Politische Gemeinde Altnau, Elektrizitaetsversorgung",
+  "dsoNumber": 10356012345,
+  "pricesExcludeVat": true,
+  "total": {
+    "fixed": {"grid": [{"unit": "CHF_m", "value": 10}], "total": [{"unit": "CHF_m", "value": 10}]},
+    "windows": [
+      {
+        "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr"],
+        "from": "00:00",
+        "to": "07:00",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.075}],
+        "grid": [{"unit": "CHF_kWh", "value": 0.0895}],
+        "regional_fees": [{"unit": "CHF_kWh", "value": 0.003}],
+        "total": [{"unit": "CHF_kWh", "value": 0.1675}]
+      },
+      {
+        "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr"],
+        "from": "07:00",
+        "to": "20:00",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.104}],
+        "grid": [{"unit": "CHF_kWh", "value": 0.1165}],
+        "regional_fees": [{"unit": "CHF_kWh", "value": 0.003}],
+        "total": [{"unit": "CHF_kWh", "value": 0.2235}]
+      },
+      {
+        "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr"],
+        "from": "20:00",
+        "to": "23:59",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.075}],
+        "grid": [{"unit": "CHF_kWh", "value": 0.0895}],
+        "regional_fees": [{"unit": "CHF_kWh", "value": 0.003}],
+        "total": [{"unit": "CHF_kWh", "value": 0.1675}]
+      },
+      {
+        "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "weekdays": ["Sa"],
+        "from": "00:00",
+        "to": "07:00",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.075}],
+        "grid": [{"unit": "CHF_kWh", "value": 0.0895}],
+        "regional_fees": [{"unit": "CHF_kWh", "value": 0.003}],
+        "total": [{"unit": "CHF_kWh", "value": 0.1675}]
+      },
+      {
+        "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "weekdays": ["Sa"],
+        "from": "07:00",
+        "to": "13:00",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.104}],
+        "grid": [{"unit": "CHF_kWh", "value": 0.1165}],
+        "regional_fees": [{"unit": "CHF_kWh", "value": 0.003}],
+        "total": [{"unit": "CHF_kWh", "value": 0.2235}]
+      },
+      {
+        "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "weekdays": ["Sa"],
+        "from": "13:00",
+        "to": "23:59",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.075}],
+        "grid": [{"unit": "CHF_kWh", "value": 0.0895}],
+        "regional_fees": [{"unit": "CHF_kWh", "value": 0.003}],
+        "total": [{"unit": "CHF_kWh", "value": 0.1675}]
+      },
+      {
+        "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "weekdays": ["Su"],
+        "from": "00:00",
+        "to": "23:59",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.075}],
+        "grid": [{"unit": "CHF_kWh", "value": 0.0895}],
+        "regional_fees": [{"unit": "CHF_kWh", "value": 0.003}],
+        "total": [{"unit": "CHF_kWh", "value": 0.1675}]
+      }
+    ],
+    "dynamic": []
+  },
+  "missing": ["metering"],
+  "regionalFees": {"tariffs": [], "cantons": [], "municipalities": []},
+  "components": {
+    "electricity": {
+      "basis": "standardBasegroup",
+      "tariff": {
+        "tariffName": "NS_Haushalt_Kleingewerbe_Energie_2027",
+        "tariffType": "electricity",
+        "tariffForm": "multilevel",
+        "standardBasegroup": true,
+        "startDate": "2027-01-01",
+        "endDate": "2027-12-31",
+        "customerType": "Haushalt_Kleingewerbe_bis_50000kWh",
+        "comment": "Energielieferung Hoch-/Niedertarif",
+        "prices": {
+          "energy": [
+            {
+              "months": [],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr"],
+              "from": "07:00",
+              "to": "20:00",
+              "price": 0.104,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": [],
+              "weekdays": ["Sa"],
+              "from": "07:00",
+              "to": "13:00",
+              "price": 0.104,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": [],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr"],
+              "from": "00:00",
+              "to": "07:00",
+              "price": 0.075,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": [],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr"],
+              "from": "20:00",
+              "to": "23:59",
+              "price": 0.075,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": [],
+              "weekdays": ["Sa"],
+              "from": "00:00",
+              "to": "07:00",
+              "price": 0.075,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": [],
+              "weekdays": ["Sa"],
+              "from": "13:00",
+              "to": "23:59",
+              "price": 0.075,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": [],
+              "weekdays": ["Su"],
+              "from": "00:00",
+              "to": "23:59",
+              "price": 0.075,
+              "priceUnit": "CHF/kWh"
+            }
+          ]
+        },
+        "id": "electricity-ns-haushalt-kleingewerbe-energie-2027"
+      }
+    },
+    "grid": {
+      "basis": "standardBasegroup",
+      "tariff": {
+        "tariffName": "NS_Haushalt_Kleingewerbe_Netz_2027",
+        "tariffType": "grid",
+        "tariffForm": "multilevel",
+        "standardBasegroup": true,
+        "customerVoltageLevel": 7,
+        "startDate": "2027-01-01",
+        "endDate": "2027-12-31",
+        "customerType": "Haushalt_Kleingewerbe_bis_50000kWh",
+        "comment": "Netznutzung inkl. SDL, Foerderabgabe KEV, Winterreserve und Solidarisierte Kosten. Abgaben ans Gemeinwesen separat unter municipalityTaxes. Grundgebuehr, Leistungspreis und Blindenergie gemaess Tarifblatt.",
+        "prices": {
+          "base": {"price": 10, "priceUnit": "CHF/M"},
+          "energy": [
+            {
+              "months": [],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr"],
+              "from": "07:00",
+              "to": "20:00",
+              "price": 0.1165,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": [],
+              "weekdays": ["Sa"],
+              "from": "07:00",
+              "to": "13:00",
+              "price": 0.1165,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": [],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr"],
+              "from": "00:00",
+              "to": "07:00",
+              "price": 0.0895,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": [],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr"],
+              "from": "20:00",
+              "to": "23:59",
+              "price": 0.0895,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": [],
+              "weekdays": ["Sa"],
+              "from": "00:00",
+              "to": "07:00",
+              "price": 0.0895,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": [],
+              "weekdays": ["Sa"],
+              "from": "13:00",
+              "to": "23:59",
+              "price": 0.0895,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": [],
+              "weekdays": ["Su"],
+              "from": "00:00",
+              "to": "23:59",
+              "price": 0.0895,
+              "priceUnit": "CHF/kWh"
+            }
+          ],
+          "municipalityTaxes": [
+            {
+              "municipalityNumber": 4641,
+              "municipalityName": "Altnau",
+              "municipalityEnergy": [
+                {
+                  "months": [],
+                  "weekdays": [],
+                  "from": "00:00",
+                  "to": "23:59",
+                  "price": 0.003,
+                  "priceUnit": "CHF/kWh"
+                }
+              ],
+              "municipalityComment": "Abgaben ans Gemeinwesen: kommunale Abgaben inkl. Deckungsbeitrag oeffentliche Beleuchtung, jaehrlich vom Gemeinderat festgelegt."
+            }
+          ]
+        },
+        "id": "grid-ns-haushalt-kleingewerbe-netz-2027-ne7"
+      }
+    },
+    "metering": {
+      "basis": "choice",
+      "options": [
+        {
+          "id": "metering-messung-direktmessung-2027",
+          "tariffName": "Messung_Direktmessung_2027",
+          "comment": "Niederspannung Direktmessung pro Messpunkt und Monat",
+          "fixed": [{"unit": "CHF_m", "value": 7.7}]
+        },
+        {
+          "id": "metering-messung-wandlermessung-2027",
+          "tariffName": "Messung_Wandlermessung_2027",
+          "comment": "Niederspannung Wandlermessung pro Messpunkt und Monat",
+          "fixed": [{"unit": "CHF_m", "value": 34}]
+        },
+        {
+          "id": "metering-messung-virtuell-2027",
+          "tariffName": "Messung_Virtuell_2027",
+          "comment": "Virtuelle Messung pro Messpunkt und Monat",
+          "fixed": [{"unit": "CHF_m", "value": 5}]
+        }
+      ]
+    }
+  },
+  "_meta": {
+    "schemaVersion": "5.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "8.0.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "tariffs": "tariffs/2027.json",
+    "days": null,
+    "notes": [
+      "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+    ]
+  }
+}

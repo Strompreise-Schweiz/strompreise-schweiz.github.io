@@ -3,11 +3,11 @@
   "dsoName": "Licht- und Wasserwerk AG Kandersteg",
   "dsoNumber": 10379012345,
   "_meta": {
-    "schemaVersion": "4.0",
+    "schemaVersion": "5.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "7.1.0",
+      "version": "8.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -569,5 +569,38 @@
       "id": "regional-fees-2027-abgaben-netz-ms"
     }
   ],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "name": "2027 Energietarif NS ET + 2027 Netznutzungstarif NS ET ganzjährige Nutzung",
+      "default": true,
+      "components": {
+        "electricity": {
+          "tariff": "electricity-2027-energietarif-ns-et",
+          "basis": "standardBasegroup"
+        },
+        "grid": {
+          "tariff": "grid-2027-netznutzungstarif-ns-et-ganzjahrige-nutzung-ne7",
+          "basis": "standardBasegroup"
+        },
+        "metering": {
+          "basis": "choice",
+          "options": [
+            "metering-2027-messtarif-ns-et",
+            "metering-2027-messtarif-ns-baustrom",
+            "metering-2027-messtarif-ns-gewerbe",
+            "metering-2027-messtarif-netz-ms"
+          ]
+        }
+      },
+      "regionalFees": {
+        "tariffs": [
+          "regional-fees-2027-abgaben-ns-et",
+          "regional-fees-2027-abgaben-ns-baustrom",
+          "regional-fees-2027-abgaben-ns-gewerbe",
+          "regional-fees-2027-abgaben-netz-ms"
+        ]
+      }
+    }
+  ]
 }

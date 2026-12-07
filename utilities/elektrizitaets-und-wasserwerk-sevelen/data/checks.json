@@ -4,7 +4,7 @@
   "slug": "elektrizitaets-und-wasserwerk-sevelen",
   "summary": {
     "errors": 0,
-    "warnings": 26,
+    "warnings": 28,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -113,78 +113,112 @@
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-netz-easy-steuerbar-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Netz easy - steuerbar"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-netz-easy-light-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Netz easy light"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-netz-baustrom-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Netz Baustrom"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-netz-easy-power-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Netz easy power"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-netz-professional-classic-ns-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Netz professional classic NS"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-netz-professional-classic-ms-ne5",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Netz professional classic MS"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-netz-strassenbeleuchtung-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Netz Strassenbeleuchtung"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messtarif-direkt-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messtarif Direkt"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messtarif-wandler-ns-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messtarif Wandler NS"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messtarif-wandler-ms-ne5",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messtarif Wandler MS"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-netz-easy-power-steuerbar-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Netz easy power - steuerbar"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-netz-professional-classic-ns-steuerbar-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Netz professional classic NS - steuerbar"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
         },
         {
           "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [
@@ -196,6 +230,14 @@
           "customerVoltageLevel": 7,
           "problems": [
             "[constant_with_time_window] energy applies only part of the time"
+          ],
+          "issues": [
+            {
+              "code": "constant_with_time_window",
+              "params": {
+                "field": "energy"
+              }
+            }
           ]
         },
         {
@@ -206,6 +248,14 @@
           "customerVoltageLevel": 7,
           "problems": [
             "[constant_with_time_window] energy applies only part of the time"
+          ],
+          "issues": [
+            {
+              "code": "constant_with_time_window",
+              "params": {
+                "field": "energy"
+              }
+            }
           ]
         },
         {
@@ -216,6 +266,14 @@
           "customerVoltageLevel": 7,
           "problems": [
             "[constant_with_time_window] energy applies only part of the time"
+          ],
+          "issues": [
+            {
+              "code": "constant_with_time_window",
+              "params": {
+                "field": "energy"
+              }
+            }
           ]
         },
         {
@@ -226,6 +284,14 @@
           "customerVoltageLevel": 7,
           "problems": [
             "[constant_with_time_window] energy applies only part of the time"
+          ],
+          "issues": [
+            {
+              "code": "constant_with_time_window",
+              "params": {
+                "field": "energy"
+              }
+            }
           ]
         },
         {
@@ -236,6 +302,14 @@
           "customerVoltageLevel": 7,
           "problems": [
             "[constant_with_time_window] energy applies only part of the time"
+          ],
+          "issues": [
+            {
+              "code": "constant_with_time_window",
+              "params": {
+                "field": "energy"
+              }
+            }
           ]
         },
         {
@@ -246,6 +320,14 @@
           "customerVoltageLevel": 5,
           "problems": [
             "[constant_with_time_window] energy applies only part of the time"
+          ],
+          "issues": [
+            {
+              "code": "constant_with_time_window",
+              "params": {
+                "field": "energy"
+              }
+            }
           ]
         },
         {
@@ -256,6 +338,14 @@
           "customerVoltageLevel": 7,
           "problems": [
             "[constant_with_time_window] energy applies only part of the time"
+          ],
+          "issues": [
+            {
+              "code": "constant_with_time_window",
+              "params": {
+                "field": "energy"
+              }
+            }
           ]
         },
         {
@@ -266,6 +356,14 @@
           "customerVoltageLevel": 7,
           "problems": [
             "[constant_with_time_window] energy applies only part of the time"
+          ],
+          "issues": [
+            {
+              "code": "constant_with_time_window",
+              "params": {
+                "field": "energy"
+              }
+            }
           ]
         },
         {
@@ -276,6 +374,14 @@
           "customerVoltageLevel": 7,
           "problems": [
             "[constant_with_time_window] energy applies only part of the time"
+          ],
+          "issues": [
+            {
+              "code": "constant_with_time_window",
+              "params": {
+                "field": "energy"
+              }
+            }
           ]
         }
       ],
@@ -339,78 +445,112 @@
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-netz-easy-steuerbar-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Netz easy - steuerbar"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-netz-easy-light-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Netz easy light"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-netz-baustrom-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Netz Baustrom"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-netz-easy-power-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Netz easy power"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-netz-professional-classic-ns-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Netz professional classic NS"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-netz-professional-classic-ms-ne5",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Netz professional classic MS"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-netz-strassenbeleuchtung-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Netz Strassenbeleuchtung"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messtarif-direkt-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messtarif Direkt"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messtarif-wandler-ns-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messtarif Wandler NS"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "metering-messtarif-wandler-ms-ne5",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Messtarif Wandler MS"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-netz-easy-power-steuerbar-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Netz easy power - steuerbar"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-netz-professional-classic-ns-steuerbar-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "Netz professional classic NS - steuerbar"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
         },
         {
           "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [
@@ -422,6 +562,14 @@
           "customerVoltageLevel": 7,
           "problems": [
             "[constant_with_time_window] energy applies only part of the time"
+          ],
+          "issues": [
+            {
+              "code": "constant_with_time_window",
+              "params": {
+                "field": "energy"
+              }
+            }
           ]
         },
         {
@@ -432,6 +580,14 @@
           "customerVoltageLevel": 7,
           "problems": [
             "[constant_with_time_window] energy applies only part of the time"
+          ],
+          "issues": [
+            {
+              "code": "constant_with_time_window",
+              "params": {
+                "field": "energy"
+              }
+            }
           ]
         },
         {
@@ -442,6 +598,14 @@
           "customerVoltageLevel": 7,
           "problems": [
             "[constant_with_time_window] energy applies only part of the time"
+          ],
+          "issues": [
+            {
+              "code": "constant_with_time_window",
+              "params": {
+                "field": "energy"
+              }
+            }
           ]
         },
         {
@@ -452,6 +616,14 @@
           "customerVoltageLevel": 7,
           "problems": [
             "[constant_with_time_window] energy applies only part of the time"
+          ],
+          "issues": [
+            {
+              "code": "constant_with_time_window",
+              "params": {
+                "field": "energy"
+              }
+            }
           ]
         },
         {
@@ -462,6 +634,14 @@
           "customerVoltageLevel": 7,
           "problems": [
             "[constant_with_time_window] energy applies only part of the time"
+          ],
+          "issues": [
+            {
+              "code": "constant_with_time_window",
+              "params": {
+                "field": "energy"
+              }
+            }
           ]
         },
         {
@@ -472,6 +652,14 @@
           "customerVoltageLevel": 5,
           "problems": [
             "[constant_with_time_window] energy applies only part of the time"
+          ],
+          "issues": [
+            {
+              "code": "constant_with_time_window",
+              "params": {
+                "field": "energy"
+              }
+            }
           ]
         },
         {
@@ -482,6 +670,14 @@
           "customerVoltageLevel": 7,
           "problems": [
             "[constant_with_time_window] energy applies only part of the time"
+          ],
+          "issues": [
+            {
+              "code": "constant_with_time_window",
+              "params": {
+                "field": "energy"
+              }
+            }
           ]
         },
         {
@@ -492,6 +688,14 @@
           "customerVoltageLevel": 7,
           "problems": [
             "[constant_with_time_window] energy applies only part of the time"
+          ],
+          "issues": [
+            {
+              "code": "constant_with_time_window",
+              "params": {
+                "field": "energy"
+              }
+            }
           ]
         },
         {
@@ -502,6 +706,14 @@
           "customerVoltageLevel": 7,
           "problems": [
             "[constant_with_time_window] energy applies only part of the time"
+          ],
+          "issues": [
+            {
+              "code": "constant_with_time_window",
+              "params": {
+                "field": "energy"
+              }
+            }
           ]
         }
       ],

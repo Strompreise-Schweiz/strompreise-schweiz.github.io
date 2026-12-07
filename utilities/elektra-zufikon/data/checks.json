@@ -70,50 +70,176 @@
       "year": 2026,
       "published": true,
       "online": true,
-      "repairs": [
-        {
-          "code": "minute_gap_closed",
-          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
-          "count": 80
-        }
-      ],
+      "repairs": [],
       "issues": [
         {
           "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
-      "excluded": [],
+      "excluded": [
+        {
+          "id": "electricity-ipn-26-energietarif",
+          "tariffName": "IPN-26 Energietarif",
+          "tariffType": "electricity",
+          "customerType": "Grundversorgung",
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-ipn-26-netztarif-ne7",
+          "tariffName": "IPN-26 Netztarif",
+          "tariffType": "grid",
+          "customerType": "Grundversorgung",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-ipw-26-energietarif",
+          "tariffName": "IPW-26 Energietarif",
+          "tariffType": "electricity",
+          "customerType": "Grundversorgung",
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-ipw-26-netztarif-ne7",
+          "tariffName": "IPW-26 Netztarif",
+          "tariffType": "grid",
+          "customerType": "Grundversorgung",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-ipg-a-26-energietarif",
+          "tariffName": "IPG-A-26 Energietarif",
+          "tariffType": "electricity",
+          "customerType": "Grundversorgung",
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-ipg-a-26-netztarif-ne7",
+          "tariffName": "IPG-A-26 Netztarif",
+          "tariffType": "grid",
+          "customerType": "Grundversorgung",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-ipg-l-26-energietarif",
+          "tariffName": "IPG-L-26 Energietarif ",
+          "tariffType": "electricity",
+          "customerType": "Grundversorgung",
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-ipg-l-26-netztarif-ne7",
+          "tariffName": "IPG-L-26 Netztarif ",
+          "tariffType": "grid",
+          "customerType": "Grundversorgung",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-ipg-b-26-energietarif",
+          "tariffName": "IPG-B-26 Energietarif  ",
+          "tariffType": "electricity",
+          "customerType": "Grundversorgung",
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-ipg-b-26-netztarif-ne7",
+          "tariffName": "IPG-B-26 Netztarif ",
+          "tariffType": "grid",
+          "customerType": "Grundversorgung",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        }
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 36,
+          "errors": 15,
           "summary": [
             {
               "path": "tariffs/*",
               "message": "must have required property 'customerVoltageLevel'",
-              "count": 15
-            },
-            {
-              "path": "tariffs/*/prices/energy/*/weekdays/*",
-              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
               "count": 10
             },
             {
               "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
               "message": "must be >= 10000",
               "count": 5
-            },
-            {
-              "path": "tariffs/*/prices/power/*/weekdays/*",
-              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 3
-            },
-            {
-              "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
-              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 3
             }
           ]
         },
@@ -128,50 +254,176 @@
       "year": 2027,
       "published": true,
       "online": true,
-      "repairs": [
-        {
-          "code": "minute_gap_closed",
-          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
-          "count": 80
-        }
-      ],
+      "repairs": [],
       "issues": [
         {
           "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
-      "excluded": [],
+      "excluded": [
+        {
+          "id": "electricity-ipn-27-energietarif",
+          "tariffName": "IPN-27 Energietarif",
+          "tariffType": "electricity",
+          "customerType": "Grundversorgung",
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-ipn-27-netztarif-ne7",
+          "tariffName": "IPN-27 Netztarif",
+          "tariffType": "grid",
+          "customerType": "Grundversorgung",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-ipw-27-energietarif",
+          "tariffName": "IPW-27 Energietarif",
+          "tariffType": "electricity",
+          "customerType": "Grundversorgung",
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-ipw-27-netztarif-ne7",
+          "tariffName": "IPW-27 Netztarif",
+          "tariffType": "grid",
+          "customerType": "Grundversorgung",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-ipg-a-27-energietarif",
+          "tariffName": "IPG-A-27 Energietarif",
+          "tariffType": "electricity",
+          "customerType": "Grundversorgung",
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-ipg-a-27-netztarif-ne7",
+          "tariffName": "IPG-A-27 Netztarif ",
+          "tariffType": "grid",
+          "customerType": "Grundversorgung",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-ipg-l-27-energietarif",
+          "tariffName": "IPG-L-27 Energietarif",
+          "tariffType": "electricity",
+          "customerType": "Grundversorgung",
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-ipg-l-27-netztarif-ne7",
+          "tariffName": "IPG-L-27 Netztarif ",
+          "tariffType": "grid",
+          "customerType": "Grundversorgung",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "electricity-ipg-b-27-energietarif",
+          "tariffName": "IPG-B-27 Energietarif ",
+          "tariffType": "electricity",
+          "customerType": "Grundversorgung",
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        },
+        {
+          "id": "grid-ipg-b-27-netztarif-ne7",
+          "tariffName": "IPG-B-27 Netztarif ",
+          "tariffType": "grid",
+          "customerType": "Grundversorgung",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "energy_time_gap"
+            }
+          ]
+        }
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 36,
+          "errors": 15,
           "summary": [
             {
               "path": "tariffs/*",
               "message": "must have required property 'customerVoltageLevel'",
-              "count": 15
-            },
-            {
-              "path": "tariffs/*/prices/energy/*/weekdays/*",
-              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
               "count": 10
             },
             {
               "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
               "message": "must be >= 10000",
               "count": 5
-            },
-            {
-              "path": "tariffs/*/prices/power/*/weekdays/*",
-              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 3
-            },
-            {
-              "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
-              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 3
             }
           ]
         },

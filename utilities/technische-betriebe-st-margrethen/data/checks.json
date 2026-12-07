@@ -4,7 +4,7 @@
   "slug": "technische-betriebe-st-margrethen",
   "summary": {
     "errors": 0,
-    "warnings": 1,
+    "warnings": 3,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -66,8 +66,27 @@
       "issues": [
         {
           "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "electricity"
+          },
+          "message": "no electricity tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
+        {
+          "severity": "warning",
           "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "no product is marked default: which product does a household get without choosing?",
+          "owner": "none"
         }
       ],
       "excluded": [
@@ -80,6 +99,18 @@
           "problems": [
             "[constant_with_several_prices] energy has 3 entries",
             "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ],
+          "issues": [
+            {
+              "code": "constant_with_several_prices",
+              "params": {
+                "field": "energy",
+                "count": 3
+              }
+            },
+            {
+              "code": "energy_time_overlap"
+            }
           ]
         }
       ],

@@ -4,7 +4,7 @@
   "slug": "romande-energie",
   "summary": {
     "errors": 0,
-    "warnings": 1,
+    "warnings": 0,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -91,13 +91,7 @@
       "published": true,
       "online": true,
       "repairs": [],
-      "issues": [
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
-        }
-      ],
+      "issues": [],
       "excluded": [
         {
           "id": "grid-double-ne7",
@@ -107,6 +101,14 @@
           "customerVoltageLevel": 7,
           "problems": [
             "[implausible_energy_price] 10.62 CHF/kWh: was it entered in Rappen?"
+          ],
+          "issues": [
+            {
+              "code": "implausible_energy_price",
+              "params": {
+                "price": 10.62
+              }
+            }
           ]
         },
         {
@@ -116,6 +118,14 @@
           "customerType": "ancien tarif plus applicable à de nouveaux clients ou à des changements",
           "problems": [
             "[implausible_energy_price] 16.22 CHF/kWh: was it entered in Rappen?"
+          ],
+          "issues": [
+            {
+              "code": "implausible_energy_price",
+              "params": {
+                "price": 16.22
+              }
+            }
           ]
         },
         {
@@ -125,6 +135,14 @@
           "customerType": "ancien tarif plus applicable à de nouveaux clients ou à des changements",
           "problems": [
             "[implausible_energy_price] 14.85 CHF/kWh: was it entered in Rappen?"
+          ],
+          "issues": [
+            {
+              "code": "implausible_energy_price",
+              "params": {
+                "price": 14.85
+              }
+            }
           ]
         },
         {
@@ -134,6 +152,14 @@
           "customerType": "ancien tarif plus applicable à de nouveaux clients ou à des changements",
           "problems": [
             "[implausible_energy_price] 14.3 CHF/kWh: was it entered in Rappen?"
+          ],
+          "issues": [
+            {
+              "code": "implausible_energy_price",
+              "params": {
+                "price": 14.3
+              }
+            }
           ]
         }
       ],
@@ -178,5 +204,22 @@
     }
   ],
   "days": [],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "year": 2027,
+      "default": true,
+      "missing": [
+        "metering"
+      ],
+      "dynamic": [],
+      "days": 0,
+      "incomplete": [],
+      "notes": [
+        "VD: 2 tariffs named Taxes cantonales et communales (regional-fees-taxes-cantonales-et-communales, regional-fees-taxes-cantonales-et-communales), usually variants of one fee: mark those a household does not pay with regionalFees.optional",
+        "grid-simple-ne7: reactive power is not included",
+        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+      ]
+    }
+  ]
 }
