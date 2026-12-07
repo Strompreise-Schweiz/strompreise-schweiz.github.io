@@ -7,7 +7,7 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "8.0.0",
+      "version": "8.1.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -19,7 +19,13 @@
         "sha256": "084ab97a8bc4e3dfe6bdc28856ca590c5dab9fbc19391d5920393b4d7f6a0d0a"
       }
     ],
-    "repairs": [],
+    "repairs": [
+      {
+        "code": "dynamic_url_scheme_added",
+        "detail": "added the missing https:// to prices.dynamic.url",
+        "count": 5
+      }
+    ],
     "corrections": []
   },
   "tariffs": [
@@ -1875,6 +1881,71 @@
       "id": "electricity-aew-ruckliefervergutung-wahltarif-abnahme-mit-hkn"
     },
     {
+      "tariffName": "AEW Rückliefervergütung (Wahltarif Abnahme ohne HKN)",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "dynamic",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "Vergütung nach Spotmarktpreis, zusätzlich wird für Anlagen bis 150 kW die Differenz zur gesetzlichen Minimalvergütung ausbezahlt, falls der quartalsweise Referenzmarktpreis unter dem entsprechenden Mindestvergütungssatz liegt.",
+      "customerType": "Rückvergütung für die Einspeisung in das Verteilnetz der AEW aus Anlagen mit einer Leistung von höchstens  3 MW oder höchstens 5000 MWh/a. gem. Gesetz",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "dynamic": {
+          "url": "https://www.aew.ch/pv"
+        }
+      },
+      "id": "electricity-aew-ruckliefervergutung-wahltarif-abnahme-ohne-hkn"
+    },
+    {
+      "tariffName": "AEW Classic Dynamic - Tarif E",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "dynamic",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "Arbeitspreise dynamisch, nur mit vorhandenem Smart-Meter exkl. Eigenverbrauchsgemeinschaften. Energie Management System (EMS) dringend empfohlen.",
+      "customerType": "Privat- und Gewerbekunden bis 50'000 kWh/a.",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "dynamic": {
+          "url": "https://www.aew.ch/dynamic"
+        }
+      },
+      "id": "electricity-aew-classic-dynamic-tarif-e"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "AEW Classic Dynamic - Tarif NN",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "dynamic",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "Arbeitspreise dynamisch, nur mit vorhandenem Smart-Meter exkl. Eigenverbrauchsgemeinschaften. Energie Management System (EMS) dringend empfohlen.",
+      "customerType": "Privat- und Gewerbekunden bis 50'000 kWh/a.",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "dynamic": {
+          "url": "https://www.aew.ch/dynamic"
+        }
+      },
+      "id": "grid-aew-classic-dynamic-tarif-nn-ne7"
+    },
+    {
       "tariffName": "AEW Classic Dynamic - Direkte Messung ",
       "tariffType": "metering",
       "standardBasegroup": false,
@@ -1944,6 +2015,51 @@
         ]
       },
       "id": "regional-fees-aew-classic-dynamic-tarif-abgaben"
+    },
+    {
+      "tariffName": "AEW Power Dynamic - Tarif E",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "dynamic",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "Arbeitspreise dynamisch, nur mit vorhandenem Smart-Meter exkl. Eigenverbrauchsgemeinschaften. Energie Management System (EMS) dringend empfohlen.",
+      "customerType": "Privat- oder Gewerbekunde mit einem Jahresverbrauch zwischen 50 000 und  100 000 kWh",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "dynamic": {
+          "url": "https://www.aew.ch/dynamic"
+        }
+      },
+      "id": "electricity-aew-power-dynamic-tarif-e"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "AEW Power Dynamic - Tarif NN ",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "dynamic",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "Arbeitspreise dynamisch, nur mit vorhandenem Smart-Meter exkl. Eigenverbrauchsgemeinschaften. Energie Management System (EMS) dringend empfohlen.",
+      "customerType": "Privat- oder Gewerbekunde mit einem Jahresverbrauch zwischen 50 000 und  100 000 kWh",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "dynamic": {
+          "url": "https://www.aew.ch/dynamic"
+        }
+      },
+      "id": "grid-aew-power-dynamic-tarif-nn-ne7"
     },
     {
       "tariffName": "AEW Power Dynamic - Direkte Messung ",

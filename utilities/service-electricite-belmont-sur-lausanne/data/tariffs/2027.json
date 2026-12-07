@@ -7,7 +7,7 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "8.0.0",
+      "version": "8.1.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -19,7 +19,13 @@
         "sha256": "d324a6925a5f28f1e32745f7ec487e0d25de7a7879a16386227bb4837c223ed3"
       }
     ],
-    "repairs": [],
+    "repairs": [
+      {
+        "code": "minute_gap_closed",
+        "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
+        "count": 12
+      }
+    ],
     "corrections": []
   },
   "tariffs": [
@@ -74,6 +80,401 @@
         }
       },
       "id": "grid-bt-simple-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "BT double",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "y compris Services systèmes, OIRH et coûts solidaires ",
+      "customerType": " ce profil s’adresse aux ménages ou professionnels qui ont la  possibilité de moduler leur consommation d’électricité en fonction des heures  pleines et des heures creuses (voir tableau). Il est également conseillé aux  ménages avec application thermique (pompe à chaleur, chauffage électrique,  chauffe-eau) ou possédant un appareil à forte consommation d’électricité qui  peut être enclenché durant les heures creuses.",
+      "prices": {
+        "base": {
+          "price": 3,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "22:00",
+            "to": "23:59",
+            "price": 0.0801,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "06:00",
+            "price": 0.0801,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "06:00",
+            "to": "22:00",
+            "price": 0.1393,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "refundStorage": {
+          "price": 0.1426,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-bt-double-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "BT Pro A",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "y compris Services systèmes, OIRH et coûts solidaires ",
+      "customerType": " ce profil, avec composante de puissance sur l’acheminement,  s’adresse aux clients dont le profil de consommation présente une faible durée  d’utilisation de la puissance (DUP *). Il s’applique lorsque la DUP est inférieure ou  égale à 3 000 heures par année.",
+      "prices": {
+        "base": {
+          "price": 3,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "22:00",
+            "to": "23:59",
+            "price": 0.0646,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "06:00",
+            "price": 0.0646,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "06:00",
+            "to": "22:00",
+            "price": 0.0787,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "power": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 6.72,
+            "priceUnit": "CHF/kW/M"
+          }
+        ],
+        "refundStorage": {
+          "price": 0.097,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-bt-pro-a-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "BT Pro B",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "y compris Services systèmes, OIRH et coûts solidaires ",
+      "customerType": "ce profil s’adresse aux ménages ou professionnels qui ont la  possibilité de moduler leur consommation d’électricité en fonction des heures  pleines et des heures creuses (voir tableau). Il est également conseillé aux  ménages avec application thermique (pompe à chaleur, chauffage électrique,  chauffe-eau) ou possédant un appareil à forte consommation d’électricité qui  peut être enclenché durant les heures creuses",
+      "prices": {
+        "base": {
+          "price": 3,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "22:00",
+            "to": "23:59",
+            "price": 0.0707,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "06:00",
+            "price": 0.0707,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "06:00",
+            "to": "22:00",
+            "price": 0.0899,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "power": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 13.11,
+            "priceUnit": "CHF/kW/M"
+          }
+        ],
+        "refundStorage": {
+          "price": 0.1065,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-bt-pro-b-ne7"
     },
     {
       "tariffName": "BT direct",
@@ -189,6 +590,430 @@
         ]
       },
       "id": "electricity-simple-energie-suisse"
+    },
+    {
+      "tariffName": "Double Energie Suisse",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "ce profil s’adresse aux ménages ou professionnels qui ont la  possibilité de moduler leur consommation d’électricité en fonction des heures  pleines et des heures creuses (voir tableau). Il est également conseillé aux  ménages avec application thermique (pompe à chaleur, chauffage électrique,  chauffe-eau) ou possédant un appareil à forte consommation d’électricité qui  peut être enclenché durant les heures creuses.",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "06:00",
+            "to": "22:00",
+            "price": 0.1749,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "22:00",
+            "to": "23:59",
+            "price": 0.1107,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "06:00",
+            "price": 0.1107,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      },
+      "id": "electricity-double-energie-suisse"
+    },
+    {
+      "tariffName": "Pro Energie Suisse",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Ce tarif est appliqué aux clients avec un tarif d'acheminement BT Pro A et BT Pro B",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "06:00",
+            "to": "22:00",
+            "price": 0.1624,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "22:00",
+            "to": "23:59",
+            "price": 0.1047,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "06:00",
+            "price": 0.1047,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      },
+      "id": "electricity-pro-energie-suisse"
+    },
+    {
+      "tariffName": "Double Energie Romande",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "ce profil s’adresse aux ménages ou professionnels qui ont la  possibilité de moduler leur consommation d’électricité en fonction des heures  pleines et des heures creuses (voir tableau). Il est également conseillé aux  ménages avec application thermique (pompe à chaleur, chauffage électrique,  chauffe-eau) ou possédant un appareil à forte consommation d’électricité qui  peut être enclenché durant les heures creuses.",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "06:00",
+            "to": "22:00",
+            "price": 0.1899,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "22:00",
+            "to": "23:59",
+            "price": 0.1257,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "06:00",
+            "price": 0.1257,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      },
+      "id": "electricity-double-energie-romande"
+    },
+    {
+      "tariffName": "Pro Energie Romande",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Ce tarif est appliqué aux clients avec un tarif d'acheminement BT Pro A et BT Pro B",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "06:00",
+            "to": "22:00",
+            "price": 0.1774,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "22:00",
+            "to": "23:59",
+            "price": 0.1197,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "06:00",
+            "price": 0.1197,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      },
+      "id": "electricity-pro-energie-romande"
     }
   ],
   "products": []

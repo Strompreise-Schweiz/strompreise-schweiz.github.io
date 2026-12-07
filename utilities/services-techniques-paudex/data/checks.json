@@ -90,7 +90,13 @@
       "year": 2026,
       "published": true,
       "online": true,
-      "repairs": [],
+      "repairs": [
+        {
+          "code": "minute_gap_closed",
+          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
+          "count": 12
+        }
+      ],
       "issues": [
         {
           "severity": "warning",
@@ -117,108 +123,36 @@
           "owner": "none"
         }
       ],
-      "excluded": [
-        {
-          "id": "electricity-nature-energie-duo-2026-20c6e8",
-          "tariffName": "Nature_Energie_Duo_2026",
-          "tariffType": "electricity",
-          "customerType": "Particuliers DT",
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-nature-energie-duo-2026-7130d0",
-          "tariffName": "Nature+_Energie_Duo_2026",
-          "tariffType": "electricity",
-          "customerType": "Particuliers DT+",
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-nature-energie-pro-2026-e754f2",
-          "tariffName": "Nature_Energie_Pro 2026",
-          "tariffType": "electricity",
-          "customerType": "Professionnels",
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-nature-energie-pro-2026-4c712d",
-          "tariffName": "Nature+_Energie_Pro 2026",
-          "tariffType": "electricity",
-          "customerType": "Professionnels+",
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-reseau-duo-2026-ne7",
-          "tariffName": "Réseau_Duo 2026",
-          "tariffType": "grid",
-          "customerType": "Particuliers DT, Particuliers DT+",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-reseau-pro-2026-ne7",
-          "tariffName": "Réseau_Pro 2026",
-          "tariffType": "grid",
-          "customerType": "Professionnels, Professionnels+",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        }
-      ],
+      "excluded": [],
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 8,
+          "errors": 21,
           "summary": [
             {
               "path": "tariffs/*",
               "message": "must have required property 'customerVoltageLevel'",
+              "count": 10
+            },
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
               "count": 6
             },
             {
               "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
               "message": "must be >= 10000",
               "count": 2
+            },
+            {
+              "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 2
+            },
+            {
+              "path": "tariffs/*/prices/power/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 1
             }
           ]
         },
@@ -233,7 +167,13 @@
       "year": 2027,
       "published": true,
       "online": true,
-      "repairs": [],
+      "repairs": [
+        {
+          "code": "minute_gap_closed",
+          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
+          "count": 12
+        }
+      ],
       "issues": [
         {
           "severity": "warning",
@@ -260,108 +200,36 @@
           "owner": "none"
         }
       ],
-      "excluded": [
-        {
-          "id": "electricity-nature-energie-duo-2027-20c6e8",
-          "tariffName": "Nature_Energie_Duo_2027",
-          "tariffType": "electricity",
-          "customerType": "Particuliers DT",
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-nature-energie-duo-2027-7130d0",
-          "tariffName": "Nature+_Energie_Duo_2027",
-          "tariffType": "electricity",
-          "customerType": "Particuliers DT+",
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-nature-energie-pro-2027-e754f2",
-          "tariffName": "Nature_Energie_Pro 2027",
-          "tariffType": "electricity",
-          "customerType": "Professionnels",
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-nature-energie-pro-2027-4c712d",
-          "tariffName": "Nature+_Energie_Pro 2027",
-          "tariffType": "electricity",
-          "customerType": "Professionnels+",
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-reseau-duo-2027-ne7",
-          "tariffName": "Réseau_Duo 2027",
-          "tariffType": "grid",
-          "customerType": "Particuliers DT, Particuliers DT+",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-reseau-pro-2027-ne7",
-          "tariffName": "Réseau_Pro 2027",
-          "tariffType": "grid",
-          "customerType": "Professionnels, Professionnels+",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        }
-      ],
+      "excluded": [],
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 5,
+          "errors": 18,
           "summary": [
             {
               "path": "tariffs/*",
               "message": "must have required property 'customerVoltageLevel'",
-              "count": 3
+              "count": 7
+            },
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 6
             },
             {
               "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
               "message": "must be >= 10000",
               "count": 2
+            },
+            {
+              "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 2
+            },
+            {
+              "path": "tariffs/*/prices/power/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 1
             }
           ]
         },

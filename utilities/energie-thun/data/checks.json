@@ -4,7 +4,7 @@
   "slug": "energie-thun",
   "summary": {
     "errors": 0,
-    "warnings": 3,
+    "warnings": 4,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -75,8 +75,32 @@
       "year": 2026,
       "published": true,
       "online": true,
-      "repairs": [],
+      "repairs": [
+        {
+          "code": "minute_gap_closed",
+          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
+          "count": 109
+        }
+      ],
       "issues": [
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "electricity"
+          },
+          "message": "no electricity tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
         {
           "severity": "warning",
           "code": "no_default_product",
@@ -84,165 +108,31 @@
           "owner": "none"
         }
       ],
-      "excluded": [
-        {
-          "id": "electricity-grundpfuus",
-          "tariffName": "GRUNDPFUUS",
-          "tariffType": "electricity",
-          "customerType": "Haushalt, Gewerbe von über 50'000 kWh, Gewerbe Effizienz, Gewerbe mit sehr unregelmässigem Energiebezug, Gewerbe NE 5, Gewerbe NE 5 Effizienz, Gewerbe NE 5 mit Leistungsbeschränkung, Gewerbe NE 5 mit sehr unregelmässigem Energiebezug",
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-thunpfuus",
-          "tariffName": "THUNPFUUS",
-          "tariffType": "electricity",
-          "customerType": "Haushalt, Gewerbe von über 50'000 kWh, Gewerbe Effizienz, Gewerbe mit sehr unregelmässigem Energiebezug, Gewerbe NE 5, Gewerbe NE 5 Effizienz, Gewerbe NE 5 mit Leistungsbeschränkung, Gewerbe NE 5 mit sehr unregelmässigem Energiebezug",
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-netznutzung-haushalt-ne7",
-          "tariffName": "Netznutzung Haushalt",
-          "tariffType": "grid",
-          "customerType": "Haushalt",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-netznutzung-gewerbe-von-uber-50-000-kwh-ne7",
-          "tariffName": "Netznutzung Gewerbe von über 50'000 kWh",
-          "tariffType": "grid",
-          "customerType": "Gewerbe von über 50'000 kWh",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-netznutzung-gewerbe-effizienz-ne7",
-          "tariffName": "Netznutzung Gewerbe Effizienz",
-          "tariffType": "grid",
-          "customerType": "Gewerbe Effizienz",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-netznutzung-gewerbe-mit-sehr-unregelmassigem-energiebezug-ne7",
-          "tariffName": "Netznutzung Gewerbe mit sehr unregelmässigem Energiebezug",
-          "tariffType": "grid",
-          "customerType": "Gewerbe mit sehr unregelmässigem Energiebezug",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-netznutzung-gewerbe-ne-5-ne7",
-          "tariffName": "Netznutzung Gewerbe NE 5",
-          "tariffType": "grid",
-          "customerType": "Gewerbe NE 5",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-netznutzung-gewerbe-ne-5-effizienz-ne7",
-          "tariffName": "Netznutzung Gewerbe NE 5 Effizienz",
-          "tariffType": "grid",
-          "customerType": "Gewerbe NE 5 Effizienz",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-netznutzung-gewerbe-ne-5-mit-leistungsbeschrankung-ne7",
-          "tariffName": "Netznutzung Gewerbe NE 5 mit Leistungsbeschränkung",
-          "tariffType": "grid",
-          "customerType": "Gewerbe NE 5 mit Leistungsbeschränkung",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-netznutzung-gewerbe-ne5-mit-sehr-unregelmassigem-energiebezu-ne5",
-          "tariffName": "Netznutzung Gewerbe NE5 mit sehr unregelmässigem Energiebezug",
-          "tariffType": "grid",
-          "customerType": "Gewerbe NE5 mit sehr unregelmässigem Energiebezug",
-          "customerVoltageLevel": 5,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        }
-      ],
+      "excluded": [],
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 5,
+          "errors": 69,
           "summary": [
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 30
+            },
+            {
+              "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 21
+            },
+            {
+              "path": "tariffs/*/prices/power/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 11
+            },
             {
               "path": "tariffs/*",
               "message": "must have required property 'customerVoltageLevel'",
-              "count": 4
+              "count": 6
             },
             {
               "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
@@ -262,7 +152,13 @@
       "year": 2027,
       "published": true,
       "online": true,
-      "repairs": [],
+      "repairs": [
+        {
+          "code": "minute_gap_closed",
+          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
+          "count": 109
+        }
+      ],
       "issues": [
         {
           "severity": "warning",
@@ -271,88 +167,9 @@
           "message": "no entry in prices of config/source.json has the url https://portal.dynamische-stromtarife.ch/docs/apiv2",
           "owner": "project",
           "tariffName": "Netznutzung Haushalt dynamisch"
-        },
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?",
-          "owner": "none"
         }
       ],
       "excluded": [
-        {
-          "id": "electricity-grundpfuus",
-          "tariffName": "GRUNDPFUUS",
-          "tariffType": "electricity",
-          "customerType": "Haushalt, Gewerbe von über 50'000 kWh, Gewerbe Effizienz, Gewerbe mit unregelmässigem Energiebezug, Gewerbe NE 5, Gewerbe NE 5 Effizienz, Gewerbe NE 5 mit Leistungsbeschränkung, Gewerbe NE 5 mit unregelmässigem Energiebezug",
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-thunpfuus",
-          "tariffName": "THUNPFUUS",
-          "tariffType": "electricity",
-          "customerType": "Haushalt, Gewerbe von über 50'000 kWh, Gewerbe Effizienz, Gewerbe mit unregelmässigem Energiebezug, Gewerbe NE 5, Gewerbe NE 5 Effizienz, Gewerbe NE 5 mit Leistungsbeschränkung, Gewerbe NE 5 mit unregelmässigem Energiebezug",
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-netznutzung-haushalt-ne7",
-          "tariffName": "Netznutzung Haushalt",
-          "tariffType": "grid",
-          "customerType": "Haushalt",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-netznutzung-gewerbe-von-uber-50-000-kwh-ne7",
-          "tariffName": "Netznutzung Gewerbe von über 50'000 kWh",
-          "tariffType": "grid",
-          "customerType": "Gewerbe von über 50'000 kWh",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-netznutzung-gewerbe-effizienz-ne7",
-          "tariffName": "Netznutzung Gewerbe Effizienz",
-          "tariffType": "grid",
-          "customerType": "Gewerbe Effizienz",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
         {
           "id": "grid-netznutzung-gewerbe-mit-unregelmassigem-energiebezug-ne7",
           "tariffName": "Netznutzung Gewerbe mit unregelmässigem Energiebezug",
@@ -360,75 +177,11 @@
           "customerType": "Gewerbe mit unregelmässigem Energiebezug",
           "customerVoltageLevel": 7,
           "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo",
             "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
           ],
           "issues": [
             {
-              "code": "energy_time_gap"
-            },
-            {
               "code": "energy_time_overlap"
-            }
-          ]
-        },
-        {
-          "id": "grid-netznutzung-gewerbe-ne-5-ne7",
-          "tariffName": "Netznutzung Gewerbe NE 5",
-          "tariffType": "grid",
-          "customerType": "Gewerbe NE 5",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-netznutzung-gewerbe-ne-5-effizienz-ne7",
-          "tariffName": "Netznutzung Gewerbe NE 5 Effizienz",
-          "tariffType": "grid",
-          "customerType": "Gewerbe NE 5 Effizienz",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-netznutzung-gewerbe-ne-5-mit-leistungsbeschrankung-ne7",
-          "tariffName": "Netznutzung Gewerbe NE 5 mit Leistungsbeschränkung",
-          "tariffType": "grid",
-          "customerType": "Gewerbe NE 5 mit Leistungsbeschränkung",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-netznutzung-gewerbe-ne5-mit-unregelmassigem-energiebezug-ne5",
-          "tariffName": "Netznutzung Gewerbe NE5 mit unregelmässigem Energiebezug",
-          "tariffType": "grid",
-          "customerType": "Gewerbe NE5 mit unregelmässigem Energiebezug",
-          "customerVoltageLevel": 5,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
             }
           ]
         }
@@ -436,12 +189,27 @@
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 6,
+          "errors": 95,
           "summary": [
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 45
+            },
+            {
+              "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 30
+            },
+            {
+              "path": "tariffs/*/prices/power/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 12
+            },
             {
               "path": "tariffs/*",
               "message": "must have required property 'customerVoltageLevel'",
-              "count": 5
+              "count": 7
             },
             {
               "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
@@ -459,5 +227,21 @@
     }
   ],
   "days": [],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "year": 2027,
+      "default": true,
+      "missing": [
+        "metering"
+      ],
+      "dynamic": [],
+      "days": 0,
+      "incomplete": [],
+      "notes": [
+        "BE: 4 tariffs named Abgaben (regional-fees-abgaben, regional-fees-abgaben, regional-fees-abgaben, regional-fees-abgaben), usually variants of one fee: mark those a household does not pay with regionalFees.optional",
+        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+      ]
+    }
+  ]
 }

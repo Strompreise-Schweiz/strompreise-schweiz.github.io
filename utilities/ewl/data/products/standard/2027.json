@@ -1,0 +1,235 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/product/v1.schema.json",
+  "id": "standard",
+  "name": "ewl Naturstrom CH <50 MWh + ewl NetzFlex",
+  "year": 2027,
+  "default": true,
+  "dsoName": "ewl Kabelnetz AG",
+  "dsoNumber": 10150012345,
+  "pricesExcludeVat": true,
+  "total": {
+    "fixed": {
+      "electricity": [{"unit": "CHF_m", "value": 0}],
+      "grid": [{"unit": "CHF_m", "value": 0}],
+      "total": [{"unit": "CHF_m", "value": 0}]
+    },
+    "windows": [
+      {
+        "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+        "from": "00:00",
+        "to": "06:00",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.0875}],
+        "grid": [{"unit": "CHF_kWh", "value": 0.0985}],
+        "total": [{"unit": "CHF_kWh", "value": 0.186}]
+      },
+      {
+        "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+        "from": "06:00",
+        "to": "22:00",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.0875}],
+        "grid": [{"unit": "CHF_kWh", "value": 0.134}],
+        "total": [{"unit": "CHF_kWh", "value": 0.2215}]
+      },
+      {
+        "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+        "from": "22:00",
+        "to": "23:59",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.0875}],
+        "grid": [{"unit": "CHF_kWh", "value": 0.0985}],
+        "total": [{"unit": "CHF_kWh", "value": 0.186}]
+      }
+    ],
+    "dynamic": []
+  },
+  "missing": ["metering"],
+  "regionalFees": {
+    "tariffs": [
+      "regional-fees-abgaben-stadt-luzern",
+      "regional-fees-abgaben-schwarzenberg",
+      "regional-fees-abgabe-stadt-kriens",
+      "regional-fees-abgabe-stadt-kriens-ne5",
+      "regional-fees-abgabe-malters",
+      "regional-fees-abgabe-malters-ne5"
+    ],
+    "cantons": [],
+    "municipalities": [
+      {
+        "number": 1059,
+        "name": "Kriens",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgabe-stadt-kriens",
+            "name": "Abgabe Stadt Kriens",
+            "tariffComment": "Es wird eine 10% Abgaben auf NE7 erhoben und eine 7.5% Abgaben auf NE5 erhoben",
+            "comment": "Die Höhe der Abgabe ist ein %-Satz der Netznutzung (exkl. Netzzuschlag). Schätzung basierend auf ElCom-Lastprofil H4 (NE7), auf Basis von ewl NetzFlex (HT 10.55/NT 7.00 Rp.), 10%.",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0104}]
+          },
+          {
+            "tariff": "regional-fees-abgabe-stadt-kriens-ne5",
+            "name": "Abgabe Stadt Kriens NE5",
+            "comment": "7.5% der Netznutzung (exkl. Netzzuschlag). Schätzung basierend auf ElCom-Lastprofil C5 (NE5-indirect, HT-Anteil 75.60%), auf Basis von ewl NetzLeistung NE5 (HT 2.65/NT 1.50 Rp.).",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0022}]
+          }
+        ]
+      },
+      {
+        "number": 1061,
+        "name": "Luzern",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgaben-stadt-luzern",
+            "name": "Abgaben Stadt Luzern",
+            "comment": "Konzession & Klimarappen Stadt Luzern",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.021}]
+          }
+        ]
+      },
+      {
+        "number": 1063,
+        "name": "Malters",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgabe-malters",
+            "name": "Abgabe Malters",
+            "comment": "10% der Netznutzung (exkl. Netzzuschlag), kein Klimarappen. Schätzung basierend auf ElCom-Lastprofil H4 (NE7), auf Basis von ewl NetzFlex (HT 10.55/NT 7.00 Rp.).",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0104}]
+          },
+          {
+            "tariff": "regional-fees-abgabe-malters-ne5",
+            "name": "Abgabe Malters NE5",
+            "comment": "7.5% der Netznutzung (exkl. Netzzuschlag). Schätzung basierend auf ElCom-Lastprofil C5 (NE5-indirect, HT-Anteil 75.60%), auf Basis von ewl NetzLeistung NE5 (HT 2.65/NT 1.50 Rp.).",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.0022}]
+          }
+        ]
+      },
+      {
+        "number": 1066,
+        "name": "Schwarzenberg",
+        "entries": [
+          {
+            "tariff": "regional-fees-abgaben-schwarzenberg",
+            "name": "Abgaben Schwarzenberg",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
+          }
+        ]
+      }
+    ]
+  },
+  "components": {
+    "electricity": {
+      "basis": "standardBasegroup",
+      "tariff": {
+        "tariffName": "ewl Naturstrom CH <50 MWh",
+        "tariffType": "electricity",
+        "standardBasegroup": true,
+        "tariffForm": "constant",
+        "startDate": "2027-01-01",
+        "endDate": "2027-12-31",
+        "comment": "",
+        "customerType": "<50MWh",
+        "prices": {
+          "base": {"price": 0, "priceUnit": "CHF/M"},
+          "energy": [
+            {
+              "from": "00:00",
+              "to": "00:00",
+              "price": 0.0875,
+              "priceUnit": "CHF/kWh",
+              "months": [],
+              "weekdays": []
+            }
+          ]
+        },
+        "id": "electricity-ewl-naturstrom-ch-50-mwh"
+      }
+    },
+    "grid": {
+      "basis": "standardBasegroup",
+      "tariff": {
+        "customerVoltageLevel": 7,
+        "tariffName": "ewl NetzFlex",
+        "tariffType": "grid",
+        "standardBasegroup": true,
+        "tariffForm": "multilevel",
+        "startDate": "2027-01-01",
+        "endDate": "2027-12-31",
+        "comment": "",
+        "customerType": "Haushalt mit Anteil Nachtstrom > 10%",
+        "prices": {
+          "base": {"price": 0, "priceUnit": "CHF/M"},
+          "energy": [
+            {
+              "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+              "from": "06:00",
+              "to": "22:00",
+              "price": 0.134,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+              "from": "00:00",
+              "to": "06:00",
+              "price": 0.0985,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+              "from": "22:00",
+              "to": "23:59",
+              "price": 0.0985,
+              "priceUnit": "CHF/kWh"
+            }
+          ],
+          "refundStorage": {"price": 0.1222, "priceUnit": "CHF/kWh"}
+        },
+        "id": "grid-ewl-netzflex-ne7"
+      }
+    },
+    "metering": {
+      "basis": "choice",
+      "options": [
+        {
+          "id": "metering-ne7-direkte-messung",
+          "tariffName": "NE7-direkte Messung",
+          "fixed": [{"unit": "CHF_m", "value": 7.7}]
+        },
+        {
+          "id": "metering-ne7-indirekte-messung",
+          "tariffName": "NE7-indirekte Messung",
+          "fixed": [{"unit": "CHF_m", "value": 14.5}]
+        },
+        {
+          "id": "metering-ne5-messung",
+          "tariffName": "NE5-Messung",
+          "fixed": [{"unit": "CHF_m", "value": 40.5}]
+        }
+      ]
+    }
+  },
+  "_meta": {
+    "schemaVersion": "5.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "8.1.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "tariffs": "tariffs/2027.json",
+    "days": null,
+    "notes": [
+      "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+    ]
+  }
+}

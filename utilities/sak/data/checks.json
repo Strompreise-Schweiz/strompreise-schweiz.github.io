@@ -4,7 +4,7 @@
   "slug": "sak",
   "summary": {
     "errors": 0,
-    "warnings": 2,
+    "warnings": 0,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -85,61 +85,15 @@
       "year": 2026,
       "published": true,
       "online": true,
-      "repairs": [],
-      "issues": [
+      "repairs": [
         {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?",
-          "owner": "none"
+          "code": "minute_gap_closed",
+          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
+          "count": 80
         }
       ],
+      "issues": [],
       "excluded": [
-        {
-          "id": "grid-spn50-2026-ne3",
-          "tariffName": "SPN50 - 2026",
-          "tariffType": "grid",
-          "customerType": "Endkunden Netzebene 3",
-          "customerVoltageLevel": 3,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-spn20a-2026-ne5",
-          "tariffName": "SPN20a - 2026",
-          "tariffType": "grid",
-          "customerType": "Endkunden Netzebene 5b mit Benutzungsdauer kleiner 3'000h",
-          "customerVoltageLevel": 5,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-spn20b-2026-ne5",
-          "tariffName": "SPN20b - 2026",
-          "tariffType": "grid",
-          "customerType": "Endkunden Netzebene 5b mit Benutzungsdauer grösser 3'000h",
-          "customerVoltageLevel": 5,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
         {
           "id": "grid-spn400a-2026-ne7",
           "tariffName": "SPN400a - 2026",
@@ -147,30 +101,11 @@
           "customerType": "Privat- und Gewerbekunden zwischen 50'000 und 100'000 kWh mit Benutzungsdauer kleiner 3'000h",
           "customerVoltageLevel": 7,
           "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo",
             "[energy_time_overlap] several prices for parts of 24 month/weekday pairs, e.g. Jan/Sa"
           ],
           "issues": [
             {
-              "code": "energy_time_gap"
-            },
-            {
               "code": "energy_time_overlap"
-            }
-          ]
-        },
-        {
-          "id": "grid-spn400b-2026-ne7",
-          "tariffName": "SPN400b - 2026",
-          "tariffType": "grid",
-          "customerType": "Privat- und Gewerbekunden zwischen 50'000 und 100'000 kWh mit Benutzungsdauer grösser 3'000h",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
             }
           ]
         },
@@ -190,163 +125,17 @@
           ]
         },
         {
-          "id": "grid-spn400pb-2026-ne7",
-          "tariffName": "SPN400Pb - 2026",
-          "tariffType": "grid",
-          "customerType": "Gewerbe- und Industriekunden zwischen 100'000 und 500'000 kWh mit Benutzungsdauer grösser 3'000h",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-spn400ppa-2026-ne7",
-          "tariffName": "SPN400PPa - 2026",
-          "tariffType": "grid",
-          "customerType": "Industriekunden ab 500'000 kWh mit Benutzungsdauer kleiner 3'000h",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
           "id": "grid-spn400ppb-2026-ne7",
           "tariffName": "SPN400PPb - 2026",
           "tariffType": "grid",
           "customerType": "Industriekunden ab 500'000 kWh mit Benutzungsdauer kleiner 3'000h",
           "customerVoltageLevel": 7,
           "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo",
             "[energy_time_overlap] several prices for parts of 24 month/weekday pairs, e.g. Jan/Sa"
           ],
           "issues": [
             {
-              "code": "energy_time_gap"
-            },
-            {
               "code": "energy_time_overlap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-premium-naturstrom-star-2026",
-          "tariffName": "Premium Naturstrom Star - 2026",
-          "tariffType": "electricity",
-          "customerType": "Jährlicher Bezug bis 50'000 kWh",
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-premium-naturstrom-basic-2026",
-          "tariffName": "Premium Naturstrom Basic - 2026",
-          "tariffType": "electricity",
-          "customerType": "Jährlicher Bezug bis 50'000 kWh",
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-premium-naturstrom-graustrom-2026",
-          "tariffName": "Premium Naturstrom Graustrom - 2026",
-          "tariffType": "electricity",
-          "customerType": "Jährlicher Bezug bis 50'000 kWh",
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-comfort-naturstrom-star-2026",
-          "tariffName": "Comfort Naturstrom Star - 2026",
-          "tariffType": "electricity",
-          "customerType": "Jährlicher Bezug bis 50'000 kWh und steuerbare Lieferanteile",
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-comfort-naturstrom-basic-2026",
-          "tariffName": "Comfort Naturstrom Basic - 2026",
-          "tariffType": "electricity",
-          "customerType": "Jährlicher Bezug bis 50'000 kWh und steuerbare Lieferanteile",
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-comfort-naturstrom-graustrom-2026",
-          "tariffName": "Comfort Naturstrom Graustrom - 2026",
-          "tariffType": "electricity",
-          "customerType": "Jährlicher Bezug bis 50'000 kWh und steuerbare Lieferanteile",
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-expert-naturstrom-star-2026",
-          "tariffName": "Expert Naturstrom Star - 2026",
-          "tariffType": "electricity",
-          "customerType": "Jährlicher Bezug mehr als 50'000 kWh",
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-expert-graustrom-2026",
-          "tariffName": "Expert Graustrom - 2026",
-          "tariffType": "electricity",
-          "customerType": "Jährlicher Bezug mehr als 50'000 kWh",
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
             }
           ]
         },
@@ -356,29 +145,11 @@
           "tariffType": "electricity",
           "customerType": "Jährlicher Bezug zwischen 100'000 kWh und 1'000'000 kWh",
           "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo",
             "[energy_time_overlap] several prices for parts of 12 month/weekday pairs, e.g. Apr/Sa"
           ],
           "issues": [
             {
-              "code": "energy_time_gap"
-            },
-            {
               "code": "energy_time_overlap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-expert-naturstrom-basic-2026",
-          "tariffName": "Expert Naturstrom Basic - 2026",
-          "tariffType": "electricity",
-          "customerType": "Jährlicher Bezug mehr als 50'000 kWh",
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
             }
           ]
         }
@@ -386,7 +157,7 @@
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 52,
+          "errors": 85,
           "summary": [
             {
               "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
@@ -396,7 +167,22 @@
             {
               "path": "tariffs/*",
               "message": "must have required property 'customerVoltageLevel'",
-              "count": 14
+              "count": 23
+            },
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 15
+            },
+            {
+              "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 6
+            },
+            {
+              "path": "tariffs/*/prices/power/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 3
             }
           ]
         },
@@ -411,61 +197,15 @@
       "year": 2027,
       "published": true,
       "online": true,
-      "repairs": [],
-      "issues": [
+      "repairs": [
         {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?",
-          "owner": "none"
+          "code": "minute_gap_closed",
+          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
+          "count": 80
         }
       ],
+      "issues": [],
       "excluded": [
-        {
-          "id": "grid-spn50-2027-ne3",
-          "tariffName": "SPN50 - 2027",
-          "tariffType": "grid",
-          "customerType": "Endkunden Netzebene 3",
-          "customerVoltageLevel": 3,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-spn20a-2027-ne5",
-          "tariffName": "SPN20a - 2027",
-          "tariffType": "grid",
-          "customerType": "Endkunden Netzebene 5b mit Benutzungsdauer kleiner 3'000h",
-          "customerVoltageLevel": 5,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-spn20b-2027-ne5",
-          "tariffName": "SPN20b - 2027",
-          "tariffType": "grid",
-          "customerType": "Endkunden Netzebene 5b mit Benutzungsdauer grösser 3'000h",
-          "customerVoltageLevel": 5,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
         {
           "id": "grid-spn400a-2027-ne7",
           "tariffName": "SPN400a - 2027",
@@ -473,30 +213,11 @@
           "customerType": "Privat- und Gewerbekunden zwischen 50'000 und 100'000 kWh mit Benutzungsdauer kleiner 3'000h",
           "customerVoltageLevel": 7,
           "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo",
             "[energy_time_overlap] several prices for parts of 24 month/weekday pairs, e.g. Jan/Sa"
           ],
           "issues": [
             {
-              "code": "energy_time_gap"
-            },
-            {
               "code": "energy_time_overlap"
-            }
-          ]
-        },
-        {
-          "id": "grid-spn400b-2027-ne7",
-          "tariffName": "SPN400b - 2027",
-          "tariffType": "grid",
-          "customerType": "Privat- und Gewerbekunden zwischen 50'000 und 100'000 kWh mit Benutzungsdauer grösser 3'000h",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
             }
           ]
         },
@@ -516,163 +237,17 @@
           ]
         },
         {
-          "id": "grid-spn400pb-2027-ne7",
-          "tariffName": "SPN400Pb - 2027",
-          "tariffType": "grid",
-          "customerType": "Gewerbe- und Industriekunden zwischen 100'000 und 500'000 kWh mit Benutzungsdauer grösser 3'000h",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-spn400ppa-2027-ne7",
-          "tariffName": "SPN400PPa - 2027",
-          "tariffType": "grid",
-          "customerType": "Industriekunden ab 500'000 kWh mit Benutzungsdauer kleiner 3'000h",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
           "id": "grid-spn400ppb-2027-ne7",
           "tariffName": "SPN400PPb - 2027",
           "tariffType": "grid",
           "customerType": "Industriekunden ab 500'000 kWh mit Benutzungsdauer kleiner 3'000h",
           "customerVoltageLevel": 7,
           "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo",
             "[energy_time_overlap] several prices for parts of 24 month/weekday pairs, e.g. Jan/Sa"
           ],
           "issues": [
             {
-              "code": "energy_time_gap"
-            },
-            {
               "code": "energy_time_overlap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-premium-naturstrom-star-2027",
-          "tariffName": "Premium Naturstrom Star - 2027",
-          "tariffType": "electricity",
-          "customerType": "Jährlicher Bezug bis 50'000 kWh",
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-premium-naturstrom-basic-2027",
-          "tariffName": "Premium Naturstrom Basic - 2027",
-          "tariffType": "electricity",
-          "customerType": "Jährlicher Bezug bis 50'000 kWh",
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-premium-naturstrom-graustrom-2027",
-          "tariffName": "Premium Naturstrom Graustrom - 2027",
-          "tariffType": "electricity",
-          "customerType": "Jährlicher Bezug bis 50'000 kWh",
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-comfort-naturstrom-star-2027",
-          "tariffName": "Comfort Naturstrom Star - 2027",
-          "tariffType": "electricity",
-          "customerType": "Jährlicher Bezug bis 50'000 kWh und steuerbare Lieferanteile",
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-comfort-naturstrom-basic-2027",
-          "tariffName": "Comfort Naturstrom Basic - 2027",
-          "tariffType": "electricity",
-          "customerType": "Jährlicher Bezug bis 50'000 kWh und steuerbare Lieferanteile",
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-comfort-naturstrom-graustrom-2027",
-          "tariffName": "Comfort Naturstrom Graustrom - 2027",
-          "tariffType": "electricity",
-          "customerType": "Jährlicher Bezug bis 50'000 kWh und steuerbare Lieferanteile",
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-expert-naturstrom-star-2027",
-          "tariffName": "Expert Naturstrom Star - 2027",
-          "tariffType": "electricity",
-          "customerType": "Jährlicher Bezug mehr als 50'000 kWh",
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-expert-graustrom-2027",
-          "tariffName": "Expert Graustrom - 2027",
-          "tariffType": "electricity",
-          "customerType": "Jährlicher Bezug mehr als 50'000 kWh",
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
             }
           ]
         },
@@ -682,13 +257,9 @@
           "tariffType": "electricity",
           "customerType": "Jährlicher Bezug zwischen 100'000 kWh und 1'000'000 kWh",
           "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo",
             "[energy_time_overlap] several prices for parts of 12 month/weekday pairs, e.g. Apr/Sa"
           ],
           "issues": [
-            {
-              "code": "energy_time_gap"
-            },
             {
               "code": "energy_time_overlap"
             }
@@ -700,13 +271,9 @@
           "tariffType": "electricity",
           "customerType": "Jährlicher Bezug mehr als 50'000 kWh",
           "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo",
             "[energy_time_overlap] several prices for parts of 24 month/weekday pairs, e.g. Jan/Sa"
           ],
           "issues": [
-            {
-              "code": "energy_time_gap"
-            },
             {
               "code": "energy_time_overlap"
             }
@@ -716,7 +283,7 @@
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 52,
+          "errors": 83,
           "summary": [
             {
               "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
@@ -726,7 +293,22 @@
             {
               "path": "tariffs/*",
               "message": "must have required property 'customerVoltageLevel'",
+              "count": 22
+            },
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
               "count": 14
+            },
+            {
+              "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 6
+            },
+            {
+              "path": "tariffs/*/prices/power/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 3
             }
           ]
         },
@@ -739,5 +321,36 @@
     }
   ],
   "days": [],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "year": 2026,
+      "default": true,
+      "missing": [
+        "metering"
+      ],
+      "dynamic": [],
+      "days": 0,
+      "incomplete": [],
+      "notes": [
+        "grid-sbn400-2026-ne7: reactive power is not included",
+        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+      ]
+    },
+    {
+      "id": "standard",
+      "year": 2027,
+      "default": true,
+      "missing": [
+        "metering"
+      ],
+      "dynamic": [],
+      "days": 0,
+      "incomplete": [],
+      "notes": [
+        "grid-sbn400-2027-ne7: reactive power is not included",
+        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+      ]
+    }
+  ]
 }

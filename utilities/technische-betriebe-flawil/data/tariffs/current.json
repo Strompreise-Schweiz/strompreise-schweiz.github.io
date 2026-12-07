@@ -7,7 +7,7 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "8.0.0",
+      "version": "8.1.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2026,
@@ -16,7 +16,7 @@
       {
         "name": "tariffs-2026-2027",
         "url": "https://www.tbflawil.ch/tarifkommunikation/2027_tariffs.json",
-        "sha256": "895e706131b38f9dd25bb07a7fa003693be8f2f645a73753fe79922ad09c98f1"
+        "sha256": "90a0c45cbacea7bd30e4f27e25d85948d7403cf7388234904a1e02d2c526228f"
       }
     ],
     "repairs": [],
@@ -24,7 +24,135 @@
   },
   "tariffs": [
     {
-      "tariffName": "TBF HaushaltPlus Energietarif",
+      "tariffName": "TBF Haushalt Standard Energietarif",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Haushalt",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.124,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "07:00",
+            "to": "19:00",
+            "price": 0.141,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Sa",
+              "Su"
+            ],
+            "from": "07:00",
+            "to": "19:00",
+            "price": 0.124,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "19:00",
+            "to": "23:59",
+            "price": 0.124,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      },
+      "id": "electricity-tbf-haushalt-standard-energietarif"
+    },
+    {
+      "tariffName": "TBF Haushalt Plus Energietarif",
       "tariffType": "electricity",
       "standardBasegroup": false,
       "tariffForm": "multilevel",
@@ -149,7 +277,7 @@
           }
         ]
       },
-      "id": "electricity-tbf-haushaltplus-energietarif"
+      "id": "electricity-tbf-haushalt-plus-energietarif"
     },
     {
       "customerVoltageLevel": 7,
@@ -720,6 +848,195 @@
       "id": "metering-tbf-messtarif"
     },
     {
+      "tariffName": "TBF Top Energietarif",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Top",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.126,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "07:00",
+            "to": "19:00",
+            "price": 0.15,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Sa",
+              "Su"
+            ],
+            "from": "07:00",
+            "to": "19:00",
+            "price": 0.126,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.098,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "07:00",
+            "to": "19:00",
+            "price": 0.103,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Sa",
+              "Su"
+            ],
+            "from": "07:00",
+            "to": "19:00",
+            "price": 0.098,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "19:00",
+            "to": "23:59",
+            "price": 0.126,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "19:00",
+            "to": "23:59",
+            "price": 0.098,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      },
+      "id": "electricity-tbf-top-energietarif"
+    },
+    {
       "customerVoltageLevel": 7,
       "tariffName": "TBF Top Netztarif",
       "tariffType": "grid",
@@ -880,6 +1197,195 @@
         }
       },
       "id": "grid-tbf-top-netztarif-ne7"
+    },
+    {
+      "tariffName": "TBF Top500 Energietarif",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Top500",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.124,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "07:00",
+            "to": "19:00",
+            "price": 0.148,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Sa",
+              "Su"
+            ],
+            "from": "07:00",
+            "to": "19:00",
+            "price": 0.124,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.096,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "07:00",
+            "to": "19:00",
+            "price": 0.102,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Sa",
+              "Su"
+            ],
+            "from": "07:00",
+            "to": "19:00",
+            "price": 0.096,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "19:00",
+            "to": "23:59",
+            "price": 0.124,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "19:00",
+            "to": "23:59",
+            "price": 0.096,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      },
+      "id": "electricity-tbf-top500-energietarif"
     },
     {
       "customerVoltageLevel": 7,
@@ -1496,31 +2002,208 @@
       "id": "grid-tbf-baustrom-netztarif-ne7"
     },
     {
-      "tariffName": "TBF Abgabe an die Gemeinde",
-      "tariffType": "electricity",
+      "tariffName": "TBF Haushalt Abgabe an die Gemeinde",
+      "tariffType": "regional_fees",
       "standardBasegroup": false,
       "tariffForm": "constant",
       "startDate": "2026-01-01",
       "endDate": "2026-12-31",
       "comment": "",
-      "customerType": "Alle",
+      "customerType": "Haushalt",
       "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
+        "municipalityTaxes": [
           {
-            "from": "00:00",
-            "to": "00:00",
-            "price": 0.006,
-            "priceUnit": "CHF/kWh",
-            "months": [],
-            "weekdays": []
+            "municipalityNumber": 3402,
+            "municipalityName": "Flawil",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.006,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
           }
         ]
       },
-      "id": "electricity-tbf-abgabe-an-die-gemeinde"
+      "id": "regional-fees-tbf-haushalt-abgabe-an-die-gemeinde"
+    },
+    {
+      "tariffName": "TBF Gewerbe Abgabe an die Gemeinde",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Gewerbe",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 3402,
+            "municipalityName": "Flawil",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.006,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-tbf-gewerbe-abgabe-an-die-gemeinde"
+    },
+    {
+      "tariffName": "TBF Top Abgabe an die Gemeinde",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Top",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 3402,
+            "municipalityName": "Flawil",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.006,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-tbf-top-abgabe-an-die-gemeinde"
+    },
+    {
+      "tariffName": "TBF Top500 Abgabe an die Gemeinde",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Top500",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 3402,
+            "municipalityName": "Flawil",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.006,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-tbf-top500-abgabe-an-die-gemeinde"
+    },
+    {
+      "tariffName": "TBF Pro2 Abgabe an die Gemeinde",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Pro2",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 3402,
+            "municipalityName": "Flawil",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.006,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-tbf-pro2-abgabe-an-die-gemeinde"
+    },
+    {
+      "tariffName": "TBF Baustrom Abgabe an die Gemeinde",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Baustrom",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 3402,
+            "municipalityName": "Flawil",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.006,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-tbf-baustrom-abgabe-an-die-gemeinde"
     }
   ],
   "products": []

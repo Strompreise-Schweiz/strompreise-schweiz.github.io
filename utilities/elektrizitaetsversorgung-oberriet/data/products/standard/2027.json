@@ -1,0 +1,229 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/product/v1.schema.json",
+  "id": "standard",
+  "name": "Energie DT 2027 + Netznutzung DT 2027",
+  "year": 2027,
+  "default": true,
+  "dsoName": "Elektrizitätsversorgung Oberriet (SG)",
+  "dsoNumber": 10395012345,
+  "pricesExcludeVat": true,
+  "total": {
+    "fixed": {
+      "electricity": [{"unit": "CHF_m", "value": 0}],
+      "grid": [{"unit": "CHF_m", "value": 12}],
+      "total": [{"unit": "CHF_m", "value": 12}]
+    },
+    "windows": [
+      {
+        "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr"],
+        "from": "00:00",
+        "to": "07:00",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.123}],
+        "grid": [{"unit": "CHF_kWh", "value": 0.0975}],
+        "total": [{"unit": "CHF_kWh", "value": 0.2205}]
+      },
+      {
+        "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr"],
+        "from": "07:00",
+        "to": "19:00",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.1335}],
+        "grid": [{"unit": "CHF_kWh", "value": 0.1115}],
+        "total": [{"unit": "CHF_kWh", "value": 0.245}]
+      },
+      {
+        "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "weekdays": ["Mo", "Tu", "We", "Th", "Fr"],
+        "from": "19:00",
+        "to": "23:59",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.123}],
+        "grid": [{"unit": "CHF_kWh", "value": 0.0975}],
+        "total": [{"unit": "CHF_kWh", "value": 0.2205}]
+      },
+      {
+        "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "weekdays": ["Sa", "Su"],
+        "from": "00:00",
+        "to": "23:59",
+        "electricity": [{"unit": "CHF_kWh", "value": 0.123}],
+        "grid": [{"unit": "CHF_kWh", "value": 0.0975}],
+        "total": [{"unit": "CHF_kWh", "value": 0.2205}]
+      }
+    ],
+    "dynamic": []
+  },
+  "missing": ["metering"],
+  "regionalFees": {
+    "tariffs": [
+      "regional-fees-kommunale-abgaben-politische-gemeinde-netzebene-7-2027",
+      "regional-fees-kommunale-abgaben-politische-gemeinde-netzebene-5-2027"
+    ],
+    "cantons": [],
+    "municipalities": [
+      {
+        "number": 3254,
+        "name": "Oberriet (SG)",
+        "entries": [
+          {
+            "tariff": "regional-fees-kommunale-abgaben-politische-gemeinde-netzebene-5-2027",
+            "name": "Kommunale Abgaben (politische Gemeinde) Netzebene 5 2027",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
+          },
+          {
+            "tariff": "regional-fees-kommunale-abgaben-politische-gemeinde-netzebene-7-2027",
+            "name": "Kommunale Abgaben (politische Gemeinde) Netzebene 7 2027",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
+          }
+        ]
+      }
+    ]
+  },
+  "components": {
+    "electricity": {
+      "basis": "standardBasegroup",
+      "tariff": {
+        "tariffName": "Energie DT 2027",
+        "tariffType": "electricity",
+        "standardBasegroup": true,
+        "tariffForm": "multilevel",
+        "startDate": "2027-01-01",
+        "endDate": "2027-12-31",
+        "comment": "",
+        "customerType": "Basiskundengruppe < 50'000 kWh",
+        "prices": {
+          "base": {"price": 0, "priceUnit": "CHF/M"},
+          "energy": [
+            {
+              "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr"],
+              "from": "07:00",
+              "to": "19:00",
+              "price": 0.1335,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr"],
+              "from": "19:00",
+              "to": "23:59",
+              "price": 0.123,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+              "weekdays": ["Sa", "Su"],
+              "from": "00:00",
+              "to": "23:59",
+              "price": 0.123,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr"],
+              "from": "00:00",
+              "to": "07:00",
+              "price": 0.123,
+              "priceUnit": "CHF/kWh"
+            }
+          ]
+        },
+        "id": "electricity-energie-dt-2027"
+      }
+    },
+    "grid": {
+      "basis": "standardBasegroup",
+      "tariff": {
+        "customerVoltageLevel": 7,
+        "tariffName": "Netznutzung DT 2027",
+        "tariffType": "grid",
+        "standardBasegroup": true,
+        "tariffForm": "multilevel",
+        "startDate": "2027-01-01",
+        "endDate": "2027-12-31",
+        "comment": "",
+        "customerType": "Basiskundengruppe < 50'000 kWh",
+        "prices": {
+          "base": {"price": 12, "priceUnit": "CHF/M"},
+          "energy": [
+            {
+              "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr"],
+              "from": "07:00",
+              "to": "19:00",
+              "price": 0.1115,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr"],
+              "from": "19:00",
+              "to": "23:59",
+              "price": 0.0975,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+              "weekdays": ["Sa", "Su"],
+              "from": "00:00",
+              "to": "23:59",
+              "price": 0.0975,
+              "priceUnit": "CHF/kWh"
+            },
+            {
+              "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+              "weekdays": ["Mo", "Tu", "We", "Th", "Fr"],
+              "from": "00:00",
+              "to": "07:00",
+              "price": 0.0975,
+              "priceUnit": "CHF/kWh"
+            }
+          ],
+          "refundStorage": {"price": 0.1025, "priceUnit": "CHF/kWh"}
+        },
+        "id": "grid-netznutzung-dt-2027-ne7"
+      }
+    },
+    "metering": {
+      "basis": "choice",
+      "options": [
+        {
+          "id": "metering-direktmessung-2027",
+          "tariffName": "Direktmessung 2027",
+          "fixed": [{"unit": "CHF_m", "value": 9}]
+        },
+        {
+          "id": "metering-wandlermessung-sekundar-ns-2027",
+          "tariffName": "Wandlermessung sekundär (NS) 2027",
+          "fixed": [{"unit": "CHF_m", "value": 30}]
+        },
+        {
+          "id": "metering-wandlermessung-primar-ms-2027",
+          "tariffName": "Wandlermessung primär (MS) 2027",
+          "fixed": [{"unit": "CHF_m", "value": 50}]
+        },
+        {
+          "id": "metering-virtuelle-messung-2027",
+          "tariffName": "Virtuelle Messung 2027",
+          "fixed": [{"unit": "CHF_m", "value": 3}]
+        }
+      ]
+    }
+  },
+  "_meta": {
+    "schemaVersion": "5.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "8.1.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "tariffs": "tariffs/2027.json",
+    "days": null,
+    "notes": [
+      "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+    ]
+  }
+}

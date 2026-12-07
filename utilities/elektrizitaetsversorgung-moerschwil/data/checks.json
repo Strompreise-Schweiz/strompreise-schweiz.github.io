@@ -4,7 +4,7 @@
   "slug": "elektrizitaetsversorgung-moerschwil",
   "summary": {
     "errors": 0,
-    "warnings": 1,
+    "warnings": 3,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -75,8 +75,32 @@
       "year": 2026,
       "published": true,
       "online": true,
-      "repairs": [],
+      "repairs": [
+        {
+          "code": "minute_gap_closed",
+          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
+          "count": 10
+        }
+      ],
       "issues": [
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "electricity"
+          },
+          "message": "no electricity tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
         {
           "severity": "warning",
           "code": "no_default_product",
@@ -84,133 +108,21 @@
           "owner": "none"
         }
       ],
-      "excluded": [
-        {
-          "id": "electricity-doppeltarif-naturstrom-basic-e",
-          "tariffName": "Doppeltarif Naturstrom basic (E)",
-          "tariffType": "electricity",
-          "customerType": "Grundversorgung",
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-doppeltarif-naturstrom-basic-n-ne7",
-          "tariffName": "Doppeltarif Naturstrom basic (N)",
-          "tariffType": "grid",
-          "customerType": "Grundversorgung",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-gewerbe-naturstrom-basic-e",
-          "tariffName": "Gewerbe Naturstrom basic (E)",
-          "tariffType": "electricity",
-          "customerType": "Gewerbe",
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-gewerbe-naturstrom-basic-n-ne7",
-          "tariffName": "Gewerbe Naturstrom basic (N)",
-          "tariffType": "grid",
-          "customerType": "Gewerbe",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-gewerbe-frei-standardmix-e",
-          "tariffName": "Gewerbe frei Standardmix (E)",
-          "tariffType": "electricity",
-          "customerType": "Gewerbe",
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-gewerbe-frei-standardmix-n-ne7",
-          "tariffName": "Gewerbe frei Standardmix (N)",
-          "tariffType": "grid",
-          "customerType": "Gewerbe",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-industrie-standardmix-e",
-          "tariffName": "Industrie Standardmix (E)",
-          "tariffType": "electricity",
-          "customerType": "Industrie",
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-industrie-standardmix-n-ne7",
-          "tariffName": "Industrie Standardmix (N)",
-          "tariffType": "grid",
-          "customerType": "Industrie",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        }
-      ],
+      "excluded": [],
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 16,
+          "errors": 28,
           "summary": [
             {
               "path": "tariffs/*",
               "message": "must have required property 'customerVoltageLevel'",
-              "count": 12
+              "count": 16
+            },
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 8
             },
             {
               "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
@@ -230,7 +142,13 @@
       "year": 2027,
       "published": true,
       "online": true,
-      "repairs": [],
+      "repairs": [
+        {
+          "code": "minute_gap_closed",
+          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
+          "count": 10
+        }
+      ],
       "issues": [],
       "excluded": [],
       "vse": {

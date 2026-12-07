@@ -4,7 +4,7 @@
   "slug": "werke-am-zuerichsee-kuesnacht",
   "summary": {
     "errors": 0,
-    "warnings": 1,
+    "warnings": 0,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -65,86 +65,29 @@
       "year": 2027,
       "published": true,
       "online": true,
-      "repairs": [],
-      "issues": [
+      "repairs": [
         {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?",
-          "owner": "none"
+          "code": "minute_gap_closed",
+          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
+          "count": 8
         }
       ],
-      "excluded": [
-        {
-          "id": "grid-haushalt-und-gewerbe-dt-netznutzung-ne7",
-          "tariffName": "Haushalt und Gewerbe DT (Netznutzung)",
-          "tariffType": "grid",
-          "customerType": "Kunden mit einem Stromverbrauch unter 100 MWh/Jahr",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-unternehmen-und-grosshaushalt-netznutzung-ne7",
-          "tariffName": "Unternehmen und Grosshaushalt (Netznutzung)",
-          "tariffType": "grid",
-          "customerType": "Kunden mit einem Stromverbrauch ab 100 MWh/Jahr",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-ungemessener-energiebezug-p1-netznutzung-ne7",
-          "tariffName": "Ungemessener Energiebezug (P1) (Netznutzung)",
-          "tariffType": "grid",
-          "customerType": "Pauschale Tarife (TV-Verstärkeranlagen)",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-ungemessener-energiebezug-p2-netznutzung-ne7",
-          "tariffName": "Ungemessener Energiebezug (P2) (Netznutzung)",
-          "tariffType": "grid",
-          "customerType": "Pauschale Tarife (Lampen, Spiegel etc.)",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        }
-      ],
+      "issues": [],
+      "excluded": [],
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 12,
+          "errors": 16,
           "summary": [
             {
               "path": "tariffs/*",
               "message": "must have required property 'customerVoltageLevel'",
               "count": 12
+            },
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 4
             }
           ]
         },
@@ -157,5 +100,20 @@
     }
   ],
   "days": [],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "year": 2027,
+      "default": true,
+      "missing": [
+        "metering"
+      ],
+      "dynamic": [],
+      "days": 0,
+      "incomplete": [],
+      "notes": [
+        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+      ]
+    }
+  ]
 }

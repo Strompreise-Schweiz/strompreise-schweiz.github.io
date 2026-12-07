@@ -7,7 +7,7 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "8.0.0",
+      "version": "8.1.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2026,
@@ -19,7 +19,13 @@
         "sha256": "f8f5c0729568ac8dbc057d5cd9256f8515cdc6b6c8a99d13f66964c30a40e56e"
       }
     ],
-    "repairs": [],
+    "repairs": [
+      {
+        "code": "minute_gap_closed",
+        "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
+        "count": 1200
+      }
+    ],
     "corrections": []
   },
   "tariffs": [
@@ -51,6 +57,170 @@
       "id": "electricity-s1-energie"
     },
     {
+      "tariffName": "D1 Energie",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Double",
+      "prices": {
+        "base": {
+          "price": 3,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "06:00",
+            "price": 0.093,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "06:00",
+            "to": "12:00",
+            "price": 0.1213,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "12:00",
+            "to": "17:00",
+            "price": 0.093,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "17:00",
+            "to": "22:00",
+            "price": 0.1213,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "22:00",
+            "to": "23:59",
+            "price": 0.093,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      },
+      "id": "electricity-d1-energie"
+    },
+    {
       "tariffName": "S2 Energie",
       "tariffType": "electricity",
       "standardBasegroup": false,
@@ -76,6 +246,170 @@
         ]
       },
       "id": "electricity-s2-energie"
+    },
+    {
+      "tariffName": "D2 Energie",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Double non-permanent",
+      "prices": {
+        "base": {
+          "price": 5.5,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "06:00",
+            "price": 0.093,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "06:00",
+            "to": "12:00",
+            "price": 0.1213,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "12:00",
+            "to": "17:00",
+            "price": 0.093,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "17:00",
+            "to": "22:00",
+            "price": 0.1213,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "22:00",
+            "to": "23:59",
+            "price": 0.093,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      },
+      "id": "electricity-d2-energie"
     },
     {
       "tariffName": "CH Energie",
@@ -130,6 +464,504 @@
         ]
       },
       "id": "electricity-ep-energie"
+    },
+    {
+      "tariffName": "MT DUP A Energie",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "Taxe P hiver: 1CHF/kW/mois ; Taxe P été: 0.8CHF/kW/mois",
+      "customerType": "Double MT DUP < 2500",
+      "prices": {
+        "base": {
+          "price": 3,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "06:00",
+            "price": 0.0965,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "06:00",
+            "to": "12:00",
+            "price": 0.1145,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "12:00",
+            "to": "17:00",
+            "price": 0.0965,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "17:00",
+            "to": "22:00",
+            "price": 0.1145,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "22:00",
+            "to": "23:59",
+            "price": 0.0965,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "06:00",
+            "price": 0.082,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "06:00",
+            "to": "12:00",
+            "price": 0.105,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "12:00",
+            "to": "17:00",
+            "price": 0.082,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "17:00",
+            "to": "22:00",
+            "price": 0.105,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "22:00",
+            "to": "23:59",
+            "price": 0.082,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      },
+      "id": "electricity-mt-dup-a-energie"
+    },
+    {
+      "tariffName": "MT DUP B Energie",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "Taxe P hiver: 2.5CHF/kW/mois ; Taxe P été: 2CHF/kW/mois",
+      "customerType": "Double MT DUP > 2500",
+      "prices": {
+        "base": {
+          "price": 3,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "06:00",
+            "price": 0.0885,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "06:00",
+            "to": "12:00",
+            "price": 0.1065,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "12:00",
+            "to": "17:00",
+            "price": 0.0885,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "17:00",
+            "to": "22:00",
+            "price": 0.1065,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "22:00",
+            "to": "23:59",
+            "price": 0.0885,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "06:00",
+            "price": 0.0775,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "06:00",
+            "to": "12:00",
+            "price": 0.1005,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "12:00",
+            "to": "17:00",
+            "price": 0.0775,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "17:00",
+            "to": "22:00",
+            "price": 0.1005,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "22:00",
+            "to": "23:59",
+            "price": 0.0775,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      },
+      "id": "electricity-mt-dup-b-energie"
     },
     {
       "customerVoltageLevel": 7,
@@ -237,6 +1069,364 @@
     },
     {
       "customerVoltageLevel": 7,
+      "tariffName": "D1 Acheminement",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Double",
+      "prices": {
+        "base": {
+          "price": 10.5,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "06:00",
+            "price": 0.0465,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "06:00",
+            "to": "12:00",
+            "price": 0.0898,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "12:00",
+            "to": "17:00",
+            "price": 0.0465,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "17:00",
+            "to": "22:00",
+            "price": 0.0898,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "22:00",
+            "to": "23:59",
+            "price": 0.0465,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.036,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-d1-acheminement-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "D2 Acheminement",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Double non-permanent",
+      "prices": {
+        "base": {
+          "price": 28,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "06:00",
+            "price": 0.0465,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "06:00",
+            "to": "12:00",
+            "price": 0.0898,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "12:00",
+            "to": "17:00",
+            "price": 0.0465,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "17:00",
+            "to": "22:00",
+            "price": 0.0898,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "22:00",
+            "to": "23:59",
+            "price": 0.0465,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.036,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-d2-acheminement-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
       "tariffName": "CH Acheminement",
       "tariffType": "grid",
       "standardBasegroup": false,
@@ -338,6 +1528,1266 @@
         }
       },
       "id": "grid-ep-acheminement-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "BT1 Acheminement",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Double BT DUP < 2500",
+      "prices": {
+        "base": {
+          "price": 30,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "06:00",
+            "price": 0.0505,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "06:00",
+            "to": "12:00",
+            "price": 0.07,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "12:00",
+            "to": "17:00",
+            "price": 0.0505,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "17:00",
+            "to": "22:00",
+            "price": 0.07,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "22:00",
+            "to": "23:59",
+            "price": 0.0505,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "power": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 5,
+            "priceUnit": "CHF/kW/M"
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.036,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-bt1-acheminement-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "BT2 Acheminement",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Double BT DUP > 2500",
+      "prices": {
+        "base": {
+          "price": 30,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "06:00",
+            "price": 0.0365,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "06:00",
+            "to": "12:00",
+            "price": 0.0629,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "12:00",
+            "to": "17:00",
+            "price": 0.0365,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "17:00",
+            "to": "22:00",
+            "price": 0.0629,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "22:00",
+            "to": "23:59",
+            "price": 0.0365,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "power": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 8,
+            "priceUnit": "CHF/kW/M"
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.036,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-bt2-acheminement-ne7"
+    },
+    {
+      "customerVoltageLevel": 5,
+      "tariffName": "MT51 Acheminement",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Double MT DUP < 2500",
+      "prices": {
+        "base": {
+          "price": 45,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "06:00",
+            "price": 0.0323,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "06:00",
+            "to": "12:00",
+            "price": 0.0499,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "12:00",
+            "to": "17:00",
+            "price": 0.0323,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "17:00",
+            "to": "22:00",
+            "price": 0.0499,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "22:00",
+            "to": "23:59",
+            "price": 0.0323,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "power": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 5,
+            "priceUnit": "CHF/kW/M"
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.036,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-mt51-acheminement-ne5"
+    },
+    {
+      "customerVoltageLevel": 5,
+      "tariffName": "MT52 Acheminement",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Double MT DUP > 2500",
+      "prices": {
+        "base": {
+          "price": 45,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "06:00",
+            "price": 0.0183,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "06:00",
+            "to": "12:00",
+            "price": 0.0359,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "12:00",
+            "to": "17:00",
+            "price": 0.0183,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "17:00",
+            "to": "22:00",
+            "price": 0.0359,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "22:00",
+            "to": "23:59",
+            "price": 0.0183,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "power": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 8,
+            "priceUnit": "CHF/kW/M"
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.036,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-mt52-acheminement-ne5"
+    },
+    {
+      "customerVoltageLevel": 6,
+      "tariffName": "MT61 Acheminement",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Double MT DUP < 2500",
+      "prices": {
+        "base": {
+          "price": 45,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "06:00",
+            "price": 0.0353,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "06:00",
+            "to": "12:00",
+            "price": 0.0529,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "12:00",
+            "to": "17:00",
+            "price": 0.0353,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "17:00",
+            "to": "22:00",
+            "price": 0.0529,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "22:00",
+            "to": "23:59",
+            "price": 0.0353,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "power": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 5,
+            "priceUnit": "CHF/kW/M"
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.036,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-mt61-acheminement-ne6"
+    },
+    {
+      "customerVoltageLevel": 6,
+      "tariffName": "MT62 Acheminement",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Double MT DUP > 2500",
+      "prices": {
+        "base": {
+          "price": 45,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "06:00",
+            "price": 0.0213,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "06:00",
+            "to": "12:00",
+            "price": 0.0389,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "12:00",
+            "to": "17:00",
+            "price": 0.0213,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "17:00",
+            "to": "22:00",
+            "price": 0.0389,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "22:00",
+            "to": "23:59",
+            "price": 0.0213,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "power": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 8,
+            "priceUnit": "CHF/kW/M"
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.036,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-mt62-acheminement-ne6"
     },
     {
       "tariffName": "BT direct Mesure",
@@ -1130,7 +3580,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -1159,7 +3609,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -1188,7 +3638,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -1217,7 +3667,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -1286,7 +3736,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -1315,7 +3765,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -1344,7 +3794,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -1373,7 +3823,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -1442,7 +3892,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -1471,7 +3921,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -1500,7 +3950,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -1529,7 +3979,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -1598,7 +4048,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -1627,7 +4077,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -1656,7 +4106,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -1685,7 +4135,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -1754,7 +4204,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -1783,7 +4233,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -1812,7 +4262,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -1841,7 +4291,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -1910,7 +4360,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -1939,7 +4389,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -1968,7 +4418,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -1997,7 +4447,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -2066,7 +4516,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -2095,7 +4545,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -2124,7 +4574,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -2153,7 +4603,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -2222,7 +4672,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -2251,7 +4701,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -2280,7 +4730,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -2309,7 +4759,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -2378,7 +4828,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -2407,7 +4857,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -2436,7 +4886,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -2465,7 +4915,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -2534,7 +4984,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -2563,7 +5013,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -2592,7 +5042,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -2621,7 +5071,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -2690,7 +5140,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -2719,7 +5169,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -2748,7 +5198,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -2777,7 +5227,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -2846,7 +5296,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -2875,7 +5325,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -2904,7 +5354,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -2933,7 +5383,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -3002,7 +5452,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -3031,7 +5481,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -3060,7 +5510,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -3089,7 +5539,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -3158,7 +5608,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -3187,7 +5637,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -3216,7 +5666,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -3245,7 +5695,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -3314,7 +5764,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -3343,7 +5793,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -3372,7 +5822,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -3401,7 +5851,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -3470,7 +5920,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -3499,7 +5949,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -3528,7 +5978,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -3557,7 +6007,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -3626,7 +6076,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -3655,7 +6105,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -3684,7 +6134,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -3713,7 +6163,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -3798,7 +6248,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -3827,7 +6277,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -3856,7 +6306,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -3885,7 +6335,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -3954,7 +6404,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -3983,7 +6433,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -4012,7 +6462,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -4041,7 +6491,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -4110,7 +6560,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -4139,7 +6589,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -4168,7 +6618,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -4197,7 +6647,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -4266,7 +6716,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -4295,7 +6745,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -4324,7 +6774,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -4353,7 +6803,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -4422,7 +6872,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -4451,7 +6901,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -4480,7 +6930,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -4509,7 +6959,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -4578,7 +7028,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -4607,7 +7057,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -4636,7 +7086,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -4665,7 +7115,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -4734,7 +7184,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -4763,7 +7213,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -4792,7 +7242,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -4821,7 +7271,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -4890,7 +7340,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -4919,7 +7369,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -4948,7 +7398,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -4977,7 +7427,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -5046,7 +7496,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -5075,7 +7525,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -5104,7 +7554,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -5133,7 +7583,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -5202,7 +7652,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -5231,7 +7681,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -5260,7 +7710,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -5289,7 +7739,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -5358,7 +7808,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -5387,7 +7837,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -5416,7 +7866,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -5445,7 +7895,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -5514,7 +7964,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -5543,7 +7993,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -5572,7 +8022,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -5601,7 +8051,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -5670,7 +8120,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -5699,7 +8149,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -5728,7 +8178,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -5757,7 +8207,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -5826,7 +8276,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -5855,7 +8305,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -5884,7 +8334,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -5913,7 +8363,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -5982,7 +8432,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -6011,7 +8461,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -6040,7 +8490,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -6069,7 +8519,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -6138,7 +8588,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -6167,7 +8617,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -6196,7 +8646,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -6225,7 +8675,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -6294,7 +8744,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -6323,7 +8773,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -6352,7 +8802,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004428,
                 "priceUnit": "CHF/kWh"
               },
@@ -6381,7 +8831,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.008325,
                 "priceUnit": "CHF/kWh"
               },
@@ -7144,7 +9594,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004788,
                 "priceUnit": "CHF/kWh"
               },
@@ -7173,7 +9623,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.006543,
                 "priceUnit": "CHF/kWh"
               },
@@ -7202,7 +9652,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004788,
                 "priceUnit": "CHF/kWh"
               },
@@ -7231,7 +9681,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.006543,
                 "priceUnit": "CHF/kWh"
               },
@@ -7300,7 +9750,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004788,
                 "priceUnit": "CHF/kWh"
               },
@@ -7329,7 +9779,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.006543,
                 "priceUnit": "CHF/kWh"
               },
@@ -7358,7 +9808,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004788,
                 "priceUnit": "CHF/kWh"
               },
@@ -7387,7 +9837,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.006543,
                 "priceUnit": "CHF/kWh"
               },
@@ -7456,7 +9906,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004788,
                 "priceUnit": "CHF/kWh"
               },
@@ -7485,7 +9935,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.006543,
                 "priceUnit": "CHF/kWh"
               },
@@ -7514,7 +9964,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004788,
                 "priceUnit": "CHF/kWh"
               },
@@ -7543,7 +9993,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.006543,
                 "priceUnit": "CHF/kWh"
               },
@@ -7612,7 +10062,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004788,
                 "priceUnit": "CHF/kWh"
               },
@@ -7641,7 +10091,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.006543,
                 "priceUnit": "CHF/kWh"
               },
@@ -7670,7 +10120,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004788,
                 "priceUnit": "CHF/kWh"
               },
@@ -7699,7 +10149,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.006543,
                 "priceUnit": "CHF/kWh"
               },
@@ -7768,7 +10218,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004788,
                 "priceUnit": "CHF/kWh"
               },
@@ -7797,7 +10247,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.006543,
                 "priceUnit": "CHF/kWh"
               },
@@ -7826,7 +10276,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004788,
                 "priceUnit": "CHF/kWh"
               },
@@ -7855,7 +10305,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.006543,
                 "priceUnit": "CHF/kWh"
               },
@@ -7924,7 +10374,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004788,
                 "priceUnit": "CHF/kWh"
               },
@@ -7953,7 +10403,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.006543,
                 "priceUnit": "CHF/kWh"
               },
@@ -7982,7 +10432,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004788,
                 "priceUnit": "CHF/kWh"
               },
@@ -8011,7 +10461,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.006543,
                 "priceUnit": "CHF/kWh"
               },
@@ -8080,7 +10530,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004788,
                 "priceUnit": "CHF/kWh"
               },
@@ -8109,7 +10559,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.006543,
                 "priceUnit": "CHF/kWh"
               },
@@ -8138,7 +10588,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004788,
                 "priceUnit": "CHF/kWh"
               },
@@ -8167,7 +10617,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.006543,
                 "priceUnit": "CHF/kWh"
               },
@@ -8236,7 +10686,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004788,
                 "priceUnit": "CHF/kWh"
               },
@@ -8265,7 +10715,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.006543,
                 "priceUnit": "CHF/kWh"
               },
@@ -8294,7 +10744,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004788,
                 "priceUnit": "CHF/kWh"
               },
@@ -8323,7 +10773,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.006543,
                 "priceUnit": "CHF/kWh"
               },
@@ -8392,7 +10842,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004788,
                 "priceUnit": "CHF/kWh"
               },
@@ -8421,7 +10871,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.006543,
                 "priceUnit": "CHF/kWh"
               },
@@ -8450,7 +10900,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004788,
                 "priceUnit": "CHF/kWh"
               },
@@ -8479,7 +10929,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.006543,
                 "priceUnit": "CHF/kWh"
               },
@@ -8548,7 +10998,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004788,
                 "priceUnit": "CHF/kWh"
               },
@@ -8577,7 +11027,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.006543,
                 "priceUnit": "CHF/kWh"
               },
@@ -8606,7 +11056,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004788,
                 "priceUnit": "CHF/kWh"
               },
@@ -8635,7 +11085,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.006543,
                 "priceUnit": "CHF/kWh"
               },
@@ -8704,7 +11154,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004788,
                 "priceUnit": "CHF/kWh"
               },
@@ -8733,7 +11183,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.006543,
                 "priceUnit": "CHF/kWh"
               },
@@ -8762,7 +11212,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004788,
                 "priceUnit": "CHF/kWh"
               },
@@ -8791,7 +11241,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.006543,
                 "priceUnit": "CHF/kWh"
               },
@@ -8860,7 +11310,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004788,
                 "priceUnit": "CHF/kWh"
               },
@@ -8889,7 +11339,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.006543,
                 "priceUnit": "CHF/kWh"
               },
@@ -8918,7 +11368,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004788,
                 "priceUnit": "CHF/kWh"
               },
@@ -8947,7 +11397,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.006543,
                 "priceUnit": "CHF/kWh"
               },
@@ -9016,7 +11466,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004788,
                 "priceUnit": "CHF/kWh"
               },
@@ -9045,7 +11495,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.006543,
                 "priceUnit": "CHF/kWh"
               },
@@ -9074,7 +11524,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004788,
                 "priceUnit": "CHF/kWh"
               },
@@ -9103,7 +11553,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.006543,
                 "priceUnit": "CHF/kWh"
               },
@@ -9172,7 +11622,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004788,
                 "priceUnit": "CHF/kWh"
               },
@@ -9201,7 +11651,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.006543,
                 "priceUnit": "CHF/kWh"
               },
@@ -9230,7 +11680,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004788,
                 "priceUnit": "CHF/kWh"
               },
@@ -9259,7 +11709,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.006543,
                 "priceUnit": "CHF/kWh"
               },
@@ -9328,7 +11778,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004788,
                 "priceUnit": "CHF/kWh"
               },
@@ -9357,7 +11807,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.006543,
                 "priceUnit": "CHF/kWh"
               },
@@ -9386,7 +11836,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004788,
                 "priceUnit": "CHF/kWh"
               },
@@ -9415,7 +11865,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.006543,
                 "priceUnit": "CHF/kWh"
               },
@@ -9484,7 +11934,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004788,
                 "priceUnit": "CHF/kWh"
               },
@@ -9513,7 +11963,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.006543,
                 "priceUnit": "CHF/kWh"
               },
@@ -9542,7 +11992,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004788,
                 "priceUnit": "CHF/kWh"
               },
@@ -9571,7 +12021,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.006543,
                 "priceUnit": "CHF/kWh"
               },
@@ -9640,7 +12090,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.004788,
                 "priceUnit": "CHF/kWh"
               },
@@ -9669,7 +12119,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.006543,
                 "priceUnit": "CHF/kWh"
               },
@@ -9698,7 +12148,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.004788,
                 "priceUnit": "CHF/kWh"
               },
@@ -9727,7 +12177,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.006543,
                 "priceUnit": "CHF/kWh"
               },
@@ -9812,7 +12262,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.003528,
                 "priceUnit": "CHF/kWh"
               },
@@ -9841,7 +12291,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.005904,
                 "priceUnit": "CHF/kWh"
               },
@@ -9870,7 +12320,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.003528,
                 "priceUnit": "CHF/kWh"
               },
@@ -9899,7 +12349,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.005904,
                 "priceUnit": "CHF/kWh"
               },
@@ -9968,7 +12418,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.003528,
                 "priceUnit": "CHF/kWh"
               },
@@ -9997,7 +12447,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.005904,
                 "priceUnit": "CHF/kWh"
               },
@@ -10026,7 +12476,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.003528,
                 "priceUnit": "CHF/kWh"
               },
@@ -10055,7 +12505,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.005904,
                 "priceUnit": "CHF/kWh"
               },
@@ -10124,7 +12574,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.003528,
                 "priceUnit": "CHF/kWh"
               },
@@ -10153,7 +12603,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.005904,
                 "priceUnit": "CHF/kWh"
               },
@@ -10182,7 +12632,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.003528,
                 "priceUnit": "CHF/kWh"
               },
@@ -10211,7 +12661,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.005904,
                 "priceUnit": "CHF/kWh"
               },
@@ -10280,7 +12730,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.003528,
                 "priceUnit": "CHF/kWh"
               },
@@ -10309,7 +12759,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.005904,
                 "priceUnit": "CHF/kWh"
               },
@@ -10338,7 +12788,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.003528,
                 "priceUnit": "CHF/kWh"
               },
@@ -10367,7 +12817,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.005904,
                 "priceUnit": "CHF/kWh"
               },
@@ -10436,7 +12886,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.003528,
                 "priceUnit": "CHF/kWh"
               },
@@ -10465,7 +12915,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.005904,
                 "priceUnit": "CHF/kWh"
               },
@@ -10494,7 +12944,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.003528,
                 "priceUnit": "CHF/kWh"
               },
@@ -10523,7 +12973,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.005904,
                 "priceUnit": "CHF/kWh"
               },
@@ -10592,7 +13042,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.003528,
                 "priceUnit": "CHF/kWh"
               },
@@ -10621,7 +13071,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.005904,
                 "priceUnit": "CHF/kWh"
               },
@@ -10650,7 +13100,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.003528,
                 "priceUnit": "CHF/kWh"
               },
@@ -10679,7 +13129,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.005904,
                 "priceUnit": "CHF/kWh"
               },
@@ -10748,7 +13198,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.003528,
                 "priceUnit": "CHF/kWh"
               },
@@ -10777,7 +13227,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.005904,
                 "priceUnit": "CHF/kWh"
               },
@@ -10806,7 +13256,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.003528,
                 "priceUnit": "CHF/kWh"
               },
@@ -10835,7 +13285,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.005904,
                 "priceUnit": "CHF/kWh"
               },
@@ -10904,7 +13354,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.003528,
                 "priceUnit": "CHF/kWh"
               },
@@ -10933,7 +13383,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.005904,
                 "priceUnit": "CHF/kWh"
               },
@@ -10962,7 +13412,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.003528,
                 "priceUnit": "CHF/kWh"
               },
@@ -10991,7 +13441,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.005904,
                 "priceUnit": "CHF/kWh"
               },
@@ -11060,7 +13510,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.003528,
                 "priceUnit": "CHF/kWh"
               },
@@ -11089,7 +13539,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.005904,
                 "priceUnit": "CHF/kWh"
               },
@@ -11118,7 +13568,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.003528,
                 "priceUnit": "CHF/kWh"
               },
@@ -11147,7 +13597,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.005904,
                 "priceUnit": "CHF/kWh"
               },
@@ -11216,7 +13666,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.003528,
                 "priceUnit": "CHF/kWh"
               },
@@ -11245,7 +13695,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.005904,
                 "priceUnit": "CHF/kWh"
               },
@@ -11274,7 +13724,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.003528,
                 "priceUnit": "CHF/kWh"
               },
@@ -11303,7 +13753,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.005904,
                 "priceUnit": "CHF/kWh"
               },
@@ -11372,7 +13822,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.003528,
                 "priceUnit": "CHF/kWh"
               },
@@ -11401,7 +13851,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.005904,
                 "priceUnit": "CHF/kWh"
               },
@@ -11430,7 +13880,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.003528,
                 "priceUnit": "CHF/kWh"
               },
@@ -11459,7 +13909,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.005904,
                 "priceUnit": "CHF/kWh"
               },
@@ -11528,7 +13978,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.003528,
                 "priceUnit": "CHF/kWh"
               },
@@ -11557,7 +14007,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.005904,
                 "priceUnit": "CHF/kWh"
               },
@@ -11586,7 +14036,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.003528,
                 "priceUnit": "CHF/kWh"
               },
@@ -11615,7 +14065,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.005904,
                 "priceUnit": "CHF/kWh"
               },
@@ -11684,7 +14134,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.003528,
                 "priceUnit": "CHF/kWh"
               },
@@ -11713,7 +14163,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.005904,
                 "priceUnit": "CHF/kWh"
               },
@@ -11742,7 +14192,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.003528,
                 "priceUnit": "CHF/kWh"
               },
@@ -11771,7 +14221,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.005904,
                 "priceUnit": "CHF/kWh"
               },
@@ -11840,7 +14290,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.003528,
                 "priceUnit": "CHF/kWh"
               },
@@ -11869,7 +14319,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.005904,
                 "priceUnit": "CHF/kWh"
               },
@@ -11898,7 +14348,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.003528,
                 "priceUnit": "CHF/kWh"
               },
@@ -11927,7 +14377,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.005904,
                 "priceUnit": "CHF/kWh"
               },
@@ -11996,7 +14446,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.003528,
                 "priceUnit": "CHF/kWh"
               },
@@ -12025,7 +14475,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.005904,
                 "priceUnit": "CHF/kWh"
               },
@@ -12054,7 +14504,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.003528,
                 "priceUnit": "CHF/kWh"
               },
@@ -12083,7 +14533,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.005904,
                 "priceUnit": "CHF/kWh"
               },
@@ -12152,7 +14602,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.003528,
                 "priceUnit": "CHF/kWh"
               },
@@ -12181,7 +14631,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.005904,
                 "priceUnit": "CHF/kWh"
               },
@@ -12210,7 +14660,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.003528,
                 "priceUnit": "CHF/kWh"
               },
@@ -12239,7 +14689,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.005904,
                 "priceUnit": "CHF/kWh"
               },
@@ -12308,7 +14758,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.003528,
                 "priceUnit": "CHF/kWh"
               },
@@ -12337,7 +14787,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.005904,
                 "priceUnit": "CHF/kWh"
               },
@@ -12366,7 +14816,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.003528,
                 "priceUnit": "CHF/kWh"
               },
@@ -12395,7 +14845,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.005904,
                 "priceUnit": "CHF/kWh"
               },
@@ -12480,7 +14930,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00315,
                 "priceUnit": "CHF/kWh"
               },
@@ -12509,7 +14959,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.004734,
                 "priceUnit": "CHF/kWh"
               },
@@ -12538,7 +14988,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00315,
                 "priceUnit": "CHF/kWh"
               },
@@ -12567,7 +15017,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.004734,
                 "priceUnit": "CHF/kWh"
               },
@@ -12636,7 +15086,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00315,
                 "priceUnit": "CHF/kWh"
               },
@@ -12665,7 +15115,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.004734,
                 "priceUnit": "CHF/kWh"
               },
@@ -12694,7 +15144,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00315,
                 "priceUnit": "CHF/kWh"
               },
@@ -12723,7 +15173,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.004734,
                 "priceUnit": "CHF/kWh"
               },
@@ -12792,7 +15242,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00315,
                 "priceUnit": "CHF/kWh"
               },
@@ -12821,7 +15271,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.004734,
                 "priceUnit": "CHF/kWh"
               },
@@ -12850,7 +15300,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00315,
                 "priceUnit": "CHF/kWh"
               },
@@ -12879,7 +15329,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.004734,
                 "priceUnit": "CHF/kWh"
               },
@@ -12948,7 +15398,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00315,
                 "priceUnit": "CHF/kWh"
               },
@@ -12977,7 +15427,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.004734,
                 "priceUnit": "CHF/kWh"
               },
@@ -13006,7 +15456,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00315,
                 "priceUnit": "CHF/kWh"
               },
@@ -13035,7 +15485,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.004734,
                 "priceUnit": "CHF/kWh"
               },
@@ -13104,7 +15554,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00315,
                 "priceUnit": "CHF/kWh"
               },
@@ -13133,7 +15583,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.004734,
                 "priceUnit": "CHF/kWh"
               },
@@ -13162,7 +15612,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00315,
                 "priceUnit": "CHF/kWh"
               },
@@ -13191,7 +15641,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.004734,
                 "priceUnit": "CHF/kWh"
               },
@@ -13260,7 +15710,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00315,
                 "priceUnit": "CHF/kWh"
               },
@@ -13289,7 +15739,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.004734,
                 "priceUnit": "CHF/kWh"
               },
@@ -13318,7 +15768,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00315,
                 "priceUnit": "CHF/kWh"
               },
@@ -13347,7 +15797,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.004734,
                 "priceUnit": "CHF/kWh"
               },
@@ -13416,7 +15866,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00315,
                 "priceUnit": "CHF/kWh"
               },
@@ -13445,7 +15895,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.004734,
                 "priceUnit": "CHF/kWh"
               },
@@ -13474,7 +15924,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00315,
                 "priceUnit": "CHF/kWh"
               },
@@ -13503,7 +15953,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.004734,
                 "priceUnit": "CHF/kWh"
               },
@@ -13572,7 +16022,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00315,
                 "priceUnit": "CHF/kWh"
               },
@@ -13601,7 +16051,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.004734,
                 "priceUnit": "CHF/kWh"
               },
@@ -13630,7 +16080,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00315,
                 "priceUnit": "CHF/kWh"
               },
@@ -13659,7 +16109,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.004734,
                 "priceUnit": "CHF/kWh"
               },
@@ -13728,7 +16178,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00315,
                 "priceUnit": "CHF/kWh"
               },
@@ -13757,7 +16207,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.004734,
                 "priceUnit": "CHF/kWh"
               },
@@ -13786,7 +16236,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00315,
                 "priceUnit": "CHF/kWh"
               },
@@ -13815,7 +16265,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.004734,
                 "priceUnit": "CHF/kWh"
               },
@@ -13884,7 +16334,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00315,
                 "priceUnit": "CHF/kWh"
               },
@@ -13913,7 +16363,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.004734,
                 "priceUnit": "CHF/kWh"
               },
@@ -13942,7 +16392,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00315,
                 "priceUnit": "CHF/kWh"
               },
@@ -13971,7 +16421,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.004734,
                 "priceUnit": "CHF/kWh"
               },
@@ -14040,7 +16490,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00315,
                 "priceUnit": "CHF/kWh"
               },
@@ -14069,7 +16519,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.004734,
                 "priceUnit": "CHF/kWh"
               },
@@ -14098,7 +16548,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00315,
                 "priceUnit": "CHF/kWh"
               },
@@ -14127,7 +16577,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.004734,
                 "priceUnit": "CHF/kWh"
               },
@@ -14196,7 +16646,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00315,
                 "priceUnit": "CHF/kWh"
               },
@@ -14225,7 +16675,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.004734,
                 "priceUnit": "CHF/kWh"
               },
@@ -14254,7 +16704,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00315,
                 "priceUnit": "CHF/kWh"
               },
@@ -14283,7 +16733,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.004734,
                 "priceUnit": "CHF/kWh"
               },
@@ -14352,7 +16802,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00315,
                 "priceUnit": "CHF/kWh"
               },
@@ -14381,7 +16831,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.004734,
                 "priceUnit": "CHF/kWh"
               },
@@ -14410,7 +16860,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00315,
                 "priceUnit": "CHF/kWh"
               },
@@ -14439,7 +16889,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.004734,
                 "priceUnit": "CHF/kWh"
               },
@@ -14508,7 +16958,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00315,
                 "priceUnit": "CHF/kWh"
               },
@@ -14537,7 +16987,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.004734,
                 "priceUnit": "CHF/kWh"
               },
@@ -14566,7 +17016,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00315,
                 "priceUnit": "CHF/kWh"
               },
@@ -14595,7 +17045,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.004734,
                 "priceUnit": "CHF/kWh"
               },
@@ -14664,7 +17114,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00315,
                 "priceUnit": "CHF/kWh"
               },
@@ -14693,7 +17143,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.004734,
                 "priceUnit": "CHF/kWh"
               },
@@ -14722,7 +17172,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00315,
                 "priceUnit": "CHF/kWh"
               },
@@ -14751,7 +17201,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.004734,
                 "priceUnit": "CHF/kWh"
               },
@@ -14820,7 +17270,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00315,
                 "priceUnit": "CHF/kWh"
               },
@@ -14849,7 +17299,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.004734,
                 "priceUnit": "CHF/kWh"
               },
@@ -14878,7 +17328,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00315,
                 "priceUnit": "CHF/kWh"
               },
@@ -14907,7 +17357,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.004734,
                 "priceUnit": "CHF/kWh"
               },
@@ -14976,7 +17426,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00315,
                 "priceUnit": "CHF/kWh"
               },
@@ -15005,7 +17455,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.004734,
                 "priceUnit": "CHF/kWh"
               },
@@ -15034,7 +17484,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00315,
                 "priceUnit": "CHF/kWh"
               },
@@ -15063,7 +17513,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.004734,
                 "priceUnit": "CHF/kWh"
               },
@@ -15148,7 +17598,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00189,
                 "priceUnit": "CHF/kWh"
               },
@@ -15177,7 +17627,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.003474,
                 "priceUnit": "CHF/kWh"
               },
@@ -15206,7 +17656,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00189,
                 "priceUnit": "CHF/kWh"
               },
@@ -15235,7 +17685,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.003474,
                 "priceUnit": "CHF/kWh"
               },
@@ -15304,7 +17754,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00189,
                 "priceUnit": "CHF/kWh"
               },
@@ -15333,7 +17783,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.003474,
                 "priceUnit": "CHF/kWh"
               },
@@ -15362,7 +17812,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00189,
                 "priceUnit": "CHF/kWh"
               },
@@ -15391,7 +17841,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.003474,
                 "priceUnit": "CHF/kWh"
               },
@@ -15460,7 +17910,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00189,
                 "priceUnit": "CHF/kWh"
               },
@@ -15489,7 +17939,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.003474,
                 "priceUnit": "CHF/kWh"
               },
@@ -15518,7 +17968,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00189,
                 "priceUnit": "CHF/kWh"
               },
@@ -15547,7 +17997,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.003474,
                 "priceUnit": "CHF/kWh"
               },
@@ -15616,7 +18066,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00189,
                 "priceUnit": "CHF/kWh"
               },
@@ -15645,7 +18095,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.003474,
                 "priceUnit": "CHF/kWh"
               },
@@ -15674,7 +18124,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00189,
                 "priceUnit": "CHF/kWh"
               },
@@ -15703,7 +18153,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.003474,
                 "priceUnit": "CHF/kWh"
               },
@@ -15772,7 +18222,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00189,
                 "priceUnit": "CHF/kWh"
               },
@@ -15801,7 +18251,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.003474,
                 "priceUnit": "CHF/kWh"
               },
@@ -15830,7 +18280,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00189,
                 "priceUnit": "CHF/kWh"
               },
@@ -15859,7 +18309,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.003474,
                 "priceUnit": "CHF/kWh"
               },
@@ -15928,7 +18378,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00189,
                 "priceUnit": "CHF/kWh"
               },
@@ -15957,7 +18407,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.003474,
                 "priceUnit": "CHF/kWh"
               },
@@ -15986,7 +18436,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00189,
                 "priceUnit": "CHF/kWh"
               },
@@ -16015,7 +18465,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.003474,
                 "priceUnit": "CHF/kWh"
               },
@@ -16084,7 +18534,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00189,
                 "priceUnit": "CHF/kWh"
               },
@@ -16113,7 +18563,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.003474,
                 "priceUnit": "CHF/kWh"
               },
@@ -16142,7 +18592,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00189,
                 "priceUnit": "CHF/kWh"
               },
@@ -16171,7 +18621,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.003474,
                 "priceUnit": "CHF/kWh"
               },
@@ -16240,7 +18690,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00189,
                 "priceUnit": "CHF/kWh"
               },
@@ -16269,7 +18719,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.003474,
                 "priceUnit": "CHF/kWh"
               },
@@ -16298,7 +18748,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00189,
                 "priceUnit": "CHF/kWh"
               },
@@ -16327,7 +18777,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.003474,
                 "priceUnit": "CHF/kWh"
               },
@@ -16396,7 +18846,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00189,
                 "priceUnit": "CHF/kWh"
               },
@@ -16425,7 +18875,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.003474,
                 "priceUnit": "CHF/kWh"
               },
@@ -16454,7 +18904,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00189,
                 "priceUnit": "CHF/kWh"
               },
@@ -16483,7 +18933,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.003474,
                 "priceUnit": "CHF/kWh"
               },
@@ -16552,7 +19002,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00189,
                 "priceUnit": "CHF/kWh"
               },
@@ -16581,7 +19031,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.003474,
                 "priceUnit": "CHF/kWh"
               },
@@ -16610,7 +19060,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00189,
                 "priceUnit": "CHF/kWh"
               },
@@ -16639,7 +19089,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.003474,
                 "priceUnit": "CHF/kWh"
               },
@@ -16708,7 +19158,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00189,
                 "priceUnit": "CHF/kWh"
               },
@@ -16737,7 +19187,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.003474,
                 "priceUnit": "CHF/kWh"
               },
@@ -16766,7 +19216,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00189,
                 "priceUnit": "CHF/kWh"
               },
@@ -16795,7 +19245,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.003474,
                 "priceUnit": "CHF/kWh"
               },
@@ -16864,7 +19314,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00189,
                 "priceUnit": "CHF/kWh"
               },
@@ -16893,7 +19343,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.003474,
                 "priceUnit": "CHF/kWh"
               },
@@ -16922,7 +19372,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00189,
                 "priceUnit": "CHF/kWh"
               },
@@ -16951,7 +19401,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.003474,
                 "priceUnit": "CHF/kWh"
               },
@@ -17020,7 +19470,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00189,
                 "priceUnit": "CHF/kWh"
               },
@@ -17049,7 +19499,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.003474,
                 "priceUnit": "CHF/kWh"
               },
@@ -17078,7 +19528,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00189,
                 "priceUnit": "CHF/kWh"
               },
@@ -17107,7 +19557,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.003474,
                 "priceUnit": "CHF/kWh"
               },
@@ -17176,7 +19626,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00189,
                 "priceUnit": "CHF/kWh"
               },
@@ -17205,7 +19655,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.003474,
                 "priceUnit": "CHF/kWh"
               },
@@ -17234,7 +19684,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00189,
                 "priceUnit": "CHF/kWh"
               },
@@ -17263,7 +19713,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.003474,
                 "priceUnit": "CHF/kWh"
               },
@@ -17332,7 +19782,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00189,
                 "priceUnit": "CHF/kWh"
               },
@@ -17361,7 +19811,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.003474,
                 "priceUnit": "CHF/kWh"
               },
@@ -17390,7 +19840,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00189,
                 "priceUnit": "CHF/kWh"
               },
@@ -17419,7 +19869,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.003474,
                 "priceUnit": "CHF/kWh"
               },
@@ -17488,7 +19938,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00189,
                 "priceUnit": "CHF/kWh"
               },
@@ -17517,7 +19967,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.003474,
                 "priceUnit": "CHF/kWh"
               },
@@ -17546,7 +19996,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00189,
                 "priceUnit": "CHF/kWh"
               },
@@ -17575,7 +20025,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.003474,
                 "priceUnit": "CHF/kWh"
               },
@@ -17644,7 +20094,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00189,
                 "priceUnit": "CHF/kWh"
               },
@@ -17673,7 +20123,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.003474,
                 "priceUnit": "CHF/kWh"
               },
@@ -17702,7 +20152,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00189,
                 "priceUnit": "CHF/kWh"
               },
@@ -17731,7 +20181,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.003474,
                 "priceUnit": "CHF/kWh"
               },
@@ -17816,7 +20266,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00342,
                 "priceUnit": "CHF/kWh"
               },
@@ -17845,7 +20295,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.005004,
                 "priceUnit": "CHF/kWh"
               },
@@ -17874,7 +20324,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00342,
                 "priceUnit": "CHF/kWh"
               },
@@ -17903,7 +20353,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.005004,
                 "priceUnit": "CHF/kWh"
               },
@@ -17972,7 +20422,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00342,
                 "priceUnit": "CHF/kWh"
               },
@@ -18001,7 +20451,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.005004,
                 "priceUnit": "CHF/kWh"
               },
@@ -18030,7 +20480,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00342,
                 "priceUnit": "CHF/kWh"
               },
@@ -18059,7 +20509,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.005004,
                 "priceUnit": "CHF/kWh"
               },
@@ -18128,7 +20578,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00342,
                 "priceUnit": "CHF/kWh"
               },
@@ -18157,7 +20607,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.005004,
                 "priceUnit": "CHF/kWh"
               },
@@ -18186,7 +20636,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00342,
                 "priceUnit": "CHF/kWh"
               },
@@ -18215,7 +20665,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.005004,
                 "priceUnit": "CHF/kWh"
               },
@@ -18284,7 +20734,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00342,
                 "priceUnit": "CHF/kWh"
               },
@@ -18313,7 +20763,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.005004,
                 "priceUnit": "CHF/kWh"
               },
@@ -18342,7 +20792,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00342,
                 "priceUnit": "CHF/kWh"
               },
@@ -18371,7 +20821,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.005004,
                 "priceUnit": "CHF/kWh"
               },
@@ -18440,7 +20890,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00342,
                 "priceUnit": "CHF/kWh"
               },
@@ -18469,7 +20919,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.005004,
                 "priceUnit": "CHF/kWh"
               },
@@ -18498,7 +20948,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00342,
                 "priceUnit": "CHF/kWh"
               },
@@ -18527,7 +20977,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.005004,
                 "priceUnit": "CHF/kWh"
               },
@@ -18596,7 +21046,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00342,
                 "priceUnit": "CHF/kWh"
               },
@@ -18625,7 +21075,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.005004,
                 "priceUnit": "CHF/kWh"
               },
@@ -18654,7 +21104,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00342,
                 "priceUnit": "CHF/kWh"
               },
@@ -18683,7 +21133,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.005004,
                 "priceUnit": "CHF/kWh"
               },
@@ -18752,7 +21202,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00342,
                 "priceUnit": "CHF/kWh"
               },
@@ -18781,7 +21231,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.005004,
                 "priceUnit": "CHF/kWh"
               },
@@ -18810,7 +21260,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00342,
                 "priceUnit": "CHF/kWh"
               },
@@ -18839,7 +21289,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.005004,
                 "priceUnit": "CHF/kWh"
               },
@@ -18908,7 +21358,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00342,
                 "priceUnit": "CHF/kWh"
               },
@@ -18937,7 +21387,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.005004,
                 "priceUnit": "CHF/kWh"
               },
@@ -18966,7 +21416,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00342,
                 "priceUnit": "CHF/kWh"
               },
@@ -18995,7 +21445,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.005004,
                 "priceUnit": "CHF/kWh"
               },
@@ -19064,7 +21514,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00342,
                 "priceUnit": "CHF/kWh"
               },
@@ -19093,7 +21543,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.005004,
                 "priceUnit": "CHF/kWh"
               },
@@ -19122,7 +21572,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00342,
                 "priceUnit": "CHF/kWh"
               },
@@ -19151,7 +21601,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.005004,
                 "priceUnit": "CHF/kWh"
               },
@@ -19220,7 +21670,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00342,
                 "priceUnit": "CHF/kWh"
               },
@@ -19249,7 +21699,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.005004,
                 "priceUnit": "CHF/kWh"
               },
@@ -19278,7 +21728,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00342,
                 "priceUnit": "CHF/kWh"
               },
@@ -19307,7 +21757,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.005004,
                 "priceUnit": "CHF/kWh"
               },
@@ -19376,7 +21826,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00342,
                 "priceUnit": "CHF/kWh"
               },
@@ -19405,7 +21855,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.005004,
                 "priceUnit": "CHF/kWh"
               },
@@ -19434,7 +21884,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00342,
                 "priceUnit": "CHF/kWh"
               },
@@ -19463,7 +21913,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.005004,
                 "priceUnit": "CHF/kWh"
               },
@@ -19532,7 +21982,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00342,
                 "priceUnit": "CHF/kWh"
               },
@@ -19561,7 +22011,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.005004,
                 "priceUnit": "CHF/kWh"
               },
@@ -19590,7 +22040,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00342,
                 "priceUnit": "CHF/kWh"
               },
@@ -19619,7 +22069,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.005004,
                 "priceUnit": "CHF/kWh"
               },
@@ -19688,7 +22138,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00342,
                 "priceUnit": "CHF/kWh"
               },
@@ -19717,7 +22167,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.005004,
                 "priceUnit": "CHF/kWh"
               },
@@ -19746,7 +22196,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00342,
                 "priceUnit": "CHF/kWh"
               },
@@ -19775,7 +22225,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.005004,
                 "priceUnit": "CHF/kWh"
               },
@@ -19844,7 +22294,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00342,
                 "priceUnit": "CHF/kWh"
               },
@@ -19873,7 +22323,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.005004,
                 "priceUnit": "CHF/kWh"
               },
@@ -19902,7 +22352,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00342,
                 "priceUnit": "CHF/kWh"
               },
@@ -19931,7 +22381,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.005004,
                 "priceUnit": "CHF/kWh"
               },
@@ -20000,7 +22450,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00342,
                 "priceUnit": "CHF/kWh"
               },
@@ -20029,7 +22479,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.005004,
                 "priceUnit": "CHF/kWh"
               },
@@ -20058,7 +22508,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00342,
                 "priceUnit": "CHF/kWh"
               },
@@ -20087,7 +22537,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.005004,
                 "priceUnit": "CHF/kWh"
               },
@@ -20156,7 +22606,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00342,
                 "priceUnit": "CHF/kWh"
               },
@@ -20185,7 +22635,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.005004,
                 "priceUnit": "CHF/kWh"
               },
@@ -20214,7 +22664,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00342,
                 "priceUnit": "CHF/kWh"
               },
@@ -20243,7 +22693,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.005004,
                 "priceUnit": "CHF/kWh"
               },
@@ -20312,7 +22762,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00342,
                 "priceUnit": "CHF/kWh"
               },
@@ -20341,7 +22791,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.005004,
                 "priceUnit": "CHF/kWh"
               },
@@ -20370,7 +22820,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00342,
                 "priceUnit": "CHF/kWh"
               },
@@ -20399,7 +22849,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.005004,
                 "priceUnit": "CHF/kWh"
               },
@@ -20484,7 +22934,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00216,
                 "priceUnit": "CHF/kWh"
               },
@@ -20513,7 +22963,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.003744,
                 "priceUnit": "CHF/kWh"
               },
@@ -20542,7 +22992,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00216,
                 "priceUnit": "CHF/kWh"
               },
@@ -20571,7 +23021,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.003744,
                 "priceUnit": "CHF/kWh"
               },
@@ -20640,7 +23090,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00216,
                 "priceUnit": "CHF/kWh"
               },
@@ -20669,7 +23119,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.003744,
                 "priceUnit": "CHF/kWh"
               },
@@ -20698,7 +23148,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00216,
                 "priceUnit": "CHF/kWh"
               },
@@ -20727,7 +23177,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.003744,
                 "priceUnit": "CHF/kWh"
               },
@@ -20796,7 +23246,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00216,
                 "priceUnit": "CHF/kWh"
               },
@@ -20825,7 +23275,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.003744,
                 "priceUnit": "CHF/kWh"
               },
@@ -20854,7 +23304,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00216,
                 "priceUnit": "CHF/kWh"
               },
@@ -20883,7 +23333,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.003744,
                 "priceUnit": "CHF/kWh"
               },
@@ -20952,7 +23402,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00216,
                 "priceUnit": "CHF/kWh"
               },
@@ -20981,7 +23431,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.003744,
                 "priceUnit": "CHF/kWh"
               },
@@ -21010,7 +23460,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00216,
                 "priceUnit": "CHF/kWh"
               },
@@ -21039,7 +23489,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.003744,
                 "priceUnit": "CHF/kWh"
               },
@@ -21108,7 +23558,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00216,
                 "priceUnit": "CHF/kWh"
               },
@@ -21137,7 +23587,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.003744,
                 "priceUnit": "CHF/kWh"
               },
@@ -21166,7 +23616,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00216,
                 "priceUnit": "CHF/kWh"
               },
@@ -21195,7 +23645,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.003744,
                 "priceUnit": "CHF/kWh"
               },
@@ -21264,7 +23714,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00216,
                 "priceUnit": "CHF/kWh"
               },
@@ -21293,7 +23743,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.003744,
                 "priceUnit": "CHF/kWh"
               },
@@ -21322,7 +23772,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00216,
                 "priceUnit": "CHF/kWh"
               },
@@ -21351,7 +23801,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.003744,
                 "priceUnit": "CHF/kWh"
               },
@@ -21420,7 +23870,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00216,
                 "priceUnit": "CHF/kWh"
               },
@@ -21449,7 +23899,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.003744,
                 "priceUnit": "CHF/kWh"
               },
@@ -21478,7 +23928,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00216,
                 "priceUnit": "CHF/kWh"
               },
@@ -21507,7 +23957,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.003744,
                 "priceUnit": "CHF/kWh"
               },
@@ -21576,7 +24026,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00216,
                 "priceUnit": "CHF/kWh"
               },
@@ -21605,7 +24055,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.003744,
                 "priceUnit": "CHF/kWh"
               },
@@ -21634,7 +24084,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00216,
                 "priceUnit": "CHF/kWh"
               },
@@ -21663,7 +24113,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.003744,
                 "priceUnit": "CHF/kWh"
               },
@@ -21732,7 +24182,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00216,
                 "priceUnit": "CHF/kWh"
               },
@@ -21761,7 +24211,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.003744,
                 "priceUnit": "CHF/kWh"
               },
@@ -21790,7 +24240,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00216,
                 "priceUnit": "CHF/kWh"
               },
@@ -21819,7 +24269,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.003744,
                 "priceUnit": "CHF/kWh"
               },
@@ -21888,7 +24338,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00216,
                 "priceUnit": "CHF/kWh"
               },
@@ -21917,7 +24367,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.003744,
                 "priceUnit": "CHF/kWh"
               },
@@ -21946,7 +24396,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00216,
                 "priceUnit": "CHF/kWh"
               },
@@ -21975,7 +24425,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.003744,
                 "priceUnit": "CHF/kWh"
               },
@@ -22044,7 +24494,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00216,
                 "priceUnit": "CHF/kWh"
               },
@@ -22073,7 +24523,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.003744,
                 "priceUnit": "CHF/kWh"
               },
@@ -22102,7 +24552,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00216,
                 "priceUnit": "CHF/kWh"
               },
@@ -22131,7 +24581,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.003744,
                 "priceUnit": "CHF/kWh"
               },
@@ -22200,7 +24650,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00216,
                 "priceUnit": "CHF/kWh"
               },
@@ -22229,7 +24679,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.003744,
                 "priceUnit": "CHF/kWh"
               },
@@ -22258,7 +24708,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00216,
                 "priceUnit": "CHF/kWh"
               },
@@ -22287,7 +24737,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.003744,
                 "priceUnit": "CHF/kWh"
               },
@@ -22356,7 +24806,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00216,
                 "priceUnit": "CHF/kWh"
               },
@@ -22385,7 +24835,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.003744,
                 "priceUnit": "CHF/kWh"
               },
@@ -22414,7 +24864,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00216,
                 "priceUnit": "CHF/kWh"
               },
@@ -22443,7 +24893,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.003744,
                 "priceUnit": "CHF/kWh"
               },
@@ -22512,7 +24962,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00216,
                 "priceUnit": "CHF/kWh"
               },
@@ -22541,7 +24991,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.003744,
                 "priceUnit": "CHF/kWh"
               },
@@ -22570,7 +25020,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00216,
                 "priceUnit": "CHF/kWh"
               },
@@ -22599,7 +25049,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.003744,
                 "priceUnit": "CHF/kWh"
               },
@@ -22668,7 +25118,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00216,
                 "priceUnit": "CHF/kWh"
               },
@@ -22697,7 +25147,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.003744,
                 "priceUnit": "CHF/kWh"
               },
@@ -22726,7 +25176,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00216,
                 "priceUnit": "CHF/kWh"
               },
@@ -22755,7 +25205,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.003744,
                 "priceUnit": "CHF/kWh"
               },
@@ -22824,7 +25274,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00216,
                 "priceUnit": "CHF/kWh"
               },
@@ -22853,7 +25303,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.003744,
                 "priceUnit": "CHF/kWh"
               },
@@ -22882,7 +25332,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00216,
                 "priceUnit": "CHF/kWh"
               },
@@ -22911,7 +25361,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.003744,
                 "priceUnit": "CHF/kWh"
               },
@@ -22980,7 +25430,7 @@
                   "Su"
                 ],
                 "from": "00:00",
-                "to": "05:59",
+                "to": "06:00",
                 "price": 0.00216,
                 "priceUnit": "CHF/kWh"
               },
@@ -23009,7 +25459,7 @@
                   "Su"
                 ],
                 "from": "06:00",
-                "to": "11:59",
+                "to": "12:00",
                 "price": 0.003744,
                 "priceUnit": "CHF/kWh"
               },
@@ -23038,7 +25488,7 @@
                   "Su"
                 ],
                 "from": "12:00",
-                "to": "16:59",
+                "to": "17:00",
                 "price": 0.00216,
                 "priceUnit": "CHF/kWh"
               },
@@ -23067,7 +25517,7 @@
                   "Su"
                 ],
                 "from": "17:00",
-                "to": "21:59",
+                "to": "22:00",
                 "price": 0.003744,
                 "priceUnit": "CHF/kWh"
               },

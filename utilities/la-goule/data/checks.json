@@ -90,7 +90,13 @@
       "year": 2027,
       "published": true,
       "online": true,
-      "repairs": [],
+      "repairs": [
+        {
+          "code": "minute_gap_closed",
+          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
+          "count": 14
+        }
+      ],
       "issues": [
         {
           "severity": "warning",
@@ -99,128 +105,40 @@
           "owner": "none"
         }
       ],
-      "excluded": [
-        {
-          "id": "electricity-tarif-double-energy-blue",
-          "tariffName": "Tarif double (Energy Blue)",
-          "tariffType": "electricity",
-          "customerType": "Industries et grandes entreprises (> 50 MWh/an)",
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-tarif-double-energy-green",
-          "tariffName": "Tarif double (Energy Green)",
-          "tariffType": "electricity",
-          "customerType": "Industries et grandes entreprises (> 50 MWh/an)",
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-tarif-double-energy-grey",
-          "tariffName": "Tarif double (Energy Grey)",
-          "tariffType": "electricity",
-          "customerType": "Industries et grandes entreprises (> 50 MWh/an)",
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-basse-tension-maxi-bt-maxi-3-500-h-ne7-2c6406",
-          "tariffName": "Basse tension Maxi (BT Maxi) > 3'500 h",
-          "tariffType": "grid",
-          "customerType": "Industries et grandes entreprises (> 50 MWh/an)",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-basse-tension-maxi-bt-maxi-3-500-h-ne7-2c6406-2",
-          "tariffName": "Basse tension Maxi (BT Maxi) < 3'500 h",
-          "tariffType": "grid",
-          "customerType": "Industries et grandes entreprises (> 50 MWh/an)",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-moyenne-tension-mt-3-500-h-ne5-2c6406",
-          "tariffName": "Moyenne tension (MT) > 3'500 h",
-          "tariffType": "grid",
-          "customerType": "Industries et grandes entreprises (> 50 MWh/an)",
-          "customerVoltageLevel": 5,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-moyenne-tension-mt-3-500-h-ne5-2c6406-2",
-          "tariffName": "Moyenne tension (MT) < 3'500 h",
-          "tariffType": "grid",
-          "customerType": "Industries et grandes entreprises (> 50 MWh/an)",
-          "customerVoltageLevel": 5,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        }
-      ],
+      "excluded": [],
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 34,
+          "errors": 70,
           "summary": [
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 21
+            },
+            {
+              "path": "tariffs/*",
+              "message": "must have required property 'customerVoltageLevel'",
+              "count": 17
+            },
             {
               "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
               "message": "must be >= 10000",
               "count": 16
             },
             {
-              "path": "tariffs/*",
-              "message": "must have required property 'customerVoltageLevel'",
-              "count": 14
-            },
-            {
               "path": "tariffs/*/prices/power/*/priceUnit",
               "message": "must be equal to one of the allowed values: CHF/kWh, CHF/kW, CHF/kW/M, CHF/kVarh, CHF/M, CHF",
+              "count": 8
+            },
+            {
+              "path": "tariffs/*/prices/power/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 4
+            },
+            {
+              "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
               "count": 4
             }
           ]

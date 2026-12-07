@@ -85,7 +85,13 @@
       "year": 2026,
       "published": true,
       "online": true,
-      "repairs": [],
+      "repairs": [
+        {
+          "code": "minute_gap_closed",
+          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
+          "count": 1200
+        }
+      ],
       "issues": [
         {
           "severity": "warning",
@@ -152,188 +158,11 @@
           "tariffName": "PCP MT62"
         }
       ],
-      "excluded": [
-        {
-          "id": "electricity-d1-energie",
-          "tariffName": "D1 Energie",
-          "tariffType": "electricity",
-          "customerType": "Double",
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-d2-energie",
-          "tariffName": "D2 Energie",
-          "tariffType": "electricity",
-          "customerType": "Double non-permanent",
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-mt-dup-a-energie",
-          "tariffName": "MT DUP A Energie",
-          "tariffType": "electricity",
-          "customerType": "Double MT DUP < 2500",
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-mt-dup-b-energie",
-          "tariffName": "MT DUP B Energie",
-          "tariffType": "electricity",
-          "customerType": "Double MT DUP > 2500",
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-d1-acheminement-ne7",
-          "tariffName": "D1 Acheminement",
-          "tariffType": "grid",
-          "customerType": "Double",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-d2-acheminement-ne7",
-          "tariffName": "D2 Acheminement",
-          "tariffType": "grid",
-          "customerType": "Double non-permanent",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-bt1-acheminement-ne7",
-          "tariffName": "BT1 Acheminement",
-          "tariffType": "grid",
-          "customerType": "Double BT DUP < 2500",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-bt2-acheminement-ne7",
-          "tariffName": "BT2 Acheminement",
-          "tariffType": "grid",
-          "customerType": "Double BT DUP > 2500",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-mt51-acheminement-ne5",
-          "tariffName": "MT51 Acheminement",
-          "tariffType": "grid",
-          "customerType": "Double MT DUP < 2500",
-          "customerVoltageLevel": 5,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-mt52-acheminement-ne5",
-          "tariffName": "MT52 Acheminement",
-          "tariffType": "grid",
-          "customerType": "Double MT DUP > 2500",
-          "customerVoltageLevel": 5,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-mt61-acheminement-ne6",
-          "tariffName": "MT61 Acheminement",
-          "tariffType": "grid",
-          "customerType": "Double MT DUP < 2500",
-          "customerVoltageLevel": 6,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-mt62-acheminement-ne6",
-          "tariffName": "MT62 Acheminement",
-          "tariffType": "grid",
-          "customerType": "Double MT DUP > 2500",
-          "customerVoltageLevel": 6,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        }
-      ],
+      "excluded": [],
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 892,
+          "errors": 972,
           "summary": [
             {
               "path": "tariffs/*/prices/municipalityTaxes/*/municipalityEnergy/*/weekdays/*",
@@ -346,9 +175,19 @@
               "count": 204
             },
             {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 70
+            },
+            {
               "path": "tariffs/*",
               "message": "must have required property 'customerVoltageLevel'",
-              "count": 8
+              "count": 12
+            },
+            {
+              "path": "tariffs/*/prices/power/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 6
             }
           ]
         },
@@ -363,7 +202,13 @@
       "year": 2027,
       "published": true,
       "online": true,
-      "repairs": [],
+      "repairs": [
+        {
+          "code": "minute_gap_closed",
+          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
+          "count": 1200
+        }
+      ],
       "issues": [
         {
           "severity": "warning",
@@ -430,188 +275,11 @@
           "tariffName": "PCP MT62"
         }
       ],
-      "excluded": [
-        {
-          "id": "electricity-d1-energie",
-          "tariffName": "D1 Energie",
-          "tariffType": "electricity",
-          "customerType": "Double",
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-d2-energie",
-          "tariffName": "D2 Energie",
-          "tariffType": "electricity",
-          "customerType": "Double non-permanent",
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-mt-dup-a-energie",
-          "tariffName": "MT DUP A Energie",
-          "tariffType": "electricity",
-          "customerType": "Double MT DUP < 2500",
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-mt-dup-b-energie",
-          "tariffName": "MT DUP B Energie",
-          "tariffType": "electricity",
-          "customerType": "Double MT DUP > 2500",
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-d1-acheminement-ne7",
-          "tariffName": "D1 Acheminement",
-          "tariffType": "grid",
-          "customerType": "Double",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-d2-acheminement-ne7",
-          "tariffName": "D2 Acheminement",
-          "tariffType": "grid",
-          "customerType": "Double non-permanent",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-bt1-acheminement-ne7",
-          "tariffName": "BT1 Acheminement",
-          "tariffType": "grid",
-          "customerType": "Double BT DUP < 2500",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-bt2-acheminement-ne7",
-          "tariffName": "BT2 Acheminement",
-          "tariffType": "grid",
-          "customerType": "Double BT DUP > 2500",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-mt51-acheminement-ne5",
-          "tariffName": "MT51 Acheminement",
-          "tariffType": "grid",
-          "customerType": "Double MT DUP < 2500",
-          "customerVoltageLevel": 5,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-mt52-acheminement-ne5",
-          "tariffName": "MT52 Acheminement",
-          "tariffType": "grid",
-          "customerType": "Double MT DUP > 2500",
-          "customerVoltageLevel": 5,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-mt61-acheminement-ne6",
-          "tariffName": "MT61 Acheminement",
-          "tariffType": "grid",
-          "customerType": "Double MT DUP < 2500",
-          "customerVoltageLevel": 6,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-mt62-acheminement-ne6",
-          "tariffName": "MT62 Acheminement",
-          "tariffType": "grid",
-          "customerType": "Double MT DUP > 2500",
-          "customerVoltageLevel": 6,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        }
-      ],
+      "excluded": [],
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 892,
+          "errors": 972,
           "summary": [
             {
               "path": "tariffs/*/prices/municipalityTaxes/*/municipalityEnergy/*/weekdays/*",
@@ -624,9 +292,19 @@
               "count": 204
             },
             {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 70
+            },
+            {
               "path": "tariffs/*",
               "message": "must have required property 'customerVoltageLevel'",
-              "count": 8
+              "count": 12
+            },
+            {
+              "path": "tariffs/*/prices/power/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 6
             }
           ]
         },

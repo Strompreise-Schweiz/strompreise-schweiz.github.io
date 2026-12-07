@@ -4,7 +4,7 @@
   "slug": "ewl",
   "summary": {
     "errors": 0,
-    "warnings": 12,
+    "warnings": 11,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -90,7 +90,13 @@
       "year": 2026,
       "published": true,
       "online": true,
-      "repairs": [],
+      "repairs": [
+        {
+          "code": "minute_gap_closed",
+          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
+          "count": 74
+        }
+      ],
       "issues": [
         {
           "severity": "warning",
@@ -151,51 +157,6 @@
       ],
       "excluded": [
         {
-          "id": "grid-leistung-ne7",
-          "tariffName": "Leistung",
-          "tariffType": "grid",
-          "customerType": "Leistungsgerichtete Verbrauch",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-leistung-bis-1-4-gwh-a-ne7",
-          "tariffName": "Leistung bis 1.4 GWh/a",
-          "tariffType": "grid",
-          "customerType": "von 50 MWh/a bis 1.4 GWh/a",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-leistung-ab-1-4-gwh-a-ne7",
-          "tariffName": "Leistung ab 1.4 GWh/a",
-          "tariffType": "grid",
-          "customerType": "Jahresverbrauch grösser als 1.4 GWh/a",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
           "id": "electricity-ewl-naturstrom-kombi",
           "tariffName": "ewl Naturstrom Kombi",
           "tariffType": "electricity",
@@ -208,274 +169,22 @@
               "code": "energy_time_overlap"
             }
           ]
-        },
-        {
-          "id": "electricity-ewl-naturstrom-leistung",
-          "tariffName": "ewl Naturstrom Leistung",
-          "tariffType": "electricity",
-          "customerType": "Kombi",
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-ewl-mixstrom-leistung",
-          "tariffName": "ewl Mixstrom Leistung",
-          "tariffType": "electricity",
-          "customerType": "Kombi",
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-ewl-mixstrom-aktiv-tag-100",
-          "tariffName": "ewl Mixstrom Aktiv.Tag 100",
-          "tariffType": "electricity",
-          "customerType": "Geschäftskunden",
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-ewl-mixstrom-aktiv-tag-250",
-          "tariffName": "ewl Mixstrom Aktiv.Tag 250",
-          "tariffType": "electricity",
-          "customerType": "Geschäftskunden",
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-ewl-solarstrom-kombi",
-          "tariffName": "ewl Solarstrom Kombi",
-          "tariffType": "electricity",
-          "customerType": "Kombi",
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-ewl-wasserstrom-leistung",
-          "tariffName": "ewl Wasserstrom Leistung",
-          "tariffType": "electricity",
-          "customerType": "Kombi",
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-ewl-solarstrom-leistung",
-          "tariffName": "ewl Solarstrom Leistung",
-          "tariffType": "electricity",
-          "customerType": "Kombi",
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-ewl-mixstrom-aktiv-nacht-100",
-          "tariffName": "ewl Mixstrom Aktiv.Nacht 100",
-          "tariffType": "electricity",
-          "customerType": "Geschäftskunden",
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-ewl-mixstrom-aktiv-nacht-250",
-          "tariffName": "ewl Mixstrom Aktiv.Nacht 250",
-          "tariffType": "electricity",
-          "customerType": "Geschäftskunden",
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-ewl-mixstrom-aktiv-nacht-500",
-          "tariffName": "ewl Mixstrom Aktiv.Nacht 500",
-          "tariffType": "electricity",
-          "customerType": "Geschäftskunden",
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-ewl-naturstrom-aktiv-tag-100",
-          "tariffName": "ewl Naturstrom Aktiv.Tag 100",
-          "tariffType": "electricity",
-          "customerType": "Geschäftskunden",
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-ewl-naturstrom-aktiv-tag-250",
-          "tariffName": "ewl Naturstrom Aktiv.Tag 250",
-          "tariffType": "electricity",
-          "customerType": "Geschäftskunden",
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-ewl-naturstrom-aktiv-tag-500",
-          "tariffName": "ewl Naturstrom Aktiv.Tag 500",
-          "tariffType": "electricity",
-          "customerType": "Geschäftskunden",
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-ewl-naturstrom-aktiv-nacht-100",
-          "tariffName": "ewl Naturstrom Aktiv.Nacht 100",
-          "tariffType": "electricity",
-          "customerType": "Geschäftskunden",
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-ewl-naturstrom-aktiv-nacht-250",
-          "tariffName": "ewl Naturstrom Aktiv.Nacht 250",
-          "tariffType": "electricity",
-          "customerType": "Geschäftskunden",
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-ewl-naturstrom-aktiv-nacht-500",
-          "tariffName": "ewl Naturstrom Aktiv.Nacht 500",
-          "tariffType": "electricity",
-          "customerType": "Geschäftskunden",
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-ewl-wasserstrom-aktiv-tag-100",
-          "tariffName": "ewl Wasserstrom Aktiv.Tag 100",
-          "tariffType": "electricity",
-          "customerType": "Geschäftskunden",
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-ewl-mixstrom-aktiv-tag-2000",
-          "tariffName": "ewl Mixstrom Aktiv.Tag 2000",
-          "tariffType": "electricity",
-          "customerType": "Geschäftskunden",
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
         }
       ],
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 44,
+          "errors": 170,
           "summary": [
-            {
-              "path": "tariffs/*",
-              "message": "must have required property 'customerVoltageLevel'",
-              "count": 19
-            },
             {
               "path": "tariffs/*/prices/energy/*/weekdays/*",
               "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 12
+              "count": 114
+            },
+            {
+              "path": "tariffs/*",
+              "message": "must have required property 'customerVoltageLevel'",
+              "count": 37
             },
             {
               "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
@@ -483,19 +192,19 @@
               "count": 6
             },
             {
+              "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 5
+            },
+            {
               "path": "tariffs/*/prices/municipalityTaxes/*/municipalityEnergy/*/weekdays/*",
               "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
               "count": 4
             },
             {
-              "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
-              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 2
-            },
-            {
               "path": "tariffs/*/prices/power/*/weekdays/*",
               "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 1
+              "count": 4
             }
           ]
         },
@@ -510,7 +219,13 @@
       "year": 2027,
       "published": true,
       "online": true,
-      "repairs": [],
+      "repairs": [
+        {
+          "code": "minute_gap_closed",
+          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
+          "count": 74
+        }
+      ],
       "issues": [
         {
           "severity": "warning",
@@ -543,65 +258,13 @@
           "message": "only one price level: should this be constant?",
           "owner": "none",
           "tariffName": "Abgabe Malters NE5"
-        },
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?",
-          "owner": "none"
         }
       ],
-      "excluded": [
-        {
-          "id": "grid-ewl-netzleistung-ne5-ne5",
-          "tariffName": "ewl NetzLeistung NE5",
-          "tariffType": "grid",
-          "customerType": "Mittelspannungsanschluss",
-          "customerVoltageLevel": 5,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-ewl-netzflex-ne7",
-          "tariffName": "ewl NetzFlex",
-          "tariffType": "grid",
-          "customerType": "Haushalt mit Anteil Nachtstrom > 10%",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-ewl-netzleistung-ne7",
-          "tariffName": "ewl NetzLeistung",
-          "tariffType": "grid",
-          "customerType": "von 50 MWh/a",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        }
-      ],
+      "excluded": [],
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 35,
+          "errors": 48,
           "summary": [
             {
               "path": "tariffs/*",
@@ -611,7 +274,7 @@
             {
               "path": "tariffs/*/prices/energy/*/weekdays/*",
               "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 8
+              "count": 17
             },
             {
               "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
@@ -622,6 +285,16 @@
               "path": "tariffs/*/prices/municipalityTaxes/*/municipalityEnergy/*/weekdays/*",
               "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
               "count": 4
+            },
+            {
+              "path": "tariffs/*/prices/power/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 2
+            },
+            {
+              "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 2
             }
           ]
         },
@@ -634,5 +307,20 @@
     }
   ],
   "days": [],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "year": 2027,
+      "default": true,
+      "missing": [
+        "metering"
+      ],
+      "dynamic": [],
+      "days": 0,
+      "incomplete": [],
+      "notes": [
+        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+      ]
+    }
+  ]
 }

@@ -80,7 +80,13 @@
       "year": 2026,
       "published": true,
       "online": true,
-      "repairs": [],
+      "repairs": [
+        {
+          "code": "minute_gap_closed",
+          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
+          "count": 7
+        }
+      ],
       "issues": [
         {
           "severity": "warning",
@@ -107,77 +113,31 @@
           "owner": "none"
         }
       ],
-      "excluded": [
-        {
-          "id": "grid-2026-nn-netzebene-5-l-ne5",
-          "tariffName": "2026 NN Netzebene 5 (L) ",
-          "tariffType": "grid",
-          "customerType": "Grosse Unternehmen (L)",
-          "customerVoltageLevel": 5,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-2026-nn-netzebene-7-l-ne7",
-          "tariffName": "2026 NN Netzebene 7 (L)",
-          "tariffType": "grid",
-          "customerType": "Grosse Unternehmen (L) ",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-2026-nn-netzebene-7-m-ne7",
-          "tariffName": "2026 NN Netzebene 7 (M)",
-          "tariffType": "grid",
-          "customerType": "Mittler Unternehmen (M)",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-2026-nn-netzebene-7-s-wahl-ne7",
-          "tariffName": "2026 NN Netzebene 7 (S) Wahl",
-          "tariffType": "grid",
-          "customerType": "Private und kleine Unternehmen (S)",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        }
-      ],
+      "excluded": [],
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 14,
+          "errors": 29,
           "summary": [
             {
               "path": "tariffs/*",
               "message": "must have required property 'customerVoltageLevel'",
               "count": 14
+            },
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 12
+            },
+            {
+              "path": "tariffs/*/prices/power/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 2
+            },
+            {
+              "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 1
             }
           ]
         },
@@ -192,7 +152,13 @@
       "year": 2027,
       "published": true,
       "online": true,
-      "repairs": [],
+      "repairs": [
+        {
+          "code": "minute_gap_closed",
+          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
+          "count": 7
+        }
+      ],
       "issues": [
         {
           "severity": "warning",

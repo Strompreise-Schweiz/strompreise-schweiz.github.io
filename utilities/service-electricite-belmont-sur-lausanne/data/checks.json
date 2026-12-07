@@ -85,7 +85,13 @@
       "year": 2026,
       "published": true,
       "online": true,
-      "repairs": [],
+      "repairs": [
+        {
+          "code": "minute_gap_closed",
+          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
+          "count": 12
+        }
+      ],
       "issues": [
         {
           "severity": "warning",
@@ -127,7 +133,13 @@
       "year": 2027,
       "published": true,
       "online": true,
-      "repairs": [],
+      "repairs": [
+        {
+          "code": "minute_gap_closed",
+          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
+          "count": 12
+        }
+      ],
       "issues": [
         {
           "severity": "warning",
@@ -154,118 +166,26 @@
           "owner": "none"
         }
       ],
-      "excluded": [
-        {
-          "id": "grid-bt-double-ne7",
-          "tariffName": "BT double",
-          "tariffType": "grid",
-          "customerType": " ce profil s’adresse aux ménages ou professionnels qui ont la  possibilité de moduler leur consommation d’électricité en fonction des heures  pleines et des heures creuses (voir tableau). Il est également conseillé aux  ménages avec application thermique (pompe à chaleur, chauffage électrique,  chauffe-eau) ou possédant un appareil à forte consommation d’électricité qui  peut être enclenché durant les heures creuses.",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-bt-pro-a-ne7",
-          "tariffName": "BT Pro A",
-          "tariffType": "grid",
-          "customerType": " ce profil, avec composante de puissance sur l’acheminement,  s’adresse aux clients dont le profil de consommation présente une faible durée  d’utilisation de la puissance (DUP *). Il s’applique lorsque la DUP est inférieure ou  égale à 3 000 heures par année.",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-bt-pro-b-ne7",
-          "tariffName": "BT Pro B",
-          "tariffType": "grid",
-          "customerType": "ce profil s’adresse aux ménages ou professionnels qui ont la  possibilité de moduler leur consommation d’électricité en fonction des heures  pleines et des heures creuses (voir tableau). Il est également conseillé aux  ménages avec application thermique (pompe à chaleur, chauffage électrique,  chauffe-eau) ou possédant un appareil à forte consommation d’électricité qui  peut être enclenché durant les heures creuses",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-double-energie-suisse",
-          "tariffName": "Double Energie Suisse",
-          "tariffType": "electricity",
-          "customerType": "ce profil s’adresse aux ménages ou professionnels qui ont la  possibilité de moduler leur consommation d’électricité en fonction des heures  pleines et des heures creuses (voir tableau). Il est également conseillé aux  ménages avec application thermique (pompe à chaleur, chauffage électrique,  chauffe-eau) ou possédant un appareil à forte consommation d’électricité qui  peut être enclenché durant les heures creuses.",
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-pro-energie-suisse",
-          "tariffName": "Pro Energie Suisse",
-          "tariffType": "electricity",
-          "customerType": "Ce tarif est appliqué aux clients avec un tarif d'acheminement BT Pro A et BT Pro B",
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-double-energie-romande",
-          "tariffName": "Double Energie Romande",
-          "tariffType": "electricity",
-          "customerType": "ce profil s’adresse aux ménages ou professionnels qui ont la  possibilité de moduler leur consommation d’électricité en fonction des heures  pleines et des heures creuses (voir tableau). Il est également conseillé aux  ménages avec application thermique (pompe à chaleur, chauffage électrique,  chauffe-eau) ou possédant un appareil à forte consommation d’électricité qui  peut être enclenché durant les heures creuses.",
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-pro-energie-romande",
-          "tariffName": "Pro Energie Romande",
-          "tariffType": "electricity",
-          "customerType": "Ce tarif est appliqué aux clients avec un tarif d'acheminement BT Pro A et BT Pro B",
-          "problems": [
-            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        }
-      ],
+      "excluded": [],
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 5,
+          "errors": 32,
           "summary": [
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 21
+            },
             {
               "path": "tariffs/*",
               "message": "must have required property 'customerVoltageLevel'",
-              "count": 4
+              "count": 8
+            },
+            {
+              "path": "tariffs/*/prices/power/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 2
             },
             {
               "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",

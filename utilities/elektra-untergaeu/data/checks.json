@@ -4,7 +4,7 @@
   "slug": "elektra-untergaeu",
   "summary": {
     "errors": 0,
-    "warnings": 4,
+    "warnings": 3,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -85,87 +85,15 @@
       "year": 2026,
       "published": true,
       "online": true,
-      "repairs": [],
-      "issues": [
+      "repairs": [
         {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?",
-          "owner": "none"
+          "code": "minute_gap_closed",
+          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
+          "count": 16
         }
       ],
+      "issues": [],
       "excluded": [
-        {
-          "id": "electricity-eug-basis-energie",
-          "tariffName": "eug Basis Energie",
-          "tariffType": "electricity",
-          "customerType": "Haushalt < 50'000 kWh/a",
-          "problems": [
-            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-eug-profil-energie",
-          "tariffName": "eug Profil Energie",
-          "tariffType": "electricity",
-          "customerType": "Gewerbe < 100'000 kWh/a",
-          "problems": [
-            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-eug-profil-plus-energie",
-          "tariffName": "eug Profil plus Energie",
-          "tariffType": "electricity",
-          "customerType": "Gewerbe > 100'000 kWh/a",
-          "problems": [
-            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-eug-profil-v100-energie",
-          "tariffName": "eug Profil V100 Energie",
-          "tariffType": "electricity",
-          "customerType": "Gewerbe > 100'000 kWh/a",
-          "problems": [
-            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-eug-basis-netz-ne7",
-          "tariffName": "eug Basis Netz",
-          "tariffType": "grid",
-          "customerType": "Haushalt < 50'000 kWh/a",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
         {
           "id": "grid-eug-basis-flex-netz-ne7",
           "tariffName": "eug Basis flex Netz",
@@ -180,52 +108,37 @@
               "code": "energy_time_gap"
             }
           ]
-        },
-        {
-          "id": "grid-eug-profil-netz-ne7",
-          "tariffName": "eug Profil Netz",
-          "tariffType": "grid",
-          "customerType": "Gewerbe 50'000 bis 100'000 kWh/a ",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-eug-profil-plus-netz-ne7",
-          "tariffName": "eug Profil plus Netz",
-          "tariffType": "grid",
-          "customerType": "Gewerbe > 100'000 kWh/a",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
         }
       ],
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 9,
+          "errors": 24,
           "summary": [
             {
               "path": "tariffs/*",
               "message": "must have required property 'customerVoltageLevel'",
-              "count": 5
+              "count": 9
+            },
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 7
             },
             {
               "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
               "message": "must be >= 10000",
               "count": 4
+            },
+            {
+              "path": "tariffs/*/prices/power/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 2
+            },
+            {
+              "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 2
             }
           ]
         },
@@ -240,7 +153,13 @@
       "year": 2027,
       "published": true,
       "online": true,
-      "repairs": [],
+      "repairs": [
+        {
+          "code": "minute_gap_closed",
+          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
+          "count": 16
+        }
+      ],
       "issues": [
         {
           "severity": "warning",
@@ -294,5 +213,20 @@
     }
   ],
   "days": [],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "year": 2026,
+      "default": true,
+      "missing": [
+        "metering"
+      ],
+      "dynamic": [],
+      "days": 0,
+      "incomplete": [],
+      "notes": [
+        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+      ]
+    }
+  ]
 }

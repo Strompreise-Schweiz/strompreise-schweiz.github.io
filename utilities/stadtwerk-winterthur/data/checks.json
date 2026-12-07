@@ -4,7 +4,7 @@
   "slug": "stadtwerk-winterthur",
   "summary": {
     "errors": 0,
-    "warnings": 1,
+    "warnings": 3,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -55,8 +55,32 @@
       "year": 2026,
       "published": true,
       "online": true,
-      "repairs": [],
+      "repairs": [
+        {
+          "code": "minute_gap_closed",
+          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
+          "count": 32
+        }
+      ],
       "issues": [
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "electricity"
+          },
+          "message": "no electricity tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
+        {
+          "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
         {
           "severity": "warning",
           "code": "no_default_product",
@@ -64,253 +88,17 @@
           "owner": "none"
         }
       ],
-      "excluded": [
-        {
-          "id": "electricity-basic-klimagold-ne7",
-          "tariffName": "Basic KlimaGold",
-          "tariffType": "electricity",
-          "customerType": "Basic",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-basic-klimasilber-ne7",
-          "tariffName": "Basic KlimaSilber",
-          "tariffType": "electricity",
-          "customerType": "Basic",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-basic-klimabronze-ne7",
-          "tariffName": "Basic KlimaBronze",
-          "tariffType": "electricity",
-          "customerType": "Basic",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-basic-netznutzung-ne7",
-          "tariffName": "Basic Netznutzung",
-          "tariffType": "grid",
-          "customerType": "Basic",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-profil-klimagold-ne7",
-          "tariffName": "Profil KlimaGold",
-          "tariffType": "electricity",
-          "customerType": "Profil",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-profil-klimasilber-ne7",
-          "tariffName": "Profil KlimaSilber",
-          "tariffType": "electricity",
-          "customerType": "Profil",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-profil-klimabronze-ne7",
-          "tariffName": "Profil KlimaBronze",
-          "tariffType": "electricity",
-          "customerType": "Profil",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-profil-netznutzung-ne7",
-          "tariffName": "Profil Netznutzung",
-          "tariffType": "grid",
-          "customerType": "Profil",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-profil-gk-klimagold-ne7",
-          "tariffName": "Profil GK KlimaGold",
-          "tariffType": "electricity",
-          "customerType": "Profil GK",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-profil-gk-klimasilber-ne7",
-          "tariffName": "Profil GK KlimaSilber",
-          "tariffType": "electricity",
-          "customerType": "Profil GK",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-profil-gk-klimabronze-ne7",
-          "tariffName": "Profil GK KlimaBronze",
-          "tariffType": "electricity",
-          "customerType": "Profil GK",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-profil-gk-netznutzung-ne7",
-          "tariffName": "Profil GK Netznutzung",
-          "tariffType": "grid",
-          "customerType": "Profil GK",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-profil-plus-klimagold-ne5",
-          "tariffName": "Profil Plus KlimaGold",
-          "tariffType": "electricity",
-          "customerType": "Profil Plus",
-          "customerVoltageLevel": 5,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-profil-plus-klimasilber-ne5",
-          "tariffName": "Profil Plus KlimaSilber",
-          "tariffType": "electricity",
-          "customerType": "Profil Plus",
-          "customerVoltageLevel": 5,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-profil-plus-klimabronze-ne5",
-          "tariffName": "Profil Plus KlimaBronze",
-          "tariffType": "electricity",
-          "customerType": "Profil Plus",
-          "customerVoltageLevel": 5,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-profil-plus-netznutzung-ne5",
-          "tariffName": "Profil Plus Netznutzung",
-          "tariffType": "grid",
-          "customerType": "Profil Plus",
-          "customerVoltageLevel": 5,
-          "problems": [
-            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        }
-      ],
+      "excluded": [],
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 4,
+          "errors": 20,
           "summary": [
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 16
+            },
             {
               "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
               "message": "must be >= 10000",

@@ -4,7 +4,7 @@
   "slug": "technische-werke-affeltrangen",
   "summary": {
     "errors": 0,
-    "warnings": 4,
+    "warnings": 3,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -80,7 +80,13 @@
       "year": 2026,
       "published": true,
       "online": true,
-      "repairs": [],
+      "repairs": [
+        {
+          "code": "minute_gap_closed",
+          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
+          "count": 72
+        }
+      ],
       "issues": [
         {
           "severity": "warning",
@@ -107,162 +113,26 @@
           "owner": "none"
         }
       ],
-      "excluded": [
-        {
-          "id": "electricity-e-haushalt-50-000-kwh-mit-oko-2026",
-          "tariffName": "E - Haushalt ≤ 50'000 kWh (mit Öko) - 2026",
-          "tariffType": "electricity",
-          "customerType": "Haushalt mit Öko ≤ 50'000 kWh",
-          "problems": [
-            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-e-gewerbe-50-000-bis-100-000-kwh-2026",
-          "tariffName": "E - Gewerbe 50'000 bis 100'000 kWh - 2026",
-          "tariffType": "electricity",
-          "customerType": "Gewerbe 50'000 bis 100'000 kWh",
-          "problems": [
-            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-e-niederspannung-100-000-kwh-2026",
-          "tariffName": "E - Niederspannung ≥ 100'000 kWh - 2026",
-          "tariffType": "electricity",
-          "customerType": "Niederspannung ≥ 100'000 kWh",
-          "problems": [
-            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-e-mittelspannung-2026",
-          "tariffName": "E - Mittelspannung - 2026",
-          "tariffType": "electricity",
-          "customerType": "Mittelspannung",
-          "problems": [
-            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-n-haushalt-50-000-kwh-mit-oko-2026-ne7",
-          "tariffName": "N -Haushalt ≤ 50'000 kWh (mit Öko) - 2026",
-          "tariffType": "grid",
-          "customerType": "Haushalt mit Öko≤ 50'000 kWh",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-n-gewerbe-50-000-bis-100-000-kwh-2026-ne7",
-          "tariffName": "N - Gewerbe 50'000 bis 100'000 kWh - 2026",
-          "tariffType": "grid",
-          "customerType": " Gewerbe 50'000 bis 100'000 kWh",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-n-niederspannung-100-000-kwh-2026-ne7",
-          "tariffName": "N - NIederspannung ≥ 100'000 kWh - 2026",
-          "tariffType": "grid",
-          "customerType": " Gewerbe ≥ 100'000 kWh",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-n-mittelspannung-2026-ne5",
-          "tariffName": "N - Mittelspannung - 2026",
-          "tariffType": "grid",
-          "customerType": " Gewerbe > 100'000 kWh",
-          "customerVoltageLevel": 5,
-          "problems": [
-            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-e-haushalt-50-000-kwh-ohne-oko-2026",
-          "tariffName": "E - Haushalt ≤ 50'000 kWh (ohne Öko) - 2026",
-          "tariffType": "electricity",
-          "customerType": "Haushalt ohne Öko ≤ 50'000 kWh",
-          "problems": [
-            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-n-haushalt-50-000-kwh-ohne-oko-2026-ne7",
-          "tariffName": "N -Haushalt ≤ 50'000 kWh (ohne Öko) - 2026",
-          "tariffType": "grid",
-          "customerType": "Haushalt ohne Öko≤ 50'000 kWh - 2026",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        }
-      ],
+      "excluded": [],
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 5,
+          "errors": 23,
           "summary": [
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 10
+            },
             {
               "path": "tariffs/*",
               "message": "must have required property 'customerVoltageLevel'",
-              "count": 4
+              "count": 9
+            },
+            {
+              "path": "tariffs/*/prices/power/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 3
             },
             {
               "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
@@ -282,142 +152,34 @@
       "year": 2027,
       "published": true,
       "online": true,
-      "repairs": [],
-      "issues": [
+      "repairs": [
         {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?",
-          "owner": "none"
+          "code": "minute_gap_closed",
+          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
+          "count": 72
         }
       ],
-      "excluded": [
-        {
-          "id": "electricity-e-haushalt-50-000-kwh-2027",
-          "tariffName": "E - Haushalt ≤ 50'000 kWh - 2027",
-          "tariffType": "electricity",
-          "customerType": "Haushalt ≤ 50'000 kWh",
-          "problems": [
-            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-e-gewerbe-50-000-bis-100-000-kwh-2027",
-          "tariffName": "E - Gewerbe 50'000 bis 100'000 kWh - 2027",
-          "tariffType": "electricity",
-          "customerType": "Gewerbe 50'000 bis 100'000 kWh",
-          "problems": [
-            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-e-niederspannung-100-000-kwh-2027",
-          "tariffName": "E - Niederspannung ≥ 100'000 kWh - 2027",
-          "tariffType": "electricity",
-          "customerType": "Niederspannung ≥ 100'000 kWh",
-          "problems": [
-            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-e-mittelspannung-2027",
-          "tariffName": "E - Mittelspannung - 2027",
-          "tariffType": "electricity",
-          "customerType": "Mittelspannung",
-          "problems": [
-            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-n-haushalt-50-000-kwh-2027-ne7",
-          "tariffName": "N -Haushalt ≤ 50'000 kWh - 2027",
-          "tariffType": "grid",
-          "customerType": "Haushalt mit ≤ 50'000 kWh",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-n-gewerbe-50-000-bis-100-000-kwh-2027-ne7",
-          "tariffName": "N - Gewerbe 50'000 bis 100'000 kWh - 2027",
-          "tariffType": "grid",
-          "customerType": " Gewerbe 50'000 bis 100'000 kWh",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-n-niederspannung-100-000-kwh-2027-ne7",
-          "tariffName": "N - NIederspannung ≥ 100'000 kWh - 2027",
-          "tariffType": "grid",
-          "customerType": " Gewerbe ≥ 100'000 kWh",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-n-mittelspannung-2027-ne5",
-          "tariffName": "N - Mittelspannung - 2027",
-          "tariffType": "grid",
-          "customerType": " Gewerbe > 100'000 kWh",
-          "customerVoltageLevel": 5,
-          "problems": [
-            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        }
-      ],
+      "issues": [],
+      "excluded": [],
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 7,
+          "errors": 22,
           "summary": [
             {
               "path": "tariffs/*",
               "message": "must have required property 'customerVoltageLevel'",
-              "count": 6
+              "count": 10
+            },
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 8
+            },
+            {
+              "path": "tariffs/*/prices/power/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 3
             },
             {
               "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
@@ -435,5 +197,20 @@
     }
   ],
   "days": [],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "year": 2027,
+      "default": true,
+      "missing": [
+        "metering"
+      ],
+      "dynamic": [],
+      "days": 0,
+      "incomplete": [],
+      "notes": [
+        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+      ]
+    }
+  ]
 }

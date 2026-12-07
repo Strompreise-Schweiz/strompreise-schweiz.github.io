@@ -17,31 +17,36 @@
       {
         "name": "tariffs-2026-2027",
         "url": "https://www.tbflawil.ch/tarifkommunikation/2027_tariffs.json",
-        "sha256": "895e706131b38f9dd25bb07a7fa003693be8f2f645a73753fe79922ad09c98f1",
+        "sha256": "90a0c45cbacea7bd30e4f27e25d85948d7403cf7388234904a1e02d2c526228f",
         "vse": {
           "1.0.0": {
             "valid": false,
-            "errors": 98,
+            "errors": 129,
             "summary": [
               {
                 "path": "tariffs/*/prices/energy/*/weekdays/*",
                 "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-                "count": 70
+                "count": 69
               },
               {
                 "path": "tariffs/*",
                 "message": "must have required property 'customerVoltageLevel'",
-                "count": 20
+                "count": 30
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityEnergy/*",
+                "message": "must have required property 'weekdays'",
+                "count": 12
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+                "message": "must be >= 10000",
+                "count": 12
               },
               {
                 "path": "tariffs/*/prices/power/*/weekdays/*",
                 "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
                 "count": 6
-              },
-              {
-                "path": "tariffs/*/prices/energy/*",
-                "message": "must have required property 'weekdays'",
-                "count": 2
               }
             ]
           },
@@ -103,64 +108,26 @@
           "owner": "none"
         }
       ],
-      "excluded": [
-        {
-          "id": "electricity-tbf-haushalt-standard-energietarif",
-          "tariffName": "TBF Haushalt Standard Energietarif",
-          "tariffType": "electricity",
-          "customerType": "Haushalt",
-          "problems": [
-            "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_overlap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-tbf-top-energietarif",
-          "tariffName": "TBF Top Energietarif",
-          "tariffType": "electricity",
-          "customerType": "Top",
-          "problems": [
-            "[energy_time_overlap] several prices for parts of 7 month/weekday pairs, e.g. Mar/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_overlap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-tbf-top500-energietarif",
-          "tariffName": "TBF Top500 Energietarif",
-          "tariffType": "electricity",
-          "customerType": "Top500",
-          "problems": [
-            "[energy_time_overlap] several prices for parts of 7 month/weekday pairs, e.g. Sep/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_overlap"
-            }
-          ]
-        }
-      ],
+      "excluded": [],
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 39,
+          "errors": 68,
           "summary": [
             {
               "path": "tariffs/*/prices/energy/*/weekdays/*",
               "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
-              "count": 32
+              "count": 47
             },
             {
               "path": "tariffs/*",
               "message": "must have required property 'customerVoltageLevel'",
-              "count": 7
+              "count": 15
+            },
+            {
+              "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+              "message": "must be >= 10000",
+              "count": 6
             }
           ]
         },
@@ -230,7 +197,7 @@
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 38,
+          "errors": 49,
           "summary": [
             {
               "path": "tariffs/*/prices/energy/*/weekdays/*",
@@ -240,7 +207,12 @@
             {
               "path": "tariffs/*",
               "message": "must have required property 'customerVoltageLevel'",
-              "count": 10
+              "count": 15
+            },
+            {
+              "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+              "message": "must be >= 10000",
+              "count": 6
             },
             {
               "path": "tariffs/*/prices/power/*/weekdays/*",

@@ -4,7 +4,7 @@
   "slug": "elektra-zeiningen",
   "summary": {
     "errors": 0,
-    "warnings": 3,
+    "warnings": 5,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -70,12 +70,24 @@
       "year": 2026,
       "published": true,
       "online": true,
-      "repairs": [],
+      "repairs": [
+        {
+          "code": "minute_gap_closed",
+          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
+          "count": 24
+        }
+      ],
       "issues": [
         {
           "severity": "warning",
           "code": "indistinguishable_tariffs",
           "message": "3 tariffs share metering / KN-2026-Basic-Messtarif / no voltage level / kleiner 50'000 kWh / 2026-01-01",
+          "owner": "none"
+        },
+        {
+          "severity": "warning",
+          "code": "indistinguishable_tariffs",
+          "message": "2 tariffs share grid / KN-2026-Basic-Netz / 7 / kleiner 50'000 kWh / 2026-01-01",
           "owner": "none"
         },
         {
@@ -89,109 +101,40 @@
         },
         {
           "severity": "warning",
+          "code": "no_standard_tariff",
+          "params": {
+            "type": "grid"
+          },
+          "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
+          "owner": "utility"
+        },
+        {
+          "severity": "warning",
           "code": "no_default_product",
           "message": "no product is marked default: which product does a household get without choosing?",
           "owner": "none"
         }
       ],
-      "excluded": [
-        {
-          "id": "electricity-kn-2026-water-energie",
-          "tariffName": "KN-2026-Water-Energie",
-          "tariffType": "electricity",
-          "customerType": "kleiner 50'000 kWh",
-          "problems": [
-            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-kn-2026-water-netz-ne7",
-          "tariffName": "KN-2026-Water-Netz",
-          "tariffType": "grid",
-          "customerType": "kleiner 50'000 kWh",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-kn-2026-basic-energie-2a7f23",
-          "tariffName": "KN-2026-Basic-Energie",
-          "tariffType": "electricity",
-          "customerType": "grösser 50'000 kWh",
-          "problems": [
-            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-kn-2026-basic-netz-ne7-42cbf4",
-          "tariffName": "KN-2026-Basic-Netz",
-          "tariffType": "grid",
-          "customerType": "kleiner 50'000 kWh",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "electricity-kn-2026-basic-energie-42cbf4",
-          "tariffName": "KN-2026-Basic-Energie",
-          "tariffType": "electricity",
-          "customerType": "kleiner 50'000 kWh",
-          "problems": [
-            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        },
-        {
-          "id": "grid-kn-2026-basic-netz-ne7-42cbf4-2",
-          "tariffName": "KN-2026-Basic-Netz",
-          "tariffType": "grid",
-          "customerType": "kleiner 50'000 kWh",
-          "customerVoltageLevel": 7,
-          "problems": [
-            "[energy_time_gap] no price for parts of 72 month/weekday pairs, e.g. Jan/Mo"
-          ],
-          "issues": [
-            {
-              "code": "energy_time_gap"
-            }
-          ]
-        }
-      ],
+      "excluded": [],
       "vse": {
         "1.0.0": {
           "valid": false,
-          "errors": 6,
+          "errors": 18,
           "summary": [
             {
               "path": "tariffs/*",
               "message": "must have required property 'customerVoltageLevel'",
+              "count": 9
+            },
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
               "count": 6
+            },
+            {
+              "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 3
             }
           ]
         },
@@ -206,7 +149,13 @@
       "year": 2027,
       "published": true,
       "online": true,
-      "repairs": [],
+      "repairs": [
+        {
+          "code": "minute_gap_closed",
+          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
+          "count": 24
+        }
+      ],
       "issues": [],
       "excluded": [],
       "vse": {
