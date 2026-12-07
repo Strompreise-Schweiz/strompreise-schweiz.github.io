@@ -1,0 +1,185 @@
+{
+  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE conformance does not block anything.",
+  "utility": "Società Semplice Comuni Concedenti ELIN",
+  "slug": "societa-semplice-comuni-concedenti-elin",
+  "summary": {
+    "errors": 0,
+    "warnings": 2,
+    "accepted": 0,
+    "incompleteDays": 0
+  },
+  "vseDefinitions": {
+    "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
+    "1.0.1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.1.yaml"
+  },
+  "sources": {
+    "tariffs": [
+      {
+        "name": "tariffs-2026-2027",
+        "url": "https://www.aemoesano.ch/tariffe/sscc-elin-tariffs.json",
+        "sha256": "b6c0e66753a72e1dfa0a80247cd8f91050feb53a13274bda29780e64d7ca2c7b",
+        "vse": {
+          "1.0.0": {
+            "valid": false,
+            "errors": 54,
+            "summary": [
+              {
+                "path": "tariffs/*/prices/energy/*",
+                "message": "must have required property 'weekdays'",
+                "count": 32
+              },
+              {
+                "path": "tariffs/*/prices/energy/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 9
+              },
+              {
+                "path": "tariffs/*/prices/power/*",
+                "message": "must have required property 'weekdays'",
+                "count": 6
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityEnergy/*",
+                "message": "must have required property 'weekdays'",
+                "count": 3
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+                "message": "must be integer",
+                "count": 3
+              },
+              {
+                "path": "dsoNumber",
+                "message": "must be integer",
+                "count": 1
+              }
+            ]
+          },
+          "1.0.1": {
+            "valid": false,
+            "errors": 4,
+            "summary": [
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+                "message": "must be integer",
+                "count": 3
+              },
+              {
+                "path": "dsoNumber",
+                "message": "must be integer",
+                "count": 1
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "days": []
+  },
+  "tariffs": [
+    {
+      "year": 2026,
+      "published": true,
+      "online": true,
+      "repairs": [
+        {
+          "code": "dso_number_to_integer",
+          "detail": "converted \"10891012345\" to an integer",
+          "count": 1
+        }
+      ],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "regional-fees-tassa-per-utilizzo-del-suolo-pubblico-ne7",
+          "tariffName": "Tassa per utilizzo del suolo pubblico",
+          "tariffType": "regional_fees",
+          "customerType": "Endkunde",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "prices/municipalityTaxes/0/municipalityNumber: must be integer, is \"DA-COMPLETARE\""
+          ]
+        },
+        {
+          "id": "regional-fees-tassa-di-concessione-ne7",
+          "tariffName": "Tassa di concessione",
+          "tariffType": "regional_fees",
+          "customerType": "Endkunde",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "prices/municipalityTaxes/0/municipalityNumber: must be integer, is \"DA-COMPLETARE\""
+          ]
+        }
+      ],
+      "vse": {
+        "1.0.0": {
+          "valid": false,
+          "errors": 9,
+          "summary": [
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 9
+            }
+          ]
+        },
+        "1.0.1": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
+        }
+      }
+    },
+    {
+      "year": 2027,
+      "published": true,
+      "online": true,
+      "repairs": [
+        {
+          "code": "dso_number_to_integer",
+          "detail": "converted \"10891012345\" to an integer",
+          "count": 1
+        }
+      ],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "regional-fees-utilizzo-suolo-pubblico-ne7",
+          "tariffName": "Utilizzo suolo pubblico",
+          "tariffType": "regional_fees",
+          "customerType": "Endkunde",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "prices/municipalityTaxes/0/municipalityNumber: must be integer, is \"DA-COMPLETARE\""
+          ]
+        }
+      ],
+      "vse": {
+        "1.0.0": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
+        },
+        "1.0.1": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
+        }
+      }
+    }
+  ],
+  "days": [],
+  "products": []
+}

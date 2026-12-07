@@ -1,0 +1,706 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/tariff-document/v1.schema.json",
+  "dsoName": "Elektrizitätsversorgung_der_Gemeinde_Warth-Weiningen",
+  "dsoNumber": 10873012345,
+  "_meta": {
+    "schemaVersion": "4.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "7.1.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "year": 2027,
+    "pricesExcludeVat": true,
+    "source": [
+      {
+        "name": "tariffs-2027",
+        "url": "https://www.warth-weiningen.ch/public/upload/assets/4338/Preisblatt%20Stromtarife%202027%20maschinenlesbar.json?fp=1",
+        "sha256": "9fef4bd68e6693dddaca021e6cea9bd5474f7b1c0cc5de58425ed333066bc9d3"
+      }
+    ],
+    "repairs": [
+      {
+        "code": "datetime_to_date",
+        "detail": "removed the time 00:00:00 from a date",
+        "count": 24
+      },
+      {
+        "code": "overnight_window_split",
+        "detail": "split a window across midnight in two, because VSE 1.0.1 requires from < to",
+        "count": 16
+      },
+      {
+        "code": "dso_number_to_integer",
+        "detail": "converted \"10873012345\" to an integer",
+        "count": 1
+      }
+    ],
+    "corrections": []
+  },
+  "tariffs": [
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Haushalt (N)",
+      "tariffType": "grid",
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "customerType": "Gross",
+      "prices": {
+        "base": {
+          "price": 15,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "07:00",
+            "to": "13:00",
+            "price": 0.1635,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "07:00",
+            "to": "20:00",
+            "price": 0.1635,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1635,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "13:00",
+            "to": "23:59",
+            "price": 0.1635,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.1635,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "20:00",
+            "to": "23:59",
+            "price": 0.1635,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.1635,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          }
+        ],
+        "power": [],
+        "reactivePower": [],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 4621,
+            "municipalityName": "Warth",
+            "municipalityEnergy": [
+              {
+                "weekdays": [
+                  "Mo",
+                  "Tu",
+                  "We",
+                  "Th",
+                  "Fr",
+                  "Sa",
+                  "Su"
+                ],
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.002,
+                "priceUnit": "CHF/kWh",
+                "months": []
+              }
+            ],
+            "municipalityComment": "Abgabe Gemeinwesen"
+          }
+        ],
+        "cantonalTaxes": []
+      },
+      "id": "grid-haushalt-n-ne7"
+    },
+    {
+      "customerVoltageLevel": 5,
+      "tariffName": "Industrie MS (N)",
+      "tariffType": "grid",
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "customerType": "Gross",
+      "prices": {
+        "base": {
+          "price": 32,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "07:00",
+            "to": "13:00",
+            "price": 0.0735,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "07:00",
+            "to": "20:00",
+            "price": 0.0735,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0735,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "13:00",
+            "to": "23:59",
+            "price": 0.0735,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.0735,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "20:00",
+            "to": "23:59",
+            "price": 0.0735,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.0735,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          }
+        ],
+        "power": [
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 11,
+            "priceUnit": "CHF/kW/M",
+            "months": []
+          }
+        ],
+        "reactivePower": [],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 4621,
+            "municipalityName": "Warth",
+            "municipalityEnergy": [
+              {
+                "weekdays": [
+                  "Mo",
+                  "Tu",
+                  "We",
+                  "Th",
+                  "Fr",
+                  "Sa",
+                  "Su"
+                ],
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.002,
+                "priceUnit": "CHF/kWh",
+                "months": []
+              }
+            ],
+            "municipalityComment": "Abgabe Gemeinwesen"
+          }
+        ],
+        "cantonalTaxes": []
+      },
+      "id": "grid-industrie-ms-n-ne5"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Gewerbe (N)",
+      "tariffType": "grid",
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "customerType": "Gross",
+      "prices": {
+        "base": {
+          "price": 30,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "07:00",
+            "to": "13:00",
+            "price": 0.1195,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "07:00",
+            "to": "20:00",
+            "price": 0.1195,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1195,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "13:00",
+            "to": "23:59",
+            "price": 0.1195,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.1195,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "20:00",
+            "to": "23:59",
+            "price": 0.1195,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.1195,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          }
+        ],
+        "power": [
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 11,
+            "priceUnit": "CHF/kW/M",
+            "months": []
+          }
+        ],
+        "reactivePower": [],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 4621,
+            "municipalityName": "Warth",
+            "municipalityEnergy": [
+              {
+                "weekdays": [
+                  "Mo",
+                  "Tu",
+                  "We",
+                  "Th",
+                  "Fr",
+                  "Sa",
+                  "Su"
+                ],
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.002,
+                "priceUnit": "CHF/kWh",
+                "months": []
+              }
+            ],
+            "municipalityComment": "Abgabe Gemeinwesen"
+          }
+        ],
+        "cantonalTaxes": []
+      },
+      "id": "grid-gewerbe-n-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Baustrom (N)",
+      "tariffType": "grid",
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "customerType": "Gross",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "07:00",
+            "to": "13:00",
+            "price": 0.2285,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "07:00",
+            "to": "20:00",
+            "price": 0.2285,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.2285,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "13:00",
+            "to": "23:59",
+            "price": 0.2285,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.2285,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "20:00",
+            "to": "23:59",
+            "price": 0.2285,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.2285,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          }
+        ],
+        "power": [],
+        "reactivePower": [],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 4621,
+            "municipalityName": "Warth",
+            "municipalityEnergy": [
+              {
+                "weekdays": [
+                  "Mo",
+                  "Tu",
+                  "We",
+                  "Th",
+                  "Fr",
+                  "Sa",
+                  "Su"
+                ],
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.002,
+                "priceUnit": "CHF/kWh",
+                "months": []
+              }
+            ],
+            "municipalityComment": "Abgabe Gemeinwesen"
+          }
+        ],
+        "cantonalTaxes": []
+      },
+      "id": "grid-baustrom-n-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Messung Niederspannung Direkt",
+      "tariffType": "metering",
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "customerType": "---",
+      "prices": {
+        "base": {
+          "price": 5.3,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [],
+        "power": [],
+        "reactivePower": [],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [],
+        "cantonalTaxes": []
+      },
+      "id": "metering-messung-niederspannung-direkt-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Messung Niederspannung Wandler",
+      "tariffType": "metering",
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "customerType": "---",
+      "prices": {
+        "base": {
+          "price": 9,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [],
+        "power": [],
+        "reactivePower": [],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [],
+        "cantonalTaxes": []
+      },
+      "id": "metering-messung-niederspannung-wandler-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Messung Virtuell",
+      "tariffType": "metering",
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "customerType": "---",
+      "prices": {
+        "base": {
+          "price": 4,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [],
+        "power": [],
+        "reactivePower": [],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [],
+        "cantonalTaxes": []
+      },
+      "id": "metering-messung-virtuell-ne7"
+    },
+    {
+      "customerVoltageLevel": 5,
+      "tariffName": "Messung Mittelspannung Wandler",
+      "tariffType": "metering",
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "customerType": "---",
+      "prices": {
+        "base": {
+          "price": 20,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [],
+        "power": [],
+        "reactivePower": [],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [],
+        "cantonalTaxes": []
+      },
+      "id": "metering-messung-mittelspannung-wandler-ne5"
+    }
+  ],
+  "products": []
+}

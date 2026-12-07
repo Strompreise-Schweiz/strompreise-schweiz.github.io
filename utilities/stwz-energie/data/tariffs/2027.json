@@ -1,0 +1,255 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/tariff-document/v1.schema.json",
+  "dsoName": "StWZ Energie AG",
+  "dsoNumber": 10166012345,
+  "_meta": {
+    "schemaVersion": "4.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "7.1.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "year": 2027,
+    "pricesExcludeVat": true,
+    "source": [
+      {
+        "name": "tariffs-2027",
+        "url": "https://www.stwz.ch/api/rm/TE5B792MA2C6NQ4/20260828-tariffs.json",
+        "sha256": "a73a4c37af3b58f85fc1d5c0f9d67a9a68a62852a60f59c08ff705ab19112380"
+      }
+    ],
+    "repairs": [],
+    "corrections": []
+  },
+  "tariffs": [
+    {
+      "tariffName": "Haushalt & Gewerbe (Messtarif)",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Niederspannung bis 50 MWh",
+      "prices": {
+        "base": {
+          "price": 6,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-haushalt-gewerbe-messtarif"
+    },
+    {
+      "tariffName": "Gewerbe & Industrie (Messtarif)",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Niederspannung ab 50 MWh",
+      "prices": {
+        "base": {
+          "price": 6,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-gewerbe-industrie-messtarif"
+    },
+    {
+      "tariffName": "Industrie (Messtarif)",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Mittelspannung",
+      "prices": {
+        "base": {
+          "price": 35,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-industrie-messtarif"
+    },
+    {
+      "tariffName": "Konzession NS",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Niederspannung",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 4285,
+            "municipalityName": "Strengelbach",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.01,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4289,
+            "municipalityName": "Zofingen",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.008,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-konzession-ns"
+    },
+    {
+      "tariffName": "Konzession MS",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Mittelspannung",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 4285,
+            "municipalityName": "Strengelbach",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.01,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4289,
+            "municipalityName": "Zofingen",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.008,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-konzession-ms"
+    },
+    {
+      "tariffName": "Strom temporär (Messkosten)",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "provisorische Netzanschlüsse",
+      "prices": {
+        "base": {
+          "price": 6,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-strom-temporar-messkosten"
+    },
+    {
+      "tariffName": "Strom temporär (Konzession)",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "temporäre Netzanschlüsse",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 4285,
+            "municipalityName": "Strengelbach",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.01,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4289,
+            "municipalityName": "Zofingen",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.008,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-strom-temporar-konzession"
+    }
+  ],
+  "products": []
+}

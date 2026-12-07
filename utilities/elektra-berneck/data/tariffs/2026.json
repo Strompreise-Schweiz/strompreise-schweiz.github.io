@@ -1,0 +1,694 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/tariff-document/v1.schema.json",
+  "dsoName": "Elektra Berneck",
+  "dsoNumber": 10872012345,
+  "_meta": {
+    "schemaVersion": "4.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "7.1.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "year": 2026,
+    "pricesExcludeVat": true,
+    "source": [
+      {
+        "name": "tariffs-2026-2027",
+        "url": "https://berneck.ch/_docn/7191544/Stromtarife_2027_-_Maschinenlesbares_Format.json",
+        "sha256": "38a693b6e1dc5be776f7d5905ac06172755f8e645d0dd73d4debda5a9747dd9c"
+      }
+    ],
+    "repairs": [],
+    "corrections": []
+  },
+  "tariffs": [
+    {
+      "tariffName": "E - Basis Einfachtarif bis 50'000 kWh - 2026",
+      "tariffType": "electricity",
+      "standardBasegroup": true,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Haushalt und Kleingewerbe, Kleinlandwirtschaftsbetriebe bis 50'000 kWh",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1336,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-e-basis-einfachtarif-bis-50-000-kwh-2026"
+    },
+    {
+      "tariffName": "E - Niederspannung 50'000 -99'999 kW h- 2026",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Gewerbe und Landwirtschaft 50'000 -99'999 kWh",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1498,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-e-niederspannung-50-000-99-999-kw-h-2026"
+    },
+    {
+      "tariffName": "E - Grosskunden über 100'000 kWh - 2026",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Gewerbe- und Industriebetriebe über 100'000 kWh",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1498,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-e-grosskunden-uber-100-000-kwh-2026"
+    },
+    {
+      "tariffName": "E - Baustrom - 2026",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Baustrom",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1336,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-e-baustrom-2026"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "N - Basis Einfachtarif bis 50'000 kWh - 2026",
+      "tariffType": "grid",
+      "standardBasegroup": true,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Haushalt, Kleingewerbe, Kleinlandwirtschaftsbetriebe bis 50'000 kWh",
+      "prices": {
+        "base": {
+          "price": 5.41,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1016,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-n-basis-einfachtarif-bis-50-000-kwh-2026-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "N - Niederspannung 50'000 -99'999 kWh - 2026",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Gewerbe und Landwirtschaft 50'000 - 99'999 kWh",
+      "prices": {
+        "base": {
+          "price": 5.41,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0768,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-n-niederspannung-50-000-99-999-kwh-2026-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "N - Grosskunden über 100'000 kWh - 2026",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Gewerbe- und Industriebetriebe über 100'000 kWh",
+      "prices": {
+        "base": {
+          "price": 5.41,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0584,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 9.73,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-n-grosskunden-uber-100-000-kwh-2026-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "N - Baustrom - 2026",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Baustrom",
+      "prices": {
+        "base": {
+          "price": 5.41,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1016,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-n-baustrom-2026-ne7"
+    },
+    {
+      "tariffName": "E - Mittelspannung - 2026",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Mittelspannung ˃ 1'000'000 kWh",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1714,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-e-mittelspannung-2026"
+    },
+    {
+      "customerVoltageLevel": 5,
+      "tariffName": "N - Mittelspannung - 2026",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Mittelspannung ˃ 1'000'000 kWh",
+      "prices": {
+        "base": {
+          "price": 5.41,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0422,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 7.03,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-n-mittelspannung-2026-ne5"
+    },
+    {
+      "tariffName": "M - NS  Messung  bis 50'000 kWh - 2026",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Niederspannung bis 50'000 kWh, Baustrom",
+      "prices": {
+        "base": {
+          "price": 10.81,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-m-ns-messung-bis-50-000-kwh-2026"
+    },
+    {
+      "tariffName": "M - NS  Messung   50'000 kWh - 99'999 kWh -2026",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Niederspannung,  50'000 - 99'999 kWh",
+      "prices": {
+        "base": {
+          "price": 22.7,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-m-ns-messung-50-000-kwh-99-999-kwh-2026"
+    },
+    {
+      "tariffName": "M - NS  Messung ab 100'000 kWh - 2026  ",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Niederspannung,  ab 100'000 kWh ",
+      "prices": {
+        "base": {
+          "price": 54.05,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-m-ns-messung-ab-100-000-kwh-2026"
+    },
+    {
+      "tariffName": "M - MS  Messung   ab 1'000'000 kWh - 2026",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Mittelspannung ab1'000'000 kWh",
+      "prices": {
+        "base": {
+          "price": 54.05,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-m-ms-messung-ab-1-000-000-kwh-2026"
+    },
+    {
+      "tariffName": "G - NS Gemeinwesen  bis 50'000 kWh- 2026",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Haushalt, Kleingewerbe, Kleinlandwirtschaftsberiebe, Baustrom",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 3233,
+            "municipalityName": "Berneck",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.0196,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-g-ns-gemeinwesen-bis-50-000-kwh-2026"
+    },
+    {
+      "tariffName": "G - NS Gemeinwesen 50'000 kWh - 99'999 kWh - 2026",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Gewerbe und Landwirtschaft",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 3233,
+            "municipalityName": "Berneck",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.0184,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-g-ns-gemeinwesen-50-000-kwh-99-999-kwh-2026"
+    },
+    {
+      "tariffName": "G - NS Gemeinwesen bis 100'000 kWh - 2026",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Gewerbe- und Industriebetriebe",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 3233,
+            "municipalityName": "Berneck",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.0174,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-g-ns-gemeinwesen-bis-100-000-kwh-2026"
+    },
+    {
+      "tariffName": "G - MS Gemeinwesen ab 1'000'000 kWh - 2026 ",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Mittelspannung",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 3233,
+            "municipalityName": "Berneck",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.0174,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-g-ms-gemeinwesen-ab-1-000-000-kwh-2026"
+    },
+    {
+      "tariffName": "M - MS  Messung   ab 1'000'000 kWh - 2027",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Mittelspannung ab 1'000'000 kWh ",
+      "prices": {
+        "base": {
+          "price": 54.05,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-m-ms-messung-ab-1-000-000-kwh-2027"
+    }
+  ],
+  "products": []
+}

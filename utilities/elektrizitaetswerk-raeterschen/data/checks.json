@@ -1,0 +1,257 @@
+{
+  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE conformance does not block anything.",
+  "utility": "Genossenschaft Elektrizitätswerk Räterschen EWR",
+  "slug": "elektrizitaetswerk-raeterschen",
+  "summary": {
+    "errors": 8,
+    "warnings": 2,
+    "accepted": 0,
+    "incompleteDays": 0
+  },
+  "vseDefinitions": {
+    "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
+    "1.0.1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.1.yaml"
+  },
+  "sources": {
+    "tariffs": [
+      {
+        "name": "tariffs-2027",
+        "url": "https://ewraeterschen.ch/wp-content/uploads/2025/10/Tarife_EWR_Raeterschen_2025.json",
+        "sha256": "dc5d6cce3df011b89eb8ed7387b06495c89ae086e7a9bf123fbf7d468c4f4b0f",
+        "vse": {
+          "1.0.0": {
+            "valid": false,
+            "errors": 21,
+            "summary": [
+              {
+                "path": "tariffs/*/endDate",
+                "message": "must match format \"date\"",
+                "count": 7
+              },
+              {
+                "path": "tariffs/*/startDate",
+                "message": "must match format \"date\"",
+                "count": 7
+              },
+              {
+                "path": "tariffs/*/customerVoltageLevel",
+                "message": "must be >= 2",
+                "count": 3
+              },
+              {
+                "path": "tariffs/*/prices/reactivePower/*/months/*",
+                "message": "must be equal to one of the allowed values: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec",
+                "count": 3
+              },
+              {
+                "path": "dsoNumber",
+                "message": "must be integer",
+                "count": 1
+              }
+            ]
+          },
+          "1.0.1": {
+            "valid": false,
+            "errors": 22,
+            "summary": [
+              {
+                "path": "tariffs/*/endDate",
+                "message": "must match format \"date\"",
+                "count": 7
+              },
+              {
+                "path": "tariffs/*/startDate",
+                "message": "must match format \"date\"",
+                "count": 7
+              },
+              {
+                "path": "tariffs/*/customerVoltageLevel",
+                "message": "must be >= 2",
+                "count": 3
+              },
+              {
+                "path": "tariffs/*/prices/reactivePower/*/months/*",
+                "message": "must be equal to one of the allowed values: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec",
+                "count": 3
+              },
+              {
+                "path": "dsoNumber",
+                "message": "must be integer",
+                "count": 1
+              },
+              {
+                "path": "tariffs/*/prices/energy/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, Su",
+                "count": 1
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "days": []
+  },
+  "tariffs": [
+    {
+      "year": 2018,
+      "published": false,
+      "online": false,
+      "repairs": [
+        {
+          "code": "datetime_to_date",
+          "detail": "removed the time 00:00:00 from a date",
+          "count": 14
+        },
+        {
+          "code": "overnight_window_split",
+          "detail": "split a window across midnight in two, because VSE 1.0.1 requires from < to",
+          "count": 2
+        },
+        {
+          "code": "weekday_spelling",
+          "detail": "converted weekday So to Su, the OpenAPI enum value",
+          "count": 1
+        },
+        {
+          "code": "dso_number_to_integer",
+          "detail": "converted \"12345106140\" to an integer",
+          "count": 1
+        }
+      ],
+      "issues": [
+        {
+          "severity": "error",
+          "code": "implausible_end_date",
+          "tariff": "grid-d-haushalt-und-gewerbe-hgt-gwt-gewerbe-ne7",
+          "message": "ends 2999-12-31: tariffs are set per year"
+        },
+        {
+          "severity": "error",
+          "code": "dso_number_mismatch",
+          "message": "file has 12345106140, config has CH10570012345"
+        },
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "grid-gewerbe-mit-leistung-gwl-ne7",
+          "tariffName": "Gewerbe mit Leistung (GWL)",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "prices/reactivePower/0/months/0: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Okt\"",
+            "prices/reactivePower/0/months/2: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Dez\"",
+            "prices/reactivePower/0/months/5: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mär\""
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "published": false,
+      "online": false,
+      "repairs": [
+        {
+          "code": "datetime_to_date",
+          "detail": "removed the time 00:00:00 from a date",
+          "count": 14
+        },
+        {
+          "code": "overnight_window_split",
+          "detail": "split a window across midnight in two, because VSE 1.0.1 requires from < to",
+          "count": 2
+        },
+        {
+          "code": "weekday_spelling",
+          "detail": "converted weekday So to Su, the OpenAPI enum value",
+          "count": 1
+        },
+        {
+          "code": "dso_number_to_integer",
+          "detail": "converted \"12345106140\" to an integer",
+          "count": 1
+        }
+      ],
+      "issues": [
+        {
+          "severity": "error",
+          "code": "implausible_end_date",
+          "tariff": "grid-c-haushalt-und-gewerbe-hgt-gwt-ne7",
+          "message": "ends 2999-12-31: tariffs are set per year"
+        },
+        {
+          "severity": "error",
+          "code": "implausible_end_date",
+          "tariff": "grid-e-haushalt-und-gewerbe-hdt-gwt-eea-ne7",
+          "message": "ends 2999-12-31: tariffs are set per year"
+        },
+        {
+          "severity": "error",
+          "code": "dso_number_mismatch",
+          "message": "file has 12345106140, config has CH10570012345"
+        },
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "year": 2025,
+      "published": false,
+      "online": false,
+      "repairs": [
+        {
+          "code": "datetime_to_date",
+          "detail": "removed the time 00:00:00 from a date",
+          "count": 14
+        },
+        {
+          "code": "overnight_window_split",
+          "detail": "split a window across midnight in two, because VSE 1.0.1 requires from < to",
+          "count": 2
+        },
+        {
+          "code": "weekday_spelling",
+          "detail": "converted weekday So to Su, the OpenAPI enum value",
+          "count": 1
+        },
+        {
+          "code": "dso_number_to_integer",
+          "detail": "converted \"12345106140\" to an integer",
+          "count": 1
+        }
+      ],
+      "issues": [
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/0/customerVoltageLevel",
+          "message": "must be >= 2"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/1/customerVoltageLevel",
+          "message": "must be >= 2"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/2/customerVoltageLevel",
+          "message": "must be >= 2"
+        }
+      ],
+      "excluded": []
+    }
+  ],
+  "days": [],
+  "products": []
+}

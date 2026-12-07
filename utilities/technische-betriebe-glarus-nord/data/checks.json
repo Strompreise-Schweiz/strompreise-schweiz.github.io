@@ -1,0 +1,233 @@
+{
+  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE conformance does not block anything.",
+  "utility": "Technische Betriebe Glarus Nord",
+  "slug": "technische-betriebe-glarus-nord",
+  "summary": {
+    "errors": 0,
+    "warnings": 3,
+    "accepted": 0,
+    "incompleteDays": 0
+  },
+  "vseDefinitions": {
+    "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
+    "1.0.1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.1.yaml"
+  },
+  "sources": {
+    "tariffs": [
+      {
+        "name": "tariffs-2026-2027",
+        "url": "https://www.tbgn.ch/images/T2027/20260827_tariffs.json",
+        "sha256": "e38b9389f97e09533b3f122b3884d3a733bb068cf80016afb9ef9da5cb572779",
+        "vse": {
+          "1.0.0": {
+            "valid": false,
+            "errors": 75,
+            "summary": [
+              {
+                "path": "tariffs/*/prices/energy/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 35
+              },
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'customerVoltageLevel'",
+                "count": 18
+              },
+              {
+                "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 8
+              },
+              {
+                "path": "tariffs/*/prices/power/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 6
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityEnergy/*",
+                "message": "must have required property 'weekdays'",
+                "count": 4
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+                "message": "must be >= 10000",
+                "count": 4
+              }
+            ]
+          },
+          "1.0.1": {
+            "valid": true,
+            "errors": 0,
+            "summary": []
+          }
+        }
+      }
+    ],
+    "days": []
+  },
+  "tariffs": [
+    {
+      "year": 2026,
+      "published": true,
+      "online": true,
+      "repairs": [],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-baustrom-netz-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "grid-ne-5-basis-ne5",
+          "tariffName": "NE 5 Basis",
+          "tariffType": "grid",
+          "customerType": "Kundinnen und Kunden Mittelspannung mit Jahresbenutzungsdauer < 4000 h",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "[energy_time_gap] no price for parts of 60 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        },
+        {
+          "id": "grid-ne-5-plus-ne5",
+          "tariffName": "NE 5 Plus",
+          "tariffType": "grid",
+          "customerType": "Kundinnen und Kunden mit Jahresbenutzungsdauer > 4000 h",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 5 month/weekday pairs, e.g. Aug/Mo"
+          ]
+        }
+      ],
+      "vse": {
+        "1.0.0": {
+          "valid": false,
+          "errors": 27,
+          "summary": [
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 13
+            },
+            {
+              "path": "tariffs/*",
+              "message": "must have required property 'customerVoltageLevel'",
+              "count": 9
+            },
+            {
+              "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+              "message": "must be >= 10000",
+              "count": 2
+            },
+            {
+              "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 2
+            },
+            {
+              "path": "tariffs/*/prices/power/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 1
+            }
+          ]
+        },
+        "1.0.1": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
+        }
+      }
+    },
+    {
+      "year": 2027,
+      "published": true,
+      "online": true,
+      "repairs": [],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "grid-ne-7-basis-ne7",
+          "tariffName": "NE 7 Basis ",
+          "tariffType": "grid",
+          "customerType": "Kundinnen und Kunden Niederspannung mit Verbrauch < 50'000 kWh",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 30 month/weekday pairs, e.g. Apr/Mo"
+          ]
+        },
+        {
+          "id": "grid-ne-7-plus-ne7",
+          "tariffName": "NE 7 Plus ",
+          "tariffType": "grid",
+          "customerType": "Kundinnen und Kunden Niederspannung mit Jahresverbrauch >  50'000 kWh",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 6 month/weekday pairs, e.g. Mar/Mo"
+          ]
+        },
+        {
+          "id": "electricity-der-graue",
+          "tariffName": "Der Graue ",
+          "tariffType": "electricity",
+          "customerType": "Kundinnen und Kunden Niederspannung mit Verbrauch < 50'000; Wahl günstigstes Produkt",
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 1 month/weekday pairs, e.g. Sep/Sa"
+          ]
+        }
+      ],
+      "vse": {
+        "1.0.0": {
+          "valid": false,
+          "errors": 26,
+          "summary": [
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 12
+            },
+            {
+              "path": "tariffs/*",
+              "message": "must have required property 'customerVoltageLevel'",
+              "count": 8
+            },
+            {
+              "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+              "message": "must be >= 10000",
+              "count": 2
+            },
+            {
+              "path": "tariffs/*/prices/power/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 2
+            },
+            {
+              "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 2
+            }
+          ]
+        },
+        "1.0.1": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
+        }
+      }
+    }
+  ],
+  "days": [],
+  "products": []
+}

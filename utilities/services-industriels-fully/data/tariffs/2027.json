@@ -1,0 +1,1296 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/tariff-document/v1.schema.json",
+  "dsoName": "SI Fully",
+  "dsoNumber": 10220012345,
+  "_meta": {
+    "schemaVersion": "4.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "7.1.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "year": 2027,
+    "pricesExcludeVat": true,
+    "source": [
+      {
+        "name": "tariffs-2026-2027",
+        "url": "https://www.genedis.ch/tarifslisiblessifully",
+        "sha256": "0e87517ef0379ff336a31ddfc647f4e72b62ca42afab4e95d2fd42490639c2e3"
+      }
+    ],
+    "repairs": [
+      {
+        "code": "minute_gap_closed",
+        "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
+        "count": 88
+      }
+    ],
+    "corrections": []
+  },
+  "tariffs": [
+    {
+      "tariffName": "S1 Energie",
+      "tariffType": "electricity",
+      "standardBasegroup": true,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Simple",
+      "prices": {
+        "base": {
+          "price": 3,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.112,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-s1-energie"
+    },
+    {
+      "tariffName": "D1 Energie",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Double",
+      "prices": {
+        "base": {
+          "price": 3,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "06:00",
+            "price": 0.096,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          },
+          {
+            "from": "06:00",
+            "to": "12:00",
+            "price": 0.118,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          },
+          {
+            "from": "12:00",
+            "to": "17:00",
+            "price": 0.096,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          },
+          {
+            "from": "17:00",
+            "to": "22:00",
+            "price": 0.118,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          },
+          {
+            "from": "22:00",
+            "to": "23:59",
+            "price": 0.096,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-d1-energie"
+    },
+    {
+      "tariffName": "BT1 Energie",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "Taxe P hiver: 1CHF/kW/mois ; Taxe P été: 0.8CHF/kW/mois",
+      "customerType": "Double BT DUP < 2500",
+      "prices": {
+        "base": {
+          "price": 3,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "06:00",
+            "price": 0.1,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "06:00",
+            "to": "12:00",
+            "price": 0.114,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "12:00",
+            "to": "17:00",
+            "price": 0.1,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "17:00",
+            "to": "22:00",
+            "price": 0.114,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "22:00",
+            "to": "23:59",
+            "price": 0.1,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "06:00",
+            "price": 0.086,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "06:00",
+            "to": "12:00",
+            "price": 0.103,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "12:00",
+            "to": "17:00",
+            "price": 0.086,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "17:00",
+            "to": "22:00",
+            "price": 0.103,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "22:00",
+            "to": "23:59",
+            "price": 0.086,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      },
+      "id": "electricity-bt1-energie"
+    },
+    {
+      "tariffName": "BT2 Energie",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "Taxe P hiver: 2.5CHF/kW/mois ; Taxe P été: 2CHF/kW/mois",
+      "customerType": "Double BT DUP > 2500",
+      "prices": {
+        "base": {
+          "price": 3,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "06:00",
+            "price": 0.095,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "06:00",
+            "to": "12:00",
+            "price": 0.109,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "12:00",
+            "to": "17:00",
+            "price": 0.095,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "17:00",
+            "to": "22:00",
+            "price": 0.109,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "22:00",
+            "to": "23:59",
+            "price": 0.095,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "06:00",
+            "price": 0.078,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "06:00",
+            "to": "12:00",
+            "price": 0.095,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "12:00",
+            "to": "17:00",
+            "price": 0.078,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "17:00",
+            "to": "22:00",
+            "price": 0.095,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "22:00",
+            "to": "23:59",
+            "price": 0.078,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      },
+      "id": "electricity-bt2-energie"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "S1 Acheminement",
+      "tariffType": "grid",
+      "standardBasegroup": true,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Simple",
+      "prices": {
+        "base": {
+          "price": 8,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.0985,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.036,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-s1-acheminement-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "S2 Acheminement",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Simple non-permanent",
+      "prices": {
+        "base": {
+          "price": 18,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.0985,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.036,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-s2-acheminement-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "D1 Acheminement",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Double",
+      "prices": {
+        "base": {
+          "price": 10.5,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "06:00",
+            "price": 0.0635,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          },
+          {
+            "from": "06:00",
+            "to": "12:00",
+            "price": 0.1075,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          },
+          {
+            "from": "12:00",
+            "to": "17:00",
+            "price": 0.0635,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          },
+          {
+            "from": "17:00",
+            "to": "22:00",
+            "price": 0.1075,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          },
+          {
+            "from": "22:00",
+            "to": "23:59",
+            "price": 0.0635,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.036,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-d1-acheminement-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "BT1 Acheminement",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Double BT DUP < 2500",
+      "prices": {
+        "base": {
+          "price": 30,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "06:00",
+            "price": 0.0635,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          },
+          {
+            "from": "06:00",
+            "to": "12:00",
+            "price": 0.0895,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          },
+          {
+            "from": "12:00",
+            "to": "17:00",
+            "price": 0.0635,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          },
+          {
+            "from": "17:00",
+            "to": "22:00",
+            "price": 0.0895,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          },
+          {
+            "from": "22:00",
+            "to": "23:59",
+            "price": 0.0635,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "23:59",
+            "price": 5,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.036,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-bt1-acheminement-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "BT2 Acheminement",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Double BT DUP > 2500",
+      "prices": {
+        "base": {
+          "price": 30,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "06:00",
+            "price": 0.0495,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          },
+          {
+            "from": "06:00",
+            "to": "12:00",
+            "price": 0.0755,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          },
+          {
+            "from": "12:00",
+            "to": "17:00",
+            "price": 0.0495,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          },
+          {
+            "from": "17:00",
+            "to": "22:00",
+            "price": 0.0755,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          },
+          {
+            "from": "22:00",
+            "to": "23:59",
+            "price": 0.0495,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "23:59",
+            "price": 8,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.036,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-bt2-acheminement-ne7"
+    },
+    {
+      "tariffName": "BT direct Mesure",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "BT",
+      "prices": {
+        "base": {
+          "price": 6.7,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-bt-direct-mesure"
+    },
+    {
+      "tariffName": "BT indirect Mesure",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "BT",
+      "prices": {
+        "base": {
+          "price": 12,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-bt-indirect-mesure"
+    },
+    {
+      "tariffName": "Virtuel Mesure",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Virtuel",
+      "prices": {
+        "base": {
+          "price": 1,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-virtuel-mesure"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "PCP S1",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "8% de l'acheminement : abonnement 8 + mesure 6.7 CHF/mois ; energie + 0.55 ct/kWh de taxes. Hors taxe de puissance.",
+      "customerType": "Simple",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 6133,
+            "municipalityName": "Fully",
+            "municipalityBase": {
+              "price": 1.176,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "23:59",
+                "price": 0.00832,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-pcp-s1-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "PCP S2",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "8% de l'acheminement : abonnement 18 + mesure 6.7 CHF/mois ; energie + 0.55 ct/kWh de taxes. Hors taxe de puissance.",
+      "customerType": "Simple non-permanent",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 6133,
+            "municipalityName": "Fully",
+            "municipalityBase": {
+              "price": 1.976,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "23:59",
+                "price": 0.00832,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-pcp-s2-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "PCP D1",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "8% de l'acheminement : abonnement 10.5 + mesure 6.7 CHF/mois ; energie + 0.55 ct/kWh de taxes. Hors taxe de puissance.",
+      "customerType": "Double",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 6133,
+            "municipalityName": "Fully",
+            "municipalityBase": {
+              "price": 1.376,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "06:00",
+                "price": 0.00552,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              },
+              {
+                "from": "06:00",
+                "to": "12:00",
+                "price": 0.00904,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              },
+              {
+                "from": "12:00",
+                "to": "17:00",
+                "price": 0.00552,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              },
+              {
+                "from": "17:00",
+                "to": "22:00",
+                "price": 0.00904,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              },
+              {
+                "from": "22:00",
+                "to": "23:59",
+                "price": 0.00552,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-pcp-d1-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "PCP BT1",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "8% de l'acheminement : abonnement 30 + mesure 6.7 CHF/mois ; energie + 0.55 ct/kWh de taxes. Hors taxe de puissance.",
+      "customerType": "Double BT DUP < 2500",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 6133,
+            "municipalityName": "Fully",
+            "municipalityBase": {
+              "price": 2.936,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "06:00",
+                "price": 0.00552,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              },
+              {
+                "from": "06:00",
+                "to": "12:00",
+                "price": 0.0076,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              },
+              {
+                "from": "12:00",
+                "to": "17:00",
+                "price": 0.00552,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              },
+              {
+                "from": "17:00",
+                "to": "22:00",
+                "price": 0.0076,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              },
+              {
+                "from": "22:00",
+                "to": "23:59",
+                "price": 0.00552,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-pcp-bt1-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "PCP BT2",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "8% de l'acheminement : abonnement 30 + mesure 6.7 CHF/mois ; energie + 0.55 ct/kWh de taxes. Hors taxe de puissance.",
+      "customerType": "Double BT DUP > 2500",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 6133,
+            "municipalityName": "Fully",
+            "municipalityBase": {
+              "price": 2.936,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "06:00",
+                "price": 0.0044,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              },
+              {
+                "from": "06:00",
+                "to": "12:00",
+                "price": 0.00648,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              },
+              {
+                "from": "12:00",
+                "to": "17:00",
+                "price": 0.0044,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              },
+              {
+                "from": "17:00",
+                "to": "22:00",
+                "price": 0.00648,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              },
+              {
+                "from": "22:00",
+                "to": "23:59",
+                "price": 0.0044,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-pcp-bt2-ne7"
+    }
+  ],
+  "products": []
+}

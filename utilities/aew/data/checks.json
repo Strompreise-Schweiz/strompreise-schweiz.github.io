@@ -1,0 +1,204 @@
+{
+  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE conformance does not block anything.",
+  "utility": "AEW Energie AG",
+  "slug": "aew",
+  "summary": {
+    "errors": 0,
+    "warnings": 7,
+    "accepted": 0,
+    "incompleteDays": 0
+  },
+  "vseDefinitions": {
+    "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
+    "1.0.1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.1.yaml"
+  },
+  "sources": {
+    "tariffs": [
+      {
+        "name": "tariffs-2026-2027",
+        "url": "https://www.aew.ch/json-2027",
+        "sha256": "084ab97a8bc4e3dfe6bdc28856ca590c5dab9fbc19391d5920393b4d7f6a0d0a",
+        "vse": {
+          "1.0.0": {
+            "valid": false,
+            "errors": 315,
+            "summary": [
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'customerVoltageLevel'",
+                "count": 107
+              },
+              {
+                "path": "tariffs/*/prices/energy/*",
+                "message": "must have required property 'weekdays'",
+                "count": 57
+              },
+              {
+                "path": "tariffs/*/prices/cantonalTaxes/*/cantonEnergy/*",
+                "message": "must have required property 'weekdays'",
+                "count": 30
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityEnergy/*",
+                "message": "must have required property 'weekdays'",
+                "count": 30
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+                "message": "must be >= 10000",
+                "count": 30
+              },
+              {
+                "path": "tariffs/*/prices/power/*",
+                "message": "must have required property 'weekdays'",
+                "count": 28
+              },
+              {
+                "path": "tariffs/*/prices/reactivePower/*",
+                "message": "must have required property 'weekdays'",
+                "count": 28
+              },
+              {
+                "path": "tariffs/*/prices/dynamic/url",
+                "message": "must match format \"uri\"",
+                "count": 5
+              }
+            ]
+          },
+          "1.0.1": {
+            "valid": false,
+            "errors": 5,
+            "summary": [
+              {
+                "path": "tariffs/*/prices/dynamic/url",
+                "message": "must match format \"uri\"",
+                "count": 5
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "days": []
+  },
+  "tariffs": [
+    {
+      "year": 2026,
+      "published": true,
+      "online": true,
+      "repairs": [
+        {
+          "code": "dynamic_url_scheme_added",
+          "detail": "added the missing https:// to prices.dynamic.url",
+          "count": 5
+        }
+      ],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [],
+      "vse": {
+        "1.0.0": {
+          "valid": false,
+          "errors": 76,
+          "summary": [
+            {
+              "path": "tariffs/*",
+              "message": "must have required property 'customerVoltageLevel'",
+              "count": 60
+            },
+            {
+              "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+              "message": "must be >= 10000",
+              "count": 16
+            }
+          ]
+        },
+        "1.0.1": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
+        }
+      }
+    },
+    {
+      "year": 2027,
+      "published": true,
+      "online": true,
+      "repairs": [
+        {
+          "code": "dynamic_url_scheme_added",
+          "detail": "added the missing https:// to prices.dynamic.url",
+          "count": 5
+        }
+      ],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "dynamic_without_prices",
+          "tariff": "electricity-aew-ruckliefervergutung-wahltarif-abnahme-ohne-hkn",
+          "message": "no entry in prices of config/source.json has the url https://www.aew.ch/pv"
+        },
+        {
+          "severity": "warning",
+          "code": "dynamic_without_prices",
+          "tariff": "electricity-aew-classic-dynamic-tarif-e",
+          "message": "no entry in prices of config/source.json has the url https://www.aew.ch/dynamic"
+        },
+        {
+          "severity": "warning",
+          "code": "dynamic_without_prices",
+          "tariff": "grid-aew-classic-dynamic-tarif-nn-ne7",
+          "message": "no entry in prices of config/source.json has the url https://www.aew.ch/dynamic"
+        },
+        {
+          "severity": "warning",
+          "code": "dynamic_without_prices",
+          "tariff": "electricity-aew-power-dynamic-tarif-e",
+          "message": "no entry in prices of config/source.json has the url https://www.aew.ch/dynamic"
+        },
+        {
+          "severity": "warning",
+          "code": "dynamic_without_prices",
+          "tariff": "grid-aew-power-dynamic-tarif-nn-ne7",
+          "message": "no entry in prices of config/source.json has the url https://www.aew.ch/dynamic"
+        },
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [],
+      "vse": {
+        "1.0.0": {
+          "valid": false,
+          "errors": 61,
+          "summary": [
+            {
+              "path": "tariffs/*",
+              "message": "must have required property 'customerVoltageLevel'",
+              "count": 47
+            },
+            {
+              "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+              "message": "must be >= 10000",
+              "count": 14
+            }
+          ]
+        },
+        "1.0.1": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
+        }
+      }
+    }
+  ],
+  "days": [],
+  "products": []
+}

@@ -1,0 +1,228 @@
+{
+  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE conformance does not block anything.",
+  "utility": "Elektrizitätswerk Oberglatt",
+  "slug": "elektrizitaetswerk-oberglatt",
+  "summary": {
+    "errors": 0,
+    "warnings": 6,
+    "accepted": 0,
+    "incompleteDays": 0
+  },
+  "vseDefinitions": {
+    "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
+    "1.0.1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.1.yaml"
+  },
+  "sources": {
+    "tariffs": [
+      {
+        "name": "tariffs-2026-2027",
+        "url": "https://strompreisvergleich.ch/tarife/data/10190012345/tarife.json",
+        "sha256": "8d4a33cda5316929f58678d5e012003607c7041894a1ac77e4bfb747a325891e",
+        "vse": {
+          "1.0.0": {
+            "valid": false,
+            "errors": 27,
+            "summary": [
+              {
+                "path": "tariffs/*/prices/energy/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 10
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+                "message": "must be >= 10000",
+                "count": 3
+              },
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'customerVoltageLevel'",
+                "count": 2
+              },
+              {
+                "path": "tariffs/*/prices/energy/*",
+                "message": "must have required property 'weekdays'",
+                "count": 2
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityEnergy/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 2
+              },
+              {
+                "path": "tariffs/*/prices/power/*",
+                "message": "must have required property 'weekdays'",
+                "count": 2
+              },
+              {
+                "path": "tariffs/*/prices/reactivePower/*",
+                "message": "must have required property 'weekdays'",
+                "count": 2
+              },
+              {
+                "path": "dsoNumber",
+                "message": "must be integer",
+                "count": 1
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityEnergy/*",
+                "message": "must have required property 'weekdays'",
+                "count": 1
+              },
+              {
+                "path": "tariffs/*/prices/power/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 1
+              }
+            ]
+          },
+          "1.0.1": {
+            "valid": false,
+            "errors": 1,
+            "summary": [
+              {
+                "path": "dsoNumber",
+                "message": "must be integer",
+                "count": 1
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "days": []
+  },
+  "tariffs": [
+    {
+      "year": 2026,
+      "published": true,
+      "online": true,
+      "repairs": [
+        {
+          "code": "dso_number_to_integer",
+          "detail": "converted \"10190012345\" to an integer",
+          "count": 1
+        }
+      ],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [],
+      "vse": {
+        "1.0.0": {
+          "valid": false,
+          "errors": 5,
+          "summary": [
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 4
+            },
+            {
+              "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+              "message": "must be >= 10000",
+              "count": 1
+            }
+          ]
+        },
+        "1.0.1": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
+        }
+      }
+    },
+    {
+      "year": 2027,
+      "published": true,
+      "online": true,
+      "repairs": [
+        {
+          "code": "dso_number_to_integer",
+          "detail": "converted \"10190012345\" to an integer",
+          "count": 1
+        }
+      ],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-ewo-s-netz-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-ewo-m-netz-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-ewo-direktmessung-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-ewo-wandlermessung-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [],
+      "vse": {
+        "1.0.0": {
+          "valid": false,
+          "errors": 14,
+          "summary": [
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 6
+            },
+            {
+              "path": "tariffs/*",
+              "message": "must have required property 'customerVoltageLevel'",
+              "count": 2
+            },
+            {
+              "path": "tariffs/*/prices/municipalityTaxes/*/municipalityEnergy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 2
+            },
+            {
+              "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+              "message": "must be >= 10000",
+              "count": 2
+            },
+            {
+              "path": "tariffs/*/prices/power/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 1
+            },
+            {
+              "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 1
+            }
+          ]
+        },
+        "1.0.1": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
+        }
+      }
+    }
+  ],
+  "days": [],
+  "products": []
+}

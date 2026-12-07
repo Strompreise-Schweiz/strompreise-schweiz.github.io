@@ -1,0 +1,319 @@
+{
+  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE conformance does not block anything.",
+  "utility": "Elektrizitätsgenossenschaft Mühlau",
+  "slug": "elektrizitaetsgenossenschaft-muehlau",
+  "summary": {
+    "errors": 2,
+    "warnings": 2,
+    "accepted": 0,
+    "incompleteDays": 0
+  },
+  "vseDefinitions": {
+    "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
+    "1.0.1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.1.yaml"
+  },
+  "sources": {
+    "tariffs": [
+      {
+        "name": "tariffs-2026-2027",
+        "url": "https://www.elektra-muehlau.ch/assets/downloads/strom/tarife_elektrizitaetsgenossenschaft_muehlau__vnb.json",
+        "sha256": "379e399bda2f62c6499563d4e22f9c59d1953633f3da1213ead924a5c730d6df",
+        "vse": {
+          "1.0.0": {
+            "valid": false,
+            "errors": 171,
+            "summary": [
+              {
+                "path": "tariffs/*/prices/energy/*/months/*",
+                "message": "must be equal to one of the allowed values: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec",
+                "count": 96
+              },
+              {
+                "path": "tariffs/*/prices/energy/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 52
+              },
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'customerVoltageLevel'",
+                "count": 10
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityEnergy/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 4
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+                "message": "must be >= 10000",
+                "count": 4
+              },
+              {
+                "path": "tariffs/*/prices/power/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 2
+              },
+              {
+                "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 2
+              },
+              {
+                "path": "dsoNumber",
+                "message": "must be integer",
+                "count": 1
+              }
+            ]
+          },
+          "1.0.1": {
+            "valid": false,
+            "errors": 97,
+            "summary": [
+              {
+                "path": "tariffs/*/prices/energy/*/months/*",
+                "message": "must be equal to one of the allowed values: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec",
+                "count": 96
+              },
+              {
+                "path": "dsoNumber",
+                "message": "must be integer",
+                "count": 1
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "days": []
+  },
+  "tariffs": [
+    {
+      "year": 2026,
+      "published": false,
+      "online": false,
+      "repairs": [
+        {
+          "code": "end_of_day_to_2359",
+          "detail": "converted the end of day 00:00 to 23:59 (VSE 1.0.1)",
+          "count": 8
+        },
+        {
+          "code": "dso_number_to_integer",
+          "detail": "converted \"12345101350\" to an integer",
+          "count": 1
+        }
+      ],
+      "issues": [
+        {
+          "severity": "error",
+          "code": "dso_number_mismatch",
+          "message": "file has 12345101350, config has CH10135012345"
+        },
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "electricity-strom-fur-privat-und-firmenkunden-e",
+          "tariffName": "Strom für Privat- und Firmenkunden (E)",
+          "tariffType": "electricity",
+          "customerType": "Klein",
+          "problems": [
+            "prices/energy/0/months/1: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mai\"",
+            "prices/energy/1/months/0: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Okt\"",
+            "prices/energy/1/months/2: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Dez\"",
+            "prices/energy/1/months/5: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mär\""
+          ]
+        },
+        {
+          "id": "grid-strom-fur-privat-und-firmenkunden-n-ne7",
+          "tariffName": "Strom für Privat- und Firmenkunden (N)",
+          "tariffType": "grid",
+          "customerType": "Klein",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "prices/energy/0/months/0: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Okt\"",
+            "prices/energy/0/months/2: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Dez\"",
+            "prices/energy/0/months/5: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mär\"",
+            "prices/energy/1/months/0: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Okt\"",
+            "prices/energy/1/months/2: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Dez\"",
+            "prices/energy/1/months/5: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mär\"",
+            "prices/energy/2/months/0: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Okt\"",
+            "prices/energy/2/months/2: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Dez\"",
+            "prices/energy/2/months/5: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mär\"",
+            "prices/energy/3/months/0: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Okt\"",
+            "prices/energy/3/months/2: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Dez\"",
+            "prices/energy/3/months/5: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mär\"",
+            "prices/energy/4/months/0: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Okt\"",
+            "prices/energy/4/months/2: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Dez\"",
+            "prices/energy/4/months/5: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mär\"",
+            "prices/energy/5/months/1: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mai\"",
+            "prices/energy/6/months/1: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mai\"",
+            "prices/energy/7/months/1: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mai\"",
+            "prices/energy/8/months/1: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mai\"",
+            "prices/energy/9/months/1: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mai\""
+          ]
+        },
+        {
+          "id": "grid-strom-fur-grosskunden-n-ne7",
+          "tariffName": "Strom für Grosskunden (N)",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "prices/energy/0/months/0: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Okt\"",
+            "prices/energy/0/months/2: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Dez\"",
+            "prices/energy/0/months/5: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mär\"",
+            "prices/energy/1/months/0: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Okt\"",
+            "prices/energy/1/months/2: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Dez\"",
+            "prices/energy/1/months/5: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mär\"",
+            "prices/energy/2/months/0: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Okt\"",
+            "prices/energy/2/months/2: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Dez\"",
+            "prices/energy/2/months/5: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mär\"",
+            "prices/energy/3/months/1: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mai\"",
+            "prices/energy/4/months/1: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mai\"",
+            "prices/energy/5/months/1: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mai\"",
+            "prices/energy/6/months/0: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Okt\"",
+            "prices/energy/6/months/2: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Dez\"",
+            "prices/energy/6/months/5: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mär\"",
+            "prices/energy/7/months/0: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Okt\"",
+            "prices/energy/7/months/2: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Dez\"",
+            "prices/energy/7/months/5: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mär\"",
+            "prices/energy/8/months/1: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mai\"",
+            "prices/energy/9/months/1: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mai\""
+          ]
+        },
+        {
+          "id": "electricity-strom-fur-grosskunden-e",
+          "tariffName": "Strom für Grosskunden (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "problems": [
+            "prices/energy/0/months/1: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mai\"",
+            "prices/energy/1/months/0: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Okt\"",
+            "prices/energy/1/months/2: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Dez\"",
+            "prices/energy/1/months/5: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mär\""
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "published": false,
+      "online": false,
+      "repairs": [
+        {
+          "code": "end_of_day_to_2359",
+          "detail": "converted the end of day 00:00 to 23:59 (VSE 1.0.1)",
+          "count": 8
+        },
+        {
+          "code": "dso_number_to_integer",
+          "detail": "converted \"12345101350\" to an integer",
+          "count": 1
+        }
+      ],
+      "issues": [
+        {
+          "severity": "error",
+          "code": "dso_number_mismatch",
+          "message": "file has 12345101350, config has CH10135012345"
+        },
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "electricity-strom-fur-privat-und-firmenkunden-e",
+          "tariffName": "Strom für Privat- und Firmenkunden (E)",
+          "tariffType": "electricity",
+          "customerType": "Klein",
+          "problems": [
+            "prices/energy/0/months/1: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mai\"",
+            "prices/energy/1/months/0: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Okt\"",
+            "prices/energy/1/months/2: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Dez\"",
+            "prices/energy/1/months/5: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mär\""
+          ]
+        },
+        {
+          "id": "grid-strom-fur-privat-und-firmenkunden-n-ne7",
+          "tariffName": "Strom für Privat- und Firmenkunden (N)",
+          "tariffType": "grid",
+          "customerType": "Klein",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "prices/energy/0/months/0: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Okt\"",
+            "prices/energy/0/months/2: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Dez\"",
+            "prices/energy/0/months/5: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mär\"",
+            "prices/energy/1/months/0: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Okt\"",
+            "prices/energy/1/months/2: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Dez\"",
+            "prices/energy/1/months/5: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mär\"",
+            "prices/energy/2/months/0: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Okt\"",
+            "prices/energy/2/months/2: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Dez\"",
+            "prices/energy/2/months/5: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mär\"",
+            "prices/energy/3/months/0: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Okt\"",
+            "prices/energy/3/months/2: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Dez\"",
+            "prices/energy/3/months/5: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mär\"",
+            "prices/energy/4/months/0: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Okt\"",
+            "prices/energy/4/months/2: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Dez\"",
+            "prices/energy/4/months/5: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mär\"",
+            "prices/energy/5/months/1: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mai\"",
+            "prices/energy/6/months/1: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mai\"",
+            "prices/energy/7/months/1: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mai\"",
+            "prices/energy/8/months/1: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mai\"",
+            "prices/energy/9/months/1: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mai\""
+          ]
+        },
+        {
+          "id": "grid-strom-fur-grosskunden-n-ne7",
+          "tariffName": "Strom für Grosskunden (N)",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "prices/energy/0/months/0: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Okt\"",
+            "prices/energy/0/months/2: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Dez\"",
+            "prices/energy/0/months/5: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mär\"",
+            "prices/energy/1/months/0: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Okt\"",
+            "prices/energy/1/months/2: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Dez\"",
+            "prices/energy/1/months/5: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mär\"",
+            "prices/energy/2/months/0: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Okt\"",
+            "prices/energy/2/months/2: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Dez\"",
+            "prices/energy/2/months/5: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mär\"",
+            "prices/energy/3/months/1: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mai\"",
+            "prices/energy/4/months/1: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mai\"",
+            "prices/energy/5/months/1: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mai\"",
+            "prices/energy/6/months/0: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Okt\"",
+            "prices/energy/6/months/2: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Dez\"",
+            "prices/energy/6/months/5: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mär\"",
+            "prices/energy/7/months/0: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Okt\"",
+            "prices/energy/7/months/2: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Dez\"",
+            "prices/energy/7/months/5: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mär\"",
+            "prices/energy/8/months/1: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mai\"",
+            "prices/energy/9/months/1: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mai\""
+          ]
+        },
+        {
+          "id": "electricity-strom-fur-grosskunden-e",
+          "tariffName": "Strom für Grosskunden (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "problems": [
+            "prices/energy/0/months/1: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mai\"",
+            "prices/energy/1/months/0: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Okt\"",
+            "prices/energy/1/months/2: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Dez\"",
+            "prices/energy/1/months/5: must be equal to one of the allowed values: [\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"], is \"Mär\""
+          ]
+        }
+      ]
+    }
+  ],
+  "days": [],
+  "products": []
+}

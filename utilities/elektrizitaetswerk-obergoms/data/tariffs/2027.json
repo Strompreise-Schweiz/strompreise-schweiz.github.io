@@ -1,0 +1,690 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/tariff-document/v1.schema.json",
+  "dsoName": "Elektrizitätswerk Obergoms AG",
+  "dsoNumber": 10715012345,
+  "_meta": {
+    "schemaVersion": "4.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "7.1.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "year": 2027,
+    "pricesExcludeVat": true,
+    "source": [
+      {
+        "name": "tariffs-2026-2027",
+        "url": "https://www.ewobergoms.ch/?action=get_file&id=7&resource_link_id=23b",
+        "sha256": "2686bedf981fddf41cc6d79b1ca25fb73e27aa19c567bdeee9c1a60746e0e0a0"
+      }
+    ],
+    "repairs": [],
+    "corrections": []
+  },
+  "tariffs": [
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "H Netz (1)",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Haushalt",
+      "prices": {
+        "base": {
+          "price": 6,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0805,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-h-netz-1-ne7"
+    },
+    {
+      "tariffName": "H Energie (1)",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Haushalt",
+      "prices": {
+        "base": {
+          "price": 5,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0855,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-h-energie-1"
+    },
+    {
+      "tariffName": "H Messtarif (1)",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Haushalt",
+      "prices": {
+        "base": {
+          "price": 5,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-h-messtarif-1"
+    },
+    {
+      "tariffName": "H Abgaben (1)",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Haushalt",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 6076,
+            "municipalityName": "Obergoms",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.0092,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-h-abgaben-1"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "GE Netz (1)",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Gewerbe",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.0905,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.0785,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "power": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 23,
+            "priceUnit": "CHF/kW/M"
+          },
+          {
+            "months": [
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 17,
+            "priceUnit": "CHF/kW/M"
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-ge-netz-1-ne7"
+    },
+    {
+      "tariffName": "GE Energie (1)",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Gewerbe",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.1005,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.063,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      },
+      "id": "electricity-ge-energie-1"
+    },
+    {
+      "tariffName": "GE Messtarif (1)",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Gewerbe",
+      "prices": {
+        "base": {
+          "price": 5,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-ge-messtarif-1"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "HS09 Netz (1)",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Mittelspannung",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0345,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 20,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-hs09-netz-1-ne7"
+    },
+    {
+      "tariffName": "HS09 Energie (1)",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Mittelspannung",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.11,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.0675,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      },
+      "id": "electricity-hs09-energie-1"
+    },
+    {
+      "tariffName": "HS09 Messtarif (1)",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Mittelspannung",
+      "prices": {
+        "base": {
+          "price": 5,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-hs09-messtarif-1"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Bau 09 Netz (1)",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Temporär",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.11,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-bau-09-netz-1-ne7"
+    },
+    {
+      "tariffName": "Bau 09 Energie (1)",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Temporär",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1025,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-bau-09-energie-1"
+    },
+    {
+      "tariffName": "Bau 09 Messtarif (1)",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Temporär",
+      "prices": {
+        "base": {
+          "price": 5,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-bau-09-messtarif-1"
+    },
+    {
+      "tariffName": "GE Abgaben (1)",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Gewerbe",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 6076,
+            "municipalityName": "Obergoms",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.0092,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-ge-abgaben-1"
+    },
+    {
+      "tariffName": "HS09 Abgaben (1)",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Mittelspannung",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 6076,
+            "municipalityName": "Obergoms",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.0092,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-hs09-abgaben-1"
+    },
+    {
+      "tariffName": "Bau Abgaben (1)",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Temporär",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 6076,
+            "municipalityName": "Obergoms",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.0092,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-bau-abgaben-1"
+    }
+  ],
+  "products": []
+}

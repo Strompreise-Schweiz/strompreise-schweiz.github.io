@@ -1,0 +1,357 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/tariff-document/v1.schema.json",
+  "dsoName": "tba energie ag",
+  "dsoNumber": 10303012345,
+  "_meta": {
+    "schemaVersion": "4.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "7.1.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "year": 2027,
+    "pricesExcludeVat": true,
+    "source": [
+      {
+        "name": "tariffs-2027",
+        "url": "https://www.tba-energie.ch/wAssets/docs/Strom/20260818-Maschinenlesbare-Tarife-2027.json",
+        "sha256": "3341d7b66c0c3a2d49a4be584f751c0fba801cf050e2747b7563fe61ee7696cf"
+      }
+    ],
+    "repairs": [],
+    "corrections": []
+  },
+  "tariffs": [
+    {
+      "tariffName": "small",
+      "tariffType": "electricity",
+      "standardBasegroup": true,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Verbrauch <50'000 kWh",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.114,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-small"
+    },
+    {
+      "tariffName": "large",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Verbrauch > 50'000 kWh",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.094,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-large"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "private",
+      "tariffType": "grid",
+      "standardBasegroup": true,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Verbrauch <50'000 kWh",
+      "prices": {
+        "base": {
+          "price": 10,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.079,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.116,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-private-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "business",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Verbrauch >50'000 kWh",
+      "prices": {
+        "base": {
+          "price": 20,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.034,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 10,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.038,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.077,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-business-ne7"
+    },
+    {
+      "customerVoltageLevel": 5,
+      "tariffName": "industry",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Grossfirmen und Industrie",
+      "prices": {
+        "base": {
+          "price": 75,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.025,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 10,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.038,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.059,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-industry-ne5"
+    },
+    {
+      "tariffName": "Wandlermessrung NE5",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Grossfirmen und Industrie ",
+      "prices": {
+        "base": {
+          "price": 3,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-wandlermessrung-ne5"
+    },
+    {
+      "tariffName": "virtuelle Messung NE5",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Grossfirmen und Industrie ",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-virtuelle-messung-ne5"
+    },
+    {
+      "tariffName": "virtuelle Messung NE7",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "NE7",
+      "prices": {
+        "base": {
+          "price": 3,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-virtuelle-messung-ne7"
+    },
+    {
+      "tariffName": "Wandlermessung NE7",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Verbrauch >50'000 kWh",
+      "prices": {
+        "base": {
+          "price": 12,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-wandlermessung-ne7"
+    },
+    {
+      "tariffName": "Direktmessung NE7",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Verbrauch <50'000 kWh",
+      "prices": {
+        "base": {
+          "price": 5,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-direktmessung-ne7"
+    },
+    {
+      "tariffName": "Abgaben und Leistungen am Gemeinwesen",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "NE5 und NE7",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 4271,
+            "municipalityName": "Aarburg",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.006,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-abgaben-und-leistungen-am-gemeinwesen"
+    }
+  ],
+  "products": []
+}

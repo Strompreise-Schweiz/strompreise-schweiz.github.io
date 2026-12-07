@@ -1,0 +1,682 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/tariff-document/v1.schema.json",
+  "dsoName": "die werke versorgung wallisellen",
+  "dsoNumber": 10009012345,
+  "_meta": {
+    "schemaVersion": "4.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "7.1.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "year": 2027,
+    "pricesExcludeVat": true,
+    "source": [
+      {
+        "name": "tariffs-2027",
+        "url": "https://www.diewerke.ch/download-center/maschinenlesbare-strompreise-2027-elcom",
+        "sha256": "630feb346986992007ef6d0f3e82c8a433959569966e447b00f81005a87ab3fe"
+      }
+    ],
+    "repairs": [],
+    "corrections": []
+  },
+  "tariffs": [
+    {
+      "tariffName": "Mittelspannung (Messpreis)",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "-",
+      "prices": {
+        "base": {
+          "price": 37.65,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-mittelspannung-messpreis"
+    },
+    {
+      "tariffName": "Gewerbe mit Leistung (Messpreis)",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "-",
+      "prices": {
+        "base": {
+          "price": 8.25,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-gewerbe-mit-leistung-messpreis"
+    },
+    {
+      "tariffName": "Haushalt und Gewerbe ohne Leistung (Messpreis) ",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "-",
+      "prices": {
+        "base": {
+          "price": 8.25,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-haushalt-und-gewerbe-ohne-leistung-messpreis"
+    },
+    {
+      "tariffName": "temporäre Anschlüsse (Messpreis) ",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "-",
+      "prices": {
+        "base": {
+          "price": 8.25,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-temporare-anschlusse-messpreis"
+    },
+    {
+      "customerVoltageLevel": 5,
+      "tariffName": "Mittelpannung (Netznutzung)",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "-",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.027,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 12.75,
+            "priceUnit": "CHF/kW/Y",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.05,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.058,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-mittelpannung-netznutzung-ne5"
+    },
+    {
+      "customerVoltageLevel": 5,
+      "tariffName": "Gewerbe mit Leistung (Netznutzung) ",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "-",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.072,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 14.9,
+            "priceUnit": "CHF/kW/Y",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.05,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.0104,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-gewerbe-mit-leistung-netznutzung-ne5"
+    },
+    {
+      "customerVoltageLevel": 5,
+      "tariffName": "temporäre Anschlüsse (Netznutzung)",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "-",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.195,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/Y",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.0227,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-temporare-anschlusse-netznutzung-ne5"
+    },
+    {
+      "customerVoltageLevel": 5,
+      "tariffName": "öffentliche Beleuchtung (Netznutzung)",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "-",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.895,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/Y",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.01215,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-offentliche-beleuchtung-netznutzung-ne5"
+    },
+    {
+      "tariffName": "Mittelspannung (Gemeindeabgaben)",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Mittelspannung",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 69,
+            "municipalityName": "Wallisellen",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.025,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-mittelspannung-gemeindeabgaben"
+    },
+    {
+      "tariffName": "Gewerbe mit Leistungspreis (Gemeindeabgaben)",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Gewerbe mit Leistungspreis",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 69,
+            "municipalityName": "Wallisellen",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.035,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-gewerbe-mit-leistungspreis-gemeindeabgaben"
+    },
+    {
+      "tariffName": "Haushalt und Gewerbe ohne Leistung (Gemeindeabgaben) ",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Haushalt und Gewerbe ohne Leistung ",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 69,
+            "municipalityName": "Wallisellen",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.035,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-haushalt-und-gewerbe-ohne-leistung-gemeindeabgaben"
+    },
+    {
+      "tariffName": "temporäre Anschlüsse (Gemeindeabgaben) ",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "temporäre Anschlüsse ",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 69,
+            "municipalityName": "Wallisellen",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.035,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-temporare-anschlusse-gemeindeabgaben"
+    },
+    {
+      "tariffName": "öffentliche Beleuchtung  (Gemeindeabgaben) ",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "öffentliche Beleuchtung ",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 69,
+            "municipalityName": "Wallisellen",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.035,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-offentliche-beleuchtung-gemeindeabgaben"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Mittelspannung (Rückerstattung)",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Mittelspannung",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 5.8,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-mittelspannung-ruckerstattung-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Gewerbe mit Leistung (Rückerstattung)",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Gewerbe mit Leistung",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 10.4,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-gewerbe-mit-leistung-ruckerstattung-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Haushalt und Gewerbe ohne Leistung (Rückerstattung)",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Haushalt und Gewerbe ohne Leistung",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 15.15,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-haushalt-und-gewerbe-ohne-leistung-ruckerstattung-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "temporäre Anschlüsse (Rückerstattung) ",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "temporäre Anschlüsse",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 62,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 22.7,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-temporare-anschlusse-ruckerstattung-ne7"
+    }
+  ],
+  "products": []
+}

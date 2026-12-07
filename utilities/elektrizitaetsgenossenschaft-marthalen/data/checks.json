@@ -1,0 +1,100 @@
+{
+  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE conformance does not block anything.",
+  "utility": "Elektrizitätsgenossenschaft Marthalen",
+  "slug": "elektrizitaetsgenossenschaft-marthalen",
+  "summary": {
+    "errors": 0,
+    "warnings": 2,
+    "accepted": 0,
+    "incompleteDays": 0
+  },
+  "vseDefinitions": {
+    "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
+    "1.0.1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.1.yaml"
+  },
+  "sources": {
+    "tariffs": [
+      {
+        "name": "tariffs-2027",
+        "url": "https://eg-m.ch/download/91/tarife-ab-01-01-2027/5266/20260720_tariffs.json",
+        "sha256": "5e69d1562ed045d5491f50524b98291a1979514420daa1c09e48f5610ed03e60",
+        "vse": {
+          "1.0.0": {
+            "valid": false,
+            "errors": 25,
+            "summary": [
+              {
+                "path": "tariffs/*/prices/energy/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 13
+              },
+              {
+                "path": "tariffs/*/prices/energy/*",
+                "message": "must have required property 'weekdays'",
+                "count": 4
+              },
+              {
+                "path": "tariffs/*/prices/power/*",
+                "message": "must have required property 'weekdays'",
+                "count": 4
+              },
+              {
+                "path": "tariffs/*/prices/reactivePower/*",
+                "message": "must have required property 'weekdays'",
+                "count": 4
+              }
+            ]
+          },
+          "1.0.1": {
+            "valid": true,
+            "errors": 0,
+            "summary": []
+          }
+        }
+      }
+    ],
+    "days": []
+  },
+  "tariffs": [
+    {
+      "year": 2027,
+      "published": true,
+      "online": true,
+      "repairs": [],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-standart-netz-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [],
+      "vse": {
+        "1.0.0": {
+          "valid": false,
+          "errors": 13,
+          "summary": [
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 13
+            }
+          ]
+        },
+        "1.0.1": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
+        }
+      }
+    }
+  ],
+  "days": [],
+  "products": []
+}

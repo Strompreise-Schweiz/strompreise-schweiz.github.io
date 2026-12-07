@@ -1,0 +1,777 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/tariff-document/v1.schema.json",
+  "dsoName": "Regio Energie Amriswil (REA) ",
+  "dsoNumber": 10130012345,
+  "_meta": {
+    "schemaVersion": "4.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "7.1.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "year": 2027,
+    "pricesExcludeVat": true,
+    "source": [
+      {
+        "name": "tariffs-2026-2027",
+        "url": "https://rea.swiss/wp-content/uploads/Tarifblatt-Strom-REA-maschinenlesbar.json",
+        "sha256": "de791734ad3085044f25641fb3596705a215885e2982e45c2da5b55455154baa"
+      }
+    ],
+    "repairs": [],
+    "corrections": []
+  },
+  "tariffs": [
+    {
+      "tariffName": "Strom Small Standard 27",
+      "tariffType": "electricity",
+      "standardBasegroup": true,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Niederspannung, Verbrauch ≤ 50‘000 kWh/Jahr",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.107,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-strom-small-standard-27"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Strom Small Standard 27",
+      "tariffType": "grid",
+      "standardBasegroup": true,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Niederspannung, Verbrauch ≤ 50‘000 kWh/Jahr",
+      "prices": {
+        "base": {
+          "price": 13,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1285,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-strom-small-standard-27-ne7"
+    },
+    {
+      "tariffName": "(Messtarif) Direktmessung NS 27",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Direktmessung auf Niederspannung",
+      "prices": {
+        "base": {
+          "price": 4.5,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-messtarif-direktmessung-ns-27"
+    },
+    {
+      "tariffName": "Strom Small Standard (Abgaben) 27",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Niederspannung, Verbrauch ≤ 50‘000 kWh/Jahr",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 4461,
+            "municipalityName": "Amriswil",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.006,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4416,
+            "municipalityName": "Hefenhofen",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.0045,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-strom-small-standard-abgaben-27"
+    },
+    {
+      "tariffName": "Strom Medium (E) 27",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Niederspannung, Verbrauch > 50‘000 kWh/Jahr bis 100'000 kWh/Jahr",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.107,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-strom-medium-e-27"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Strom Medium (N) 27",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Niederspannung, Verbrauch > 50‘000 kWh/Jahr bis 100'000 kWh/Jahr",
+      "prices": {
+        "base": {
+          "price": 30,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0805,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 11.9,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-strom-medium-n-27-ne7"
+    },
+    {
+      "tariffName": "(Messtarif) Wandlermessung NS 27",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Wandlermessung auf NS",
+      "prices": {
+        "base": {
+          "price": 12,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-messtarif-wandlermessung-ns-27"
+    },
+    {
+      "tariffName": "Strom Medium (Abgaben) 27",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Niederspannung, Verbrauch > 50‘000 kWh/Jahr bis 100'000 kWh/Jahr",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 4461,
+            "municipalityName": "Amriswil",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.006,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4416,
+            "municipalityName": "Hefenhofen",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.003,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-strom-medium-abgaben-27"
+    },
+    {
+      "tariffName": "Strom Large NS (E) 27",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Niederspannung, Verbrauch > 100‘000 kWh/Jahr",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.107,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-strom-large-ns-e-27"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Strom Large NS (N) 27",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Niederspannung, Verbrauch > 100‘000 kWh/Jahr",
+      "prices": {
+        "base": {
+          "price": 30,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0765,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 11.9,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-strom-large-ns-n-27-ne7"
+    },
+    {
+      "tariffName": "Strom Large NS (Abgaben) 27",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Niederspannung, Verbrauch > 100‘000 kWh/Jahr",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 4461,
+            "municipalityName": "Amriswil",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.006,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4416,
+            "municipalityName": "Hefenhofen",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.003,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": " Die kommunale Abgabe in Hefenhofen beträgt 0.30 Rp./kWh für Endkunden mit Jahresverbrauch zwischen  100‘000 kWh und 500‘000 kWh. Ab 500‘000 kWh beträgt die Abgabe 0.15 Rp./kWh.  "
+          },
+          {
+            "municipalityNumber": 4416,
+            "municipalityName": "Hefenhofen",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.0015,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": " Die kommunale Abgabe in Hefenhofen beträgt 0.30 Rp./kWh für Endkunden mit Jahresverbrauch zwischen  100‘000 kWh und 500‘000 kWh. Ab 500‘000 kWh beträgt die Abgabe 0.15 Rp./kWh.  "
+          }
+        ]
+      },
+      "id": "regional-fees-strom-large-ns-abgaben-27"
+    },
+    {
+      "tariffName": "Strom Large MS (E) 27",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Mittelspannung",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.107,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-strom-large-ms-e-27"
+    },
+    {
+      "customerVoltageLevel": 5,
+      "tariffName": "Strom Large MS (N) 27",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Mittelspannung",
+      "prices": {
+        "base": {
+          "price": 60,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0665,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 10.5,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-strom-large-ms-n-27-ne5"
+    },
+    {
+      "tariffName": "(Messtarif) Wandlermessung MS 27",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Wandlermessung auf Mittelspannung",
+      "prices": {
+        "base": {
+          "price": 55,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-messtarif-wandlermessung-ms-27"
+    },
+    {
+      "tariffName": "Strom Large MS (Abgaben) 27",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Mittelspannung",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 4461,
+            "municipalityName": "Amriswil",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.006,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4416,
+            "municipalityName": "Hefenhofen",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.003,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": " Die kommunale Abgabe in Hefenhofen beträgt 0.30 Rp./kWh für Endkunden mit Jahresverbrauch zwischen  100‘000 kWh und 500‘000 kWh. Ab 500‘000 kWh beträgt die Abgabe 0.15 Rp./kWh.  "
+          },
+          {
+            "municipalityNumber": 4416,
+            "municipalityName": "Hefenhofen",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.0015,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": " Die kommunale Abgabe in Hefenhofen beträgt 0.30 Rp./kWh für Endkunden mit Jahresverbrauch zwischen  100‘000 kWh und 500‘000 kWh. Ab 500‘000 kWh beträgt die Abgabe 0.15 Rp./kWh.  "
+          }
+        ]
+      },
+      "id": "regional-fees-strom-large-ms-abgaben-27"
+    },
+    {
+      "tariffName": "Strom Temporary (E) 27",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Baustrom",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.107,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-strom-temporary-e-27"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Strom Temporary (N) 27",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Baustrom",
+      "prices": {
+        "base": {
+          "price": 30,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.2475,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-strom-temporary-n-27-ne7"
+    },
+    {
+      "tariffName": "StromTemporary (Abgaben) 27",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Baustrom",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 4461,
+            "municipalityName": "Amriswil",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.006,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4416,
+            "municipalityName": "Hefenhofen",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.0045,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-stromtemporary-abgaben-27"
+    }
+  ],
+  "products": []
+}

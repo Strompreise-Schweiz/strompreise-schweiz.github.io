@@ -1,0 +1,234 @@
+{
+  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE conformance does not block anything.",
+  "utility": "Aziende Industriali di Lugano (AIL) SA",
+  "slug": "ail",
+  "summary": {
+    "errors": 0,
+    "warnings": 9,
+    "accepted": 0,
+    "incompleteDays": 0
+  },
+  "vseDefinitions": {
+    "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
+    "1.0.1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.1.yaml"
+  },
+  "sources": {
+    "tariffs": [
+      {
+        "name": "tariffs-2027",
+        "url": "https://api-ail.prod01.apimanagement.eu20.hana.ondemand.com/prd/tariffs_2027",
+        "sha256": "1b668f84f566569d0a562c18b779251648e2eaf87615d2a110ee793918c4c352",
+        "vse": {
+          "1.0.0": {
+            "valid": false,
+            "errors": 236,
+            "summary": [
+              {
+                "path": "tariffs/*/prices/energy/*",
+                "message": "must have required property 'weekdays'",
+                "count": 106
+              },
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'customerVoltageLevel'",
+                "count": 64
+              },
+              {
+                "path": "tariffs/*/prices/cantonalTaxes/*/cantonEnergy/*",
+                "message": "must have required property 'weekdays'",
+                "count": 46
+              },
+              {
+                "path": "tariffs/*/prices/power/*",
+                "message": "must have required property 'weekdays'",
+                "count": 10
+              },
+              {
+                "path": "tariffs/*/prices/reactivePower/*",
+                "message": "must have required property 'weekdays'",
+                "count": 10
+              }
+            ]
+          },
+          "1.0.1": {
+            "valid": true,
+            "errors": 0,
+            "summary": []
+          }
+        }
+      }
+    ],
+    "days": []
+  },
+  "tariffs": [
+    {
+      "year": 2027,
+      "published": true,
+      "online": true,
+      "repairs": [],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "dynamic_without_prices",
+          "tariff": "electricity-casa-pmi-dinamica-tiacqua-electricity",
+          "message": "no entry in prices of config/source.json has the url https://www.ail.ch/privati/elettricita/prodotti/Tariffa-dinamica/tariffa-dinamica.html"
+        },
+        {
+          "severity": "warning",
+          "code": "dynamic_without_prices",
+          "tariff": "grid-casa-pmi-dinamica-tiacqua-grid7-ne7",
+          "message": "no entry in prices of config/source.json has the url https://www.ail.ch/privati/elettricita/prodotti/Tariffa-dinamica/tariffa-dinamica.html"
+        },
+        {
+          "severity": "warning",
+          "code": "dynamic_without_prices",
+          "tariff": "electricity-casa-pmi-dinamica-electricity",
+          "message": "no entry in prices of config/source.json has the url https://www.ail.ch/privati/elettricita/prodotti/Tariffa-dinamica/tariffa-dinamica.html"
+        },
+        {
+          "severity": "warning",
+          "code": "dynamic_without_prices",
+          "tariff": "grid-casa-pmi-dinamica-grid7-ne7",
+          "message": "no entry in prices of config/source.json has the url https://www.ail.ch/privati/elettricita/prodotti/Tariffa-dinamica/tariffa-dinamica.html"
+        },
+        {
+          "severity": "warning",
+          "code": "dynamic_with_energy_prices",
+          "tariff": "electricity-casa-pmi-dinamica-tiacqua-electricity",
+          "message": "dynamic tariff also lists fixed energy prices"
+        },
+        {
+          "severity": "warning",
+          "code": "dynamic_with_energy_prices",
+          "tariff": "grid-casa-pmi-dinamica-tiacqua-grid7-ne7",
+          "message": "dynamic tariff also lists fixed energy prices"
+        },
+        {
+          "severity": "warning",
+          "code": "dynamic_with_energy_prices",
+          "tariff": "electricity-casa-pmi-dinamica-electricity",
+          "message": "dynamic tariff also lists fixed energy prices"
+        },
+        {
+          "severity": "warning",
+          "code": "dynamic_with_energy_prices",
+          "tariff": "grid-casa-pmi-dinamica-grid7-ne7",
+          "message": "dynamic tariff also lists fixed energy prices"
+        },
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "electricity-casa-pmi-24h-tiacqua-electricity",
+          "tariffName": "Casa & PMI 24h tìacqua-electricity",
+          "tariffType": "electricity",
+          "customerType": "Casa e PMI < 50MWh",
+          "problems": [
+            "[constant_with_several_prices] energy has 2 entries",
+            "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        },
+        {
+          "id": "electricity-casa-pmi-flessibilita-tiacqua-electricity",
+          "tariffName": "Casa & PMI flessibilità tìacqua-electricity",
+          "tariffType": "electricity",
+          "customerType": "Casa e PMI < 50MWh",
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        },
+        {
+          "id": "electricity-casa-pmi-giorno-notte-tiacqua-electricity",
+          "tariffName": "Casa & PMI giorno-notte tìacqua-electricity",
+          "tariffType": "electricity",
+          "customerType": "Casa e PMI < 50MWh",
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        },
+        {
+          "id": "electricity-casa-plus-24h-tiacqua-electricity",
+          "tariffName": "Casa Plus 24h tìacqua-electricity",
+          "tariffType": "electricity",
+          "customerType": "Casa 50-100MWh",
+          "problems": [
+            "[constant_with_several_prices] energy has 2 entries",
+            "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        },
+        {
+          "id": "electricity-casa-plus-flessibilita-tiacqua-electricity",
+          "tariffName": "Casa Plus flessibilità tìacqua-electricity",
+          "tariffType": "electricity",
+          "customerType": "Casa 50-100MWh",
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        },
+        {
+          "id": "electricity-casa-plus-giorno-notte-tiacqua-electricity",
+          "tariffName": "Casa Plus giorno-notte tìacqua-electricity",
+          "tariffType": "electricity",
+          "customerType": "Casa 50-100MWh",
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        },
+        {
+          "id": "electricity-pmi-plus-flessibilita-tiacqua-electricity",
+          "tariffName": "PMI Plus flessibilità tìacqua-electricity",
+          "tariffType": "electricity",
+          "customerType": "PMI 50-100MWh",
+          "problems": [
+            "[constant_with_several_prices] energy has 2 entries",
+            "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        },
+        {
+          "id": "electricity-pmi-plus-tiacqua-electricity",
+          "tariffName": "PMI Plus tìacqua-electricity",
+          "tariffType": "electricity",
+          "customerType": "PMI 50-100MWh",
+          "problems": [
+            "[constant_with_several_prices] energy has 2 entries",
+            "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        },
+        {
+          "id": "electricity-temporanei-forfait-tiacqua-electricity",
+          "tariffName": "Temporanei & forfait tìacqua-electricity",
+          "tariffType": "electricity",
+          "customerType": "Casa e PMI < 100MWh",
+          "problems": [
+            "[constant_with_several_prices] energy has 2 entries",
+            "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        }
+      ],
+      "vse": {
+        "1.0.0": {
+          "valid": false,
+          "errors": 55,
+          "summary": [
+            {
+              "path": "tariffs/*",
+              "message": "must have required property 'customerVoltageLevel'",
+              "count": 55
+            }
+          ]
+        },
+        "1.0.1": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
+        }
+      }
+    }
+  ],
+  "days": [],
+  "products": []
+}

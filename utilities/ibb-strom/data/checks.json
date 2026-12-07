@@ -1,0 +1,423 @@
+{
+  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE conformance does not block anything.",
+  "utility": "IBB Strom AG",
+  "slug": "ibb-strom",
+  "summary": {
+    "errors": 0,
+    "warnings": 39,
+    "accepted": 0,
+    "incompleteDays": 0
+  },
+  "vseDefinitions": {
+    "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
+    "1.0.1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.1.yaml"
+  },
+  "sources": {
+    "tariffs": [
+      {
+        "name": "tariffs-2026-2027",
+        "url": "https://www.ibbrugg.ch/hubfs/IBB%20Webseite/Dokumente/Preisblaetter/2027/20260824_ibb_strompreise_2027.json",
+        "sha256": "01cb53e840a2fda9ac09ddc583aeb0d670af2e0c2c8572f2e212a7414585c860",
+        "vse": {
+          "1.0.0": {
+            "valid": false,
+            "errors": 108,
+            "summary": [
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'customerVoltageLevel'",
+                "count": 34
+              },
+              {
+                "path": "tariffs/*/prices/energy/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 24
+              },
+              {
+                "path": "tariffs/*/prices/cantonalTaxes/*/cantonEnergy/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 12
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityEnergy/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 12
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+                "message": "must be >= 10000",
+                "count": 12
+              },
+              {
+                "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 10
+              },
+              {
+                "path": "tariffs/*/prices/power/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 4
+              }
+            ]
+          },
+          "1.0.1": {
+            "valid": true,
+            "errors": 0,
+            "summary": []
+          }
+        }
+      }
+    ],
+    "days": []
+  },
+  "tariffs": [
+    {
+      "year": 2026,
+      "published": true,
+      "online": true,
+      "repairs": [],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "electricity-basis",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "electricity-basis-plus",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "electricity-fix",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "electricity-temporar",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "electricity-top",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "electricity-vario",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-basis-2-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-basis-plus-2-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-fix-1-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-temporar-2-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-top-2-ne5",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-vario-2-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "regional-fees-basis-3",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "regional-fees-basis-plus-3",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "regional-fees-fix-2",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "regional-fees-temporar-3",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "regional-fees-top-3",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "regional-fees-vario-3",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [],
+      "vse": {
+        "1.0.0": {
+          "valid": false,
+          "errors": 54,
+          "summary": [
+            {
+              "path": "tariffs/*",
+              "message": "must have required property 'customerVoltageLevel'",
+              "count": 17
+            },
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 12
+            },
+            {
+              "path": "tariffs/*/prices/cantonalTaxes/*/cantonEnergy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 6
+            },
+            {
+              "path": "tariffs/*/prices/municipalityTaxes/*/municipalityEnergy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 6
+            },
+            {
+              "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+              "message": "must be >= 10000",
+              "count": 6
+            },
+            {
+              "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 5
+            },
+            {
+              "path": "tariffs/*/prices/power/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 2
+            }
+          ]
+        },
+        "1.0.1": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
+        }
+      }
+    },
+    {
+      "year": 2027,
+      "published": true,
+      "online": true,
+      "repairs": [],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "electricity-basis",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "electricity-basis-plus",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "electricity-fix",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "electricity-temporar",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "electricity-top",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "electricity-vario",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-basis-2-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-basis-plus-2-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-fix-1-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-temporar-2-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-top-2-ne5",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-vario-2-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "regional-fees-basis-3",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "regional-fees-basis-plus-3",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "regional-fees-fix-2",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "regional-fees-temporar-3",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "regional-fees-top-3",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "regional-fees-vario-3",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "implausible_regional_fee",
+          "tariff": "regional-fees-top-3",
+          "message": "Brugg (5200): 6.002 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh: check the source, a customer would pay this on top of the total"
+        },
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [],
+      "vse": {
+        "1.0.0": {
+          "valid": false,
+          "errors": 54,
+          "summary": [
+            {
+              "path": "tariffs/*",
+              "message": "must have required property 'customerVoltageLevel'",
+              "count": 17
+            },
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 12
+            },
+            {
+              "path": "tariffs/*/prices/cantonalTaxes/*/cantonEnergy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 6
+            },
+            {
+              "path": "tariffs/*/prices/municipalityTaxes/*/municipalityEnergy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 6
+            },
+            {
+              "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+              "message": "must be >= 10000",
+              "count": 6
+            },
+            {
+              "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 5
+            },
+            {
+              "path": "tariffs/*/prices/power/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 2
+            }
+          ]
+        },
+        "1.0.1": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
+        }
+      }
+    }
+  ],
+  "days": [],
+  "products": []
+}

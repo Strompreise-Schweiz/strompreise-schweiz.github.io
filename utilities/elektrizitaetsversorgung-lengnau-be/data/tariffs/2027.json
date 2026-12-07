@@ -1,0 +1,354 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/tariff-document/v1.schema.json",
+  "dsoName": "Einwohnergemeinde Lengnau",
+  "dsoNumber": 10708012345,
+  "_meta": {
+    "schemaVersion": "4.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "7.1.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "year": 2027,
+    "pricesExcludeVat": true,
+    "source": [
+      {
+        "name": "tariffs-2026-2027",
+        "url": "https://www.youtility.ch/stromtarife/Lengnau.json",
+        "sha256": "d7161b84d2b55f4f6d85252b0c369ec71ba2d8869d0330797c266c6540f384f0"
+      }
+    ],
+    "repairs": [
+      {
+        "code": "dso_number_to_integer",
+        "detail": "converted \"10708012345\" to an integer",
+        "count": 1
+      }
+    ],
+    "corrections": []
+  },
+  "tariffs": [
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "NS Standard",
+      "tariffType": "grid",
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "customerType": "Gross",
+      "prices": {
+        "base": {
+          "price": 6.66666666,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1435,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          }
+        ],
+        "power": [],
+        "reactivePower": [],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 387,
+            "municipalityName": "Lengnau BE",
+            "municipalityEnergy": [
+              {
+                "weekdays": [
+                  "Mo",
+                  "Tu",
+                  "We",
+                  "Th",
+                  "Fr",
+                  "Sa",
+                  "Su"
+                ],
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.01,
+                "priceUnit": "CHF/kWh",
+                "months": []
+              }
+            ],
+            "municipalityComment": "Gemeindeabgabe"
+          }
+        ],
+        "cantonalTaxes": []
+      },
+      "id": "grid-ns-standard-ne7"
+    },
+    {
+      "customerVoltageLevel": 5,
+      "tariffName": "MS Professional",
+      "tariffType": "grid",
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "customerType": "Gross",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0535,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          }
+        ],
+        "power": [
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 7.5,
+            "priceUnit": "CHF/kW/M",
+            "months": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.06,
+            "priceUnit": "CHF/kVarh",
+            "months": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 387,
+            "municipalityName": "Lengnau BE",
+            "municipalityEnergy": [
+              {
+                "weekdays": [
+                  "Mo",
+                  "Tu",
+                  "We",
+                  "Th",
+                  "Fr",
+                  "Sa",
+                  "Su"
+                ],
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.01,
+                "priceUnit": "CHF/kWh",
+                "months": []
+              }
+            ],
+            "municipalityComment": "Gemeindeabgabe"
+          }
+        ],
+        "cantonalTaxes": []
+      },
+      "id": "grid-ms-professional-ne5"
+    },
+    {
+      "tariffName": "Lengnau Power",
+      "tariffType": "electricity",
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "customerType": "Mittel",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.13,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          }
+        ],
+        "power": [],
+        "reactivePower": [],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [],
+        "cantonalTaxes": []
+      },
+      "id": "electricity-lengnau-power"
+    },
+    {
+      "tariffName": "Standard",
+      "tariffType": "electricity",
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "customerType": "Gross",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.13,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          }
+        ],
+        "power": [],
+        "reactivePower": [],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [],
+        "cantonalTaxes": []
+      },
+      "id": "electricity-standard"
+    },
+    {
+      "tariffName": "Messung Mittelspannung Wandler",
+      "tariffType": "metering",
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "customerType": "Gross",
+      "prices": {
+        "base": {
+          "price": 90,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [],
+        "power": [],
+        "reactivePower": [],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [],
+        "cantonalTaxes": []
+      },
+      "id": "metering-messung-mittelspannung-wandler"
+    },
+    {
+      "tariffName": "Messung Niederspannung direkt",
+      "tariffType": "metering",
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "customerType": "Gross",
+      "prices": {
+        "base": {
+          "price": 6.4,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [],
+        "power": [],
+        "reactivePower": [],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [],
+        "cantonalTaxes": []
+      },
+      "id": "metering-messung-niederspannung-direkt"
+    },
+    {
+      "tariffName": "Messung Niederspannung Wandler",
+      "tariffType": "metering",
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "customerType": "Gross",
+      "prices": {
+        "base": {
+          "price": 12.5,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [],
+        "power": [],
+        "reactivePower": [],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [],
+        "cantonalTaxes": []
+      },
+      "id": "metering-messung-niederspannung-wandler"
+    }
+  ],
+  "products": []
+}

@@ -1,0 +1,1047 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/tariff-document/v1.schema.json",
+  "dsoName": "Kantonales Elektrizitätswerk Nidwalden",
+  "dsoNumber": 10038012345,
+  "_meta": {
+    "schemaVersion": "4.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "7.1.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "year": 2027,
+    "pricesExcludeVat": true,
+    "source": [
+      {
+        "name": "tariffs-2026-2027",
+        "url": "https://www.ewn.ch/wp-content/uploads/2026/08/20260827_tariffs_EWN.json",
+        "sha256": "9d4808a40923a75ce5022dcf3827fd8c685e02cc43cc60be775b6bc002f96be6"
+      }
+    ],
+    "repairs": [
+      {
+        "code": "minute_gap_closed",
+        "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
+        "count": 7
+      }
+    ],
+    "corrections": []
+  },
+  "tariffs": [
+    {
+      "tariffName": "2027 Konzessionsabgaben Kanton Nidwalden NE7",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Netzebene 7",
+      "prices": {
+        "cantonalTaxes": [
+          {
+            "cantonName": "NW",
+            "cantonBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "cantonEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.01,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "cantonComment": "Abgabe zur Nutzung von öffentlichem Grund des Kanton Nidwalden"
+          }
+        ]
+      },
+      "id": "regional-fees-2027-konzessionsabgaben-kanton-nidwalden-ne7"
+    },
+    {
+      "tariffName": "2027 Konzessionsabgaben Kanton Nidwalden NE5",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Netzebene 5",
+      "prices": {
+        "cantonalTaxes": [
+          {
+            "cantonName": "NW",
+            "cantonBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "cantonEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.01,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "cantonComment": "Abgabe zur Nutzung von öffentlichem Grund des Kanton Nidwalden"
+          }
+        ]
+      },
+      "id": "regional-fees-2027-konzessionsabgaben-kanton-nidwalden-ne5"
+    },
+    {
+      "tariffName": "2027 Konzessionsabgaben Kanton Nidwalden NE3",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Netzebene 3",
+      "prices": {
+        "cantonalTaxes": [
+          {
+            "cantonName": "NW",
+            "cantonBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "cantonEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.01,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "cantonComment": "Abgabe zur Nutzung von öffentlichem Grund des Kanton Nidwalden"
+          }
+        ]
+      },
+      "id": "regional-fees-2027-konzessionsabgaben-kanton-nidwalden-ne3"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "2027 NN Netzebene 7 Standardstrom 50 / Naturstrom 50",
+      "tariffType": "grid",
+      "standardBasegroup": true,
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Kundengruppe weniger als 50'000 kWh",
+      "prices": {
+        "base": {
+          "price": 8,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.083,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "refundStorage": {
+          "price": 0.1115,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-2027-nn-netzebene-7-standardstrom-50-naturstrom-50-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "2027 NN Netzebene 7 Standardstrom 50 Plus / Naturstrom 50 PLUS",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Kunden mit mehr als 50'000 kWh Stromverbrauch",
+      "prices": {
+        "base": {
+          "price": 57,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.054,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "power": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 9,
+            "priceUnit": "CHF/kW/M"
+          }
+        ],
+        "reactivePower": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.045,
+            "priceUnit": "CHF/kVarh"
+          }
+        ],
+        "refundStorage": {
+          "price": 0.0825,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-2027-nn-netzebene-7-standardstrom-50-plus-naturstrom-50-plus-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "2027 NN Netzebene 7 Strom Flex",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Private und kleine Unternehmen (S)",
+      "prices": {
+        "base": {
+          "price": 8,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.079,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "refundStorage": {
+          "price": 0.1075,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-2027-nn-netzebene-7-strom-flex-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "2027 NN Netzebene 7 Strom Temp",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Strom Temporäre Netzanschlüsse",
+      "prices": {
+        "base": {
+          "price": 12,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.083,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-2027-nn-netzebene-7-strom-temp-ne7"
+    },
+    {
+      "tariffName": "2027 Direktmessung NE7 (bis 80 Ampère)",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Direktmessung NE7 (bis 80 Ampère)",
+      "prices": {
+        "base": {
+          "price": 6,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-2027-direktmessung-ne7-bis-80-ampere"
+    },
+    {
+      "tariffName": "2027 Wandlermessung NE7 (ab 80 Ampere)",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Wandlermessung NE7 (ab 80 Ampere)",
+      "prices": {
+        "base": {
+          "price": 12,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-2027-wandlermessung-ne7-ab-80-ampere"
+    },
+    {
+      "tariffName": "2027 Messtarif NE 5",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Grosse  Unternehmen",
+      "prices": {
+        "base": {
+          "price": 40,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-2027-messtarif-ne-5"
+    },
+    {
+      "tariffName": "2027 Messtarif NE 3",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Messung NE 3",
+      "prices": {
+        "base": {
+          "price": 82,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-2027-messtarif-ne-3"
+    },
+    {
+      "tariffName": "2027 Standardstrom 50",
+      "tariffType": "electricity",
+      "standardBasegroup": true,
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Kunden weniger als 50'000 kWh",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.05,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.07,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      },
+      "id": "electricity-2027-standardstrom-50"
+    },
+    {
+      "tariffName": "2027 Naturstrom 50",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Kunden weniger als 50'000 kWh (Naturstrom)",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.06,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.08,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      },
+      "id": "electricity-2027-naturstrom-50"
+    },
+    {
+      "tariffName": "2027 Standardstrom 50 Plus",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Kunden mehr als 50'000 kWh",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.046,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.064,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      },
+      "id": "electricity-2027-standardstrom-50-plus"
+    },
+    {
+      "tariffName": "2027 Naturstrom 50 Plus",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Kunden mehr als 50'000 kWh (Naturstrom)",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.056,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.074,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      },
+      "id": "electricity-2027-naturstrom-50-plus"
+    },
+    {
+      "tariffName": "2027 Standardstrom FLEX",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Kunden weniger als 50'000 kWh",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.05,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.07,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      },
+      "id": "electricity-2027-standardstrom-flex"
+    },
+    {
+      "tariffName": "2027 Naturstrom FLEX ",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Kunden weniger als 50'000 kWh",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.06,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.08,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      },
+      "id": "electricity-2027-naturstrom-flex"
+    },
+    {
+      "tariffName": "2027 Standardstrom Temp",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Kunden mehr als 50'000 kWh",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      },
+      "id": "electricity-2027-standardstrom-temp"
+    },
+    {
+      "tariffName": "2027 Naturstrom Temp",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Kunden mehr als 50'000 kWh",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.07,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.094,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      },
+      "id": "electricity-2027-naturstrom-temp"
+    },
+    {
+      "customerVoltageLevel": 3,
+      "tariffName": "2027 NN Netzebene 3",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Netznutzung NE3",
+      "prices": {
+        "base": {
+          "price": 40,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.027,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 6.6,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.045,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.0575,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-2027-nn-netzebene-3-ne3"
+    }
+  ],
+  "products": []
+}

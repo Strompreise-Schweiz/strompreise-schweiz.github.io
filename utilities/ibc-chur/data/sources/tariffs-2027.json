@@ -1,0 +1,624 @@
+{
+  "dsoName": "IBC Energie Wasser Chur",
+  "dsoNumber": 10764012345,
+  "tariffs": [
+    {
+      "tariffName": "VivaPower Grischa NE7",
+      "tariffType": "electricity",
+      "standardBasegroup": true,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Jahresbezug pro Messpunkt < 50'000 kWh und Jahresbezug pro Messpunkt >50'000 kWh",
+      "prices": {
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.101,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "VivaPower Europa NE7",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Jahresbezug pro Messpunkt < 50'000 kWh und Jahresbezug pro Messpunkt >50'000 kWh",
+      "prices": {
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.093,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Netznutzung H NE7",
+      "tariffType": "grid",
+      "standardBasegroup": true,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Jahresbezug pro Messpunkt < 50'000 kWh",
+      "prices": {
+        "base": {
+          "price": 7,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1055,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M"
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh"
+          }
+        ],
+        "refundStorage": {
+          "price": 0.1055,
+          "priceUnit": "CHF/kWh"
+        }
+      }
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Netznutzung G NE7",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "Der Blindenergieanteil > 50% der Wirkenergie wird verrechnet.",
+      "customerType": "Jahresbezug pro Messpunkt >50'000 kWh",
+      "prices": {
+        "base": {
+          "price": 7,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 8,
+            "priceUnit": "CHF/kW/M"
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.07,
+            "priceUnit": "CHF/kVarh"
+          }
+        ],
+        "refundStorage": {
+          "price": 0.1,
+          "priceUnit": "CHF/kWh"
+        }
+      }
+    },
+    {
+      "tariffName": "Messtarif Direktmessung NE7",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Jahresbezug pro Messpunkt < 50'000 kWh und Jahresbezug pro Messpunkt >50'000 kWh",
+      "prices": {
+        "base": {
+          "price": 4.45,
+          "priceUnit": "CHF/M"
+        }
+      }
+    },
+    {
+      "tariffName": "Messtarif Wandlermessung NE7",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Jahresbezug pro Messpunkt < 50'000 kWh und Jahresbezug pro Messpunkt >50'000 kWh",
+      "prices": {
+        "base": {
+          "price": 6.85,
+          "priceUnit": "CHF/M"
+        }
+      }
+    },
+    {
+      "tariffName": "Messtarif Virtuelle Messung NE7",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Jahresbezug pro Messpunkt < 50'000 kWh und Jahresbezug pro Messpunkt >50'000 kWh",
+      "prices": {
+        "base": {
+          "price": 2,
+          "priceUnit": "CHF/M"
+        }
+      }
+    },
+    {
+      "tariffName": "Messtarif Wandlermessung NE5",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Jahresbezug pro Messpunkt < 50'000 kWh und Jahresbezug pro Messpunkt >50'000 kWh",
+      "prices": {
+        "base": {
+          "price": 20,
+          "priceUnit": "CHF/M"
+        }
+      }
+    },
+    {
+      "tariffName": "Konzessionsabgaben",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Jahresbezug pro Messpunkt < 50'000 kWh und Jahresbezug pro Messpunkt >50'000 kWh",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 3901,
+            "municipalityName": "Chur",
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.02,
+                "priceUnit": "CHF/kWh"
+              }
+            ],
+            "municipalityComment": "Konzessionsabgabe"
+          }
+        ]
+      }
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Systemdienstleistungen Allgemein NE7",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Jahresbezug pro Messpunkt < 50'000 kWh und Jahresbezug pro Messpunkt >50'000 kWh",
+      "prices": {
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0019,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M"
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh"
+          }
+        ]
+      }
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Systemdienstleistung Stromreserve NE7",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Jahresbezug pro Messpunkt < 50'000 kWh und Jahresbezug pro Messpunkt >50'000 kWh",
+      "prices": {
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0017,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M"
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh"
+          }
+        ]
+      }
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Systemdienstleistung Solidarisierte Kosten NE7",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Jahresbezug pro Messpunkt < 50'000 kWh und Jahresbezug pro Messpunkt >50'000 kWh",
+      "prices": {
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0019,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M"
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh"
+          }
+        ]
+      }
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Netzzuschlag Bund NE7",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Jahresbezug pro Messpunkt < 50'000 kWh und Jahresbezug pro Messpunkt >50'000 kWh",
+      "prices": {
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.023,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M"
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh"
+          }
+        ]
+      }
+    },
+    {
+      "customerVoltageLevel": 5,
+      "tariffName": "Netznutzung NE5",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "Der Blindenergieanteil > 50% der Wirkenergie wird verrechnet.",
+      "customerType": "Jahresbezug pro Messpunkt < 50'000 kWh und Jahresbezug pro Messpunkt >50'000 kWh",
+      "prices": {
+        "base": {
+          "price": 7,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0625,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 6.7,
+            "priceUnit": "CHF/kW/M"
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.07,
+            "priceUnit": "CHF/kVarh"
+          }
+        ],
+        "refundStorage": {
+          "price": 0.0625,
+          "priceUnit": "CHF/kWh"
+        }
+      }
+    },
+    {
+      "customerVoltageLevel": 5,
+      "tariffName": "Systemdienstleistungen Allgemein NE5",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Jahresbezug pro Messpunkt < 50'000 kWh und Jahresbezug pro Messpunkt >50'000 kWh",
+      "prices": {
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0019,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M"
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh"
+          }
+        ]
+      }
+    },
+    {
+      "customerVoltageLevel": 5,
+      "tariffName": "Systemdienstleistung Stromreserve NE5",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Jahresbezug pro Messpunkt < 50'000 kWh und Jahresbezug pro Messpunkt >50'000 kWh",
+      "prices": {
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0017,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M"
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh"
+          }
+        ]
+      }
+    },
+    {
+      "customerVoltageLevel": 5,
+      "tariffName": "Systemdienstleistung Solidarisierte Kosten NE5",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Jahresbezug pro Messpunkt < 50'000 kWh und Jahresbezug pro Messpunkt >50'000 kWh",
+      "prices": {
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0019,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M"
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh"
+          }
+        ]
+      }
+    },
+    {
+      "customerVoltageLevel": 5,
+      "tariffName": "Netzzuschlag Bund NE5",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Jahresbezug pro Messpunkt < 50'000 kWh und Jahresbezug pro Messpunkt >50'000 kWh",
+      "prices": {
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.023,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M"
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "Messtarif Virtuelle Messung NE5",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Jahresbezug pro Messpunkt < 50'000 kWh und Jahresbezug pro Messpunkt >50'000 kWh",
+      "prices": {
+        "base": {
+          "price": 2,
+          "priceUnit": "CHF/M"
+        }
+      }
+    },
+    {
+      "tariffName": "VivaPower Grischa NE5",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Jahresbezug pro Messpunkt < 50'000 kWh und Jahresbezug pro Messpunkt >50'000 kWh",
+      "prices": {
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.101,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "VivaPower Europa NE5",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Jahresbezug pro Messpunkt < 50'000 kWh und Jahresbezug pro Messpunkt >50'000 kWh",
+      "prices": {
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.093,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    }
+  ]
+}

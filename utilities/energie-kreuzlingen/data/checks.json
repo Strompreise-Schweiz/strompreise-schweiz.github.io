@@ -1,0 +1,187 @@
+{
+  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE conformance does not block anything.",
+  "utility": "Energie Kreuzlingen",
+  "slug": "energie-kreuzlingen",
+  "summary": {
+    "errors": 0,
+    "warnings": 1,
+    "accepted": 0,
+    "incompleteDays": 0
+  },
+  "vseDefinitions": {
+    "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
+    "1.0.1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.1.yaml"
+  },
+  "sources": {
+    "tariffs": [
+      {
+        "name": "tariffs-2026",
+        "url": "https://energiekreuzlingen.ch/maschinenlesbar_Mitteilung-Tarifaenderungen_2026-Energie-Kreuzlingen.json",
+        "sha256": "fe055f33d9fda89e48a8e740920dc68bfeccab5fe8be73be1239fb1b46969cbd",
+        "vse": {
+          "1.0.0": {
+            "valid": false,
+            "errors": 23,
+            "summary": [
+              {
+                "path": "tariffs/*/prices/energy/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 12
+              },
+              {
+                "path": "tariffs/*/prices/base/priceUnit",
+                "message": "must be equal to one of the allowed values: CHF/kWh, CHF/kW, CHF/kW/M, CHF/kVarh, CHF/M, CHF",
+                "count": 8
+              },
+              {
+                "path": "tariffs/*/prices/power/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 3
+              }
+            ]
+          },
+          "1.0.1": {
+            "valid": false,
+            "errors": 8,
+            "summary": [
+              {
+                "path": "tariffs/*/prices/base/priceUnit",
+                "message": "must be equal to one of the allowed values: CHF/kWh, CHF/kW, CHF/kW/M, CHF/kW/Y, CHF/kVarh, CHF/M, CHF",
+                "count": 8
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "days": []
+  },
+  "tariffs": [
+    {
+      "year": 2026,
+      "published": true,
+      "online": true,
+      "repairs": [
+        {
+          "code": "end_of_day_to_2359",
+          "detail": "converted the end of day 00:00 to 23:59 (VSE 1.0.1)",
+          "count": 8
+        }
+      ],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "electricity-stromms-gv-ne5",
+          "tariffName": "StromMS GV",
+          "tariffType": "electricity",
+          "customerType": "Endkunde",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "prices/base/priceUnit: must be equal to one of the allowed values: [\"CHF/kWh\",\"CHF/kW\",\"CHF/kW/M\",\"CHF/kW/Y\",\"CHF/kVarh\",\"CHF/M\",\"CHF\"], is \"\""
+          ]
+        },
+        {
+          "id": "electricity-strom100-gv-ne7",
+          "tariffName": "Strom100 GV",
+          "tariffType": "electricity",
+          "customerType": "Endkunde",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "prices/base/priceUnit: must be equal to one of the allowed values: [\"CHF/kWh\",\"CHF/kW\",\"CHF/kW/M\",\"CHF/kW/Y\",\"CHF/kVarh\",\"CHF/M\",\"CHF\"], is \"\""
+          ]
+        },
+        {
+          "id": "electricity-strombasis-gv-ne7",
+          "tariffName": "StromBasis GV",
+          "tariffType": "electricity",
+          "customerType": "Endkunde",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "prices/base/priceUnit: must be equal to one of the allowed values: [\"CHF/kWh\",\"CHF/kW\",\"CHF/kW/M\",\"CHF/kW/Y\",\"CHF/kVarh\",\"CHF/M\",\"CHF\"], is \"\""
+          ]
+        },
+        {
+          "id": "electricity-strom50-gv-ne7",
+          "tariffName": "Strom50 GV",
+          "tariffType": "electricity",
+          "customerType": "Endkunde",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "prices/base/priceUnit: must be equal to one of the allowed values: [\"CHF/kWh\",\"CHF/kW\",\"CHF/kW/M\",\"CHF/kW/Y\",\"CHF/kVarh\",\"CHF/M\",\"CHF\"], is \"\""
+          ]
+        },
+        {
+          "id": "electricity-stromtemp-gv-ne7",
+          "tariffName": "StromTemp GV",
+          "tariffType": "electricity",
+          "customerType": "Endkunde",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "prices/base/priceUnit: must be equal to one of the allowed values: [\"CHF/kWh\",\"CHF/kW\",\"CHF/kW/M\",\"CHF/kW/Y\",\"CHF/kVarh\",\"CHF/M\",\"CHF\"], is \"\""
+          ]
+        },
+        {
+          "id": "grid-stromtemp-ne7",
+          "tariffName": "StromTemp",
+          "tariffType": "grid",
+          "customerType": "Endkunde",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "prices/base/priceUnit: must be equal to one of the allowed values: [\"CHF/kWh\",\"CHF/kW\",\"CHF/kW/M\",\"CHF/kW/Y\",\"CHF/kVarh\",\"CHF/M\",\"CHF\"], is \"\""
+          ]
+        },
+        {
+          "id": "electricity-stromob-gv-ne7",
+          "tariffName": "StromÖB GV",
+          "tariffType": "electricity",
+          "customerType": "Endkunde",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "prices/base/priceUnit: must be equal to one of the allowed values: [\"CHF/kWh\",\"CHF/kW\",\"CHF/kW/M\",\"CHF/kW/Y\",\"CHF/kVarh\",\"CHF/M\",\"CHF\"], is \"\""
+          ]
+        },
+        {
+          "id": "grid-stromob-ne7",
+          "tariffName": "StromÖB",
+          "tariffType": "grid",
+          "customerType": "Endkunde",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "prices/base/priceUnit: must be equal to one of the allowed values: [\"CHF/kWh\",\"CHF/kW\",\"CHF/kW/M\",\"CHF/kW/Y\",\"CHF/kVarh\",\"CHF/M\",\"CHF\"], is \"\""
+          ]
+        }
+      ],
+      "vse": {
+        "1.0.0": {
+          "valid": false,
+          "errors": 7,
+          "summary": [
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 4
+            },
+            {
+              "path": "tariffs/*/prices/power/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 3
+            }
+          ]
+        },
+        "1.0.1": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
+        }
+      }
+    }
+  ],
+  "days": [],
+  "products": []
+}

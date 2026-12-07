@@ -1,0 +1,686 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/tariff-document/v1.schema.json",
+  "dsoName": "Industrielle Betriebe Huttwil AG",
+  "dsoNumber": 10193012345,
+  "_meta": {
+    "schemaVersion": "4.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "7.1.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "year": 2027,
+    "pricesExcludeVat": true,
+    "source": [
+      {
+        "name": "tariffs-2026-2027",
+        "url": "https://www.youtility.ch/stromtarife/Huttwil.json",
+        "sha256": "039bd1a280635fd8af30c0d7780f78fa7ee0fd3ca2b2e66610cc58559f2f9173"
+      }
+    ],
+    "repairs": [
+      {
+        "code": "overnight_window_split",
+        "detail": "split a window across midnight in two, because VSE 1.0.1 requires from < to",
+        "count": 6
+      },
+      {
+        "code": "dso_number_to_integer",
+        "detail": "converted \"10193012345\" to an integer",
+        "count": 1
+      }
+    ],
+    "corrections": []
+  },
+  "tariffs": [
+    {
+      "tariffName": "easy",
+      "tariffType": "electricity",
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "customerType": "Gross",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "07:00",
+            "to": "21:00",
+            "price": 0.128,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "21:00",
+            "to": "23:59",
+            "price": 0.128,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.128,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          }
+        ],
+        "power": [],
+        "reactivePower": [],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [],
+        "cantonalTaxes": []
+      },
+      "id": "electricity-easy"
+    },
+    {
+      "tariffName": "break",
+      "tariffType": "electricity",
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "customerType": "Gross",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "07:00",
+            "to": "21:00",
+            "price": 0.128,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "21:00",
+            "to": "23:59",
+            "price": 0.128,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.128,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          }
+        ],
+        "power": [],
+        "reactivePower": [],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [],
+        "cantonalTaxes": []
+      },
+      "id": "electricity-break"
+    },
+    {
+      "customerVoltageLevel": 5,
+      "tariffName": "MS",
+      "tariffType": "grid",
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "customerType": "Gross",
+      "prices": {
+        "base": {
+          "price": 30,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "07:00",
+            "to": "21:00",
+            "price": 0.0595,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "21:00",
+            "to": "23:59",
+            "price": 0.0595,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.0595,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          }
+        ],
+        "power": [
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 10,
+            "priceUnit": "CHF/kW/M",
+            "months": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.048,
+            "priceUnit": "CHF/kVarh",
+            "months": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 954,
+            "municipalityName": "Huttwil",
+            "municipalityEnergy": [
+              {
+                "weekdays": [
+                  "Mo",
+                  "Tu",
+                  "We",
+                  "Th",
+                  "Fr",
+                  "Sa",
+                  "Su"
+                ],
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.015,
+                "priceUnit": "CHF/kWh",
+                "months": []
+              }
+            ],
+            "municipalityComment": "Gemeindeabgabe"
+          }
+        ],
+        "cantonalTaxes": []
+      },
+      "id": "grid-ms-ne5"
+    },
+    {
+      "tariffName": "Messung Niederspannung Direkt",
+      "tariffType": "metering",
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "customerType": "---",
+      "prices": {
+        "base": {
+          "price": 6,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [],
+        "power": [],
+        "reactivePower": [],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [],
+        "cantonalTaxes": []
+      },
+      "id": "metering-messung-niederspannung-direkt"
+    },
+    {
+      "tariffName": "Messung Niederspannung Wandler",
+      "tariffType": "metering",
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "customerType": "---",
+      "prices": {
+        "base": {
+          "price": 12.5,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [],
+        "power": [],
+        "reactivePower": [],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [],
+        "cantonalTaxes": []
+      },
+      "id": "metering-messung-niederspannung-wandler"
+    },
+    {
+      "tariffName": "Messung Virtuell",
+      "tariffType": "metering",
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "customerType": "---",
+      "prices": {
+        "base": {
+          "price": 2,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [],
+        "power": [],
+        "reactivePower": [],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [],
+        "cantonalTaxes": []
+      },
+      "id": "metering-messung-virtuell"
+    },
+    {
+      "tariffName": "Messung Mittelspannung Wandler",
+      "tariffType": "metering",
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "customerType": "---",
+      "prices": {
+        "base": {
+          "price": 30,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [],
+        "power": [],
+        "reactivePower": [],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [],
+        "cantonalTaxes": []
+      },
+      "id": "metering-messung-mittelspannung-wandler"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "NS Standard",
+      "tariffType": "grid",
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "customerType": "Gross",
+      "prices": {
+        "base": {
+          "price": 6,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.136,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          }
+        ],
+        "power": [],
+        "reactivePower": [],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 954,
+            "municipalityName": "Huttwil",
+            "municipalityEnergy": [
+              {
+                "weekdays": [
+                  "Mo",
+                  "Tu",
+                  "We",
+                  "Th",
+                  "Fr",
+                  "Sa",
+                  "Su"
+                ],
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.015,
+                "priceUnit": "CHF/kWh",
+                "months": []
+              }
+            ],
+            "municipalityComment": "Gemeindeabgabe"
+          }
+        ],
+        "cantonalTaxes": []
+      },
+      "id": "grid-ns-standard-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "NS Wärme",
+      "tariffType": "grid",
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "customerType": "Gross",
+      "prices": {
+        "base": {
+          "price": 6,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1075,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          }
+        ],
+        "power": [],
+        "reactivePower": [],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 954,
+            "municipalityName": "Huttwil",
+            "municipalityEnergy": [
+              {
+                "weekdays": [
+                  "Mo",
+                  "Tu",
+                  "We",
+                  "Th",
+                  "Fr",
+                  "Sa",
+                  "Su"
+                ],
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.015,
+                "priceUnit": "CHF/kWh",
+                "months": []
+              }
+            ],
+            "municipalityComment": "Gemeindeabgabe"
+          }
+        ],
+        "cantonalTaxes": []
+      },
+      "id": "grid-ns-warme-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "NS Gewerbe",
+      "tariffType": "grid",
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "customerType": "Gross",
+      "prices": {
+        "base": {
+          "price": 30,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0965,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          }
+        ],
+        "power": [
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 11,
+            "priceUnit": "CHF/kW/M",
+            "months": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.048,
+            "priceUnit": "CHF/kVarh",
+            "months": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 954,
+            "municipalityName": "Huttwil",
+            "municipalityEnergy": [
+              {
+                "weekdays": [
+                  "Mo",
+                  "Tu",
+                  "We",
+                  "Th",
+                  "Fr",
+                  "Sa",
+                  "Su"
+                ],
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.015,
+                "priceUnit": "CHF/kWh",
+                "months": []
+              }
+            ],
+            "municipalityComment": "Gemeindeabgabe"
+          }
+        ],
+        "cantonalTaxes": []
+      },
+      "id": "grid-ns-gewerbe-ne7"
+    },
+    {
+      "tariffName": "E Gewerbe",
+      "tariffType": "electricity",
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "customerType": "---",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.128,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          }
+        ],
+        "power": [],
+        "reactivePower": [],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [],
+        "cantonalTaxes": []
+      },
+      "id": "electricity-e-gewerbe"
+    }
+  ],
+  "products": []
+}

@@ -1,0 +1,102 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/tariff-document/v1.schema.json",
+  "dsoName": "Gemeindewerke Dietlikon",
+  "dsoNumber": 10492012345,
+  "_meta": {
+    "schemaVersion": "4.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "7.1.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "year": 2026,
+    "pricesExcludeVat": true,
+    "source": [
+      {
+        "name": "tariffs-2026-2027",
+        "url": "https://www.youtility.ch/stromtarife/Dietlikon.json",
+        "sha256": "4158725eed95c59f475a7892ddfab58d2f5f525418534aa343f3b9cf86124b60"
+      }
+    ],
+    "repairs": [
+      {
+        "code": "minute_gap_closed",
+        "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
+        "count": 43
+      }
+    ],
+    "corrections": []
+  },
+  "tariffs": [
+    {
+      "tariffName": "NS Direkt",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Direktmessung NS",
+      "prices": {
+        "base": {
+          "price": 5.2,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-ns-direkt"
+    },
+    {
+      "tariffName": "NS Wandler",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Indirekte Messung NS",
+      "prices": {
+        "base": {
+          "price": 13,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-ns-wandler"
+    },
+    {
+      "tariffName": "NS Wandler (2026)",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Indirekte Messung NS",
+      "prices": {
+        "base": {
+          "price": 53.45,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-ns-wandler-2026"
+    },
+    {
+      "tariffName": "MS Wandler",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Indirekte Messung MS",
+      "prices": {
+        "base": {
+          "price": 55,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-ms-wandler"
+    }
+  ],
+  "products": []
+}

@@ -1,0 +1,741 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/tariff-document/v1.schema.json",
+  "dsoName": "Elektra Hermetschwil-Staffeln",
+  "dsoNumber": 10106012345,
+  "_meta": {
+    "schemaVersion": "4.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "7.1.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "year": 2026,
+    "pricesExcludeVat": true,
+    "source": [
+      {
+        "name": "tariffs-2026-2027",
+        "url": "https://strompreisvergleich.ch/tarife/data/10106012345/tarife.json",
+        "sha256": "7123251b8185960402023fadaf344d9f72eb4b186782d8756b0274d6ee591b86"
+      }
+    ],
+    "repairs": [
+      {
+        "code": "overnight_window_split",
+        "detail": "split a window across midnight in two, because VSE 1.0.1 requires from < to",
+        "count": 20
+      },
+      {
+        "code": "dso_number_to_integer",
+        "detail": "converted \"10106012345\" to an integer",
+        "count": 1
+      }
+    ],
+    "corrections": []
+  },
+  "tariffs": [
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "EHS - power (N)",
+      "tariffType": "grid",
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "customerType": "---",
+      "prices": {
+        "base": {
+          "price": 8,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "07:00",
+            "to": "13:00",
+            "price": 0.1118,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "07:00",
+            "to": "20:00",
+            "price": 0.1118,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1118,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "13:00",
+            "to": "23:59",
+            "price": 0.1118,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.1118,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "20:00",
+            "to": "23:59",
+            "price": 0.1118,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.1118,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          }
+        ],
+        "power": [],
+        "reactivePower": [],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [],
+        "cantonalTaxes": []
+      },
+      "id": "grid-ehs-power-n-ne7"
+    },
+    {
+      "tariffName": "EHS - power (E)",
+      "tariffType": "electricity",
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "customerType": "---",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "07:00",
+            "to": "13:00",
+            "price": 0.105,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "07:00",
+            "to": "20:00",
+            "price": 0.105,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.105,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "13:00",
+            "to": "23:59",
+            "price": 0.105,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.105,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "20:00",
+            "to": "23:59",
+            "price": 0.105,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.105,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          }
+        ],
+        "power": [],
+        "reactivePower": [],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [],
+        "cantonalTaxes": []
+      },
+      "id": "electricity-ehs-power-e"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "EHS - KMU (N)",
+      "tariffType": "grid",
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "customerType": "---",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "07:00",
+            "to": "13:00",
+            "price": 0.0838,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "07:00",
+            "to": "20:00",
+            "price": 0.0838,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0838,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "13:00",
+            "to": "23:59",
+            "price": 0.0838,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.0838,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "20:00",
+            "to": "23:59",
+            "price": 0.0838,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.0838,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          }
+        ],
+        "power": [
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 8.8,
+            "priceUnit": "CHF/kW/M",
+            "months": []
+          }
+        ],
+        "reactivePower": [],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [],
+        "cantonalTaxes": []
+      },
+      "id": "grid-ehs-kmu-n-ne7"
+    },
+    {
+      "tariffName": "EHS - KMU (E)",
+      "tariffType": "electricity",
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "customerType": "---",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Oct",
+              "Nov",
+              "Dec",
+              "Jan",
+              "Feb",
+              "Mar"
+            ],
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "07:00",
+            "to": "13:00",
+            "price": 0.101,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Oct",
+              "Nov",
+              "Dec",
+              "Jan",
+              "Feb",
+              "Mar"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "07:00",
+            "to": "20:00",
+            "price": 0.101,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Oct",
+              "Nov",
+              "Dec",
+              "Jan",
+              "Feb",
+              "Mar"
+            ],
+            "weekdays": [
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.101,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Oct",
+              "Nov",
+              "Dec",
+              "Jan",
+              "Feb",
+              "Mar"
+            ],
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "13:00",
+            "to": "23:59",
+            "price": 0.101,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Oct",
+              "Nov",
+              "Dec",
+              "Jan",
+              "Feb",
+              "Mar"
+            ],
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.101,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Oct",
+              "Nov",
+              "Dec",
+              "Jan",
+              "Feb",
+              "Mar"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "20:00",
+            "to": "23:59",
+            "price": 0.101,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Oct",
+              "Nov",
+              "Dec",
+              "Jan",
+              "Feb",
+              "Mar"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.101,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "07:00",
+            "to": "13:00",
+            "price": 0.101,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "07:00",
+            "to": "20:00",
+            "price": 0.101,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.101,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "13:00",
+            "to": "23:59",
+            "price": 0.101,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.101,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "20:00",
+            "to": "23:59",
+            "price": 0.101,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.101,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "power": [],
+        "reactivePower": [],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [],
+        "cantonalTaxes": []
+      },
+      "id": "electricity-ehs-kmu-e"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Messung Niederspannung Direkt",
+      "tariffType": "metering",
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "customerType": "---",
+      "prices": {
+        "base": {
+          "price": 4,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [],
+        "power": [],
+        "reactivePower": [],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [],
+        "cantonalTaxes": []
+      },
+      "id": "metering-messung-niederspannung-direkt-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Messung Niederspannung Wandler",
+      "tariffType": "metering",
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "customerType": "---",
+      "prices": {
+        "base": {
+          "price": 10,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [],
+        "power": [],
+        "reactivePower": [],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [],
+        "cantonalTaxes": []
+      },
+      "id": "metering-messung-niederspannung-wandler-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Messung Virtuell",
+      "tariffType": "metering",
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "customerType": "---",
+      "prices": {
+        "base": {
+          "price": 2,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [],
+        "power": [],
+        "reactivePower": [],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [],
+        "cantonalTaxes": []
+      },
+      "id": "metering-messung-virtuell-ne7"
+    }
+  ],
+  "products": []
+}

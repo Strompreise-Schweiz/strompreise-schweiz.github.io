@@ -1,0 +1,219 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/tariff-document/v1.schema.json",
+  "dsoName": "Elektra Genossenschaft Rietheim",
+  "dsoNumber": 10075012345,
+  "_meta": {
+    "schemaVersion": "4.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "7.1.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "year": 2026,
+    "pricesExcludeVat": true,
+    "source": [
+      {
+        "name": "tariffs-2026",
+        "url": "https://www.egs-strom.ch/wp-content/uploads/2026/01/20260107_tariffs-2.json",
+        "sha256": "9b0f741f707259fc20b7b03ffc4f44e84a816721469fbf7b4215d4578cb17441"
+      },
+      {
+        "name": "tariffs-2027",
+        "url": "https://www.egs-strom.ch/wp-content/uploads/2026/09/20260825_EGR_tariffs.json",
+        "sha256": "1d8cd817d107f66080dbb7012cb31d9f750ae2434c128f311687039cf26e1d44"
+      }
+    ],
+    "repairs": [],
+    "corrections": []
+  },
+  "tariffs": [
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Basis Netznutzung",
+      "tariffType": "grid",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "max. 50'000 kWh",
+      "prices": {
+        "base": {
+          "price": 8,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.072,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-basis-netznutzung-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Basis Energie",
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "max. 50'000 kWh",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.135,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-basis-energie-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Basis Messtarif",
+      "tariffType": "metering",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "max. 50'000 kWh",
+      "prices": {
+        "base": {
+          "price": 3,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-basis-messtarif-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Gewerbe Netznutzung",
+      "tariffType": "grid",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "grösser 50'000 kWh",
+      "prices": {
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.052,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 8.1,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.018,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-gewerbe-netznutzung-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Gewerbe Energie",
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "grösser 50'000 kWh",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.135,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-gewerbe-energie-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Gewerbe Messtarif",
+      "tariffType": "metering",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "grösser 50'000 kWh",
+      "prices": {
+        "base": {
+          "price": 7,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-gewerbe-messtarif-ne7"
+    }
+  ],
+  "products": []
+}

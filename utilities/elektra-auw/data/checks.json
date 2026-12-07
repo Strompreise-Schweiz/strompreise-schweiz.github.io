@@ -1,0 +1,419 @@
+{
+  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE conformance does not block anything.",
+  "utility": "Elektra Genossenschaft Auw",
+  "slug": "elektra-auw",
+  "summary": {
+    "errors": 0,
+    "warnings": 24,
+    "accepted": 0,
+    "incompleteDays": 0
+  },
+  "vseDefinitions": {
+    "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
+    "1.0.1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.1.yaml"
+  },
+  "sources": {
+    "tariffs": [
+      {
+        "name": "tariffs-2026-2027",
+        "url": "https://www.strompreisvergleich.ch/tarife/data/10138012345/tarife.json",
+        "sha256": "f68ca0d87f179c26a97a04db24032b1fd9ac62bd6211cb35ca30533423ed93e0",
+        "vse": {
+          "1.0.0": {
+            "valid": false,
+            "errors": 55,
+            "summary": [
+              {
+                "path": "tariffs/*/prices/energy/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 34
+              },
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'customerVoltageLevel'",
+                "count": 14
+              },
+              {
+                "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 4
+              },
+              {
+                "path": "tariffs/*/prices/power/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 2
+              },
+              {
+                "path": "dsoNumber",
+                "message": "must be integer",
+                "count": 1
+              }
+            ]
+          },
+          "1.0.1": {
+            "valid": false,
+            "errors": 1,
+            "summary": [
+              {
+                "path": "dsoNumber",
+                "message": "must be integer",
+                "count": 1
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "days": []
+  },
+  "tariffs": [
+    {
+      "year": 2026,
+      "published": true,
+      "online": true,
+      "repairs": [
+        {
+          "code": "dso_number_to_integer",
+          "detail": "converted \"10138012345\" to an integer",
+          "count": 1
+        }
+      ],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-bau-n-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "electricity-bau-e",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-einfach-swenex-n-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "electricity-einfach-swenex-e",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-oeb-n-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-grossgewerbe-industrie-n-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-kleingewerbe-landwirtschaft-n-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-basistarif-n-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messung-niederspannung-direkt-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messung-niederspannung-wandler-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messung-virtuell-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "electricity-oeb-e",
+          "tariffName": "OeB (E)",
+          "tariffType": "electricity",
+          "customerType": "---",
+          "problems": [
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        },
+        {
+          "id": "electricity-gnl-3-e",
+          "tariffName": "GNL 3 (E)",
+          "tariffType": "electricity",
+          "customerType": "---",
+          "problems": [
+            "[constant_with_several_prices] energy has 2 entries",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        },
+        {
+          "id": "electricity-grossgewerbe-industrie-e",
+          "tariffName": "Grossgewerbe / Industrie (E)",
+          "tariffType": "electricity",
+          "customerType": "---",
+          "problems": [
+            "[constant_with_several_prices] energy has 2 entries",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        },
+        {
+          "id": "electricity-kleingewerbe-landwirtschaft-e",
+          "tariffName": "Kleingewerbe / Landwirtschaft (E)",
+          "tariffType": "electricity",
+          "customerType": "---",
+          "problems": [
+            "[constant_with_several_prices] energy has 2 entries",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        },
+        {
+          "id": "electricity-basistarif-e",
+          "tariffName": "Basistarif (E)",
+          "tariffType": "electricity",
+          "customerType": "---",
+          "problems": [
+            "[constant_with_several_prices] energy has 2 entries",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        }
+      ],
+      "vse": {
+        "1.0.0": {
+          "valid": false,
+          "errors": 13,
+          "summary": [
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 8
+            },
+            {
+              "path": "tariffs/*",
+              "message": "must have required property 'customerVoltageLevel'",
+              "count": 2
+            },
+            {
+              "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 2
+            },
+            {
+              "path": "tariffs/*/prices/power/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 1
+            }
+          ]
+        },
+        "1.0.1": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
+        }
+      }
+    },
+    {
+      "year": 2027,
+      "published": true,
+      "online": true,
+      "repairs": [
+        {
+          "code": "dso_number_to_integer",
+          "detail": "converted \"10138012345\" to an integer",
+          "count": 1
+        }
+      ],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-bau-n-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "electricity-bau-e",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-einfach-swenex-n-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "electricity-einfach-swenex-e",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-oeb-n-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-grossgewerbe-industrie-n-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-kleingewerbe-landwirtschaft-n-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-basistarif-n-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messung-niederspannung-direkt-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messung-niederspannung-wandler-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messung-virtuell-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "electricity-oeb-e",
+          "tariffName": "OeB (E)",
+          "tariffType": "electricity",
+          "customerType": "---",
+          "problems": [
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        },
+        {
+          "id": "electricity-gnl-3-e",
+          "tariffName": "GNL 3 (E)",
+          "tariffType": "electricity",
+          "customerType": "---",
+          "problems": [
+            "[constant_with_several_prices] energy has 2 entries",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        },
+        {
+          "id": "electricity-grossgewerbe-industrie-e",
+          "tariffName": "Grossgewerbe / Industrie (E)",
+          "tariffType": "electricity",
+          "customerType": "---",
+          "problems": [
+            "[constant_with_several_prices] energy has 2 entries",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        },
+        {
+          "id": "electricity-kleingewerbe-landwirtschaft-e",
+          "tariffName": "Kleingewerbe / Landwirtschaft (E)",
+          "tariffType": "electricity",
+          "customerType": "---",
+          "problems": [
+            "[constant_with_several_prices] energy has 2 entries",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        },
+        {
+          "id": "electricity-basistarif-e",
+          "tariffName": "Basistarif (E)",
+          "tariffType": "electricity",
+          "customerType": "---",
+          "problems": [
+            "[constant_with_several_prices] energy has 2 entries",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        }
+      ],
+      "vse": {
+        "1.0.0": {
+          "valid": false,
+          "errors": 13,
+          "summary": [
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 8
+            },
+            {
+              "path": "tariffs/*",
+              "message": "must have required property 'customerVoltageLevel'",
+              "count": 2
+            },
+            {
+              "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 2
+            },
+            {
+              "path": "tariffs/*/prices/power/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 1
+            }
+          ]
+        },
+        "1.0.1": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
+        }
+      }
+    }
+  ],
+  "days": [],
+  "products": []
+}

@@ -1,0 +1,624 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/tariff-document/v1.schema.json",
+  "dsoName": "EW Wald AG",
+  "dsoNumber": 10129012345,
+  "_meta": {
+    "schemaVersion": "4.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "7.1.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "year": 2026,
+    "pricesExcludeVat": true,
+    "source": [
+      {
+        "name": "tariffs-2026-2027",
+        "url": "https://www.ew-wald.ch/fileadmin/dokumente/tarife/digital/digitale-tarife.json",
+        "sha256": "bcd0506388c19660eab066e26dd3c8df8d3c2b41c3d0ad0172e3218b36f44470"
+      }
+    ],
+    "repairs": [],
+    "corrections": []
+  },
+  "tariffs": [
+    {
+      "customerVoltageLevel": 5,
+      "tariffName": "Industrie MS (Mittelspannung) - Netznutzung inkl. Abgaben 2026",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Industrie MS gilt für Kunden auf der Mittelspannungsebene NE 5",
+      "prices": {
+        "base": {
+          "price": 5,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0643,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 11,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.041,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.0643,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-industrie-ms-mittelspannung-netznutzung-inkl-abgaben-2026-ne5"
+    },
+    {
+      "tariffName": "Industrie MS (Mittelspannung) - Energie ecco 2026",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Industrie MS gilt für Kunden auf der Mittelspannungsebene NE 5 mit dem Stromprodukt ecco",
+      "prices": {
+        "base": {
+          "price": 1.5,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.103,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-industrie-ms-mittelspannung-energie-ecco-2026"
+    },
+    {
+      "tariffName": "Industrie MS (Mittelspannung) - Messkosten 2026",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Industrie MS gilt für Kunden auf der Mittelspannungsebene NE 5",
+      "prices": {
+        "base": {
+          "price": 50,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-industrie-ms-mittelspannung-messkosten-2026"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Industrie NS (Niederspannung)  - Netznutzung inkl. Abgaben 2026",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Industrie NS gilt für Kunden auf der Niederspannungsebene NE 7 mit einem Verbrauch > 50'000 kWh im Jahr",
+      "prices": {
+        "base": {
+          "price": 5,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0723,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 11.7,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.041,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.0723,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-industrie-ns-niederspannung-netznutzung-inkl-abgaben-2026-ne7"
+    },
+    {
+      "tariffName": "Industrie NS (Niederspannung) - Energie ecco 2026",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Industrie NS gilt für Kunden auf der Niederspannungsebene NE 7 mit einem Verbrauch > 50'000 kWh im Jahr mit dem Stromprodukt ecco",
+      "prices": {
+        "base": {
+          "price": 1.5,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.103,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-industrie-ns-niederspannung-energie-ecco-2026"
+    },
+    {
+      "tariffName": "Industrie NS (Niederspannung) - Messkosten 2026",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Industrie NS gilt für Kunden auf der Niederspannungsebene NE 7 mit einem Verbrauch > 50'000 kWh im Jahr",
+      "prices": {
+        "base": {
+          "price": 6,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-industrie-ns-niederspannung-messkosten-2026"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Haushalt & Kleingewerbe - Netznutzung inkl. Abgaben 2026",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Haushalt & Kleingewerbe gilt für Kunden auf der Niederspannungsebene NE 7 mit einem Verbrauch bis 50'000 kWh im Jahr",
+      "prices": {
+        "base": {
+          "price": 5,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1153,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.1153,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-haushalt-kleingewerbe-netznutzung-inkl-abgaben-2026-ne7"
+    },
+    {
+      "tariffName": "Haushalt & Kleingewerbe - Energie ecco 2026",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Haushalt & Kleingewerbe gilt für Kunden auf der Niederspannungsebene NE 7 mit einem Verbrauch bis 50'000 kWh im Jahr mit dem Stromprodukt ecco",
+      "prices": {
+        "base": {
+          "price": 1.5,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.103,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-haushalt-kleingewerbe-energie-ecco-2026"
+    },
+    {
+      "tariffName": "Haushalt & Kleingewerbe - Messkosten 2026",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Haushalt & Kleingewerbe gilt für Kunden auf der Niederspannungsebene NE 7 mit einem Verbrauch bis 50'000 kWh im Jahr",
+      "prices": {
+        "base": {
+          "price": 6,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-haushalt-kleingewerbe-messkosten-2026"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Temporäranschlüsse - Netznutzung inkl. Abgaben 2026",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Temporäranschlüsse gilt für Baustrom, Marktplätze, Festhütten und temporäre Anlagen aller Art",
+      "prices": {
+        "base": {
+          "price": 5,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1153,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 11.7,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.1153,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-temporaranschlusse-netznutzung-inkl-abgaben-2026-ne7"
+    },
+    {
+      "tariffName": "Temporäranschlüsse - Energie ecco 2026",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Temporäranschlüsse gilt für Baustrom, Marktplätze, Festhütten und temporäre Anlagen aller Art mit dem Stromprodukt ecco",
+      "prices": {
+        "base": {
+          "price": 1.5,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.103,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-temporaranschlusse-energie-ecco-2026"
+    },
+    {
+      "tariffName": "Temporäranschlüsse - Messkosten 2026",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Temporäranschlüsse gilt für Baustrom, Marktplätze, Festhütten und temporäre Anlagen aller Art",
+      "prices": {
+        "base": {
+          "price": 6,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-temporaranschlusse-messkosten-2026"
+    },
+    {
+      "tariffName": "Industrie MS (Mittelspannung) - Energie prima 2026",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Industrie MS gilt für Kunden auf der Mittelspannungsebene NE 5 mit dem Stromprodukt prima",
+      "prices": {
+        "base": {
+          "price": 1.5,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.123,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-industrie-ms-mittelspannung-energie-prima-2026"
+    },
+    {
+      "tariffName": "Industrie NS (Niederspannung) - Energie prima 2026",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Industrie NS gilt für Kunden auf der Niederspannungsebene NE 7 mit einem Verbrauch > 50'000 kWh im Jahr mit dem Stromprodukt prima",
+      "prices": {
+        "base": {
+          "price": 1.5,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.123,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-industrie-ns-niederspannung-energie-prima-2026"
+    },
+    {
+      "tariffName": "Haushalt & Kleingewerbe - Energie prima 2026",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Haushalt & Kleingewerbe gilt für Kunden auf der Niederspannungsebene NE 7 mit einem Verbrauch bis 50'000 kWh im Jahr mit dem Stromprodukt prima",
+      "prices": {
+        "base": {
+          "price": 1.5,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.123,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-haushalt-kleingewerbe-energie-prima-2026"
+    },
+    {
+      "tariffName": "Temporäranschlüsse - Energie prima 2026",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Temporäranschlüsse gilt für Baustrom, Marktplätze, Festhütten und temporäre Anlagen aller Art mit dem Stromprodukt prima",
+      "prices": {
+        "base": {
+          "price": 1.5,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.123,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-temporaranschlusse-energie-prima-2026"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Industrie NS (Niederspannung)  - Netznutzung inkl. Abgaben und mit Flexibilität 2026",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Industrie NS gilt für Kunden auf der Niederspannungsebene NE 7 mit einem Verbrauch > 50'000 kWh im Jahr und Übernahme der Flexibilität",
+      "prices": {
+        "base": {
+          "price": 5,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0823,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 11.7,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.041,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.0823,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-industrie-ns-niederspannung-netznutzung-inkl-abgaben-und-mit-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Haushalt & Kleingewerbe - Netznutzung inkl. Abgaben und mit Flexiblität 2026",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Haushalt & Kleingewerbe gilt für Kunden auf der Niederspannungsebene NE 7 mit einem Verbrauch bis 50'000 kWh im Jahr und Übernahme der Flexibilität",
+      "prices": {
+        "base": {
+          "price": 5,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1253,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.1253,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-haushalt-kleingewerbe-netznutzung-inkl-abgaben-und-mit-flexi-ne7"
+    }
+  ],
+  "products": []
+}

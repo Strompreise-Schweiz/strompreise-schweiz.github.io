@@ -1,0 +1,137 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/tariff-document/v1.schema.json",
+  "dsoName": "Genossenschaft Elektra Vogelsang",
+  "dsoNumber": 10667012345,
+  "_meta": {
+    "schemaVersion": "4.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "7.1.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "year": 2027,
+    "pricesExcludeVat": true,
+    "source": [
+      {
+        "name": "tariffs-2026-2027",
+        "url": "https://www.fischingen.ch/public/upload/assets/5934/Tarife_maschinenlesbar_2027.json",
+        "sha256": "4564da92e454d39058a385ae5a43746f4b64f96159af12d697f9390281a7399f"
+      }
+    ],
+    "repairs": [
+      {
+        "code": "dso_number_to_integer",
+        "detail": "converted \"10667012345\" to an integer",
+        "count": 1
+      }
+    ],
+    "corrections": []
+  },
+  "tariffs": [
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Normaltarif Netz",
+      "tariffType": "grid",
+      "standardBasegroup": true,
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "customerType": "---",
+      "prices": {
+        "base": {
+          "price": 6,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.1045,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "07:00",
+            "to": "20:00",
+            "price": 0.1045,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "20:00",
+            "to": "23:59",
+            "price": 0.1045,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      },
+      "id": "grid-normaltarif-netz-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Normaltarif Energie",
+      "tariffType": "electricity",
+      "standardBasegroup": true,
+      "tariffForm": "multilevel",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "customerType": "---",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.116,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "07:00",
+            "to": "20:00",
+            "price": 0.116,
+            "priceUnit": "CHF/kWh"
+          },
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "20:00",
+            "to": "23:59",
+            "price": 0.116,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      },
+      "id": "electricity-normaltarif-energie-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Messung",
+      "tariffType": "metering",
+      "standardBasegroup": true,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "customerType": "---",
+      "prices": {
+        "base": {
+          "price": 6,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-messung-ne7"
+    }
+  ],
+  "products": []
+}

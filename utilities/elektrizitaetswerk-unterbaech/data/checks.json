@@ -1,0 +1,197 @@
+{
+  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE conformance does not block anything.",
+  "utility": "Elektrizitätswerk Unterbäch",
+  "slug": "elektrizitaetswerk-unterbaech",
+  "summary": {
+    "errors": 0,
+    "warnings": 2,
+    "accepted": 0,
+    "incompleteDays": 0
+  },
+  "vseDefinitions": {
+    "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
+    "1.0.1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.1.yaml"
+  },
+  "sources": {
+    "tariffs": [
+      {
+        "name": "tariffs-2026-2027",
+        "url": "https://gemeinde.unterbaech.ch/wp-content/uploads/Tarife%202027_Unterb%C3%A4ch_maschinenlesbar.json",
+        "sha256": "b115679db7e8497f6a9ba9e67aa1e72f84f92f462a8c1335e2028bc69e8e32f3",
+        "vse": {
+          "1.0.0": {
+            "valid": false,
+            "errors": 132,
+            "summary": [
+              {
+                "path": "tariffs/*/prices/energy/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 56
+              },
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'customerVoltageLevel'",
+                "count": 32
+              },
+              {
+                "path": "tariffs/*/prices/energy/*",
+                "message": "must have required property 'weekdays'",
+                "count": 16
+              },
+              {
+                "path": "tariffs/*/prices/power/*",
+                "message": "must have required property 'weekdays'",
+                "count": 14
+              },
+              {
+                "path": "tariffs/*/prices/reactivePower/*",
+                "message": "must have required property 'weekdays'",
+                "count": 14
+              }
+            ]
+          },
+          "1.0.1": {
+            "valid": true,
+            "errors": 0,
+            "summary": []
+          }
+        }
+      }
+    ],
+    "days": []
+  },
+  "tariffs": [
+    {
+      "year": 2026,
+      "published": true,
+      "online": true,
+      "repairs": [],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "electricity-kleiner-40a-energie-dt",
+          "tariffName": "kleiner 40A Energie DT",
+          "tariffType": "electricity",
+          "customerType": "kleiner 40A DT",
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        },
+        {
+          "id": "electricity-kleingewerbe-energie-dt",
+          "tariffName": "Kleingewerbe Energie DT",
+          "tariffType": "electricity",
+          "customerType": "Kleingewerbe DT",
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        },
+        {
+          "id": "electricity-grosser-50mwh-energie",
+          "tariffName": "grösser 50MWh Energie",
+          "tariffType": "electricity",
+          "customerType": "grösser 50MWh",
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        }
+      ],
+      "vse": {
+        "1.0.0": {
+          "valid": false,
+          "errors": 23,
+          "summary": [
+            {
+              "path": "tariffs/*",
+              "message": "must have required property 'customerVoltageLevel'",
+              "count": 13
+            },
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 10
+            }
+          ]
+        },
+        "1.0.1": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
+        }
+      }
+    },
+    {
+      "year": 2027,
+      "published": true,
+      "online": true,
+      "repairs": [],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "electricity-kleiner-40a-energie-dt-1",
+          "tariffName": "kleiner 40A Energie DT (1)",
+          "tariffType": "electricity",
+          "customerType": "kleiner 40A DT",
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        },
+        {
+          "id": "electricity-kleingewerbe-energie-dt-1",
+          "tariffName": "Kleingewerbe Energie DT (1)",
+          "tariffType": "electricity",
+          "customerType": "Kleingewerbe DT",
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        },
+        {
+          "id": "electricity-grosser-50mwh-energie-1",
+          "tariffName": "grösser 50MWh Energie (1)",
+          "tariffType": "electricity",
+          "customerType": "grösser 50MWh",
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        }
+      ],
+      "vse": {
+        "1.0.0": {
+          "valid": false,
+          "errors": 23,
+          "summary": [
+            {
+              "path": "tariffs/*",
+              "message": "must have required property 'customerVoltageLevel'",
+              "count": 13
+            },
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 10
+            }
+          ]
+        },
+        "1.0.1": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
+        }
+      }
+    }
+  ],
+  "days": [],
+  "products": []
+}

@@ -1,0 +1,52 @@
+{
+  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE conformance does not block anything.",
+  "utility": "Eli10 SA",
+  "slug": "eli10",
+  "summary": {
+    "errors": 0,
+    "warnings": 0,
+    "accepted": 0,
+    "incompleteDays": 0
+  },
+  "vseDefinitions": {
+    "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
+    "1.0.1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.1.yaml"
+  },
+  "sources": {
+    "tariffs": [
+      {
+        "name": "tariffs-2026-2027",
+        "url": "https://eli10.ch/wp-content/uploads/2026/08/Eli10-2027.json",
+        "sha256": "a8e4eb5e21a543d37b03e079d3c69da042664b5a85641dcd33e8ccc6aa572746",
+        "vse": {
+          "1.0.0": {
+            "valid": false,
+            "errors": 1,
+            "summary": [
+              {
+                "path": "",
+                "message": "not valid JSON",
+                "count": 1
+              }
+            ]
+          },
+          "1.0.1": {
+            "valid": false,
+            "errors": 1,
+            "summary": [
+              {
+                "path": "",
+                "message": "not valid JSON",
+                "count": 1
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "days": []
+  },
+  "tariffs": [],
+  "days": [],
+  "products": []
+}

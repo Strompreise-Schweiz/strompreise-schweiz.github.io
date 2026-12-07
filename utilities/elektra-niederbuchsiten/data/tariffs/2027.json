@@ -1,0 +1,544 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/tariff-document/v1.schema.json",
+  "dsoName": "Elektra Niederbuchsiten",
+  "dsoNumber": 10953012345,
+  "_meta": {
+    "schemaVersion": "4.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "7.1.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "year": 2027,
+    "pricesExcludeVat": true,
+    "source": [
+      {
+        "name": "tariffs-2027",
+        "url": "https://www.niederbuchsiten.ch/_docn/7180291/ENI.json",
+        "sha256": "4131738cd262b7cbaec61ad67a979daf506b9ecb9fb81098b8eaddc728523973"
+      }
+    ],
+    "repairs": [],
+    "corrections": []
+  },
+  "tariffs": [
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Standard / Haushalt",
+      "tariffType": "grid",
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Basis",
+      "prices": {
+        "base": {
+          "price": 5,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1015,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.1015,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-standard-haushalt-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Standard / Haushalt",
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Basis",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1215,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-standard-haushalt-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Standard / Haushalt",
+      "tariffType": "metering",
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Basis",
+      "prices": {
+        "base": {
+          "price": 7,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-standard-haushalt-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Standard / Haushalt",
+      "tariffType": "regional_fees",
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Basis",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 2405,
+            "municipalityName": "Niederbuchsiten",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.003,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-standard-haushalt-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Baustrom",
+      "tariffType": "grid",
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Temporäre Anschlüsse",
+      "prices": {
+        "base": {
+          "price": 5,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1525,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.1525,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-baustrom-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Baustrom",
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Temporäre Anschlüsse",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.155,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-baustrom-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Baustrom",
+      "tariffType": "metering",
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Temporäre Anschlüsse",
+      "prices": {
+        "base": {
+          "price": 7,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-baustrom-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Baustrom",
+      "tariffType": "regional_fees",
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Temporäre Anschlüsse",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 2405,
+            "municipalityName": "Niederbuchsiten",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.003,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-baustrom-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Gewerbe",
+      "tariffType": "grid",
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "KMU",
+      "prices": {
+        "base": {
+          "price": 25,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.071,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 10,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.071,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-gewerbe-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Gewerbe",
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "KMU",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1215,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-gewerbe-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Gewerbe",
+      "tariffType": "metering",
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "KMU",
+      "prices": {
+        "base": {
+          "price": 10,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-gewerbe-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Gewerbe",
+      "tariffType": "regional_fees",
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "KMU",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 2405,
+            "municipalityName": "Niederbuchsiten",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.003,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-gewerbe-ne7"
+    },
+    {
+      "customerVoltageLevel": 5,
+      "tariffName": "Industrie",
+      "tariffType": "grid",
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Industrie MS",
+      "prices": {
+        "base": {
+          "price": 40,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.053,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 11,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.053,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-industrie-ne5"
+    },
+    {
+      "customerVoltageLevel": 5,
+      "tariffName": "Industrie",
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Industrie MS",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1215,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-industrie-ne5"
+    },
+    {
+      "customerVoltageLevel": 5,
+      "tariffName": "Industrie",
+      "tariffType": "metering",
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Industrie MS",
+      "prices": {
+        "base": {
+          "price": 60,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-industrie-ne5"
+    },
+    {
+      "customerVoltageLevel": 5,
+      "tariffName": "Industrie",
+      "tariffType": "regional_fees",
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Industrie MS",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 2405,
+            "municipalityName": "Niederbuchsiten",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.003,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-industrie-ne5"
+    }
+  ],
+  "products": []
+}

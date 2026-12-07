@@ -1,0 +1,577 @@
+{
+  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE conformance does not block anything.",
+  "utility": "Energie Uster AG",
+  "slug": "energie-uster",
+  "summary": {
+    "errors": 76,
+    "warnings": 0,
+    "accepted": 0,
+    "incompleteDays": 0
+  },
+  "vseDefinitions": {
+    "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
+    "1.0.1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.1.yaml"
+  },
+  "sources": {
+    "tariffs": [
+      {
+        "name": "tariffs-2026-2027",
+        "url": "https://energieuster.ch/wp-content/uploads/tarife/Tarife_TJ2026_TJ2027.json",
+        "sha256": "6883f658e3990e6dfd54818b02165be78fb3f39a80105f4fe585fa29d02ac3cc",
+        "vse": {
+          "1.0.0": {
+            "valid": false,
+            "errors": 364,
+            "summary": [
+              {
+                "path": "tariffs/*/prices/energy/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 144
+              },
+              {
+                "path": "tariffs/*/prices/power",
+                "message": "must be array",
+                "count": 64
+              },
+              {
+                "path": "tariffs/*/prices/reactivePower",
+                "message": "must be array",
+                "count": 64
+              },
+              {
+                "path": "tariffs/*/prices/refundStorage",
+                "message": "must be object",
+                "count": 64
+              },
+              {
+                "path": "tariffs/*/comment",
+                "message": "must be string",
+                "count": 12
+              },
+              {
+                "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 12
+              },
+              {
+                "path": "tariffs/*/prices/energy",
+                "message": "must be array",
+                "count": 4
+              }
+            ]
+          },
+          "1.0.1": {
+            "valid": false,
+            "errors": 208,
+            "summary": [
+              {
+                "path": "tariffs/*/prices/power",
+                "message": "must be array",
+                "count": 64
+              },
+              {
+                "path": "tariffs/*/prices/reactivePower",
+                "message": "must be array",
+                "count": 64
+              },
+              {
+                "path": "tariffs/*/prices/refundStorage",
+                "message": "must be object",
+                "count": 64
+              },
+              {
+                "path": "tariffs/*/comment",
+                "message": "must be string",
+                "count": 12
+              },
+              {
+                "path": "tariffs/*/prices/energy",
+                "message": "must be array",
+                "count": 4
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "days": []
+  },
+  "tariffs": [
+    {
+      "year": 2026,
+      "published": false,
+      "online": false,
+      "repairs": [],
+      "issues": [
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/0/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/1/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/2/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/3/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/4/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/5/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/6/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/7/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/8/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/9/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/10/comment",
+          "message": "must be string"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/11/comment",
+          "message": "must be string"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/12/comment",
+          "message": "must be string"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/13/comment",
+          "message": "must be string"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/14/comment",
+          "message": "must be string"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/15/comment",
+          "message": "must be string"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/16/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/17/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/18/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/19/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/20/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/21/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/22/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/23/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/24/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/25/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/26/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/27/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/28/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/29/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/30/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/31/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/32/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/33/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/34/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/35/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/36/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/37/prices/refundStorage",
+          "message": "must be object"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "year": 2027,
+      "published": false,
+      "online": false,
+      "repairs": [],
+      "issues": [
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/0/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/1/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/2/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/3/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/4/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/5/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/6/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/7/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/8/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/9/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/10/comment",
+          "message": "must be string"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/11/comment",
+          "message": "must be string"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/12/comment",
+          "message": "must be string"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/13/comment",
+          "message": "must be string"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/14/comment",
+          "message": "must be string"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/15/comment",
+          "message": "must be string"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/16/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/17/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/18/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/19/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/20/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/21/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/22/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/23/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/24/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/25/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/26/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/27/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/28/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/29/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/30/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/31/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/32/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/33/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/34/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/35/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/36/prices/refundStorage",
+          "message": "must be object"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/37/prices/refundStorage",
+          "message": "must be object"
+        }
+      ],
+      "excluded": []
+    }
+  ],
+  "days": [],
+  "products": []
+}

@@ -1,0 +1,238 @@
+{
+  "tariff_year": 2027,
+  "valid_from": "2027-01-01",
+  "valid_to": "2027-12-31",
+  "operator": {
+    "name": "Azienda Elettrica Comunale di Ascona",
+    "short_name": "AECA",
+    "municipality": "Ascona",
+    "canton": "TI",
+    "country": "CH"
+  },
+  "legal_basis": {
+    "ordinance": "Ordinanza municipale sulle tariffe per l’energia elettrica valide per l’anno 2027",
+    "oael_article": "Art. 7b OAEl",
+    "document_reference": "11.1.1"
+  },
+  "vat": {
+    "included": false,
+    "note": "Tutti i prezzi indicati nell'ordinanza sono al netto dell'IVA."
+  },
+  "customer_categories": [
+    {
+      "id": "LT50_S",
+      "name": "< 50MWh_S",
+      "description": "Allacciamenti con consumo annuo inferiore a 50 MWh con tariffa singola"
+    },
+    {
+      "id": "LT50_D",
+      "name": "< 50MWh_D",
+      "description": "Allacciamenti con consumo annuo inferiore a 50 MWh con tariffa doppia"
+    },
+    {
+      "id": "LT50_RCP",
+      "name": "< 50MWh_RCP",
+      "description": "Raggruppamenti al fine del consumo proprio con consumo inferiore a 50 MWh"
+    },
+    {
+      "id": "LT100_DOM",
+      "name": "< 100MWh_E. domestiche e padronali",
+      "description": "Economie domestiche e conti padronali: >= 50 MWh e < 100 MWh"
+    },
+    {
+      "id": "LT100_DOM_RCP",
+      "name": "< 100MWh_E. domestiche e padronali_RCP",
+      "description": "RCP di economie domestiche e padronali: >= 50 MWh e < 100 MWh"
+    },
+    {
+      "id": "LT100_ALT",
+      "name": "< 100MWh_Altri",
+      "description": "Altri allacciamenti: >= 50 MWh e < 100 MWh"
+    },
+    {
+      "id": "LT100_ALT_RCP",
+      "name": "< 100MWh_Altri_RCP",
+      "description": "RCP di altri allacciamenti: >= 50 MWh e < 100 MWh"
+    },
+    {
+      "id": "GE100_DOM",
+      "name": "> 100MWh_E. domestiche e padronali",
+      "description": "Economie domestiche e conti padronali: >= 100 MWh"
+    },
+    {
+      "id": "GE100_DOM_RCP",
+      "name": "> 100MWh_E. domestiche e padronali_RCP",
+      "description": "RCP di economie domestiche e conti padronali: >= 100 MWh"
+    },
+    {
+      "id": "GE100_ALT",
+      "name": "> 100MWh_Altri",
+      "description": "Altri allacciamenti: >= 100 MWh"
+    },
+    {
+      "id": "GE100_ALT_RCP",
+      "name": "> 100MWh_Altri_RCP",
+      "description": "RCP di altri allacciamenti: >= 100 MWh"
+    },
+    {
+      "id": "TEMP",
+      "name": "Cantieri e allac. provvisori",
+      "description": "Cantieri di costruzione e forniture provvisorie"
+    }
+  ],
+  "tariffs": {
+    "energy_active": {
+      "unit": "cts/kWh",
+      "universal_service": {
+        "day": {
+          "LT50_S": 9.48,
+          "LT50_D": 9.48,
+          "LT50_RCP": 9.48,
+          "LT100_DOM": 9.48,
+          "LT100_DOM_RCP": 9.48,
+          "LT100_ALT": 9.48,
+          "LT100_ALT_RCP": 9.48,
+          "GE100_DOM": 9.48,
+          "GE100_DOM_RCP": 9.48,
+          "GE100_ALT": 9.48,
+          "GE100_ALT_RCP": 9.48,
+          "TEMP": 24.0
+        },
+        "night": {
+          "LT50_D": 7.53,
+          "LT50_RCP": 7.53,
+          "LT100_DOM": 7.53,
+          "LT100_DOM_RCP": 7.53,
+          "LT100_ALT": 7.53,
+          "LT100_ALT_RCP": 7.53,
+          "GE100_DOM": 7.53,
+          "GE100_DOM_RCP": 7.53,
+          "GE100_ALT": 7.53,
+          "GE100_ALT_RCP": 7.53
+        }
+      },
+      "free_market_served_by_aeca": {
+        "day": "case_by_case",
+        "night": "case_by_case",
+        "unit": "cts/kWh",
+        "note": "Prezzo fissato caso per caso dal Municipio."
+      }
+    },
+    "reactive_energy": {
+      "unit": "cts/kVArh",
+      "price": 5.0,
+      "condition": "cos phi < 0.9"
+    },
+    "grid_use": {
+      "base_charge": {
+        "unit": "CHF/quarter",
+        "LT50_S": 12.0,
+        "LT50_D": 18.0,
+        "LT50_RCP": 18.0,
+        "LT100_DOM": 125.0,
+        "LT100_DOM_RCP": 125.0,
+        "LT100_ALT": 275.0,
+        "LT100_ALT_RCP": 275.0,
+        "GE100_DOM": 275.0,
+        "GE100_DOM_RCP": 275.0,
+        "GE100_ALT": 575.0,
+        "GE100_ALT_RCP": 575.0,
+        "TEMP": 12.0
+      },
+      "power_charge": {
+        "unit": "CHF/kW/month",
+        "LT100_DOM": 7.75,
+        "LT100_DOM_RCP": 7.75,
+        "LT100_ALT": 9.25,
+        "LT100_ALT_RCP": 9.25,
+        "GE100_DOM": 9.25,
+        "GE100_DOM_RCP": 9.25,
+        "GE100_ALT": 10.75,
+        "GE100_ALT_RCP": 10.75
+      },
+      "energy_transport_high": {
+        "unit": "cts/kWh",
+        "LT50_S": 6.88,
+        "LT50_D": 6.17,
+        "LT50_RCP": 6.17,
+        "LT100_DOM": 6.17,
+        "LT100_DOM_RCP": 6.17,
+        "LT100_ALT": 6.17,
+        "LT100_ALT_RCP": 6.17,
+        "GE100_DOM": 6.17,
+        "GE100_DOM_RCP": 6.17,
+        "GE100_ALT": 6.17,
+        "GE100_ALT_RCP": 6.17,
+        "TEMP": 6.88
+      },
+      "energy_transport_low": {
+        "unit": "cts/kWh",
+        "LT50_D": 5.04,
+        "LT50_RCP": 5.04,
+        "LT100_DOM": 5.04,
+        "LT100_DOM_RCP": 5.04,
+        "LT100_ALT": 5.04,
+        "LT100_ALT_RCP": 5.04,
+        "GE100_DOM": 5.04,
+        "GE100_DOM_RCP": 5.04,
+        "GE100_ALT": 5.04,
+        "GE100_ALT_RCP": 5.04
+      }
+    },
+    "swissgrid": {
+      "system_services": {
+        "unit": "cts/kWh",
+        "price": 0.19
+      },
+      "electricity_reserve": {
+        "unit": "cts/kWh",
+        "price": 0.17
+      },
+      "solidarity_transmission_network_costs": {
+        "unit": "cts/kWh",
+        "price": 0.19
+      }
+    },
+    "metering": {
+      "quarterly_charge": {
+        "unit": "CHF/quarter",
+        "LT50_S": 14.5,
+        "LT50_D": 14.5,
+        "LT50_RCP": 14.5,
+        "LT100_DOM": 25.95,
+        "LT100_DOM_RCP": 25.95,
+        "LT100_ALT": 25.95,
+        "LT100_ALT_RCP": 25.95,
+        "GE100_DOM": 25.95,
+        "GE100_DOM_RCP": 25.95,
+        "GE100_ALT": 25.95,
+        "GE100_ALT_RCP": 25.95,
+        "TEMP": 14.5
+      },
+      "free_market_meter_installation": {
+        "unit": "CHF",
+        "price": 120.0
+      }
+    },
+    "federal_and_cantonal_charges": {
+      "special_use_public_roads": {
+        "unit": "cts/kWh",
+        "price": 1.02,
+        "condition": "consumo fino a 8 GWh/anno"
+      },
+      "renewable_energy_orientation_charge": {
+        "unit": "cts/kWh",
+        "price": 1.2,
+        "condition": "consumo fino a 500000 kWh/anno"
+      },
+      "federal_renewable_energy_contribution": {
+        "unit": "cts/kWh",
+        "price": 2.3
+      }
+    },
+    "public_interest_contribution": {
+      "unit": "cts/kWh",
+      "price": 1.09
+    }
+  }
+}

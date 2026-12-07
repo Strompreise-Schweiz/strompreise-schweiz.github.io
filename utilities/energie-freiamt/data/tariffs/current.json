@@ -1,0 +1,1791 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/tariff-document/v1.schema.json",
+  "dsoName": "Energie Freiamt AG",
+  "dsoNumber": 10103012345,
+  "_meta": {
+    "schemaVersion": "4.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "7.1.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "year": 2026,
+    "pricesExcludeVat": true,
+    "source": [
+      {
+        "name": "tariffs-2026-2027",
+        "url": "https://www.energie-freiamt.ch/files/media/PDF/PDF%20Strom/tariffs.json",
+        "sha256": "07f595d3ac13050af0ca112afb2be0ec736f08d7b528d5c5b237925e33143f30"
+      }
+    ],
+    "repairs": [],
+    "corrections": []
+  },
+  "tariffs": [
+    {
+      "tariffName": "Basis-Econo Energie 2026",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "kleiner 50'000 kWh mit Steuerung durch Netzbetreiberin",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.111,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-basis-econo-energie-2026"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Basis-Econo Netznutzung 2026",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "kleiner 50'000 kWh mit Steuerung durch Netzbetreiberin",
+      "prices": {
+        "base": {
+          "price": 5,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1198,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.036,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.1198,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-basis-econo-netznutzung-2026-ne7"
+    },
+    {
+      "tariffName": "Basis-Econo Abgaben",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "kleiner 50'000 kWh mit Steuerung durch Netzbetreiberin",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 4236,
+            "municipalityName": "Muri (AG)",
+            "municipalityBase": {
+              "price": 3.35,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4230,
+            "municipalityName": "Buttwil",
+            "municipalityBase": {
+              "price": 3.35,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4231,
+            "municipalityName": "Dietwil",
+            "municipalityBase": {
+              "price": 3.35,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4228,
+            "municipalityName": "Boswil",
+            "municipalityBase": {
+              "price": 3.35,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4227,
+            "municipalityName": "Bettwil",
+            "municipalityBase": {
+              "price": 3.35,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4224,
+            "municipalityName": "Beinwil (Freiamt)",
+            "municipalityBase": {
+              "price": 3.35,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4239,
+            "municipalityName": "Sins",
+            "municipalityBase": {
+              "price": 3.35,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4237,
+            "municipalityName": "Oberrüti",
+            "municipalityBase": {
+              "price": 3.35,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-basis-econo-abgaben"
+    },
+    {
+      "tariffName": "Messdienstleistung bei Direktmessung",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Messdienstleistung bei Direktmessung",
+      "prices": {
+        "base": {
+          "price": 5.5,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-messdienstleistung-bei-direktmessung"
+    },
+    {
+      "tariffName": "Messdienstleistung bei Wandlermessung",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Messdienstleistung bei Wandlermessung",
+      "prices": {
+        "base": {
+          "price": 12,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-messdienstleistung-bei-wandlermessung"
+    },
+    {
+      "tariffName": "Messdienstleistung bei virtuellem Messpunkt",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Messdienstleistung bei virtuellem Messpunkt",
+      "prices": {
+        "base": {
+          "price": 1.5,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-messdienstleistung-bei-virtuellem-messpunkt"
+    },
+    {
+      "tariffName": "Basis-Avanti Energie 2026",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "kleiner 50'000 kWh ohne Steuerung durch Netzbetreiberin",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.111,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-basis-avanti-energie-2026"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Basis-Avanti Netznutzung 2026",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "kleiner 50'000 kWh ohne Steuerung durch Netzbetreiberin",
+      "prices": {
+        "base": {
+          "price": 5,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1298,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.036,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.1298,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-basis-avanti-netznutzung-2026-ne7"
+    },
+    {
+      "tariffName": "Basis-Avanti Abgaben",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "kleiner 50'000 kWh ohne Steuerung durch Netzbetreiberin",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 4236,
+            "municipalityName": "Muri (AG)",
+            "municipalityBase": {
+              "price": 3.35,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4224,
+            "municipalityName": "Beinwil (Freiamt)",
+            "municipalityBase": {
+              "price": 3.35,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4227,
+            "municipalityName": "Bettwil",
+            "municipalityBase": {
+              "price": 3.35,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4228,
+            "municipalityName": "Boswil",
+            "municipalityBase": {
+              "price": 3.35,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4230,
+            "municipalityName": "Buttwil",
+            "municipalityBase": {
+              "price": 3.35,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4231,
+            "municipalityName": "Dietwil",
+            "municipalityBase": {
+              "price": 3.35,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4237,
+            "municipalityName": "Oberrüti",
+            "municipalityBase": {
+              "price": 3.35,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4239,
+            "municipalityName": "Sins",
+            "municipalityBase": {
+              "price": 3.35,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-basis-avanti-abgaben"
+    },
+    {
+      "tariffName": "Turbo-Econo Energie 2026",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "grösser 50'000 kWh aber kleiner 100'000 kWh mit Steuerung durch Netzbetreiberin",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.109,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-turbo-econo-energie-2026"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Turbo-Econo Netznutzung 2026",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "grösser 50'000 kWh aber kleiner 100'000 kWh mit Steuerung durch Netzbetreiberin",
+      "prices": {
+        "base": {
+          "price": 10,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0788,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 8.7,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.036,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.0788,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-turbo-econo-netznutzung-2026-ne7"
+    },
+    {
+      "tariffName": "Turbo-Econo Abgaben",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "grösser 50'000 kWh aber kleiner 100'000 kWh mit Steuerung durch Netzbetreiberin",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 4236,
+            "municipalityName": "Muri (AG)",
+            "municipalityBase": {
+              "price": 6.7,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4224,
+            "municipalityName": "Beinwil (Freiamt)",
+            "municipalityBase": {
+              "price": 6.7,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4227,
+            "municipalityName": "Bettwil",
+            "municipalityBase": {
+              "price": 6.7,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4228,
+            "municipalityName": "Boswil",
+            "municipalityBase": {
+              "price": 6.7,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4230,
+            "municipalityName": "Buttwil",
+            "municipalityBase": {
+              "price": 6.7,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4231,
+            "municipalityName": "Dietwil",
+            "municipalityBase": {
+              "price": 6.7,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4237,
+            "municipalityName": "Oberrüti",
+            "municipalityBase": {
+              "price": 6.7,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4239,
+            "municipalityName": "Sins",
+            "municipalityBase": {
+              "price": 6.7,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-turbo-econo-abgaben"
+    },
+    {
+      "tariffName": "Turbo-Avanti Energie 2026",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "grösser 50'000 kWh aber kleiner 100'000 kWh ohne Steuerung durch Netzbetreiberin",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.109,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-turbo-avanti-energie-2026"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Turbo-Avanti Netznutzung 2026",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "grösser 50'000 kWh aber kleiner 100'000 kWh ohne Steuerung durch Netzbetreiberin",
+      "prices": {
+        "base": {
+          "price": 10,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0838,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 8.7,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.036,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.0838,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-turbo-avanti-netznutzung-2026-ne7"
+    },
+    {
+      "tariffName": "Turbo-Avanti Abgaben",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "grösser 50'000 kWh aber kleiner 100'000 kWh ohne Steuerung durch Netzbetreiberin",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 4236,
+            "municipalityName": "Muri (AG)",
+            "municipalityBase": {
+              "price": 6.7,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4224,
+            "municipalityName": "Beinwil (Freiamt)",
+            "municipalityBase": {
+              "price": 6.7,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4227,
+            "municipalityName": "Bettwil",
+            "municipalityBase": {
+              "price": 6.7,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4228,
+            "municipalityName": "Boswil",
+            "municipalityBase": {
+              "price": 6.7,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4230,
+            "municipalityName": "Buttwil",
+            "municipalityBase": {
+              "price": 6.7,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4231,
+            "municipalityName": "Dietwil",
+            "municipalityBase": {
+              "price": 6.7,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4237,
+            "municipalityName": "Oberrüti",
+            "municipalityBase": {
+              "price": 6.7,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4239,
+            "municipalityName": "Sins",
+            "municipalityBase": {
+              "price": 6.7,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-turbo-avanti-abgaben"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Power-Econo Netznutzung 2026",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "grösser 100'000 kWh mit Steuerung durch Netzbetreiberin",
+      "prices": {
+        "base": {
+          "price": 40,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0748,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 8.7,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.036,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.0748,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-power-econo-netznutzung-2026-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Power-Avanti Netznutzung 2026",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "grösser 100'000 kWh ohne Steuerung durch Netzbetreiberin",
+      "prices": {
+        "base": {
+          "price": 40,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0768,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 8.7,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.036,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.0768,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-power-avanti-netznutzung-2026-ne7"
+    },
+    {
+      "customerVoltageLevel": 5,
+      "tariffName": "Business Netznutzung 2026",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Mittelspannung",
+      "prices": {
+        "base": {
+          "price": 160,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0593,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 8.1,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.018,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.0593,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-business-netznutzung-2026-ne5"
+    },
+    {
+      "tariffName": "Energie 0.1 bis 1.0 GWh 2026",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Energie 0.1 bis 1.0 GWh",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.104,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-energie-0-1-bis-1-0-gwh-2026"
+    },
+    {
+      "tariffName": "Energie grösser 1.0 GWh 2026",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Energie grösser 1.0 GWh",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.103,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-energie-grosser-1-0-gwh-2026"
+    },
+    {
+      "tariffName": "Power-Econo Abgaben",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "grösser 100'000 kWh mit Steuerung durch Netzbetreiberin",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 4236,
+            "municipalityName": "Muri (AG)",
+            "municipalityBase": {
+              "price": 6.7,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4224,
+            "municipalityName": "Beinwil (Freiamt)",
+            "municipalityBase": {
+              "price": 6.7,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4227,
+            "municipalityName": "Bettwil",
+            "municipalityBase": {
+              "price": 6.7,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4228,
+            "municipalityName": "Boswil",
+            "municipalityBase": {
+              "price": 6.7,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4230,
+            "municipalityName": "Buttwil",
+            "municipalityBase": {
+              "price": 6.7,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4231,
+            "municipalityName": "Dietwil",
+            "municipalityBase": {
+              "price": 6.7,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4237,
+            "municipalityName": "Oberrüti",
+            "municipalityBase": {
+              "price": 6.7,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4239,
+            "municipalityName": "Sins",
+            "municipalityBase": {
+              "price": 6.7,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-power-econo-abgaben"
+    },
+    {
+      "tariffName": "Power-Avanti Abgaben",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "grösser 100'000 kWh ohne Steuerung durch Netzbetreiberin",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 4236,
+            "municipalityName": "Muri (AG)",
+            "municipalityBase": {
+              "price": 6.7,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4224,
+            "municipalityName": "Beinwil (Freiamt)",
+            "municipalityBase": {
+              "price": 6.7,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4227,
+            "municipalityName": "Bettwil",
+            "municipalityBase": {
+              "price": 6.7,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4228,
+            "municipalityName": "Boswil",
+            "municipalityBase": {
+              "price": 6.7,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4230,
+            "municipalityName": "Buttwil",
+            "municipalityBase": {
+              "price": 6.7,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4231,
+            "municipalityName": "Dietwil",
+            "municipalityBase": {
+              "price": 6.7,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4237,
+            "municipalityName": "Oberrüti",
+            "municipalityBase": {
+              "price": 6.7,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4239,
+            "municipalityName": "Sins",
+            "municipalityBase": {
+              "price": 6.7,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-power-avanti-abgaben"
+    },
+    {
+      "tariffName": "Business Abgaben",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Mittelspannung",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 4236,
+            "municipalityName": "Muri (AG)",
+            "municipalityBase": {
+              "price": 33.35,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4224,
+            "municipalityName": "Beinwil (Freiamt)",
+            "municipalityBase": {
+              "price": 33.35,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4227,
+            "municipalityName": "Bettwil",
+            "municipalityBase": {
+              "price": 33.35,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4228,
+            "municipalityName": "Boswil",
+            "municipalityBase": {
+              "price": 33.35,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4230,
+            "municipalityName": "Buttwil",
+            "municipalityBase": {
+              "price": 33.35,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4231,
+            "municipalityName": "Dietwil",
+            "municipalityBase": {
+              "price": 33.35,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4237,
+            "municipalityName": "Oberrüti",
+            "municipalityBase": {
+              "price": 33.35,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          },
+          {
+            "municipalityNumber": 4239,
+            "municipalityName": "Sins",
+            "municipalityBase": {
+              "price": 33.35,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-business-abgaben"
+    },
+    {
+      "tariffName": "Business Messdienstleistung",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Mittelspannung",
+      "prices": {
+        "base": {
+          "price": 40,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-business-messdienstleistung"
+    }
+  ],
+  "products": []
+}

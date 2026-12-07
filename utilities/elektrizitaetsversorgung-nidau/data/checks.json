@@ -1,0 +1,229 @@
+{
+  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE conformance does not block anything.",
+  "utility": "Einwohnergemeinde Nidau, Elektrizitätsversorgung",
+  "slug": "elektrizitaetsversorgung-nidau",
+  "summary": {
+    "errors": 2,
+    "warnings": 13,
+    "accepted": 0,
+    "incompleteDays": 0
+  },
+  "vseDefinitions": {
+    "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
+    "1.0.1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.1.yaml"
+  },
+  "sources": {
+    "tariffs": [
+      {
+        "name": "tariffs-2026-2027",
+        "url": "https://www.youtility.ch/stromtarife/Nidau.json",
+        "sha256": "40f70ca485d2eab82bad97b2a56bafb181bae9dd776dcb383414ffa7b4b48623",
+        "vse": {
+          "1.0.0": {
+            "valid": false,
+            "errors": 52,
+            "summary": [
+              {
+                "path": "tariffs/*/prices/energy/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 20
+              },
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'customerVoltageLevel'",
+                "count": 11
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityEnergy/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 6
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+                "message": "must be >= 10000",
+                "count": 6
+              },
+              {
+                "path": "tariffs/*/prices/power/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 4
+              },
+              {
+                "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 4
+              },
+              {
+                "path": "dsoNumber",
+                "message": "must be integer",
+                "count": 1
+              }
+            ]
+          },
+          "1.0.1": {
+            "valid": false,
+            "errors": 1,
+            "summary": [
+              {
+                "path": "dsoNumber",
+                "message": "must be integer",
+                "count": 1
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "days": []
+  },
+  "tariffs": [
+    {
+      "year": 2026,
+      "published": false,
+      "online": false,
+      "repairs": [
+        {
+          "code": "overnight_window_split",
+          "detail": "split a window across midnight in two, because VSE 1.0.1 requires from < to",
+          "count": 8
+        },
+        {
+          "code": "dso_number_to_integer",
+          "detail": "converted \"10222012345\" to an integer",
+          "count": 1
+        }
+      ],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "electricity-energie-nidau",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-standard-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messung-niederspannung-direkt",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messung-niederspannung-wandler",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messung-mittelspannung-wandler",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "error",
+          "code": "dso_number_mismatch",
+          "message": "file has 10222012345, config has CH10287012345"
+        },
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "electricity-professional-markt",
+          "tariffName": "professional markt",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "published": false,
+      "online": false,
+      "repairs": [
+        {
+          "code": "overnight_window_split",
+          "detail": "split a window across midnight in two, because VSE 1.0.1 requires from < to",
+          "count": 8
+        },
+        {
+          "code": "dso_number_to_integer",
+          "detail": "converted \"10222012345\" to an integer",
+          "count": 1
+        }
+      ],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "electricity-energie-nidau",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-standard-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messung-niederspannung-direkt",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messung-niederspannung-wandler",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messung-virtuell",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messung-mittelspannung-wandler",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "error",
+          "code": "dso_number_mismatch",
+          "message": "file has 10222012345, config has CH10287012345"
+        },
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "electricity-professional-markt",
+          "tariffName": "professional markt",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        }
+      ]
+    }
+  ],
+  "days": [],
+  "products": []
+}

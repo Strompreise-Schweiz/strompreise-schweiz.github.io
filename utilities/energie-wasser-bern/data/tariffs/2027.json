@@ -1,0 +1,735 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/tariff-document/v1.schema.json",
+  "dsoName": "Energie Wasser Bern",
+  "dsoNumber": 10125012345,
+  "_meta": {
+    "schemaVersion": "4.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "7.1.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "year": 2027,
+    "pricesExcludeVat": true,
+    "source": [
+      {
+        "name": "tariffs-2027",
+        "url": "https://www.ewb.ch/media/docs/xml/Elektrizitaetstarife_ewb_2027.json",
+        "sha256": "e1d78e05c328c2993dd38d33173e7a636ce26c0fe3369925445ad1d89a4093fa"
+      }
+    ],
+    "repairs": [],
+    "corrections": []
+  },
+  "tariffs": [
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Tarif über die Netznutzung Elektrizität (Home)",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Verbrauchsstellen mit Anschluss an Netzebene 7 und Stromverbrauch bis zu 50‘000 kWh/a",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.129,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.1855,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-tarif-uber-die-netznutzung-elektrizitat-home-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Tarif über die Netznutzung Elektrizität (Business)",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Verbrauchsstellen mit Anschluss an der Netzebene 7 und Strombezug von mehr als 50 000 kWh/a",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0595,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 19,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.04,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.109,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-tarif-uber-die-netznutzung-elektrizitat-business-ne7"
+    },
+    {
+      "customerVoltageLevel": 5,
+      "tariffName": "Tarif über die Netznutzung Elektrizität (Professional (0.4-kV-Messung))",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Verbrauchsstellen mit Anschluss an der Netzebene 5 mit Messung auf Netzebene 7 (0.4-kV-Messung)",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0215,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 15,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.04,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.067,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-tarif-uber-die-netznutzung-elektrizitat-professional-0-4-kv-ne5"
+    },
+    {
+      "customerVoltageLevel": 5,
+      "tariffName": "Tarif über die Netznutzung Elektrizität (Professional (10-kV-Messung))",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Verbrauchsstellen mit Anschluss an der Netzebene 5 mit Messung auf Netzebene 5 (10-kV-Messung)",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0205,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 15,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.04,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.066,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-tarif-uber-die-netznutzung-elektrizitat-professional-10-kv-m-ne5"
+    },
+    {
+      "tariffName": "Tarif über das Messwesen (NE7 ohne Wandlermessung)",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Home und Business",
+      "prices": {
+        "base": {
+          "price": 6.8,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-tarif-uber-das-messwesen-ne7-ohne-wandlermessung"
+    },
+    {
+      "tariffName": "Tarif über das Messwesen (NE7 mit Wandlermessung)",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Home, Business und Professionial (0.4-kV-Messung)",
+      "prices": {
+        "base": {
+          "price": 17.5,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-tarif-uber-das-messwesen-ne7-mit-wandlermessung"
+    },
+    {
+      "tariffName": "Tarif über das Messwesen (NE5)",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Professional (10-kV-Messung)",
+      "prices": {
+        "base": {
+          "price": 42.5,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-tarif-uber-das-messwesen-ne5"
+    },
+    {
+      "tariffName": "Tarif über das Messwesen (virtuelle Messpunkte)",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Home, Business, Professional und Industrial",
+      "prices": {
+        "base": {
+          "price": 4,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-tarif-uber-das-messwesen-virtuelle-messpunkte"
+    },
+    {
+      "tariffName": "Tarif über die Stromlieferung (ewb.Basis.STROM / Home)",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Für Verbrauchsstellen der Netznutzungskategorie Home",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1055,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-tarif-uber-die-stromlieferung-ewb-basis-strom-home"
+    },
+    {
+      "tariffName": "Tarif über die Stromlieferung (ewb.Natur.STROM / Home)",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Für Verbrauchsstellen der Netznutzungskategorie Home",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1075,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-tarif-uber-die-stromlieferung-ewb-natur-strom-home"
+    },
+    {
+      "tariffName": "Tarif über die Stromlieferung (ewb.Öko.STROM / Home)",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Für Verbrauchsstellen der Netznutzungskategorie Home",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1175,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-tarif-uber-die-stromlieferung-ewb-oko-strom-home"
+    },
+    {
+      "tariffName": "Tarif über die Stromlieferung (ewb.Basis.STROM / Business)",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Für Verbrauchsstellen der Netznutzungskategorie Business",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1055,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-tarif-uber-die-stromlieferung-ewb-basis-strom-business"
+    },
+    {
+      "tariffName": "Tarif über die Stromlieferung (ewb.Natur.STROM / Business)",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Für Verbrauchsstellen der Netznutzungskategorie Business",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1075,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-tarif-uber-die-stromlieferung-ewb-natur-strom-business"
+    },
+    {
+      "tariffName": "Tarif über die Stromlieferung (ewb.Öko.STROM / Business)",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Für Verbrauchsstellen der Netznutzungskategorie Business",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1175,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-tarif-uber-die-stromlieferung-ewb-oko-strom-business"
+    },
+    {
+      "tariffName": "Tarif über die Stromlieferung (ewb.Basis.STROM / Professional)",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Für Verbrauchsstellen der Netznutzungskategorie Professional",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1055,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-tarif-uber-die-stromlieferung-ewb-basis-strom-professional"
+    },
+    {
+      "tariffName": "Tarif über die Stromlieferung (ewb.Natur.STROM / Professional)",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Für Verbrauchsstellen der Netznutzungskategorie Professional",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1075,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-tarif-uber-die-stromlieferung-ewb-natur-strom-professional"
+    },
+    {
+      "tariffName": "Tarif über die Stromlieferung (ewb.Öko.STROM / Professional)",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Für Verbrauchsstellen der Netznutzungskategorie Professional",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1175,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-tarif-uber-die-stromlieferung-ewb-oko-strom-professional"
+    },
+    {
+      "tariffName": "Abgaben und Leistungen an das Gemeinwesen (Netznutzungskategorie Home)",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "Abgaben und Leistungen an die Stadt Bern",
+      "customerType": "Netznutzungskategorie Home",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 351,
+            "municipalityName": "Bern",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.028,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-abgaben-und-leistungen-an-das-gemeinwesen-netznutzungskatego-89a8e1"
+    },
+    {
+      "tariffName": "Abgaben und Leistungen an das Gemeinwesen (Netznutzungskategorie Business)",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "Abgaben und Leistungen an die Stadt Bern",
+      "customerType": "Netznutzungskategorie Business",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 351,
+            "municipalityName": "Bern",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.021,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-abgaben-und-leistungen-an-das-gemeinwesen-netznutzungskatego-48670d"
+    },
+    {
+      "tariffName": "Abgaben und Leistungen an das Gemeinwesen (Netznutzungskategorie Professional)",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "Abgaben und Leistungen an die Stadt Bern",
+      "customerType": "Netznutzungskategorie Professional",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 351,
+            "municipalityName": "Bern",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.017,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-abgaben-und-leistungen-an-das-gemeinwesen-netznutzungskatego-396ddf"
+    },
+    {
+      "tariffName": "Abgaben und Leistungen an das Gemeinwesen (Netznutzungskategorie Industrial)",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "Abgaben und Leistungen an die Stadt Bern",
+      "customerType": "Netznutzungskategorie Industrial",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 351,
+            "municipalityName": "Bern",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.017,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-abgaben-und-leistungen-an-das-gemeinwesen-netznutzungskatego-ca9bdc"
+    },
+    {
+      "customerVoltageLevel": 3,
+      "tariffName": "Tarif über die Netznutzung Elektrizität (Industrial)",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Verbrauchsstellen mit Anschluss an der Netzebene 3",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.36,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 12.75,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.04,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.4055,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-tarif-uber-die-netznutzung-elektrizitat-industrial-ne3"
+    }
+  ],
+  "products": []
+}

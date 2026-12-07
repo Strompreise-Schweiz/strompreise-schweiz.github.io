@@ -1,0 +1,226 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/tariff-document/v1.schema.json",
+  "dsoName": "TB Vilters-Wangs",
+  "dsoNumber": 10342012345,
+  "_meta": {
+    "schemaVersion": "4.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "7.1.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "year": 2026,
+    "pricesExcludeVat": true,
+    "source": [
+      {
+        "name": "tariffs-2026",
+        "url": "https://www.vilters-wangs.ch/_doc/6265051",
+        "sha256": "f4d4fc366b1ee6285d55ab019b19b11808525fbb5dff702f8a6b00af293c7ce9"
+      }
+    ],
+    "repairs": [],
+    "corrections": []
+  },
+  "tariffs": [
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Haushalt Basis N",
+      "tariffType": "grid",
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Haushalt Basis",
+      "prices": {
+        "base": {
+          "price": 8,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr",
+              "May",
+              "Jun",
+              "Jul",
+              "Aug",
+              "Sep",
+              "Oct",
+              "Nov",
+              "Dec"
+            ],
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.841,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-haushalt-basis-n-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Haushalt Basis E",
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Haushalt Basis",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1069,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-haushalt-basis-e-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Haushalt Basis, Flex, Flex mit Flexbonus M",
+      "tariffType": "metering",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Haushalt Basis, Flex, Flex mit Flexbonus",
+      "prices": {
+        "base": {
+          "price": 7,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-haushalt-basis-flex-flex-mit-flexbonus-m-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Haushalt, Gewerbe, Industrie KAL",
+      "tariffType": "regional_fees",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Haushalt, Gewerbe, Industrie",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 3297,
+            "municipalityName": "Vilters-Wangs",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.06,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-haushalt-gewerbe-industrie-kal-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Gewerbe, Industrie NE7 M",
+      "tariffType": "metering",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Gewerbe, Industrie NE7",
+      "prices": {
+        "base": {
+          "price": 14,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-gewerbe-industrie-ne7-m-ne7"
+    },
+    {
+      "customerVoltageLevel": 5,
+      "tariffName": "Industrie NE5 M",
+      "tariffType": "metering",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Industrie NE5",
+      "prices": {
+        "base": {
+          "price": 14,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-industrie-ne5-m-ne5"
+    },
+    {
+      "customerVoltageLevel": 5,
+      "tariffName": "Industrie NE5 KAL",
+      "tariffType": "regional_fees",
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Industrie NE5",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 3297,
+            "municipalityName": "Vilters-Wangs",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.006,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-industrie-ne5-kal-ne5"
+    }
+  ],
+  "products": []
+}

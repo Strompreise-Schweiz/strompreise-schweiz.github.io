@@ -1,0 +1,231 @@
+{
+  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE conformance does not block anything.",
+  "utility": "Elektra Wolfwil",
+  "slug": "elektra-wolfwil",
+  "summary": {
+    "errors": 0,
+    "warnings": 1,
+    "accepted": 0,
+    "incompleteDays": 0
+  },
+  "vseDefinitions": {
+    "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
+    "1.0.1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.1.yaml"
+  },
+  "sources": {
+    "tariffs": [
+      {
+        "name": "tariffs-2027",
+        "url": "https://www.elektra-wolfwil.ch/s/Elektra_Wolfwil_AG_Tarife_2027.json",
+        "sha256": "92c20a6760d87360d5447c8ecb31022de3fc169ade0e1c7941ef4bbd1573a84e",
+        "vse": {
+          "1.0.0": {
+            "valid": false,
+            "errors": 51,
+            "summary": [
+              {
+                "path": "tariffs/*/endDate",
+                "message": "must match format \"date\"",
+                "count": 10
+              },
+              {
+                "path": "tariffs/*/prices/base",
+                "message": "must be object",
+                "count": 10
+              },
+              {
+                "path": "tariffs/*/startDate",
+                "message": "must match format \"date\"",
+                "count": 10
+              },
+              {
+                "path": "tariffs/*/prices/energy/*",
+                "message": "must have required property 'weekdays'",
+                "count": 3
+              },
+              {
+                "path": "tariffs/*/prices/energy/*",
+                "message": "must have required property 'from'",
+                "count": 3
+              },
+              {
+                "path": "tariffs/*/prices/energy/*",
+                "message": "must have required property 'to'",
+                "count": 3
+              },
+              {
+                "path": "tariffs/*/prices/energy/*",
+                "message": "must have required property 'price'",
+                "count": 3
+              },
+              {
+                "path": "tariffs/*/prices/energy/*",
+                "message": "must have required property 'priceUnit'",
+                "count": 3
+              },
+              {
+                "path": "tariffs/*/prices/power",
+                "message": "must be array",
+                "count": 3
+              },
+              {
+                "path": "",
+                "message": "must have required property 'dsoName'",
+                "count": 1
+              }
+            ]
+          },
+          "1.0.1": {
+            "valid": false,
+            "errors": 47,
+            "summary": [
+              {
+                "path": "tariffs/*/endDate",
+                "message": "must match format \"date\"",
+                "count": 10
+              },
+              {
+                "path": "tariffs/*/prices/base",
+                "message": "must be object",
+                "count": 10
+              },
+              {
+                "path": "tariffs/*/startDate",
+                "message": "must match format \"date\"",
+                "count": 10
+              },
+              {
+                "path": "tariffs/*/prices/energy/*",
+                "message": "must have required property 'from'",
+                "count": 3
+              },
+              {
+                "path": "tariffs/*/prices/energy/*",
+                "message": "must have required property 'to'",
+                "count": 3
+              },
+              {
+                "path": "tariffs/*/prices/energy/*",
+                "message": "must have required property 'price'",
+                "count": 3
+              },
+              {
+                "path": "tariffs/*/prices/energy/*",
+                "message": "must have required property 'priceUnit'",
+                "count": 3
+              },
+              {
+                "path": "tariffs/*/prices/power",
+                "message": "must be array",
+                "count": 3
+              },
+              {
+                "path": "",
+                "message": "must have required property 'dsoName'",
+                "count": 1
+              },
+              {
+                "path": "",
+                "message": "must have required property 'dsoNumber'",
+                "count": 1
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "days": []
+  },
+  "tariffs": [
+    {
+      "year": 2027,
+      "published": true,
+      "online": true,
+      "repairs": [
+        {
+          "code": "dso_moved_to_top_level",
+          "detail": "moved dsoName and dsoNumber from the tariffs to the top level",
+          "count": 1
+        },
+        {
+          "code": "date_to_iso",
+          "detail": "converted dd.mm.yyyy (NNMV annex 10) to ISO 8601",
+          "count": 20
+        },
+        {
+          "code": "grid_key_to_energy",
+          "detail": "renamed prices.grid to prices.energy (NNMV annex 10)",
+          "count": 3
+        },
+        {
+          "code": "number_to_simple_price",
+          "detail": "wrapped plain number in base with its unit",
+          "count": 10
+        },
+        {
+          "code": "nested_prices_flattened",
+          "detail": "flattened nested prices (NNMV annex 10)",
+          "count": 6
+        },
+        {
+          "code": "day_to_weekdays",
+          "detail": "converted day (NNMV annex 10) to weekdays",
+          "count": 7
+        },
+        {
+          "code": "price_unit_added",
+          "detail": "added the missing priceUnit in energy",
+          "count": 7
+        },
+        {
+          "code": "zero_price_removed",
+          "detail": "removed power = 0, which means the tariff has no such price",
+          "count": 1
+        },
+        {
+          "code": "number_to_time_price",
+          "detail": "wrapped plain number in power as an all-day price",
+          "count": 2
+        },
+        {
+          "code": "regional_prices_renamed",
+          "detail": "renamed prices to municipalityEnergy (NNMV annex 10)",
+          "count": 1
+        },
+        {
+          "code": "dso_number_to_integer",
+          "detail": "converted \"10876012345\" to an integer",
+          "count": 1
+        }
+      ],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [],
+      "vse": {
+        "1.0.0": {
+          "valid": false,
+          "errors": 1,
+          "summary": [
+            {
+              "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+              "message": "must be >= 10000",
+              "count": 1
+            }
+          ]
+        },
+        "1.0.1": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
+        }
+      }
+    }
+  ],
+  "days": [],
+  "products": []
+}

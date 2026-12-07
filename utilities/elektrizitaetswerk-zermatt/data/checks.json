@@ -1,0 +1,142 @@
+{
+  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE conformance does not block anything.",
+  "utility": "EWZ Elektrizitätswerk Zermatt AG",
+  "slug": "elektrizitaetswerk-zermatt",
+  "summary": {
+    "errors": 0,
+    "warnings": 0,
+    "accepted": 0,
+    "incompleteDays": 0
+  },
+  "vseDefinitions": {
+    "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
+    "1.0.1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.1.yaml"
+  },
+  "sources": {
+    "tariffs": [
+      {
+        "name": "tariffs-2027",
+        "url": "https://ewzermatt.ch/preise2027.json",
+        "sha256": "77847ed3d511a1744a115c17eacded9c8ad171262cead92c0541ca5c4c7a5269",
+        "vse": {
+          "1.0.0": {
+            "valid": false,
+            "errors": 282,
+            "summary": [
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'customerVoltageLevel'",
+                "count": 28
+              },
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'tariffName'",
+                "count": 28
+              },
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'tariffType'",
+                "count": 28
+              },
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'tariffForm'",
+                "count": 28
+              },
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'startDate'",
+                "count": 28
+              },
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'endDate'",
+                "count": 28
+              },
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'customerType'",
+                "count": 28
+              },
+              {
+                "path": "tariffs/*/prices/energy/*",
+                "message": "must have required property 'weekdays'",
+                "count": 14
+              },
+              {
+                "path": "tariffs/*/prices/energy/*",
+                "message": "must have required property 'from'",
+                "count": 14
+              },
+              {
+                "path": "tariffs/*/prices/energy/*",
+                "message": "must have required property 'to'",
+                "count": 14
+              }
+            ]
+          },
+          "1.0.1": {
+            "valid": false,
+            "errors": 240,
+            "summary": [
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'tariffName'",
+                "count": 28
+              },
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'tariffType'",
+                "count": 28
+              },
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'tariffForm'",
+                "count": 28
+              },
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'startDate'",
+                "count": 28
+              },
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'endDate'",
+                "count": 28
+              },
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'customerType'",
+                "count": 28
+              },
+              {
+                "path": "tariffs/*/prices/energy/*",
+                "message": "must have required property 'from'",
+                "count": 14
+              },
+              {
+                "path": "tariffs/*/prices/energy/*",
+                "message": "must have required property 'to'",
+                "count": 14
+              },
+              {
+                "path": "tariffs/*/prices/energy/*",
+                "message": "must have required property 'price'",
+                "count": 14
+              },
+              {
+                "path": "tariffs/*/prices/energy/*",
+                "message": "must have required property 'priceUnit'",
+                "count": 14
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "days": []
+  },
+  "tariffs": [],
+  "days": [],
+  "products": []
+}

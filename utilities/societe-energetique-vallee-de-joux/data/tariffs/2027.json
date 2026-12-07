@@ -1,0 +1,574 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/tariff-document/v1.schema.json",
+  "dsoName": "Société Energétique de la Vallée de Joux SA",
+  "dsoNumber": 10249012345,
+  "_meta": {
+    "schemaVersion": "4.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "7.1.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "year": 2027,
+    "pricesExcludeVat": true,
+    "source": [
+      {
+        "name": "tariffs-2026-2027",
+        "url": "https://www.sevj.ch/wp-content/uploads/2026/08/SEVJ-2027.json",
+        "sha256": "8fe4d66cbe5a0a55b8988e444b531db0f529a679c612edbdc61193a9b50a0f2f"
+      }
+    ],
+    "repairs": [],
+    "corrections": []
+  },
+  "tariffs": [
+    {
+      "tariffName": "Ménages Energie 2027",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Le tarif ménages est appliqué par défaut pour les particuliers et les petites entreprises consommant moins de 50 000 kWh par année.",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1302,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-menages-energie-2027"
+    },
+    {
+      "tariffName": "Pro BT Energie 2027",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Le tarif pro BT est appliqué pour les PME et grandes entreprises qui consomment annuellement plus de 50 000 kWh/an et dont les installations sont raccordées au réseau basse tension.",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1313,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-pro-bt-energie-2027"
+    },
+    {
+      "tariffName": "Pro MT Energie 2027",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Le tarif pro MT est appliqué pour les consommateurs de plus de 50 000 kWh/an avec une station transformatrice privée.",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1322,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-pro-mt-energie-2027"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Ménages Réseau (Fusible 16A) 2027",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "Taxe de base variable selon le fusible de raccordement",
+      "customerType": "Le tarif ménages est appliqué par défaut pour les particuliers et les petites entreprises consommant moins de 50 000 kWh par année.",
+      "prices": {
+        "base": {
+          "price": 13.33,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1062,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/Y",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.062,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-menages-reseau-fusible-16a-2027-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Ménages Réseau (Fusible 20A) 2027",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "Taxe de base variable selon le fusible de raccordement",
+      "customerType": "Le tarif ménages est appliqué par défaut pour les particuliers et les petites entreprises consommant moins de 50 000 kWh par année.",
+      "prices": {
+        "base": {
+          "price": 16.67,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1062,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/Y",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.062,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-menages-reseau-fusible-20a-2027-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Ménages Réseau (Fusible 25A) 2027",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "Taxe de base variable selon le fusible de raccordement",
+      "customerType": "Le tarif ménages est appliqué par défaut pour les particuliers et les petites entreprises consommant moins de 50 000 kWh par année.",
+      "prices": {
+        "base": {
+          "price": 20.83,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1062,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/Y",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.062,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-menages-reseau-fusible-25a-2027-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Ménages Réseau (Fusible 40A) 2027",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "Taxe de base variable selon le fusible de raccordement",
+      "customerType": "Le tarif ménages est appliqué par défaut pour les particuliers et les petites entreprises consommant moins de 50 000 kWh par année.",
+      "prices": {
+        "base": {
+          "price": 33.33,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1062,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/Y",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.062,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-menages-reseau-fusible-40a-2027-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Pro BT Réseau 2027",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Le tarif pro BT est appliqué pour les PME et grandes entreprises qui consomment annuellement plus de 50 000 kWh/an et dont les installations sont raccordées au réseau basse tension.",
+      "prices": {
+        "base": {
+          "price": 25,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0894,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 13.43,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.049,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.062,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-pro-bt-reseau-2027-ne7"
+    },
+    {
+      "customerVoltageLevel": 5,
+      "tariffName": "Pro MT Réseau 2027",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Le tarif pro MT est appliqué pour les consommateurs de plus de 50 000 kWh/an avec une station transformatrice privée.",
+      "prices": {
+        "base": {
+          "price": 34,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0543,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 10.99,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.049,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.062,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-pro-mt-reseau-2027-ne5"
+    },
+    {
+      "tariffName": "Ménages Tarif de mesure 2027",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Le tarif ménages est appliqué par défaut pour les particuliers et les petites entreprises consommant moins de 50 000 kWh par année.",
+      "prices": {
+        "base": {
+          "price": 7.4,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-menages-tarif-de-mesure-2027"
+    },
+    {
+      "tariffName": "Pro BT Tarif de mesure 2027",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Le tarif pro BT est appliqué pour les PME et grandes entreprises qui consomment annuellement plus de 50 000 kWh/an et dont les installations sont raccordées au réseau basse tension.",
+      "prices": {
+        "base": {
+          "price": 20,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-pro-bt-tarif-de-mesure-2027"
+    },
+    {
+      "tariffName": "Pro MT Tarif de mesure 2027",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Le tarif pro MT est appliqué pour les consommateurs de plus de 50 000 kWh/an avec une station transformatrice privée.",
+      "prices": {
+        "base": {
+          "price": 50,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-pro-mt-tarif-de-mesure-2027"
+    },
+    {
+      "tariffName": "NR7 Taxes Cantonales et Communales 2027",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Tous les clients du NR7",
+      "prices": {
+        "cantonalTaxes": [
+          {
+            "cantonName": "VD",
+            "cantonBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "cantonEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.00024,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "cantonComment": " émolument cantonal pour le fonctionnement de  la Commission cantonale"
+          },
+          {
+            "cantonName": "VD",
+            "cantonBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "cantonEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.006,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "cantonComment": "Énergies renouvelables"
+          }
+        ]
+      },
+      "id": "regional-fees-nr7-taxes-cantonales-et-communales-2027"
+    },
+    {
+      "tariffName": "NR5 Taxes Cantonales et Communales 2027",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Tous les clients du NR5",
+      "prices": {
+        "cantonalTaxes": [
+          {
+            "cantonName": "VD",
+            "cantonBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "cantonEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.00024,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "cantonComment": " émolument cantonal pour le fonctionnement de  la Commission cantonale"
+          },
+          {
+            "cantonName": "AG",
+            "cantonBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "cantonEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.006,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "cantonComment": "Énergies renouvelables"
+          }
+        ]
+      },
+      "id": "regional-fees-nr5-taxes-cantonales-et-communales-2027"
+    }
+  ],
+  "products": []
+}

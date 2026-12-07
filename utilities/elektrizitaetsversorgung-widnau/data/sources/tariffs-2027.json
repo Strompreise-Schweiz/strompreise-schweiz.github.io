@@ -1,0 +1,222 @@
+{
+  "$schema": "https://admin.ch",
+  "operator": {
+    "vatsubid": "CHE-112.853.145",
+    "name": "Gemeinde Widnau Elektrizitätsversorgung"
+  },
+  "year": 2027,
+  "time_of_use_definition": {
+    "high": [
+      {
+        "days": ["Mo", "Tu", "We", "Th", "Fr"],
+        "hours": [["07:00", "19:00"]]
+      }
+    ],
+    "low": [
+      {
+        "days": ["Mo", "Tu", "We", "Th", "Fr"],
+        "hours": [["00:00", "07:00"], ["19:00", "00:00"]]
+      },
+      {
+        "days": ["Sa", "Su"],
+        "hours": [["00:00", "00:00"]]
+      }
+    ]
+  },
+  "tariffs": [
+    {
+        "product_id": "TG1_NIEDERSPANNUNGSEINFACHTARIF",
+        "product_name": "Niederspannungseinfachtarif",
+        "components": [
+          { "type": "grid", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "high", "price_excl_vat": 0.08 },
+          { "type": "grid", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "low", "price_excl_vat": 0.08 },
+          { "type": "grid", "price_type": "fix", "unit": "CHF/year", "time_of_use": "none", "price_excl_vat": 102.0 },
+          { "type": "energy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "high", "price_excl_vat": 0.127 },
+          { "type": "energy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "low", "price_excl_vat": 0.127 },
+          { "type": "levy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "none", "price_excl_vat": 0.023 },
+          { "type": "levy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "none", "price_excl_vat": 0.0055 },
+          { "type": "levy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "none", "price_excl_vat": 0.0195 },
+          { "type": "metering", "price_type": "fix", "unit": "CHF/month", "time_of_use": "none", "price_excl_vat": 6.0 },
+          { "type": "grid", "price_type": "power", "unit": "CHF/kW/month", "time_of_use": "none", "price_excl_vat": 0.0 }
+        ]
+      },
+      {
+        "product_id": "TG2_NIEDERSPANNUNGSDOPPELTARIF",
+        "product_name": "Niederspannungsdoppeltarif",
+        "components": [
+          { "type": "grid", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "high", "price_excl_vat": 0.08 },
+          { "type": "grid", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "low", "price_excl_vat": 0.08 },
+          { "type": "grid", "price_type": "fix", "unit": "CHF/year", "time_of_use": "none", "price_excl_vat": 102.0 },
+          { "type": "energy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "high", "price_excl_vat": 0.127 },
+          { "type": "energy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "low", "price_excl_vat": 0.12 },
+          { "type": "levy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "none", "price_excl_vat": 0.023 },
+          { "type": "levy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "none", "price_excl_vat": 0.0055 },
+          { "type": "levy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "none", "price_excl_vat": 0.0195 },
+          { "type": "metering", "price_type": "fix", "unit": "CHF/month", "time_of_use": "none", "price_excl_vat": 6.0 },
+          { "type": "grid", "price_type": "power", "unit": "CHF/kW/month", "time_of_use": "none", "price_excl_vat": 0.0 }
+        ]
+      },
+      {
+        "product_id": "TG3_GEWERBE_NIEDERSPANNUNGS",
+        "product_name": "Gewerbetarif",
+        "components": [
+          { "type": "grid", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "high", "price_excl_vat": 0.049 },
+          { "type": "grid", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "low", "price_excl_vat": 0.046 },
+          { "type": "grid", "price_type": "fix", "unit": "CHF/year", "time_of_use": "none", "price_excl_vat": 0.0 },
+          { "type": "energy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "high", "price_excl_vat": 0.12 },
+          { "type": "energy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "low", "price_excl_vat": 0.118 },
+          { "type": "levy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "none", "price_excl_vat": 0.023 },
+          { "type": "levy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "none", "price_excl_vat": 0.0055 },
+          { "type": "levy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "none", "price_excl_vat": 0.0195 },
+          { "type": "metering", "price_type": "fix", "unit": "CHF/month", "time_of_use": "none", "price_excl_vat": 7.5 },
+          { "type": "grid", "price_type": "power", "unit": "CHF/kW/month", "time_of_use": "none", "price_excl_vat": 7.0 }
+        ]
+      },
+      {
+        "product_id": "TG4_INDUSTRIE_NIEDERSPANNUNGS",
+        "product_name": "Industrietarif_NS",
+        "components": [
+          { "type": "grid", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "high", "price_excl_vat": 0.048 },
+          { "type": "grid", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "low", "price_excl_vat": 0.045 },
+          { "type": "grid", "price_type": "fix", "unit": "CHF/year", "time_of_use": "none", "price_excl_vat": 0.0 },
+          { "type": "energy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "high", "price_excl_vat": 0.119 },
+          { "type": "energy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "low", "price_excl_vat": 0.118 },
+          { "type": "levy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "none", "price_excl_vat": 0.023 },
+          { "type": "levy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "none", "price_excl_vat": 0.0055 },
+          { "type": "levy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "none", "price_excl_vat": 0.0195 },
+          { "type": "metering", "price_type": "fix", "unit": "CHF/month", "time_of_use": "none", "price_excl_vat": 13.0 },
+          { "type": "grid", "price_type": "power", "unit": "CHF/kW/month", "time_of_use": "none", "price_excl_vat": 6.5 }
+        ]
+      },
+      {
+        "product_id": "TG5_INDUSTRIE_HOCHSPANNUNGS",
+        "product_name": "Industrietarif_MS",
+        "components": [
+          { "type": "grid", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "high", "price_excl_vat": 0.028 },
+          { "type": "grid", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "low", "price_excl_vat": 0.026 },
+          { "type": "grid", "price_type": "fix", "unit": "CHF/year", "time_of_use": "none", "price_excl_vat": 0.0 },
+          { "type": "energy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "high", "price_excl_vat": 0.119 },
+          { "type": "energy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "low", "price_excl_vat": 0.117 },
+          { "type": "levy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "none", "price_excl_vat": 0.023 },
+          { "type": "levy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "none", "price_excl_vat": 0.0055 },
+          { "type": "levy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "none", "price_excl_vat": 0.005 },
+          { "type": "metering", "price_type": "fix", "unit": "CHF/month", "time_of_use": "none", "price_excl_vat": 45.0 },
+          { "type": "grid", "price_type": "power", "unit": "CHF/kW/month", "time_of_use": "none", "price_excl_vat": 4.1 }
+        ]
+      },
+      {
+        "product_id": "TG6_BAUSTELLEN_TEMP_ANSCHLUESSE",
+        "product_name": "Baustellen",
+        "components": [
+          { "type": "grid", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "high", "price_excl_vat": 0.225 },
+          { "type": "grid", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "low", "price_excl_vat": 0.225 },
+          { "type": "grid", "price_type": "fix", "unit": "CHF/year", "time_of_use": "none", "price_excl_vat": 50.0 },
+          { "type": "energy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "high", "price_excl_vat": 0.127 },
+          { "type": "energy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "low", "price_excl_vat": 0.127 },
+          { "type": "levy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "none", "price_excl_vat": 0.023 },
+          { "type": "levy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "none", "price_excl_vat": 0.0055 },
+          { "type": "levy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "none", "price_excl_vat": 0.195 },
+          { "type": "metering", "price_type": "fix", "unit": "CHF/month", "time_of_use": "none", "price_excl_vat": 7.5 },
+          { "type": "grid", "price_type": "power", "unit": "CHF/kW/month", "time_of_use": "none", "price_excl_vat": 0.0 }
+        ]
+      }
+    ],
+ "2026": [
+      {
+        "product_id": "TG1_NIEDERSPANNUNGSEINFACHTARIF",
+        "product_name": "Niederspannungseinfachtarif",
+        "components": [
+          { "type": "grid", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "high", "price_excl_vat": 0.064 },
+          { "type": "grid", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "low", "price_excl_vat": 0.064 },
+          { "type": "grid", "price_type": "fix", "unit": "CHF/year", "time_of_use": "none", "price_excl_vat": 48.0 },
+          { "type": "energy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "high", "price_excl_vat": 0.0127 },
+          { "type": "energy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "low", "price_excl_vat": 0.0127 },
+          { "type": "levy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "none", "price_excl_vat": 0.023 },
+          { "type": "levy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "none", "price_excl_vat": 0.0073 },
+          { "type": "levy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "none", "price_excl_vat": 0.0195 },
+          { "type": "metering", "price_type": "fix", "unit": "CHF/month", "time_of_use": "none", "price_excl_vat": 7.5 },
+          { "type": "grid", "price_type": "power", "unit": "CHF/kW/month", "time_of_use": "none", "price_excl_vat": 0.0 }
+        ]
+      },
+      {
+        "product_id": "TG2_NIEDERSPANNUNGSDOPPELTARIF",
+        "product_name": "Niederspannungsdoppeltarif",
+        "components": [
+          { "type": "grid", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "high", "price_excl_vat": 0.064 },
+          { "type": "grid", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "low", "price_excl_vat": 0.062 },
+          { "type": "grid", "price_type": "fix", "unit": "CHF/year", "time_of_use": "none", "price_excl_vat": 72.0 },
+          { "type": "energy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "high", "price_excl_vat": 0.127 },
+          { "type": "energy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "low", "price_excl_vat": 0.12 },
+          { "type": "levy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "none", "price_excl_vat": 0.023 },
+          { "type": "levy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "none", "price_excl_vat": 0.0073 },
+          { "type": "levy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "none", "price_excl_vat": 0.0195 },
+          { "type": "metering", "price_type": "fix", "unit": "CHF/month", "time_of_use": "none", "price_excl_vat": 7.5 },
+          { "type": "grid", "price_type": "power", "unit": "CHF/kW/month", "time_of_use": "none", "price_excl_vat": 0.0 }
+        ]
+      },
+      {
+        "product_id": "TG3_GEWERBE_NIEDERSPANNUNGS",
+        "product_name": "Gewerbetarif",
+        "components": [
+          { "type": "grid", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "high", "price_excl_vat": 0.037 },
+          { "type": "grid", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "low", "price_excl_vat": 0.034 },
+          { "type": "grid", "price_type": "fix", "unit": "CHF/year", "time_of_use": "none", "price_excl_vat": 0.0 },
+          { "type": "energy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "high", "price_excl_vat": 0.12 },
+          { "type": "energy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "low", "price_excl_vat": 0.118 },
+          { "type": "levy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "none", "price_excl_vat": 0.023 },
+          { "type": "levy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "none", "price_excl_vat": 0.0073 },
+          { "type": "levy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "none", "price_excl_vat": 0.0195 },
+          { "type": "metering", "price_type": "fix", "unit": "CHF/month", "time_of_use": "none", "price_excl_vat": 6.0 },
+          { "type": "grid", "price_type": "power", "unit": "CHF/kW/month", "time_of_use": "none", "price_excl_vat": 4.0 }
+        ]
+      },
+      {
+        "product_id": "TG4_INDUSTRIE_NIEDERSPANNUNGS",
+        "product_name": "Industrietarif_NS",
+        "components": [
+          { "type": "grid", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "high", "price_excl_vat": 0.036 },
+          { "type": "grid", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "low", "price_excl_vat": 0.033 },
+          { "type": "grid", "price_type": "fix", "unit": "CHF/year", "time_of_use": "none", "price_excl_vat": 0.0 },
+          { "type": "energy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "high", "price_excl_vat": 0.119 },
+          { "type": "energy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "low", "price_excl_vat": 0.117 },
+          { "type": "levy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "none", "price_excl_vat": 0.023 },
+          { "type": "levy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "none", "price_excl_vat": 0.0073 },
+          { "type": "levy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "none", "price_excl_vat": 0.0195 },
+          { "type": "metering", "price_type": "fix", "unit": "CHF/month", "time_of_use": "none", "price_excl_vat": 30.0 },
+          { "type": "grid", "price_type": "power", "unit": "CHF/kW/month", "time_of_use": "none", "price_excl_vat": 3.5 }
+        ]
+      },
+      {
+        "product_id": "TG5_INDUSTRIE_HOCHSPANNUNGS",
+        "product_name": "Industrietarif_MS",
+        "components": [
+          { "type": "grid", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "high", "price_excl_vat": 0.029 },
+          { "type": "grid", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "low", "price_excl_vat": 0.026 },
+          { "type": "grid", "price_type": "fix", "unit": "CHF/year", "time_of_use": "none", "price_excl_vat": 0.0 },
+          { "type": "energy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "high", "price_excl_vat": 0.119 },
+          { "type": "energy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "low", "price_excl_vat": 0.117 },
+          { "type": "levy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "none", "price_excl_vat": 0.023 },
+          { "type": "levy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "none", "price_excl_vat": 0.0073 },
+          { "type": "levy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "none", "price_excl_vat": 0.008 },
+          { "type": "metering", "price_type": "fix", "unit": "CHF/month", "time_of_use": "none", "price_excl_vat": 45.0 },
+          { "type": "grid", "price_type": "power", "unit": "CHF/kW/month", "time_of_use": "none", "price_excl_vat": 3.5 }
+        ]
+      },
+      {
+        "product_id": "TG6_BAUSTELLEN_TEMP_ANSCHLUESSE",
+        "product_name": "Baustellen",
+        "components": [
+          { "type": "grid", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "high", "price_excl_vat": 0.205 },
+          { "type": "grid", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "low", "price_excl_vat": 0.205 },
+          { "type": "grid", "price_type": "fix", "unit": "CHF/year", "time_of_use": "none", "price_excl_vat": 50.0 },
+          { "type": "energy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "high", "price_excl_vat": 0.127 },
+          { "type": "energy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "low", "price_excl_vat": 0.127 },
+          { "type": "levy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "none", "price_excl_vat": 0.023 },
+          { "type": "levy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "none", "price_excl_vat": 0.0073 },
+          { "type": "levy", "price_type": "variable", "unit": "CHF/kWh", "time_of_use": "none", "price_excl_vat": 0.195 },
+          { "type": "metering", "price_type": "fix", "unit": "CHF/month", "time_of_use": "none", "price_excl_vat": 7.5 },
+          { "type": "grid", "price_type": "power", "unit": "CHF/kW/month", "time_of_use": "none", "price_excl_vat": 0.0 }
+       ]
+    }
+  ]
+}

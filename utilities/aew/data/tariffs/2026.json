@@ -1,0 +1,2648 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/tariff-document/v1.schema.json",
+  "dsoName": "AEW",
+  "dsoNumber": 10117012345,
+  "_meta": {
+    "schemaVersion": "4.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "7.1.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "year": 2026,
+    "pricesExcludeVat": true,
+    "source": [
+      {
+        "name": "tariffs-2026-2027",
+        "url": "https://www.aew.ch/json-2027",
+        "sha256": "084ab97a8bc4e3dfe6bdc28856ca590c5dab9fbc19391d5920393b4d7f6a0d0a"
+      }
+    ],
+    "repairs": [
+      {
+        "code": "dynamic_url_scheme_added",
+        "detail": "added the missing https:// to prices.dynamic.url",
+        "count": 5
+      }
+    ],
+    "corrections": []
+  },
+  "tariffs": [
+    {
+      "tariffName": "AEW Classic Standard-Tarif E",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Privat- und Gewerbekunden bis 50'000 kWh/a.",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.114,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-aew-classic-standard-tarif-e"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "AEW Classic Standard-Tarif NN",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Privat- und Gewerbekunden bis 50'000 kWh/a.",
+      "prices": {
+        "base": {
+          "price": 6,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.099,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-aew-classic-standard-tarif-nn-ne7"
+    },
+    {
+      "tariffName": "AEW Classic Tarif Messung - Direkte Messung",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Privat- und Gewerbekunden bis 50'000 kWh/a.",
+      "prices": {
+        "base": {
+          "price": 4.5,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-aew-classic-tarif-messung-direkte-messung"
+    },
+    {
+      "tariffName": "AEW Classic Standard-Tarif Abgaben",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW-Umsatzes für die Netznutzung, Ausnahme Klingnau (0.009 CHF/kWh)",
+      "customerType": "Privat- und Gewerbekunden bis 50'000 kWh/a.",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 19,
+            "municipalityName": "Aargau",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ],
+        "cantonalTaxes": [
+          {
+            "cantonName": "AG",
+            "cantonBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "cantonEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "cantonComment": "AEW Versorgungsgebiet"
+          }
+        ]
+      },
+      "id": "regional-fees-aew-classic-standard-tarif-abgaben"
+    },
+    {
+      "tariffName": "AEW Classic Naturstrom",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Privat- und Gewerbekunden bis 50'000 kWh/a.",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.12,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-aew-classic-naturstrom-2e8d8e"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "AEW Classic Naturstrom NN",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Privat- und Gewerbekunden bis 50'000 kWh/a.",
+      "prices": {
+        "base": {
+          "price": 6,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.099,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-aew-classic-naturstrom-nn-ne7-2e8d8e"
+    },
+    {
+      "tariffName": "AEW Classic Naturstrom Tarif Messung - Direkte Messung",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Privat- und Gewerbekunden bis 50'000 kWh/a.",
+      "prices": {
+        "base": {
+          "price": 4.5,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-aew-classic-naturstrom-tarif-messung-direkte-messung-2e8d8e"
+    },
+    {
+      "tariffName": "AEW Classic Naturstrom Tarif Abgaben",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW-Umsatzes für die Netznutzung, Ausnahme Klingnau (0.009 CHF/kWh)",
+      "customerType": "Privat- und Gewerbekunden bis 50'000 kWh/a.",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 19,
+            "municipalityName": "Aargau",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ],
+        "cantonalTaxes": [
+          {
+            "cantonName": "AG",
+            "cantonBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "cantonEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "cantonComment": "AEW Versorgungsgebiet"
+          }
+        ]
+      },
+      "id": "regional-fees-aew-classic-naturstrom-tarif-abgaben-187854"
+    },
+    {
+      "tariffName": "AEW Classic Naturstrom+",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Privat- und Gewerbekunden bis 50'000 kWh/a.",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.138,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-aew-classic-naturstrom-2e8d8e-2"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "AEW Classic Naturstrom+ NN",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Privat- und Gewerbekunden bis 50'000 kWh/a.",
+      "prices": {
+        "base": {
+          "price": 6,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.099,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-aew-classic-naturstrom-nn-ne7-2e8d8e-2"
+    },
+    {
+      "tariffName": "AEW Classic Naturstrom+ Tarif Messung - Direkte Messung",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Privat- und Gewerbekunden bis 50'000 kWh/a.",
+      "prices": {
+        "base": {
+          "price": 4.5,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-aew-classic-naturstrom-tarif-messung-direkte-messung-2e8d8e-2"
+    },
+    {
+      "tariffName": "AEW Classic Naturstrom+ Tarif Abgaben",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW-Umsatzes für die Netznutzung, Ausnahme Klingnau (0.009 CHF/kWh)",
+      "customerType": "Privat- und Gewerbekunden bis 50'000 kWh/a.",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 19,
+            "municipalityName": "Aargau",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ],
+        "cantonalTaxes": [
+          {
+            "cantonName": "AG",
+            "cantonBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "cantonEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "cantonComment": "AEW Versorgungsgebiet"
+          }
+        ]
+      },
+      "id": "regional-fees-aew-classic-naturstrom-tarif-abgaben-187854-2"
+    },
+    {
+      "tariffName": "AEW Comfort Standard-Tarif E",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": " Privat- oder Gewerbekunde bis 50 000 kWh/a.  und verfügen über ein von der AEW ansteuerbares Gerät mit einem hohen Strombedarf ",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.114,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-aew-comfort-standard-tarif-e"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "AEW Comfort Standard-Tarif NN",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": " Privat- oder Gewerbekunde bis 50 000 kWh/a.  und verfügen über ein von der AEW ansteuerbares Gerät mit einem hohen Strombedarf ",
+      "prices": {
+        "base": {
+          "price": 6,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.091,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-aew-comfort-standard-tarif-nn-ne7"
+    },
+    {
+      "tariffName": "AEW Comfort Standard-Tarif Messung - Direkte Messung",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": " Privat- oder Gewerbekunde bis 50 000 kWh/a.  und verfügen über ein von der AEW ansteuerbares Gerät mit einem hohen Strombedarf ",
+      "prices": {
+        "base": {
+          "price": 4.5,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-aew-comfort-standard-tarif-messung-direkte-messung"
+    },
+    {
+      "tariffName": "AEW Comfort Standard-Tarif Abgaben",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW-Umsatzes für die Netznutzung, Ausnahme Klingnau (0.009 CHF/kWh)",
+      "customerType": " Privat- oder Gewerbekunde bis 50 000 kWh/a.  und verfügen über ein von der AEW ansteuerbares Gerät mit einem hohen Strombedarf ",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 19,
+            "municipalityName": "Aargau",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ],
+        "cantonalTaxes": [
+          {
+            "cantonName": "AG",
+            "cantonBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "cantonEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "cantonComment": "AEW Versorgungsgebiet"
+          }
+        ]
+      },
+      "id": "regional-fees-aew-comfort-standard-tarif-abgaben"
+    },
+    {
+      "tariffName": "AEW Comfort Naturstrom",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": " Privat- oder Gewerbekunde bis 50 000 kWh/a.  und verfügen über ein von der AEW ansteuerbares Gerät mit einem hohen Strombedarf ",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.12,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-aew-comfort-naturstrom-d980c2"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "AEW Comfort Naturstrom NN",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": " Privat- oder Gewerbekunde bis 50 000 kWh/a.  und verfügen über ein von der AEW ansteuerbares Gerät mit einem hohen Strombedarf ",
+      "prices": {
+        "base": {
+          "price": 6,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.091,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-aew-comfort-naturstrom-nn-ne7-d980c2"
+    },
+    {
+      "tariffName": "AEW Comfort Naturstrom Tarif Messung - Direkte Messung",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": " Privat- oder Gewerbekunde bis 50 000 kWh/a.  und verfügen über ein von der AEW ansteuerbares Gerät mit einem hohen Strombedarf ",
+      "prices": {
+        "base": {
+          "price": 4.5,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-aew-comfort-naturstrom-tarif-messung-direkte-messung-d980c2"
+    },
+    {
+      "tariffName": "AEW Comfort Naturstrom Tarif Abgaben",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW-Umsatzes für die Netznutzung, Ausnahme Klingnau (0.009 CHF/kWh)",
+      "customerType": " Privat- oder Gewerbekunde bis 50 000 kWh/a.  und verfügen über ein von der AEW ansteuerbares Gerät mit einem hohen Strombedarf ",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 19,
+            "municipalityName": "Aargau",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ],
+        "cantonalTaxes": [
+          {
+            "cantonName": "AG",
+            "cantonBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "cantonEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "cantonComment": "AEW Versorgungsgebiet"
+          }
+        ]
+      },
+      "id": "regional-fees-aew-comfort-naturstrom-tarif-abgaben-12fa2f"
+    },
+    {
+      "tariffName": "AEW Comfort Naturstrom+",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": " Privat- oder Gewerbekunde bis 50 000 kWh/a.  und verfügen über ein von der AEW ansteuerbares Gerät mit einem hohen Strombedarf ",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.138,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-aew-comfort-naturstrom-d980c2-2"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "AEW Comfort Naturstrom+ NN",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": " Privat- oder Gewerbekunde bis 50 000 kWh/a.  und verfügen über ein von der AEW ansteuerbares Gerät mit einem hohen Strombedarf ",
+      "prices": {
+        "base": {
+          "price": 6,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.091,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-aew-comfort-naturstrom-nn-ne7-d980c2-2"
+    },
+    {
+      "tariffName": "AEW Comfort Naturstrom+ Tarif Messung - Direkte Messung)",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": " Privat- oder Gewerbekunde bis 50 000 kWh/a.  und verfügen über ein von der AEW ansteuerbares Gerät mit einem hohen Strombedarf ",
+      "prices": {
+        "base": {
+          "price": 4.5,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-aew-comfort-naturstrom-tarif-messung-direkte-messung-d980c2-2"
+    },
+    {
+      "tariffName": "AEW Comfort Naturstrom+ Tarif Abgaben",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW-Umsatzes für die Netznutzung, Ausnahme Klingnau (0.009 CHF/kWh)",
+      "customerType": " Privat- oder Gewerbekunde bis 50 000 kWh/a.  und verfügen über ein von der AEW ansteuerbares Gerät mit einem hohen Strombedarf ",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 19,
+            "municipalityName": "Aargau",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ],
+        "cantonalTaxes": [
+          {
+            "cantonName": "AG",
+            "cantonBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "cantonEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "cantonComment": "AEW Versorgungsgebiet"
+          }
+        ]
+      },
+      "id": "regional-fees-aew-comfort-naturstrom-tarif-abgaben-12fa2f-2"
+    },
+    {
+      "tariffName": "AEW Power (Standard-Tarif E)",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Privat- oder Gewerbekunde mit einem Jahresverbrauch zwischen 50 000 und  100 000 kWh",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.11,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-aew-power-standard-tarif-e"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "AEW Power (Standard-Tarif NN)",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Privat- oder Gewerbekunde mit einem Jahresverbrauch zwischen 50 000 und  100 000 kWh",
+      "prices": {
+        "base": {
+          "price": 15,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.066,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 9.8,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 18,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-aew-power-standard-tarif-nn-ne7"
+    },
+    {
+      "tariffName": "AEW Power (Standard-Tarif Messung) - Direkte Messung",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Privat- oder Gewerbekunde mit einem Jahresverbrauch zwischen 50 000 und  100 000 kWh",
+      "prices": {
+        "base": {
+          "price": 4.5,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-aew-power-standard-tarif-messung-direkte-messung"
+    },
+    {
+      "tariffName": "AEW Power (Standard-Tarif Messung) - Wandlermessung",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Privat- oder Gewerbekunde mit einem Jahresverbrauch zwischen 50 000 und  100 000 kWh",
+      "prices": {
+        "base": {
+          "price": 30,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-aew-power-standard-tarif-messung-wandlermessung"
+    },
+    {
+      "tariffName": "AEW Power (Standard-Tarif Abgaben) ",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW-Umsatzes für die Netznutzung, Ausnahme Klingnau (0.009 CHF/kWh)",
+      "customerType": "Privat- oder Gewerbekunde mit einem Jahresverbrauch zwischen 50 000 und  100 000 kWh",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 19,
+            "municipalityName": "Aargau",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ],
+        "cantonalTaxes": [
+          {
+            "cantonName": "AG",
+            "cantonBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "cantonEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "cantonComment": "AEW Versorgungsgebiet"
+          }
+        ]
+      },
+      "id": "regional-fees-aew-power-standard-tarif-abgaben"
+    },
+    {
+      "tariffName": "AEW Power Naturstrom",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Privat- oder Gewerbekunde mit einem Jahresverbrauch zwischen 50 000 und  100 000 kWh",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.119,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-aew-power-naturstrom-fad917"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "AEW Power Naturstrom NN",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Privat- oder Gewerbekunde mit einem Jahresverbrauch zwischen 50 000 und  100 000 kWh",
+      "prices": {
+        "base": {
+          "price": 15,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.066,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 9.8,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 18,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-aew-power-naturstrom-nn-ne7-fad917"
+    },
+    {
+      "tariffName": "AEW Power Naturstrom Tarif Messung - Direkte Messung",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Privat- oder Gewerbekunde mit einem Jahresverbrauch zwischen 50 000 und  100 000 kWh",
+      "prices": {
+        "base": {
+          "price": 4.5,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-aew-power-naturstrom-tarif-messung-direkte-messung-fad917"
+    },
+    {
+      "tariffName": "AEW Power Naturstrom Tarif Messung - Wandlermessung",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Privat- oder Gewerbekunde mit einem Jahresverbrauch zwischen 50 000 und  100 000 kWh",
+      "prices": {
+        "base": {
+          "price": 30,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-aew-power-naturstrom-tarif-messung-wandlermessung-fad917"
+    },
+    {
+      "tariffName": "AEW Power Naturstrom Tarif Abgaben",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW-Umsatzes für die Netznutzung, Ausnahme Klingnau (0.009 CHF/kWh)",
+      "customerType": "Privat- oder Gewerbekunde mit einem Jahresverbrauch zwischen 50 000 und  100 000 kWh",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 19,
+            "municipalityName": "Aargau",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ],
+        "cantonalTaxes": [
+          {
+            "cantonName": "AG",
+            "cantonBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "cantonEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "cantonComment": "AEW Versorgungsgebiet"
+          }
+        ]
+      },
+      "id": "regional-fees-aew-power-naturstrom-tarif-abgaben-42014c"
+    },
+    {
+      "tariffName": "AEW Power Naturstrom+",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Privat- oder Gewerbekunde mit einem Jahresverbrauch zwischen 50 000 und  100 000 kWh",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.138,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-aew-power-naturstrom-fad917-2"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "AEW Power Naturstrom+ NN",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Privat- oder Gewerbekunde mit einem Jahresverbrauch zwischen 50 000 und  100 000 kWh",
+      "prices": {
+        "base": {
+          "price": 15,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.066,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 9.8,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 18,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-aew-power-naturstrom-nn-ne7-fad917-2"
+    },
+    {
+      "tariffName": "AEW Power Naturstrom+ Tarif Messung - Direkte Messung",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Privat- oder Gewerbekunde mit einem Jahresverbrauch zwischen 50 000 und  100 000 kWh",
+      "prices": {
+        "base": {
+          "price": 4.5,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-aew-power-naturstrom-tarif-messung-direkte-messung-fad917-2"
+    },
+    {
+      "tariffName": "AEW Power Naturstrom+ Tarif Messung - Wandlermessung",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Privat- oder Gewerbekunde mit einem Jahresverbrauch zwischen 50 000 und  100 000 kWh",
+      "prices": {
+        "base": {
+          "price": 30,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-aew-power-naturstrom-tarif-messung-wandlermessung-fad917-2"
+    },
+    {
+      "tariffName": "AEW Power Naturstrom+ Tarif Abgaben",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW-Umsatzes für die Netznutzung, Ausnahme Klingnau (0.009 CHF/kWh)",
+      "customerType": "Privat- oder Gewerbekunde mit einem Jahresverbrauch zwischen 50 000 und  100 000 kWh",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 19,
+            "municipalityName": "Aargau",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ],
+        "cantonalTaxes": [
+          {
+            "cantonName": "AG",
+            "cantonBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "cantonEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "cantonComment": "AEW Versorgungsgebiet"
+          }
+        ]
+      },
+      "id": "regional-fees-aew-power-naturstrom-tarif-abgaben-42014c-2"
+    },
+    {
+      "tariffName": "AEW Pauschal",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Kleinstverbraucher mit Pauschalverrechnung ohne Zähler / Messung",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1315,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-aew-pauschal"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "AEW Pauschal NN",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Kleinstverbraucher mit Pauschalverrechnung ohne Zähler / Messung",
+      "prices": {
+        "base": {
+          "price": 6,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.12,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-aew-pauschal-nn-ne7"
+    },
+    {
+      "tariffName": "AEW Pauschal Tarif Abgaben",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW-Umsatzes für die Netznutzung, Ausnahme Klingnau (0.009 CHF/kWh)",
+      "customerType": "Kleinstverbraucher mit Pauschalverrechnung ohne Zähler / Messung",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 19,
+            "municipalityName": "Aargau",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ],
+        "cantonalTaxes": [
+          {
+            "cantonName": "AG",
+            "cantonBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "cantonEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "cantonComment": "AEW Versorgungsgebiet"
+          }
+        ]
+      },
+      "id": "regional-fees-aew-pauschal-tarif-abgaben"
+    },
+    {
+      "tariffName": "AEW Project",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Privat- und Gewerbekunden mit einer temporären Stromversorgung im Niederspannungsnetz",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1315,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-aew-project"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "AEW Project NN",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Privat- und Gewerbekunden mit einer temporären Stromversorgung im Niederspannungsnetz",
+      "prices": {
+        "base": {
+          "price": 6,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1365,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-aew-project-nn-ne7"
+    },
+    {
+      "tariffName": "AEW Project Tarif - Direkte Messung",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Privat- und Gewerbekunden mit einer temporären Stromversorgung im Niederspannungsnetz",
+      "prices": {
+        "base": {
+          "price": 4.5,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-aew-project-tarif-direkte-messung"
+    },
+    {
+      "tariffName": "AEW Project Tarif Abgaben",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW-Umsatzes für die Netznutzung, Ausnahme Klingnau (0.009 CHF/kWh)",
+      "customerType": "Privat- und Gewerbekunden mit einer temporären Stromversorgung im Niederspannungsnetz",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 19,
+            "municipalityName": "Aargau",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ],
+        "cantonalTaxes": [
+          {
+            "cantonName": "AG",
+            "cantonBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "cantonEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "cantonComment": "AEW Versorgungsgebiet"
+          }
+        ]
+      },
+      "id": "regional-fees-aew-project-tarif-abgaben"
+    },
+    {
+      "tariffName": "AEW Öffentliche Beleuchtung (Standard-Tarif E)",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": " Öffentliche Beleuchtung von Gemeinden im Netzgebiet",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.114,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-aew-offentliche-beleuchtung-standard-tarif-e"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "AEW Öffentliche Beleuchtung (Standard-Tarif NN)",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": " Öffentliche Beleuchtung von Gemeinden im Netzgebiet",
+      "prices": {
+        "base": {
+          "price": 6,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.099,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-aew-offentliche-beleuchtung-standard-tarif-nn-ne7"
+    },
+    {
+      "tariffName": "AEW Öffentliche Beleuchtung (Standard-Tarif Messung)",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": " Öffentliche Beleuchtung von Gemeinden im Netzgebiet",
+      "prices": {
+        "base": {
+          "price": 4.5,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-aew-offentliche-beleuchtung-standard-tarif-messung"
+    },
+    {
+      "tariffName": "AEW Öffentliche Beleuchtung (Standard-Tarif Abgaben)",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW-Umsatzes für die Netznutzung, Ausnahme Klingnau (0.009 CHF/kWh)",
+      "customerType": " Öffentliche Beleuchtung von Gemeinden im Netzgebiet",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 19,
+            "municipalityName": "Aargau",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ],
+        "cantonalTaxes": [
+          {
+            "cantonName": "AG",
+            "cantonBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "cantonEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "cantonComment": "AEW Versorgungsgebiet"
+          }
+        ]
+      },
+      "id": "regional-fees-aew-offentliche-beleuchtung-standard-tarif-abgaben"
+    },
+    {
+      "tariffName": "AEW Öffentliche Beleuchtung Naturstrom",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": " Öffentliche Beleuchtung von Gemeinden im Netzgebiet",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.12,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-aew-offentliche-beleuchtung-naturstrom-abb85e"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "AEW Öffentliche Beleuchtung Naturstrom NN",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": " Öffentliche Beleuchtung von Gemeinden im Netzgebiet",
+      "prices": {
+        "base": {
+          "price": 6,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.099,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-aew-offentliche-beleuchtung-naturstrom-nn-ne7-abb85e"
+    },
+    {
+      "tariffName": "AEW Öffentliche Beleuchtung Naturstrom Messung",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": " Öffentliche Beleuchtung von Gemeinden im Netzgebiet",
+      "prices": {
+        "base": {
+          "price": 4.5,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-aew-offentliche-beleuchtung-naturstrom-messung-abb85e"
+    },
+    {
+      "tariffName": "AEW Öffentliche Beleuchtung Naturstrom Abgaben",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW-Umsatzes für die Netznutzung, Ausnahme Klingnau (0.009 CHF/kWh)",
+      "customerType": " Öffentliche Beleuchtung von Gemeinden im Netzgebiet",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 19,
+            "municipalityName": "Aargau",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ],
+        "cantonalTaxes": [
+          {
+            "cantonName": "AG",
+            "cantonBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "cantonEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "cantonComment": "AEW Versorgungsgebiet"
+          }
+        ]
+      },
+      "id": "regional-fees-aew-offentliche-beleuchtung-naturstrom-abgaben-f7fb9b"
+    },
+    {
+      "tariffName": "AEW Öffentliche Beleuchtung Naturstrom+",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": " Öffentliche Beleuchtung von Gemeinden im Netzgebiet",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.138,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-aew-offentliche-beleuchtung-naturstrom-abb85e-2"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "AEW Öffentliche Beleuchtung Naturstrom+ NN",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": " Öffentliche Beleuchtung von Gemeinden im Netzgebiet",
+      "prices": {
+        "base": {
+          "price": 6,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.099,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-aew-offentliche-beleuchtung-naturstrom-nn-ne7-abb85e-2"
+    },
+    {
+      "tariffName": "AEW Öffentliche Beleuchtung Naturstrom+ Messung",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": " Öffentliche Beleuchtung von Gemeinden im Netzgebiet",
+      "prices": {
+        "base": {
+          "price": 4.5,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-aew-offentliche-beleuchtung-naturstrom-messung-abb85e-2"
+    },
+    {
+      "tariffName": "AEW Öffentliche Beleuchtung Naturstrom+ Abgaben",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW-Umsatzes für die Netznutzung, Ausnahme Klingnau (0.009 CHF/kWh)",
+      "customerType": " Öffentliche Beleuchtung von Gemeinden im Netzgebiet",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 19,
+            "municipalityName": "Aargau",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ],
+        "cantonalTaxes": [
+          {
+            "cantonName": "AG",
+            "cantonBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "cantonEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "cantonComment": "AEW Versorgungsgebiet"
+          }
+        ]
+      },
+      "id": "regional-fees-aew-offentliche-beleuchtung-naturstrom-abgaben-f7fb9b-2"
+    },
+    {
+      "tariffName": "AEW Energie Standard",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": " Gewerbe- und Geschäftskunden mit  einem Jahresverbrauch ab 100 MWh und einem Anschluss am Netz der AEW",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1045,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-aew-energie-standard"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "AEW Netz n7 Profil A NN",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": " Gewerbe- und Geschäftskunden mit  einem Jahresverbrauch ab 100 MWh und einem Anschluss am Netz der AEW",
+      "prices": {
+        "base": {
+          "price": 75,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 2.5,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 18,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-aew-netz-n7-profil-a-nn-ne7"
+    },
+    {
+      "tariffName": "AEW Netz n7 Profil A Messung - Direkte Messung",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": " Gewerbe- und Geschäftskunden mit  einem Jahresverbrauch ab 100 MWh und einem Anschluss am Netz der AEW",
+      "prices": {
+        "base": {
+          "price": 4.5,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-aew-netz-n7-profil-a-messung-direkte-messung"
+    },
+    {
+      "tariffName": "AEW Netz n7 Profil A Messung - Wandlermessung",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": " Gewerbe- und Geschäftskunden mit  einem Jahresverbrauch ab 100 MWh und einem Anschluss am Netz der AEW",
+      "prices": {
+        "base": {
+          "price": 30,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-aew-netz-n7-profil-a-messung-wandlermessung"
+    },
+    {
+      "tariffName": "AEW Netz n7 Profil A Abgaben",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW-Umsatzes für die Netznutzung, Ausnahme Klingnau (0.009 CHF/kWh)",
+      "customerType": " Gewerbe- und Geschäftskunden mit  einem Jahresverbrauch ab 100 MWh und einem Anschluss am Netz der AEW",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 19,
+            "municipalityName": "Aargau",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ],
+        "cantonalTaxes": [
+          {
+            "cantonName": "AG",
+            "cantonBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "cantonEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "cantonComment": "AEW Versorgungsgebiet"
+          }
+        ]
+      },
+      "id": "regional-fees-aew-netz-n7-profil-a-abgaben"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "AEW Netz n7 Profil B NN",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": " Gewerbe- und Geschäftskunden mit  einem Jahresverbrauch ab 100 MWh und einem Anschluss am Netz der AEW",
+      "prices": {
+        "base": {
+          "price": 75,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.057,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 10.3,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 18,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-aew-netz-n7-profil-b-nn-ne7"
+    },
+    {
+      "tariffName": "AEW Netz n7 Profil B Messung - Direkte Messung",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": " Gewerbe- und Geschäftskunden mit  einem Jahresverbrauch ab 100 MWh und einem Anschluss am Netz der AEW",
+      "prices": {
+        "base": {
+          "price": 4.5,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-aew-netz-n7-profil-b-messung-direkte-messung"
+    },
+    {
+      "tariffName": "AEW Netz n7 Profil B Messung - Wandlermessung",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": " Gewerbe- und Geschäftskunden mit  einem Jahresverbrauch ab 100 MWh und einem Anschluss am Netz der AEW",
+      "prices": {
+        "base": {
+          "price": 30,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-aew-netz-n7-profil-b-messung-wandlermessung"
+    },
+    {
+      "tariffName": "AEW Netz n7 Profil B Abgaben",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "Konzessionsabgabe an die Standortgemeinde, in der Regel 6.0 % des AEW-Umsatzes für die Netznutzung, Ausnahme Klingnau (0.009 CHF/kWh)",
+      "customerType": " Gewerbe- und Geschäftskunden mit  einem Jahresverbrauch ab 100 MWh und einem Anschluss am Netz der AEW",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 19,
+            "municipalityName": "Aargau",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ],
+        "cantonalTaxes": [
+          {
+            "cantonName": "AG",
+            "cantonBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "cantonEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "cantonComment": "AEW Versorgungsgebiet"
+          }
+        ]
+      },
+      "id": "regional-fees-aew-netz-n7-profil-b-abgaben"
+    },
+    {
+      "tariffName": "AEW Rückliefervergütung (Wahltarif Abnahme mit HKN)",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "Wahltarif (Abnahme mit HKN)",
+      "customerType": "Rückvergütung für die Einspeisung in das Verteilnetz der AEW aus Anlagen mit einer Leistung von höchstens  3 MW oder höchstens 5000 MWh/a. gem. Gesetz",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.082,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-aew-ruckliefervergutung-wahltarif-abnahme-mit-hkn"
+    },
+    {
+      "tariffName": "AEW Rückliefervergütung (Wahltarif Abnahme ohne HKN)",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "Quartalsweise angepasster Referenzmarktpreis oder mind. Minimalvergütung (für Anlagen bis und mit 30 kW, zum Beispiel 6.0 Rp./kWh, gem. EnV. Art. 12) ",
+      "customerType": "Rückvergütung für die Einspeisung in das Verteilnetz der AEW aus Anlagen mit einer Leistung von höchstens  3 MW oder höchstens 5000 MWh/a. gem. Gesetz",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.06,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-aew-ruckliefervergutung-wahltarif-abnahme-ohne-hkn"
+    },
+    {
+      "tariffName": "AEW Classic Tarif Messung - Wandlermessung",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Privat- und Gewerbekunden bis 50'000 kWh/a.",
+      "prices": {
+        "base": {
+          "price": 30,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-aew-classic-tarif-messung-wandlermessung"
+    },
+    {
+      "tariffName": "AEW Classic Naturstrom Tarif Messung - Wandlermessung",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Privat- und Gewerbekunden bis 50'000 kWh/a.",
+      "prices": {
+        "base": {
+          "price": 30,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-aew-classic-naturstrom-tarif-messung-wandlermessung-2e8d8e"
+    },
+    {
+      "tariffName": "AEW Classic Naturstrom+ Tarif Messung - Wandlermessung",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Privat- und Gewerbekunden bis 50'000 kWh/a.",
+      "prices": {
+        "base": {
+          "price": 30,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-aew-classic-naturstrom-tarif-messung-wandlermessung-2e8d8e-2"
+    },
+    {
+      "tariffName": "AEW Comfort Standard-Tarif Messung - Wandlermessung",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": " Privat- oder Gewerbekunde bis 50 000 kWh/a.  und verfügen über ein von der AEW ansteuerbares Gerät mit einem hohen Strombedarf ",
+      "prices": {
+        "base": {
+          "price": 30,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-aew-comfort-standard-tarif-messung-wandlermessung"
+    },
+    {
+      "tariffName": "AEW Comfort Naturstrom Tarif Messung - Wandlermessung",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": " Privat- oder Gewerbekunde bis 50 000 kWh/a.  und verfügen über ein von der AEW ansteuerbares Gerät mit einem hohen Strombedarf ",
+      "prices": {
+        "base": {
+          "price": 30,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-aew-comfort-naturstrom-tarif-messung-wandlermessung-d980c2"
+    },
+    {
+      "tariffName": "AEW Comfort Naturstrom+ Tarif Messung - Wandlermessung",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": " Privat- oder Gewerbekunde bis 50 000 kWh/a.  und verfügen über ein von der AEW ansteuerbares Gerät mit einem hohen Strombedarf ",
+      "prices": {
+        "base": {
+          "price": 30,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-aew-comfort-naturstrom-tarif-messung-wandlermessung-d980c2-2"
+    },
+    {
+      "tariffName": "AEW Project Tarif - Wandlermessung",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Privat- und Gewerbekunden mit einer temporären Stromversorgung im Niederspannungsnetz",
+      "prices": {
+        "base": {
+          "price": 30,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-aew-project-tarif-wandlermessung"
+    }
+  ],
+  "products": []
+}

@@ -1,0 +1,398 @@
+{
+  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE conformance does not block anything.",
+  "utility": "Gemeindewerke Dietlikon",
+  "slug": "gemeindewerke-dietlikon",
+  "summary": {
+    "errors": 28,
+    "warnings": 2,
+    "accepted": 0,
+    "incompleteDays": 0
+  },
+  "vseDefinitions": {
+    "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
+    "1.0.1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.1.yaml"
+  },
+  "sources": {
+    "tariffs": [
+      {
+        "name": "tariffs-2026-2027",
+        "url": "https://www.youtility.ch/stromtarife/Dietlikon.json",
+        "sha256": "4158725eed95c59f475a7892ddfab58d2f5f525418534aa343f3b9cf86124b60",
+        "vse": {
+          "1.0.0": {
+            "valid": false,
+            "errors": 27,
+            "summary": [
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'customerVoltageLevel'",
+                "count": 12
+              },
+              {
+                "path": "tariffs/*/prices/energy/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 11
+              },
+              {
+                "path": "tariffs/*/prices/power/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 2
+              },
+              {
+                "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 2
+              }
+            ]
+          },
+          "1.0.1": {
+            "valid": true,
+            "errors": 0,
+            "summary": []
+          }
+        }
+      }
+    ],
+    "days": []
+  },
+  "tariffs": [
+    {
+      "year": 2026,
+      "published": true,
+      "online": true,
+      "repairs": [
+        {
+          "code": "minute_gap_closed",
+          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
+          "count": 43
+        }
+      ],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "grid-basic-ne7",
+          "tariffName": "Basic",
+          "tariffType": "grid",
+          "customerType": "< 50 MWh/Jahr",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[implausible_energy_price] 7.22 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 7.22 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 5.48 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 5.48 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 5.48 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 5.48 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 5.48 CHF/kWh: was it entered in Rappen?",
+            "[energy_time_overlap] several prices for parts of 12 month/weekday pairs, e.g. Jan/Sa"
+          ]
+        },
+        {
+          "id": "grid-professional-ns-ne7",
+          "tariffName": "Professional NS",
+          "tariffType": "grid",
+          "customerType": "> 50 MWh/Jahr auf Niederspannung",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[implausible_energy_price] 5.42 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 5.42 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 4.9 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 4.9 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 4.9 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 4.9 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 4.9 CHF/kWh: was it entered in Rappen?"
+          ]
+        },
+        {
+          "id": "grid-professional-ms-ne5",
+          "tariffName": "Professional MS",
+          "tariffType": "grid",
+          "customerType": "Anschluss auf Mittelspannung",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "[implausible_energy_price] 4.98 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 4.98 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 4.12 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 4.12 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 4.12 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 4.12 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 4.12 CHF/kWh: was it entered in Rappen?"
+          ]
+        },
+        {
+          "id": "electricity-basic-2026",
+          "tariffName": "Basic (2026)",
+          "tariffType": "electricity",
+          "customerType": "< 50 MWh/Jahr",
+          "problems": [
+            "[implausible_energy_price] 13.51 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 13.51 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 12.09 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 12.09 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 12.09 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 12.09 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 12.09 CHF/kWh: was it entered in Rappen?"
+          ]
+        },
+        {
+          "id": "electricity-basic-50-2026",
+          "tariffName": "Basic 50+ (2026)",
+          "tariffType": "electricity",
+          "customerType": "> 50 MWh/Jahr auf Niederspannung",
+          "problems": [
+            "[implausible_energy_price] 12.89 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 12.89 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 11.2 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 11.2 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 11.2 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 11.2 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 11.2 CHF/kWh: was it entered in Rappen?"
+          ]
+        },
+        {
+          "id": "electricity-professional-100-2026",
+          "tariffName": "Professional 100+ (2026)",
+          "tariffType": "electricity",
+          "customerType": "> 100 MWh/Jahr auf Niederspannung",
+          "problems": [
+            "[implausible_energy_price] 12.52 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 12.52 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 10.87 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 10.87 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 10.87 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 10.87 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 10.87 CHF/kWh: was it entered in Rappen?"
+          ]
+        },
+        {
+          "id": "electricity-professional-pro-2026",
+          "tariffName": "Professional pro (2026)",
+          "tariffType": "electricity",
+          "customerType": "Anschluss auf Mittelspannung",
+          "problems": [
+            "[implausible_energy_price] 12.34 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 12.34 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 10.41 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 10.41 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 10.41 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 10.41 CHF/kWh: was it entered in Rappen?",
+            "[implausible_energy_price] 10.41 CHF/kWh: was it entered in Rappen?"
+          ]
+        }
+      ],
+      "vse": {
+        "1.0.0": {
+          "valid": false,
+          "errors": 4,
+          "summary": [
+            {
+              "path": "tariffs/*",
+              "message": "must have required property 'customerVoltageLevel'",
+              "count": 4
+            }
+          ]
+        },
+        "1.0.1": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
+        }
+      }
+    },
+    {
+      "year": 2027,
+      "published": false,
+      "online": false,
+      "repairs": [
+        {
+          "code": "minute_gap_closed",
+          "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
+          "count": 43
+        }
+      ],
+      "issues": [
+        {
+          "severity": "error",
+          "code": "implausible_energy_price",
+          "tariff": "electricity-basic",
+          "message": "12.83 CHF/kWh: was it entered in Rappen?"
+        },
+        {
+          "severity": "error",
+          "code": "implausible_energy_price",
+          "tariff": "electricity-basic",
+          "message": "12.83 CHF/kWh: was it entered in Rappen?"
+        },
+        {
+          "severity": "error",
+          "code": "implausible_energy_price",
+          "tariff": "electricity-basic",
+          "message": "11.49 CHF/kWh: was it entered in Rappen?"
+        },
+        {
+          "severity": "error",
+          "code": "implausible_energy_price",
+          "tariff": "electricity-basic",
+          "message": "11.49 CHF/kWh: was it entered in Rappen?"
+        },
+        {
+          "severity": "error",
+          "code": "implausible_energy_price",
+          "tariff": "electricity-basic",
+          "message": "11.49 CHF/kWh: was it entered in Rappen?"
+        },
+        {
+          "severity": "error",
+          "code": "implausible_energy_price",
+          "tariff": "electricity-basic",
+          "message": "11.49 CHF/kWh: was it entered in Rappen?"
+        },
+        {
+          "severity": "error",
+          "code": "implausible_energy_price",
+          "tariff": "electricity-basic",
+          "message": "11.49 CHF/kWh: was it entered in Rappen?"
+        },
+        {
+          "severity": "error",
+          "code": "implausible_energy_price",
+          "tariff": "electricity-basic-50",
+          "message": "12.25 CHF/kWh: was it entered in Rappen?"
+        },
+        {
+          "severity": "error",
+          "code": "implausible_energy_price",
+          "tariff": "electricity-basic-50",
+          "message": "12.25 CHF/kWh: was it entered in Rappen?"
+        },
+        {
+          "severity": "error",
+          "code": "implausible_energy_price",
+          "tariff": "electricity-basic-50",
+          "message": "10.64 CHF/kWh: was it entered in Rappen?"
+        },
+        {
+          "severity": "error",
+          "code": "implausible_energy_price",
+          "tariff": "electricity-basic-50",
+          "message": "10.64 CHF/kWh: was it entered in Rappen?"
+        },
+        {
+          "severity": "error",
+          "code": "implausible_energy_price",
+          "tariff": "electricity-basic-50",
+          "message": "10.64 CHF/kWh: was it entered in Rappen?"
+        },
+        {
+          "severity": "error",
+          "code": "implausible_energy_price",
+          "tariff": "electricity-basic-50",
+          "message": "10.64 CHF/kWh: was it entered in Rappen?"
+        },
+        {
+          "severity": "error",
+          "code": "implausible_energy_price",
+          "tariff": "electricity-basic-50",
+          "message": "10.64 CHF/kWh: was it entered in Rappen?"
+        },
+        {
+          "severity": "error",
+          "code": "implausible_energy_price",
+          "tariff": "electricity-professional-100",
+          "message": "11.89 CHF/kWh: was it entered in Rappen?"
+        },
+        {
+          "severity": "error",
+          "code": "implausible_energy_price",
+          "tariff": "electricity-professional-100",
+          "message": "11.89 CHF/kWh: was it entered in Rappen?"
+        },
+        {
+          "severity": "error",
+          "code": "implausible_energy_price",
+          "tariff": "electricity-professional-100",
+          "message": "10.33 CHF/kWh: was it entered in Rappen?"
+        },
+        {
+          "severity": "error",
+          "code": "implausible_energy_price",
+          "tariff": "electricity-professional-100",
+          "message": "10.33 CHF/kWh: was it entered in Rappen?"
+        },
+        {
+          "severity": "error",
+          "code": "implausible_energy_price",
+          "tariff": "electricity-professional-100",
+          "message": "10.33 CHF/kWh: was it entered in Rappen?"
+        },
+        {
+          "severity": "error",
+          "code": "implausible_energy_price",
+          "tariff": "electricity-professional-100",
+          "message": "10.33 CHF/kWh: was it entered in Rappen?"
+        },
+        {
+          "severity": "error",
+          "code": "implausible_energy_price",
+          "tariff": "electricity-professional-100",
+          "message": "10.33 CHF/kWh: was it entered in Rappen?"
+        },
+        {
+          "severity": "error",
+          "code": "implausible_energy_price",
+          "tariff": "electricity-professional-pro",
+          "message": "11.72 CHF/kWh: was it entered in Rappen?"
+        },
+        {
+          "severity": "error",
+          "code": "implausible_energy_price",
+          "tariff": "electricity-professional-pro",
+          "message": "11.72 CHF/kWh: was it entered in Rappen?"
+        },
+        {
+          "severity": "error",
+          "code": "implausible_energy_price",
+          "tariff": "electricity-professional-pro",
+          "message": "9.89 CHF/kWh: was it entered in Rappen?"
+        },
+        {
+          "severity": "error",
+          "code": "implausible_energy_price",
+          "tariff": "electricity-professional-pro",
+          "message": "9.89 CHF/kWh: was it entered in Rappen?"
+        },
+        {
+          "severity": "error",
+          "code": "implausible_energy_price",
+          "tariff": "electricity-professional-pro",
+          "message": "9.89 CHF/kWh: was it entered in Rappen?"
+        },
+        {
+          "severity": "error",
+          "code": "implausible_energy_price",
+          "tariff": "electricity-professional-pro",
+          "message": "9.89 CHF/kWh: was it entered in Rappen?"
+        },
+        {
+          "severity": "error",
+          "code": "implausible_energy_price",
+          "tariff": "electricity-professional-pro",
+          "message": "9.89 CHF/kWh: was it entered in Rappen?"
+        },
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": []
+    }
+  ],
+  "days": [],
+  "products": []
+}

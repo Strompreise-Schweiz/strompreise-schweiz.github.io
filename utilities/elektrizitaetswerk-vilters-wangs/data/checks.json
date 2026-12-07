@@ -1,0 +1,196 @@
+{
+  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE conformance does not block anything.",
+  "utility": "Elektrizitätswerk Vilters-Wangs",
+  "slug": "elektrizitaetswerk-vilters-wangs",
+  "summary": {
+    "errors": 0,
+    "warnings": 2,
+    "accepted": 0,
+    "incompleteDays": 0
+  },
+  "vseDefinitions": {
+    "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
+    "1.0.1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.1.yaml"
+  },
+  "sources": {
+    "tariffs": [
+      {
+        "name": "tariffs-2026",
+        "url": "https://www.vilters-wangs.ch/_doc/6265051",
+        "sha256": "f4d4fc366b1ee6285d55ab019b19b11808525fbb5dff702f8a6b00af293c7ce9",
+        "vse": {
+          "1.0.0": {
+            "valid": false,
+            "errors": 31,
+            "summary": [
+              {
+                "path": "tariffs/*/prices/energy/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 20
+              },
+              {
+                "path": "tariffs/*/prices/power/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 3
+              },
+              {
+                "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 3
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityEnergy/*",
+                "message": "must have required property 'weekdays'",
+                "count": 2
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+                "message": "must be >= 10000",
+                "count": 2
+              },
+              {
+                "path": "tariffs/*/prices/energy/*",
+                "message": "must have required property 'weekdays'",
+                "count": 1
+              }
+            ]
+          },
+          "1.0.1": {
+            "valid": true,
+            "errors": 0,
+            "summary": []
+          }
+        }
+      }
+    ],
+    "days": []
+  },
+  "tariffs": [
+    {
+      "year": 2026,
+      "published": true,
+      "online": true,
+      "repairs": [],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-haushalt-basis-n-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "grid-haushalt-flex-n-ne7",
+          "tariffName": "Haushalt Flex N",
+          "tariffType": "grid",
+          "customerType": "Haushalt Flex",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        },
+        {
+          "id": "electricity-haushalt-flex-flex-mit-flexbonus-e-ne7",
+          "tariffName": "Haushalt Flex, Flex mit Flexbonus E",
+          "tariffType": "electricity",
+          "customerType": "Haushalt Flex, Flex mit Flexbonus",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        },
+        {
+          "id": "grid-haushalt-flex-mit-flexbonus-n-ne7",
+          "tariffName": "Haushalt Flex mit Flexbonus N",
+          "tariffType": "grid",
+          "customerType": "Haushalt Flex mit Flexbonus",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        },
+        {
+          "id": "grid-gewerbe-ne7-n-ne7",
+          "tariffName": "Gewerbe NE7 N",
+          "tariffType": "grid",
+          "customerType": "Gewebe NE7",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        },
+        {
+          "id": "grid-industrie-ne7-n-ne7",
+          "tariffName": "Industrie NE7 N",
+          "tariffType": "grid",
+          "customerType": "Industrie NE7",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        },
+        {
+          "id": "electricity-gewerbe-industrie-ne7-e-ne7",
+          "tariffName": "Gewerbe, Industrie NE7 E",
+          "tariffType": "electricity",
+          "customerType": "Gewerbe NE7, Industrie NE7",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        },
+        {
+          "id": "grid-industrie-ne5-n-ne5",
+          "tariffName": "Industrie NE5 N",
+          "tariffType": "grid",
+          "customerType": "Industrie NE5",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        },
+        {
+          "id": "electricity-industrie-ne5-e-ne5",
+          "tariffName": "Industrie NE5 E",
+          "tariffType": "electricity",
+          "customerType": "Industrnie NE 5",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "[energy_time_gap] no price for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        }
+      ],
+      "vse": {
+        "1.0.0": {
+          "valid": false,
+          "errors": 3,
+          "summary": [
+            {
+              "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+              "message": "must be >= 10000",
+              "count": 2
+            },
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 1
+            }
+          ]
+        },
+        "1.0.1": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
+        }
+      }
+    }
+  ],
+  "days": [],
+  "products": []
+}

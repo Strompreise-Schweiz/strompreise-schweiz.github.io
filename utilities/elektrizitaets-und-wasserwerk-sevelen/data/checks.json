@@ -1,0 +1,550 @@
+{
+  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE conformance does not block anything.",
+  "utility": "Elektrizitäts- und Wasserwerk Sevelen",
+  "slug": "elektrizitaets-und-wasserwerk-sevelen",
+  "summary": {
+    "errors": 0,
+    "warnings": 26,
+    "accepted": 0,
+    "incompleteDays": 0
+  },
+  "vseDefinitions": {
+    "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
+    "1.0.1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.1.yaml"
+  },
+  "sources": {
+    "tariffs": [
+      {
+        "name": "tariffs-2026-2027",
+        "url": "https://ew-sevelen.ch/fileadmin/documents/Strom/2026/Tarife_Elektrizit%C3%A4ts-_und_Wasserwerk_Sevelen_2026-2027.json",
+        "sha256": "7b52953d0a10d47c617ada50c313dbda455ed35ee7775e7d3c800c92b55dd81e",
+        "vse": {
+          "1.0.0": {
+            "valid": false,
+            "errors": 177,
+            "summary": [
+              {
+                "path": "tariffs/*/endDate",
+                "message": "must match format \"date\"",
+                "count": 42
+              },
+              {
+                "path": "tariffs/*/startDate",
+                "message": "must match format \"date\"",
+                "count": 42
+              },
+              {
+                "path": "tariffs/*/prices/energy/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 36
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityEnergy/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 18
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+                "message": "must be >= 10000",
+                "count": 18
+              },
+              {
+                "path": "tariffs/*/prices/power/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 10
+              },
+              {
+                "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 10
+              },
+              {
+                "path": "dsoNumber",
+                "message": "must be integer",
+                "count": 1
+              }
+            ]
+          },
+          "1.0.1": {
+            "valid": false,
+            "errors": 85,
+            "summary": [
+              {
+                "path": "tariffs/*/endDate",
+                "message": "must match format \"date\"",
+                "count": 42
+              },
+              {
+                "path": "tariffs/*/startDate",
+                "message": "must match format \"date\"",
+                "count": 42
+              },
+              {
+                "path": "dsoNumber",
+                "message": "must be integer",
+                "count": 1
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "days": []
+  },
+  "tariffs": [
+    {
+      "year": 2026,
+      "published": true,
+      "online": true,
+      "repairs": [
+        {
+          "code": "datetime_to_date",
+          "detail": "removed the time 00:00:00 from a date",
+          "count": 84
+        },
+        {
+          "code": "dso_number_to_integer",
+          "detail": "converted \"10033012345\" to an integer",
+          "count": 1
+        }
+      ],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-netz-easy-steuerbar-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-netz-easy-light-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-netz-baustrom-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-netz-easy-power-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-netz-professional-classic-ns-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-netz-professional-classic-ms-ne5",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-netz-strassenbeleuchtung-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messtarif-direkt-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messtarif-wandler-ns-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messtarif-wandler-ms-ne5",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-netz-easy-power-steuerbar-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-netz-professional-classic-ns-steuerbar-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "electricity-energie-easy-steuerbar-ne7",
+          "tariffName": "Energie easy steuerbar",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        },
+        {
+          "id": "electricity-energie-easy-light-ne7",
+          "tariffName": "Energie easy light",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        },
+        {
+          "id": "electricity-energie-baustrom-ne7",
+          "tariffName": "Energie Baustrom",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        },
+        {
+          "id": "electricity-energie-easy-power-ne7",
+          "tariffName": "Energie easy power",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        },
+        {
+          "id": "electricity-energie-professional-classic-ns-ne7",
+          "tariffName": "Energie professional classic NS",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        },
+        {
+          "id": "electricity-energie-professional-classic-ms-ne5",
+          "tariffName": "Energie professional classic MS",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        },
+        {
+          "id": "electricity-energie-strassenbeleuchtung-ne7",
+          "tariffName": "Energie Strassenbeleuchtung",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        },
+        {
+          "id": "electricity-energie-easy-power-steuerbar-ne7",
+          "tariffName": "Energie easy power - steuerbar",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        },
+        {
+          "id": "electricity-energie-professional-classic-ns-steuerbar-ne7",
+          "tariffName": "Energie professional classic NS - steuerbar",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        }
+      ],
+      "vse": {
+        "1.0.0": {
+          "valid": false,
+          "errors": 37,
+          "summary": [
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 9
+            },
+            {
+              "path": "tariffs/*/prices/municipalityTaxes/*/municipalityEnergy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 9
+            },
+            {
+              "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+              "message": "must be >= 10000",
+              "count": 9
+            },
+            {
+              "path": "tariffs/*/prices/power/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 5
+            },
+            {
+              "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 5
+            }
+          ]
+        },
+        "1.0.1": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
+        }
+      }
+    },
+    {
+      "year": 2027,
+      "published": true,
+      "online": true,
+      "repairs": [
+        {
+          "code": "datetime_to_date",
+          "detail": "removed the time 00:00:00 from a date",
+          "count": 84
+        },
+        {
+          "code": "dso_number_to_integer",
+          "detail": "converted \"10033012345\" to an integer",
+          "count": 1
+        }
+      ],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-netz-easy-steuerbar-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-netz-easy-light-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-netz-baustrom-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-netz-easy-power-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-netz-professional-classic-ns-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-netz-professional-classic-ms-ne5",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-netz-strassenbeleuchtung-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messtarif-direkt-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messtarif-wandler-ns-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messtarif-wandler-ms-ne5",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-netz-easy-power-steuerbar-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-netz-professional-classic-ns-steuerbar-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "electricity-energie-easy-steuerbar-ne7",
+          "tariffName": "Energie easy steuerbar",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        },
+        {
+          "id": "electricity-energie-easy-light-ne7",
+          "tariffName": "Energie easy light",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        },
+        {
+          "id": "electricity-energie-baustrom-ne7",
+          "tariffName": "Energie Baustrom",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        },
+        {
+          "id": "electricity-energie-easy-power-ne7",
+          "tariffName": "Energie easy power",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        },
+        {
+          "id": "electricity-energie-professional-classic-ns-ne7",
+          "tariffName": "Energie professional classic NS",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        },
+        {
+          "id": "electricity-energie-professional-classic-ms-ne5",
+          "tariffName": "Energie professional classic MS",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        },
+        {
+          "id": "electricity-energie-strassenbeleuchtung-ne7",
+          "tariffName": "Energie Strassenbeleuchtung",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        },
+        {
+          "id": "electricity-energie-easy-power-steuerbar-ne7",
+          "tariffName": "Energie easy power - steuerbar",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        },
+        {
+          "id": "electricity-energie-professional-classic-ns-steuerbar-ne7",
+          "tariffName": "Energie professional classic NS - steuerbar",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        }
+      ],
+      "vse": {
+        "1.0.0": {
+          "valid": false,
+          "errors": 37,
+          "summary": [
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 9
+            },
+            {
+              "path": "tariffs/*/prices/municipalityTaxes/*/municipalityEnergy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 9
+            },
+            {
+              "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+              "message": "must be >= 10000",
+              "count": 9
+            },
+            {
+              "path": "tariffs/*/prices/power/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 5
+            },
+            {
+              "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 5
+            }
+          ]
+        },
+        "1.0.1": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
+        }
+      }
+    }
+  ],
+  "days": [],
+  "products": []
+}

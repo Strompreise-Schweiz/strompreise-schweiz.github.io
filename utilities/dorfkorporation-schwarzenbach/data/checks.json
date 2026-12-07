@@ -1,0 +1,376 @@
+{
+  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE conformance does not block anything.",
+  "utility": "Dorfkorporation Schwarzenbach",
+  "slug": "dorfkorporation-schwarzenbach",
+  "summary": {
+    "errors": 0,
+    "warnings": 12,
+    "accepted": 0,
+    "incompleteDays": 0
+  },
+  "vseDefinitions": {
+    "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
+    "1.0.1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.1.yaml"
+  },
+  "sources": {
+    "tariffs": [
+      {
+        "name": "tariffs-2026-2027",
+        "url": "https://dk-schwarzenbach.ch/elcom/Tarife_Dorfkorperation_Schwarzenbach.json",
+        "sha256": "ab0241aa94aea674a566fab36980979dc211898b15d11531ab95f170c923dec0",
+        "vse": {
+          "1.0.0": {
+            "valid": false,
+            "errors": 103,
+            "summary": [
+              {
+                "path": "tariffs/*/endDate",
+                "message": "must match format \"date\"",
+                "count": 28
+              },
+              {
+                "path": "tariffs/*/startDate",
+                "message": "must match format \"date\"",
+                "count": 28
+              },
+              {
+                "path": "tariffs/*/prices/energy/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 20
+              },
+              {
+                "path": "tariffs/*/customerVoltageLevel",
+                "message": "must be >= 2",
+                "count": 10
+              },
+              {
+                "path": "tariffs/*/prices/power/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 10
+              },
+              {
+                "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 6
+              },
+              {
+                "path": "dsoNumber",
+                "message": "must be integer",
+                "count": 1
+              }
+            ]
+          },
+          "1.0.1": {
+            "valid": false,
+            "errors": 67,
+            "summary": [
+              {
+                "path": "tariffs/*/endDate",
+                "message": "must match format \"date\"",
+                "count": 28
+              },
+              {
+                "path": "tariffs/*/startDate",
+                "message": "must match format \"date\"",
+                "count": 28
+              },
+              {
+                "path": "tariffs/*/customerVoltageLevel",
+                "message": "must be >= 2",
+                "count": 10
+              },
+              {
+                "path": "dsoNumber",
+                "message": "must be integer",
+                "count": 1
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "days": []
+  },
+  "tariffs": [
+    {
+      "year": 2026,
+      "published": true,
+      "online": true,
+      "repairs": [
+        {
+          "code": "datetime_to_date",
+          "detail": "removed the time 00:00:00 from a date",
+          "count": 56
+        },
+        {
+          "code": "overnight_window_split",
+          "detail": "split a window across midnight in two, because VSE 1.0.1 requires from < to",
+          "count": 16
+        },
+        {
+          "code": "dso_number_to_integer",
+          "detail": "converted \"10381012345\" to an integer",
+          "count": 1
+        }
+      ],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-e-ladestationen-n-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messung-niederspannung-direkt-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messung-niederspannung-wandler-h1-g1-und-es-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messung-mittelspannung-wandler-ne5",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messung-niederspannung-wandler-g2-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "electricity-haushalt-e-ne0",
+          "tariffName": "Haushalt (E)",
+          "tariffType": "electricity",
+          "customerType": "---",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-gewerbe-und-leistungstarif-e-ne0",
+          "tariffName": "Gewerbe- und Leistungstarif (E)",
+          "tariffType": "electricity",
+          "customerType": "---",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-industrietarif-niederspannung-e-ne0",
+          "tariffName": "Industrietarif Niederspannung (E)",
+          "tariffType": "electricity",
+          "customerType": "---",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-industrietarif-mittelspannung-e-ne0",
+          "tariffName": "Industrietarif Mittelspannung (E)",
+          "tariffType": "electricity",
+          "customerType": "---",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-e-ladestationen-e-ne0",
+          "tariffName": "E-Ladestationen (E)",
+          "tariffType": "electricity",
+          "customerType": "---",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        }
+      ],
+      "vse": {
+        "1.0.0": {
+          "valid": false,
+          "errors": 13,
+          "summary": [
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 5
+            },
+            {
+              "path": "tariffs/*/prices/power/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 5
+            },
+            {
+              "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 3
+            }
+          ]
+        },
+        "1.0.1": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
+        }
+      }
+    },
+    {
+      "year": 2027,
+      "published": true,
+      "online": true,
+      "repairs": [
+        {
+          "code": "datetime_to_date",
+          "detail": "removed the time 00:00:00 from a date",
+          "count": 56
+        },
+        {
+          "code": "overnight_window_split",
+          "detail": "split a window across midnight in two, because VSE 1.0.1 requires from < to",
+          "count": 16
+        },
+        {
+          "code": "dso_number_to_integer",
+          "detail": "converted \"10381012345\" to an integer",
+          "count": 1
+        }
+      ],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-e-ladestationen-n-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messung-niederspannung-direkt-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messung-niederspannung-wandler-h1-g1-und-es-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messung-mittelspannung-wandler-ne5",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messung-niederspannung-wandler-g2-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "electricity-haushalt-e-ne0",
+          "tariffName": "Haushalt (E)",
+          "tariffType": "electricity",
+          "customerType": "---",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-gewerbe-und-leistungstarif-e-ne0",
+          "tariffName": "Gewerbe- und Leistungstarif (E)",
+          "tariffType": "electricity",
+          "customerType": "---",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-industrietarif-niederspannung-e-ne0",
+          "tariffName": "Industrietarif Niederspannung (E)",
+          "tariffType": "electricity",
+          "customerType": "---",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-industrietarif-mittelspannung-e-ne0",
+          "tariffName": "Industrietarif Mittelspannung (E)",
+          "tariffType": "electricity",
+          "customerType": "---",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-e-ladestationen-e-ne0",
+          "tariffName": "E-Ladestationen (E)",
+          "tariffType": "electricity",
+          "customerType": "---",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        }
+      ],
+      "vse": {
+        "1.0.0": {
+          "valid": false,
+          "errors": 13,
+          "summary": [
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 5
+            },
+            {
+              "path": "tariffs/*/prices/power/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 5
+            },
+            {
+              "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 3
+            }
+          ]
+        },
+        "1.0.1": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
+        }
+      }
+    }
+  ],
+  "days": [],
+  "products": []
+}

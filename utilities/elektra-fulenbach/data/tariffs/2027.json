@@ -1,0 +1,350 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/tariff-document/v1.schema.json",
+  "dsoName": "Elektra Fulenbach EFU",
+  "dsoNumber": 10955012345,
+  "_meta": {
+    "schemaVersion": "4.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "7.1.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "year": 2027,
+    "pricesExcludeVat": true,
+    "source": [
+      {
+        "name": "tariffs-2027",
+        "url": "https://www.elektrafulenbach.ch/s/Elektra_Fulenbach_EFU_Tarife_2027-sls2.json",
+        "sha256": "3bc374e4fceb8f5a42ebbab9eef0bc18e1a9e5dcdc9fb05a81c3dfa320350dc5"
+      }
+    ],
+    "repairs": [
+      {
+        "code": "dso_moved_to_top_level",
+        "detail": "moved dsoName and dsoNumber from the tariffs to the top level",
+        "count": 1
+      },
+      {
+        "code": "date_to_iso",
+        "detail": "converted dd.mm.yyyy (NNMV annex 10) to ISO 8601",
+        "count": 26
+      },
+      {
+        "code": "number_to_simple_price",
+        "detail": "wrapped plain number in base with its unit",
+        "count": 13
+      },
+      {
+        "code": "nested_prices_flattened",
+        "detail": "flattened nested prices (NNMV annex 10)",
+        "count": 9
+      },
+      {
+        "code": "day_to_weekdays",
+        "detail": "converted day (NNMV annex 10) to weekdays",
+        "count": 10
+      },
+      {
+        "code": "price_unit_added",
+        "detail": "added the missing priceUnit in energy",
+        "count": 10
+      },
+      {
+        "code": "grid_key_to_energy",
+        "detail": "renamed prices.grid to prices.energy (NNMV annex 10)",
+        "count": 3
+      },
+      {
+        "code": "zero_price_removed",
+        "detail": "removed power = 0, which means the tariff has no such price",
+        "count": 1
+      },
+      {
+        "code": "number_to_time_price",
+        "detail": "wrapped plain number in power as an all-day price",
+        "count": 2
+      },
+      {
+        "code": "regional_prices_renamed",
+        "detail": "renamed prices to municipalityEnergy (NNMV annex 10)",
+        "count": 1
+      },
+      {
+        "code": "dso_number_to_integer",
+        "detail": "converted \"10955012345\" to an integer",
+        "count": 1
+      }
+    ],
+    "corrections": []
+  },
+  "tariffs": [
+    {
+      "comment": "Basistarif – Stromlieferung",
+      "customerVoltageLevel": 7,
+      "customerType": "Kunden mit einem Jahresverbrauch bis 50‘000 Kilowattstunden",
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "tariffName": "Einheitstarif Energie",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.19,
+            "months": [],
+            "weekdays": [],
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      },
+      "id": "electricity-einheitstarif-energie-ne7-d56b2c"
+    },
+    {
+      "comment": "Basistarif – Netznutzung inkl. SDL, Stromreserve, Tarifzuschlag solidarisierte Kosten, Förderabgaben für erneuerbare Energien und Abgabe für die ökologischen Sanierungen Wasserkraft. Konzessionsabgabe separat unter regional_fees.",
+      "customerVoltageLevel": 7,
+      "customerType": "Kunden mit einem Jahresverbrauch bis 50‘000 Kilowattstunden",
+      "tariffType": "grid",
+      "tariffForm": "constant",
+      "tariffName": "Basistarif – Netznutzung",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "prices": {
+        "base": {
+          "price": 5,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1065,
+            "months": [],
+            "weekdays": [],
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      },
+      "id": "grid-basistarif-netznutzung-ne7"
+    },
+    {
+      "comment": "Grosskunden 1 – Stromlieferung",
+      "customerVoltageLevel": 7,
+      "customerType": "Kunden mit einem Jahresverbrauch von mehr als 50‘000 Kilowattstunden und einer Benutzungsdauer von weniger als 3000 Stunden pro Jahr",
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "tariffName": "Einheitstarif Energie",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.19,
+            "months": [],
+            "weekdays": [],
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      },
+      "id": "electricity-einheitstarif-energie-ne7-9548db"
+    },
+    {
+      "comment": "Grosskunden 1 – Netznutzung inkl. SDL, Stromreserve, Tarifzuschlag solidarisierte Kosten, Förderabgaben für erneuerbare Energien und Abgabe für die ökologischen Sanierungen Wasserkraft. Konzessionsabgabe separat unter regional_fees.",
+      "customerVoltageLevel": 7,
+      "customerType": "Kunden mit einem Jahresverbrauch von mehr als 50‘000 Kilowattstunden und einer Benutzungsdauer von weniger als 3000 Stunden pro Jahr",
+      "tariffType": "grid",
+      "tariffForm": "constant",
+      "tariffName": "Grosskunden 1 – Netznutzung",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "power": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 7,
+            "priceUnit": "CHF/kW/M"
+          }
+        ],
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0945,
+            "months": [],
+            "weekdays": [],
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      },
+      "id": "grid-grosskunden-1-netznutzung-ne7"
+    },
+    {
+      "comment": "Grosskunden 2 – Stromlieferung",
+      "customerVoltageLevel": 7,
+      "customerType": "Kunden mit einem Jahresverbrauch von mehr als 50‘000 Kilowattstunden und einer Benutzungsdauer von mehr als 3000 Stunden pro Jahr",
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "tariffName": "Einheitstarif Energie",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.19,
+            "months": [],
+            "weekdays": [],
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      },
+      "id": "electricity-einheitstarif-energie-ne7-027c50"
+    },
+    {
+      "comment": "Grosskunden 2 – Netznutzung inkl. SDL, Stromreserve, Tarifzuschlag solidarisierte Kosten, Förderabgaben für erneuerbare Energien und Abgabe für die ökologischen Sanierungen Wasserkraft. Konzessionsabgabe separat unter regional_fees.",
+      "customerVoltageLevel": 7,
+      "customerType": "Kunden mit einem Jahresverbrauch von mehr als 50‘000 Kilowattstunden und einer Benutzungsdauer von mehr als 3000 Stunden pro Jahr",
+      "tariffType": "grid",
+      "tariffForm": "constant",
+      "tariffName": "Grosskunden 2 – Netznutzung",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "power": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 4,
+            "priceUnit": "CHF/kW/M"
+          }
+        ],
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0855,
+            "months": [],
+            "weekdays": [],
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      },
+      "id": "grid-grosskunden-2-netznutzung-ne7"
+    },
+    {
+      "comment": "Konzessionsabgabe an Gemeinde Fulenbach",
+      "customerVoltageLevel": 7,
+      "customerType": "Alle Kunden",
+      "tariffType": "regional_fees",
+      "tariffForm": "constant",
+      "tariffName": "Konzessionsabgabe an Gemeinde Fulenbach",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 2575,
+            "municipalityName": "Fulenbach",
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.01,
+                "months": [],
+                "weekdays": [],
+                "priceUnit": "CHF/kWh"
+              }
+            ]
+          }
+        ]
+      },
+      "id": "regional-fees-konzessionsabgabe-an-gemeinde-fulenbach-ne7"
+    },
+    {
+      "comment": "Messtarif gemäss Tarifblatt der Elektra Fulenbach EFU; Jahrespauschale auf CHF/Messpunkt/Monat umgerechnet.",
+      "customerVoltageLevel": 7,
+      "customerType": "Reiner Strombezüger",
+      "tariffType": "metering",
+      "tariffForm": "constant",
+      "tariffName": "Messtarif",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "prices": {
+        "base": {
+          "price": 10,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-messtarif-ne7-1f1c2e"
+    },
+    {
+      "comment": "Messtarif gemäss Tarifblatt der Elektra Fulenbach EFU; Jahrespauschale auf CHF/Messpunkt/Monat umgerechnet.",
+      "customerVoltageLevel": 7,
+      "customerType": "Fotovoltaik-Betreiber (Prosumer), Kunden im freien Markt, vZEV, LEG",
+      "tariffType": "metering",
+      "tariffForm": "constant",
+      "tariffName": "Messtarif",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "prices": {
+        "base": {
+          "price": 15,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-messtarif-ne7-cc4051"
+    },
+    {
+      "comment": "Messtarif gemäss Tarifblatt der Elektra Fulenbach EFU; Jahrespauschale auf CHF/Messpunkt/Monat umgerechnet.",
+      "customerVoltageLevel": 7,
+      "customerType": "Virtuelle Messstelle",
+      "tariffType": "metering",
+      "tariffForm": "constant",
+      "tariffName": "Messtarif",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "prices": {
+        "base": {
+          "price": 8,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-messtarif-ne7-f43fa5"
+    }
+  ],
+  "products": []
+}

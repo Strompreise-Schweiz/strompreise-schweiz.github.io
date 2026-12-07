@@ -1,0 +1,940 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/tariff-document/v1.schema.json",
+  "dsoName": "Elektra Widen AG (VNB)",
+  "dsoNumber": 10003012345,
+  "_meta": {
+    "schemaVersion": "4.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "7.1.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "year": 2026,
+    "pricesExcludeVat": true,
+    "source": [
+      {
+        "name": "tariffs-2026-2027",
+        "url": "https://www.strompreisvergleich.ch/tarife/data/10003012345/tarife.json",
+        "sha256": "aa9221482ea0cebf3f74755323f9b8864f3c322bc3c1e961a069dbbfb4bfcc50"
+      }
+    ],
+    "repairs": [
+      {
+        "code": "end_of_day_to_2359",
+        "detail": "converted the end of day 00:00 to 23:59 (VSE 1.0.1)",
+        "count": 24
+      },
+      {
+        "code": "dso_number_to_integer",
+        "detail": "converted \"10003012345\" to an integer",
+        "count": 1
+      }
+    ],
+    "corrections": []
+  },
+  "tariffs": [
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Haushalt / Gewerbe (N)",
+      "tariffType": "grid",
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "customerType": "Gross",
+      "prices": {
+        "base": {
+          "price": 7,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "07:00",
+            "to": "13:00",
+            "price": 0.0958,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "07:00",
+            "to": "20:00",
+            "price": 0.0958,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0958,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.0958,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.0958,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "13:00",
+            "to": "23:59",
+            "price": 0.0958,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "20:00",
+            "to": "23:59",
+            "price": 0.0958,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          }
+        ],
+        "power": [],
+        "reactivePower": [],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 4081,
+            "municipalityName": "Widen",
+            "municipalityEnergy": [
+              {
+                "weekdays": [
+                  "Mo",
+                  "Tu",
+                  "We",
+                  "Th",
+                  "Fr",
+                  "Sa",
+                  "Su"
+                ],
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.0065,
+                "priceUnit": "CHF/kWh",
+                "months": []
+              }
+            ],
+            "municipalityComment": "KA (N)"
+          }
+        ],
+        "cantonalTaxes": []
+      },
+      "id": "grid-haushalt-gewerbe-n-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Baustrom (N)",
+      "tariffType": "grid",
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "customerType": "Gross",
+      "prices": {
+        "base": {
+          "price": 100,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1903,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          }
+        ],
+        "power": [],
+        "reactivePower": [],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 4081,
+            "municipalityName": "Widen",
+            "municipalityEnergy": [
+              {
+                "weekdays": [
+                  "Mo",
+                  "Tu",
+                  "We",
+                  "Th",
+                  "Fr",
+                  "Sa",
+                  "Su"
+                ],
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.0065,
+                "priceUnit": "CHF/kWh",
+                "months": []
+              }
+            ],
+            "municipalityComment": "KA (N)"
+          }
+        ],
+        "cantonalTaxes": []
+      },
+      "id": "grid-baustrom-n-ne7"
+    },
+    {
+      "tariffName": "Widen Grüen (E)",
+      "tariffType": "electricity",
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "customerType": "Klein",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "07:00",
+            "to": "13:00",
+            "price": 0.101,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "07:00",
+            "to": "20:00",
+            "price": 0.101,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.101,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.101,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.101,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "13:00",
+            "to": "23:59",
+            "price": 0.101,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "20:00",
+            "to": "23:59",
+            "price": 0.101,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          }
+        ],
+        "power": [],
+        "reactivePower": [],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [],
+        "cantonalTaxes": []
+      },
+      "id": "electricity-widen-gruen-e"
+    },
+    {
+      "tariffName": "Widen Sunne (E)",
+      "tariffType": "electricity",
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "customerType": "Klein",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "07:00",
+            "to": "13:00",
+            "price": 0.107,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "07:00",
+            "to": "20:00",
+            "price": 0.107,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.107,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.107,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.107,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "13:00",
+            "to": "23:59",
+            "price": 0.107,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "20:00",
+            "to": "23:59",
+            "price": 0.107,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          }
+        ],
+        "power": [],
+        "reactivePower": [],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [],
+        "cantonalTaxes": []
+      },
+      "id": "electricity-widen-sunne-e"
+    },
+    {
+      "tariffName": "Widen Atom (E)",
+      "tariffType": "electricity",
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "customerType": "Klein",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "07:00",
+            "to": "13:00",
+            "price": 0.095,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "07:00",
+            "to": "20:00",
+            "price": 0.095,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.095,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.095,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.095,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "13:00",
+            "to": "23:59",
+            "price": 0.095,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "20:00",
+            "to": "23:59",
+            "price": 0.095,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          }
+        ],
+        "power": [],
+        "reactivePower": [],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [],
+        "cantonalTaxes": []
+      },
+      "id": "electricity-widen-atom-e"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Gewerbe klein >50MWh <1GWh (N)",
+      "tariffType": "grid",
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "customerType": "Gross",
+      "prices": {
+        "base": {
+          "price": 50,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "07:00",
+            "to": "13:00",
+            "price": 0.0788,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "07:00",
+            "to": "20:00",
+            "price": 0.0788,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0788,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.0788,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.0788,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "13:00",
+            "to": "23:59",
+            "price": 0.0788,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "20:00",
+            "to": "23:59",
+            "price": 0.0788,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          }
+        ],
+        "power": [
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 9,
+            "priceUnit": "CHF/kW/M",
+            "months": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.038,
+            "priceUnit": "CHF/kVarh",
+            "months": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 4081,
+            "municipalityName": "Widen",
+            "municipalityEnergy": [
+              {
+                "weekdays": [
+                  "Mo",
+                  "Tu",
+                  "We",
+                  "Th",
+                  "Fr",
+                  "Sa",
+                  "Su"
+                ],
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.0065,
+                "priceUnit": "CHF/kWh",
+                "months": []
+              }
+            ],
+            "municipalityComment": "KA (N)"
+          }
+        ],
+        "cantonalTaxes": []
+      },
+      "id": "grid-gewerbe-klein-50mwh-1gwh-n-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Gewerbe gross >1GWh (N) ",
+      "tariffType": "grid",
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "customerType": "Gross",
+      "prices": {
+        "base": {
+          "price": 90,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "07:00",
+            "to": "13:00",
+            "price": 0.0748,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "07:00",
+            "to": "20:00",
+            "price": 0.0748,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0748,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.0748,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "00:00",
+            "to": "07:00",
+            "price": 0.0748,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Sa"
+            ],
+            "from": "13:00",
+            "to": "23:59",
+            "price": 0.0748,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          },
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr"
+            ],
+            "from": "20:00",
+            "to": "23:59",
+            "price": 0.0748,
+            "priceUnit": "CHF/kWh",
+            "months": []
+          }
+        ],
+        "power": [
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 9,
+            "priceUnit": "CHF/kW/M",
+            "months": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "weekdays": [
+              "Mo",
+              "Tu",
+              "We",
+              "Th",
+              "Fr",
+              "Sa",
+              "Su"
+            ],
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.038,
+            "priceUnit": "CHF/kVarh",
+            "months": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 4081,
+            "municipalityName": "Widen",
+            "municipalityEnergy": [
+              {
+                "weekdays": [
+                  "Mo",
+                  "Tu",
+                  "We",
+                  "Th",
+                  "Fr",
+                  "Sa",
+                  "Su"
+                ],
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.0065,
+                "priceUnit": "CHF/kWh",
+                "months": []
+              }
+            ],
+            "municipalityComment": "KA (N)"
+          }
+        ],
+        "cantonalTaxes": []
+      },
+      "id": "grid-gewerbe-gross-1gwh-n-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Messung Niederspannung Direkt",
+      "tariffType": "metering",
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "customerType": "---",
+      "prices": {
+        "base": {
+          "price": 4,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [],
+        "power": [],
+        "reactivePower": [],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [],
+        "cantonalTaxes": []
+      },
+      "id": "metering-messung-niederspannung-direkt-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "Messung Niederspannung Wandler",
+      "tariffType": "metering",
+      "tariffForm": "multilevel",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "customerType": "---",
+      "prices": {
+        "base": {
+          "price": 10,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [],
+        "power": [],
+        "reactivePower": [],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        },
+        "municipalityTaxes": [],
+        "cantonalTaxes": []
+      },
+      "id": "metering-messung-niederspannung-wandler-ne7"
+    }
+  ],
+  "products": []
+}

@@ -1,0 +1,622 @@
+{
+  "dsoName": "EV Energieversorgung Biberist",
+  "dsoNumber": 10854012345,
+  "tariffs": [
+    {
+      "tariffName": "Biberstrom 2026",
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "standardBasegroup": true,
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "customerType": "Grundversorgung Haushalt und Gewerbe",
+      "comment": "Strom aus 100 % erneuerbarer Energie Schweiz. Einziges Energieprodukt der Grundversorgung.",
+      "prices": {
+        "base": {
+          "price": 5.0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.1,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "Baustrom / provisorische Anschlüsse 2026",
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "standardBasegroup": false,
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "customerType": "Baustrom und provisorische Anschlüsse",
+      "comment": "Energielieferung für Baustrom und provisorische Anschlüsse.",
+      "prices": {
+        "base": {
+          "price": 5.0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.18,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "Netznutzung Basistarif < 50'000 kWh 2026",
+      "tariffType": "grid",
+      "tariffForm": "constant",
+      "standardBasegroup": true,
+      "customerVoltageLevel": 7,
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "customerType": "Netzkunden mit Jahresverbrauch unter 50'000 kWh",
+      "comment": "Basistarif (BT) als Einheitstarif gemäss Art. 18 StromVV. Abrechnung quartalsweise. Arbeitspreis Netznutzung 10.00 Rp./kWh zuzüglich der schweizweit einheitlichen Bestandteile (Systemdienstleistung SDL 0.27 Rp./kWh, Winterstromreserve 0.41 Rp./kWh, Solidarisierte Kosten 0.05 Rp./kWh, Netzzuschlag Art. 35 EnG 2.30 Rp./kWh), eingepreist gemäss VSE-Vorgabe: total 13.03 Rp./kWh. Rückerstattungstarif für Speicher mit Endverbrauch nach Art. 14a StromVG: 13.98 Rp./kWh.",
+      "prices": {
+        "base": {
+          "price": 8.0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.1303,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 2513,
+            "municipalityName": "Biberist",
+            "municipalityEnergy": [
+              {
+                "months": [],
+                "weekdays": [],
+                "from": "00:00",
+                "to": "23:59",
+                "price": 0.01,
+                "priceUnit": "CHF/kWh"
+              }
+            ],
+            "municipalityComment": "Konzessionsabgabe an die Einwohnergemeinde Biberist."
+          }
+        ],
+        "refundStorage": {
+          "price": 0.1398,
+          "priceUnit": "CHF/kWh"
+        }
+      }
+    },
+    {
+      "tariffName": "Netznutzung Basistarif mit Ermässigung für Schaltzeiten (EFS) < 50'000 kWh 2026",
+      "tariffType": "grid",
+      "tariffForm": "constant",
+      "standardBasegroup": false,
+      "customerVoltageLevel": 7,
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "customerType": "Netzkunden mit Jahresverbrauch unter 50'000 kWh und steuerbaren Verbrauchseinheiten",
+      "comment": "Wahltarif gemäss Art. 18 Abs. 4 StromVV für Kunden mit durch die EVB geschalteten Verbrauchseinheiten. Basistarif 10.00 Rp./kWh abzüglich Ermässigung für Schaltzeiten 1.50 Rp./kWh. Arbeitspreis Netznutzung 8.50 Rp./kWh zuzüglich der schweizweit einheitlichen Bestandteile (Systemdienstleistung SDL 0.27 Rp./kWh, Winterstromreserve 0.41 Rp./kWh, Solidarisierte Kosten 0.05 Rp./kWh, Netzzuschlag Art. 35 EnG 2.30 Rp./kWh), eingepreist gemäss VSE-Vorgabe: total 11.53 Rp./kWh. Rückerstattungstarif für Speicher mit Endverbrauch nach Art. 14a StromVG: 12.48 Rp./kWh (aus dem Tarifblatt abgeleitet).",
+      "prices": {
+        "base": {
+          "price": 8.0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.1153,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 2513,
+            "municipalityName": "Biberist",
+            "municipalityEnergy": [
+              {
+                "months": [],
+                "weekdays": [],
+                "from": "00:00",
+                "to": "23:59",
+                "price": 0.01,
+                "priceUnit": "CHF/kWh"
+              }
+            ],
+            "municipalityComment": "Konzessionsabgabe an die Einwohnergemeinde Biberist."
+          }
+        ],
+        "refundStorage": {
+          "price": 0.1248,
+          "priceUnit": "CHF/kWh"
+        }
+      }
+    },
+    {
+      "tariffName": "Netznutzung Grosskunden > 50'000 kWh 2026",
+      "tariffType": "grid",
+      "tariffForm": "constant",
+      "standardBasegroup": false,
+      "customerVoltageLevel": 7,
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "customerType": "Netzkunden mit Jahresverbrauch über 50'000 kWh",
+      "comment": "Einheitstarif für Grosskunden. Für den Leistungspreis ist das Monatsmaximum der höchstbelasteten Viertelstunde massgebend, mindestens 5 kW pro Abrechnungsperiode. Abrechnung monatsweise. Blindenergie wird verrechnet, soweit sie die Hälfte der Wirkenergie übersteigt. Arbeitspreis Netznutzung 8.00 Rp./kWh zuzüglich der schweizweit einheitlichen Bestandteile (Systemdienstleistung SDL 0.27 Rp./kWh, Winterstromreserve 0.41 Rp./kWh, Solidarisierte Kosten 0.05 Rp./kWh, Netzzuschlag Art. 35 EnG 2.30 Rp./kWh), eingepreist gemäss VSE-Vorgabe: total 11.03 Rp./kWh. Rückerstattungstarif für Speicher mit Endverbrauch nach Art. 14a StromVG: 11.98 Rp./kWh.",
+      "prices": {
+        "base": {
+          "price": 8.0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.1103,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 2513,
+            "municipalityName": "Biberist",
+            "municipalityEnergy": [
+              {
+                "months": [],
+                "weekdays": [],
+                "from": "00:00",
+                "to": "23:59",
+                "price": 0.01,
+                "priceUnit": "CHF/kWh"
+              }
+            ],
+            "municipalityComment": "Konzessionsabgabe an die Einwohnergemeinde Biberist."
+          }
+        ],
+        "power": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 8.7,
+            "priceUnit": "CHF/kW/M"
+          }
+        ],
+        "reactivePower": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.058,
+            "priceUnit": "CHF/kVarh"
+          }
+        ],
+        "refundStorage": {
+          "price": 0.1198,
+          "priceUnit": "CHF/kWh"
+        }
+      }
+    },
+    {
+      "tariffName": "Netznutzung Baustrom / provisorische Anschlüsse 2026",
+      "tariffType": "grid",
+      "tariffForm": "constant",
+      "standardBasegroup": false,
+      "customerVoltageLevel": 7,
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "customerType": "Baustrom und provisorische Anschlüsse",
+      "comment": "Netznutzung für Baustrom und provisorische Anschlüsse. Die Miete für den Baustromverteiler von 90.00 CHF/Monat ist eine Gerätemiete und nicht Bestandteil des Netznutzungstarifs. Arbeitspreis Netznutzung 20.00 Rp./kWh zuzüglich der schweizweit einheitlichen Bestandteile (Systemdienstleistung SDL 0.27 Rp./kWh, Winterstromreserve 0.41 Rp./kWh, Solidarisierte Kosten 0.05 Rp./kWh, Netzzuschlag Art. 35 EnG 2.30 Rp./kWh), eingepreist gemäss VSE-Vorgabe: total 23.03 Rp./kWh.",
+      "prices": {
+        "base": {
+          "price": 12.0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.2303,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 2513,
+            "municipalityName": "Biberist",
+            "municipalityEnergy": [
+              {
+                "months": [],
+                "weekdays": [],
+                "from": "00:00",
+                "to": "23:59",
+                "price": 0.01,
+                "priceUnit": "CHF/kWh"
+              }
+            ],
+            "municipalityComment": "Konzessionsabgabe an die Einwohnergemeinde Biberist."
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "Messung Niederspannung direkt 2026",
+      "tariffType": "metering",
+      "tariffForm": "constant",
+      "standardBasegroup": false,
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "customerType": "Direktmessung",
+      "comment": "Messkosten pro Messstelle und Monat, direkte Messung.",
+      "prices": {
+        "base": {
+          "price": 5.0,
+          "priceUnit": "CHF/M"
+        }
+      }
+    },
+    {
+      "tariffName": "Messung Niederspannung indirekt (Wandlermessung) 2026",
+      "tariffType": "metering",
+      "tariffForm": "constant",
+      "standardBasegroup": false,
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "customerType": "Indirekte Messung (Wandlermessung)",
+      "comment": "Messkosten pro Messstelle und Monat, indirekte Messung über Wandler.",
+      "prices": {
+        "base": {
+          "price": 12.0,
+          "priceUnit": "CHF/M"
+        }
+      }
+    },
+    {
+      "tariffName": "Messung Niederspannung mit virtuellem Messpunkt 2026",
+      "tariffType": "metering",
+      "tariffForm": "constant",
+      "standardBasegroup": false,
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "customerType": "Virtueller Messpunkt",
+      "comment": "Virtueller Messpunkt, keine separaten Messkosten.",
+      "prices": {
+        "base": {
+          "price": 0.0,
+          "priceUnit": "CHF/M"
+        }
+      }
+    },
+    {
+      "tariffName": "Biberstrom 2027",
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "standardBasegroup": true,
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "customerType": "Grundversorgung Haushalt und Gewerbe",
+      "comment": "Strom aus der Region, Photovoltaik Biberist und Wasserkraft Schweiz. Einziges Energieprodukt der Grundversorgung.",
+      "prices": {
+        "base": {
+          "price": 5.0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.09,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "Baustrom / provisorische Anschlüsse 2027",
+      "tariffType": "electricity",
+      "tariffForm": "constant",
+      "standardBasegroup": false,
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "customerType": "Baustrom und provisorische Anschlüsse",
+      "comment": "Energielieferung für Baustrom und provisorische Anschlüsse.",
+      "prices": {
+        "base": {
+          "price": 5.0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.16,
+            "priceUnit": "CHF/kWh"
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "Netznutzung Basistarif < 50'000 kWh 2027",
+      "tariffType": "grid",
+      "tariffForm": "constant",
+      "standardBasegroup": true,
+      "customerVoltageLevel": 7,
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "customerType": "Netzkunden mit Jahresverbrauch unter 50'000 kWh",
+      "comment": "Basistarif (BT) als Einheitstarif gemäss Art. 18 StromVV. Abrechnung quartalsweise. Arbeitspreis Netznutzung 9.25 Rp./kWh zuzüglich der schweizweit einheitlichen Bestandteile (Systemdienstleistung SDL 0.19 Rp./kWh, Winterstromreserve 0.17 Rp./kWh, Solidarisierte Kosten 0.19 Rp./kWh, Netzzuschlag Art. 35 EnG 2.30 Rp./kWh), eingepreist gemäss VSE-Vorgabe: total 12.10 Rp./kWh. Rückerstattungstarif für Speicher mit Endverbrauch nach Art. 14a StromVG: 13.10 Rp./kWh.",
+      "prices": {
+        "base": {
+          "price": 8.0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.121,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 2513,
+            "municipalityName": "Biberist",
+            "municipalityEnergy": [
+              {
+                "months": [],
+                "weekdays": [],
+                "from": "00:00",
+                "to": "23:59",
+                "price": 0.01,
+                "priceUnit": "CHF/kWh"
+              }
+            ],
+            "municipalityComment": "Konzessionsabgabe an die Einwohnergemeinde Biberist."
+          }
+        ],
+        "refundStorage": {
+          "price": 0.131,
+          "priceUnit": "CHF/kWh"
+        }
+      }
+    },
+    {
+      "tariffName": "Netznutzung Basistarif mit Ermässigung für Schaltzeiten (EFS) < 50'000 kWh 2027",
+      "tariffType": "grid",
+      "tariffForm": "constant",
+      "standardBasegroup": false,
+      "customerVoltageLevel": 7,
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "customerType": "Netzkunden mit Jahresverbrauch unter 50'000 kWh und steuerbaren Verbrauchseinheiten",
+      "comment": "Wahltarif gemäss Art. 18 Abs. 4 StromVV für Kunden mit durch die EVB geschalteten Verbrauchseinheiten. Basistarif 9.25 Rp./kWh abzüglich Ermässigung für Schaltzeiten 1.50 Rp./kWh. Arbeitspreis Netznutzung 7.75 Rp./kWh zuzüglich der schweizweit einheitlichen Bestandteile (Systemdienstleistung SDL 0.19 Rp./kWh, Winterstromreserve 0.17 Rp./kWh, Solidarisierte Kosten 0.19 Rp./kWh, Netzzuschlag Art. 35 EnG 2.30 Rp./kWh), eingepreist gemäss VSE-Vorgabe: total 10.60 Rp./kWh. Rückerstattungstarif für Speicher mit Endverbrauch nach Art. 14a StromVG: 11.60 Rp./kWh.",
+      "prices": {
+        "base": {
+          "price": 8.0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.106,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 2513,
+            "municipalityName": "Biberist",
+            "municipalityEnergy": [
+              {
+                "months": [],
+                "weekdays": [],
+                "from": "00:00",
+                "to": "23:59",
+                "price": 0.01,
+                "priceUnit": "CHF/kWh"
+              }
+            ],
+            "municipalityComment": "Konzessionsabgabe an die Einwohnergemeinde Biberist."
+          }
+        ],
+        "refundStorage": {
+          "price": 0.116,
+          "priceUnit": "CHF/kWh"
+        }
+      }
+    },
+    {
+      "tariffName": "Netznutzung Grosskunden > 50'000 kWh 2027",
+      "tariffType": "grid",
+      "tariffForm": "constant",
+      "standardBasegroup": false,
+      "customerVoltageLevel": 7,
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "customerType": "Netzkunden mit Jahresverbrauch über 50'000 kWh",
+      "comment": "Einheitstarif für Grosskunden. Für den Leistungspreis ist das Monatsmaximum der höchstbelasteten Viertelstunde massgebend, mindestens 5 kW pro Abrechnungsperiode. Abrechnung monatsweise. Blindenergie wird verrechnet, soweit sie die Hälfte der Wirkenergie übersteigt. Arbeitspreis Netznutzung 7.00 Rp./kWh zuzüglich der schweizweit einheitlichen Bestandteile (Systemdienstleistung SDL 0.19 Rp./kWh, Winterstromreserve 0.17 Rp./kWh, Solidarisierte Kosten 0.19 Rp./kWh, Netzzuschlag Art. 35 EnG 2.30 Rp./kWh), eingepreist gemäss VSE-Vorgabe: total 9.85 Rp./kWh. Rückerstattungstarif für Speicher mit Endverbrauch nach Art. 14a StromVG: 10.85 Rp./kWh.",
+      "prices": {
+        "base": {
+          "price": 8.0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.0985,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 2513,
+            "municipalityName": "Biberist",
+            "municipalityEnergy": [
+              {
+                "months": [],
+                "weekdays": [],
+                "from": "00:00",
+                "to": "23:59",
+                "price": 0.01,
+                "priceUnit": "CHF/kWh"
+              }
+            ],
+            "municipalityComment": "Konzessionsabgabe an die Einwohnergemeinde Biberist."
+          }
+        ],
+        "power": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 8.7,
+            "priceUnit": "CHF/kW/M"
+          }
+        ],
+        "reactivePower": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.058,
+            "priceUnit": "CHF/kVarh"
+          }
+        ],
+        "refundStorage": {
+          "price": 0.1085,
+          "priceUnit": "CHF/kWh"
+        }
+      }
+    },
+    {
+      "tariffName": "Netznutzung Baustrom / provisorische Anschlüsse 2027",
+      "tariffType": "grid",
+      "tariffForm": "constant",
+      "standardBasegroup": false,
+      "customerVoltageLevel": 7,
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "customerType": "Baustrom und provisorische Anschlüsse",
+      "comment": "Netznutzung für Baustrom und provisorische Anschlüsse. Die Miete für den Baustromverteiler von 90.00 CHF/Monat ist eine Gerätemiete und nicht Bestandteil des Netznutzungstarifs. Arbeitspreis Netznutzung 16.00 Rp./kWh zuzüglich der schweizweit einheitlichen Bestandteile (Systemdienstleistung SDL 0.19 Rp./kWh, Winterstromreserve 0.17 Rp./kWh, Solidarisierte Kosten 0.19 Rp./kWh, Netzzuschlag Art. 35 EnG 2.30 Rp./kWh), eingepreist gemäss VSE-Vorgabe: total 18.85 Rp./kWh.",
+      "prices": {
+        "base": {
+          "price": 12.0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "months": [],
+            "weekdays": [],
+            "from": "00:00",
+            "to": "23:59",
+            "price": 0.1885,
+            "priceUnit": "CHF/kWh"
+          }
+        ],
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 2513,
+            "municipalityName": "Biberist",
+            "municipalityEnergy": [
+              {
+                "months": [],
+                "weekdays": [],
+                "from": "00:00",
+                "to": "23:59",
+                "price": 0.01,
+                "priceUnit": "CHF/kWh"
+              }
+            ],
+            "municipalityComment": "Konzessionsabgabe an die Einwohnergemeinde Biberist."
+          }
+        ]
+      }
+    },
+    {
+      "tariffName": "Messung Niederspannung direkt 2027",
+      "tariffType": "metering",
+      "tariffForm": "constant",
+      "standardBasegroup": false,
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "customerType": "Direktmessung",
+      "comment": "Messkosten pro Messstelle und Monat, direkte Messung.",
+      "prices": {
+        "base": {
+          "price": 5.0,
+          "priceUnit": "CHF/M"
+        }
+      }
+    },
+    {
+      "tariffName": "Messung Niederspannung indirekt (Wandlermessung) 2027",
+      "tariffType": "metering",
+      "tariffForm": "constant",
+      "standardBasegroup": false,
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "customerType": "Indirekte Messung (Wandlermessung)",
+      "comment": "Messkosten pro Messstelle und Monat, indirekte Messung über Wandler.",
+      "prices": {
+        "base": {
+          "price": 12.0,
+          "priceUnit": "CHF/M"
+        }
+      }
+    },
+    {
+      "tariffName": "Messung Niederspannung mit virtuellem Messpunkt 2027",
+      "tariffType": "metering",
+      "tariffForm": "constant",
+      "standardBasegroup": false,
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "customerType": "Virtueller Messpunkt",
+      "comment": "Virtueller Messpunkt, keine separaten Messkosten.",
+      "prices": {
+        "base": {
+          "price": 0.0,
+          "priceUnit": "CHF/M"
+        }
+      }
+    }
+  ]
+}

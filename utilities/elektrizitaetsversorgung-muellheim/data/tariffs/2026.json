@@ -1,0 +1,63 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/tariff-document/v1.schema.json",
+  "dsoName": "Politische Gemeinde Müllheim Elektrizitätsversorgung",
+  "dsoNumber": 10741012345,
+  "_meta": {
+    "schemaVersion": "4.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "7.1.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "year": 2026,
+    "pricesExcludeVat": true,
+    "source": [
+      {
+        "name": "tariffs-2026-2027",
+        "url": "https://muellheim.ch/userdata/assets/uploads/20260828-tariffs-muellheim-2027-v2.json",
+        "sha256": "1206ac549ec2196184e489e38d8be1d4f7ebd031806fead644efc25bddbd805e"
+      }
+    ],
+    "repairs": [],
+    "corrections": []
+  },
+  "tariffs": [
+    {
+      "customerVoltageLevel": 2,
+      "tariffName": "Grundpreis (Abgaben)",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "comment": "",
+      "customerType": "Kunden < 50 MWh",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 4831,
+            "municipalityName": "Müllheim",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.005,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-grundpreis-abgaben-ne2"
+    }
+  ],
+  "products": []
+}

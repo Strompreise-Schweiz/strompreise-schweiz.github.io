@@ -1,0 +1,455 @@
+{
+  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE conformance does not block anything.",
+  "utility": "Elektrizitätswerk der Gemeinde Reichenburg",
+  "slug": "elektrizitaetswerk-reichenburg",
+  "summary": {
+    "errors": 0,
+    "warnings": 8,
+    "accepted": 0,
+    "incompleteDays": 0
+  },
+  "vseDefinitions": {
+    "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
+    "1.0.1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.1.yaml"
+  },
+  "sources": {
+    "tariffs": [
+      {
+        "name": "tariffs-2026-2027",
+        "url": "https://reichenburg.ch/public/upload/assets/3063/Tarife_Elektrizit%C3%A4tswerk_Reichenburg_2026-2027.json?fp=2",
+        "sha256": "9f8f4568db268a0bbe1ca22dfa5b98760f6a5b0f2fb11d800fb7db459d59e181",
+        "vse": {
+          "1.0.0": {
+            "valid": false,
+            "errors": 205,
+            "summary": [
+              {
+                "path": "tariffs/*/prices/energy/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 96
+              },
+              {
+                "path": "tariffs/*/endDate",
+                "message": "must match format \"date\"",
+                "count": 30
+              },
+              {
+                "path": "tariffs/*/startDate",
+                "message": "must match format \"date\"",
+                "count": 30
+              },
+              {
+                "path": "tariffs/*/customerVoltageLevel",
+                "message": "must be >= 2",
+                "count": 12
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityEnergy/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 12
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+                "message": "must be >= 10000",
+                "count": 12
+              },
+              {
+                "path": "tariffs/*/prices/power/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 12
+              },
+              {
+                "path": "dsoNumber",
+                "message": "must be integer",
+                "count": 1
+              }
+            ]
+          },
+          "1.0.1": {
+            "valid": false,
+            "errors": 73,
+            "summary": [
+              {
+                "path": "tariffs/*/endDate",
+                "message": "must match format \"date\"",
+                "count": 30
+              },
+              {
+                "path": "tariffs/*/startDate",
+                "message": "must match format \"date\"",
+                "count": 30
+              },
+              {
+                "path": "tariffs/*/customerVoltageLevel",
+                "message": "must be >= 2",
+                "count": 12
+              },
+              {
+                "path": "dsoNumber",
+                "message": "must be integer",
+                "count": 1
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "days": []
+  },
+  "tariffs": [
+    {
+      "year": 2026,
+      "published": true,
+      "online": true,
+      "repairs": [
+        {
+          "code": "datetime_to_date",
+          "detail": "removed the time 00:00:00 from a date",
+          "count": 60
+        },
+        {
+          "code": "dso_number_to_integer",
+          "detail": "converted \"10108012345\" to an integer",
+          "count": 1
+        }
+      ],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messung-niederspannung-intelligent-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messung-mittelspannung-wandler-ne5",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messung-niederspannung-wandler-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "electricity-emn-100-ms-e-ne0",
+          "tariffName": "EMN 100 MS (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-emn-100-e-ne0",
+          "tariffName": "EMN 100 (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-emn-050-100-e-ne0",
+          "tariffName": "EMN 050 - 100 (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-emn-050-e-ne0",
+          "tariffName": "EMN 050 (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-emn-t-temporar-e-ne0",
+          "tariffName": "EMN T (Temporär) (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-strassenbeleuchtung-e-ne0",
+          "tariffName": "Strassenbeleuchtung (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "grid-emn-100-ms-ne5",
+          "tariffName": "EMN 100 MS",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        },
+        {
+          "id": "grid-emn-100-ne7",
+          "tariffName": "EMN 100",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        },
+        {
+          "id": "grid-emn-050-100-ne7",
+          "tariffName": "EMN 050 - 100",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        },
+        {
+          "id": "grid-emn-050-ne7",
+          "tariffName": "EMN 050",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        },
+        {
+          "id": "grid-emn-t-temporar-ne7",
+          "tariffName": "EMN T (Temporär)",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        },
+        {
+          "id": "grid-strassenbeleuchtung-ne7",
+          "tariffName": "Strassenbeleuchtung",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        }
+      ],
+      "vse": {
+        "1.0.0": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
+        },
+        "1.0.1": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
+        }
+      }
+    },
+    {
+      "year": 2027,
+      "published": true,
+      "online": true,
+      "repairs": [
+        {
+          "code": "datetime_to_date",
+          "detail": "removed the time 00:00:00 from a date",
+          "count": 60
+        },
+        {
+          "code": "dso_number_to_integer",
+          "detail": "converted \"10108012345\" to an integer",
+          "count": 1
+        }
+      ],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messung-niederspannung-intelligent-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messung-mittelspannung-wandler-ne5",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messung-niederspannung-wandler-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "electricity-emn-100-ms-e-ne0",
+          "tariffName": "EMN 100 MS (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-emn-100-e-ne0",
+          "tariffName": "EMN 100 (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-emn-050-100-e-ne0",
+          "tariffName": "EMN 050 - 100 (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-emn-050-e-ne0",
+          "tariffName": "EMN 050 (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-emn-t-temporar-e-ne0",
+          "tariffName": "EMN T (Temporär) (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-strassenbeleuchtung-e-ne0",
+          "tariffName": "Strassenbeleuchtung (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "grid-emn-100-ms-ne5",
+          "tariffName": "EMN 100 MS",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        },
+        {
+          "id": "grid-emn-100-ne7",
+          "tariffName": "EMN 100",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        },
+        {
+          "id": "grid-emn-050-100-ne7",
+          "tariffName": "EMN 050 - 100",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        },
+        {
+          "id": "grid-emn-050-ne7",
+          "tariffName": "EMN 050",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        },
+        {
+          "id": "grid-emn-t-temporar-ne7",
+          "tariffName": "EMN T (Temporär)",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        },
+        {
+          "id": "grid-strassenbeleuchtung-ne7",
+          "tariffName": "Strassenbeleuchtung",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        }
+      ],
+      "vse": {
+        "1.0.0": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
+        },
+        "1.0.1": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
+        }
+      }
+    }
+  ],
+  "days": [],
+  "products": []
+}

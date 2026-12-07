@@ -1,0 +1,355 @@
+{
+  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE conformance does not block anything.",
+  "utility": "WERKE Rheineck",
+  "slug": "werke-rheineck",
+  "summary": {
+    "errors": 0,
+    "warnings": 1,
+    "accepted": 0,
+    "incompleteDays": 0
+  },
+  "vseDefinitions": {
+    "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
+    "1.0.1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.1.yaml"
+  },
+  "sources": {
+    "tariffs": [
+      {
+        "name": "tariffs-2027",
+        "url": "https://www.rheineck.ch/_docn/7191694/Werke_Rheineck_tarife.json",
+        "sha256": "6316b5d136d166529e849e8225678cbc97ebb2907bbc8da95d7ba82b5e14c98b",
+        "vse": {
+          "1.0.0": {
+            "valid": false,
+            "errors": 92,
+            "summary": [
+              {
+                "path": "tariffs/*/prices/energy/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 76
+              },
+              {
+                "path": "tariffs/*/prices/power/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 7
+              },
+              {
+                "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 5
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityEnergy/*",
+                "message": "must have required property 'weekdays'",
+                "count": 2
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+                "message": "must be >= 10000",
+                "count": 2
+              }
+            ]
+          },
+          "1.0.1": {
+            "valid": true,
+            "errors": 0,
+            "summary": []
+          }
+        }
+      }
+    ],
+    "days": []
+  },
+  "tariffs": [
+    {
+      "year": 2027,
+      "published": true,
+      "online": true,
+      "repairs": [
+        {
+          "code": "end_of_day_to_2359",
+          "detail": "converted the end of day 00:00 to 23:59 (VSE 1.0.1)",
+          "count": 60
+        }
+      ],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "electricity-haushalt-und-kleingewerbe-ne7",
+          "tariffName": "Haushalt und Kleingewerbe",
+          "tariffType": "electricity",
+          "customerType": "",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[constant_with_several_prices] energy has 9 entries",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        },
+        {
+          "id": "electricity-gewerbetarif-ne7",
+          "tariffName": "Gewerbetarif",
+          "tariffType": "electricity",
+          "customerType": "",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[constant_with_several_prices] energy has 9 entries",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        },
+        {
+          "id": "electricity-industrietarif-ne7",
+          "tariffName": "Industrietarif",
+          "tariffType": "electricity",
+          "customerType": "",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[constant_with_several_prices] energy has 9 entries",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        },
+        {
+          "id": "electricity-offentliche-beleuchtung-ne7",
+          "tariffName": "Öffentliche Beleuchtung",
+          "tariffType": "electricity",
+          "customerType": "",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[constant_with_several_prices] energy has 9 entries",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        },
+        {
+          "id": "electricity-baustromtarif-ne7",
+          "tariffName": "Baustromtarif",
+          "tariffType": "electricity",
+          "customerType": "",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[constant_with_several_prices] energy has 9 entries",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        },
+        {
+          "id": "electricity-mittelspannungstarif-ne7",
+          "tariffName": "Mittelspannungstarif",
+          "tariffType": "electricity",
+          "customerType": "",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[constant_with_several_prices] energy has 9 entries",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        },
+        {
+          "id": "grid-mittelspannungstarif-ne5",
+          "tariffName": "Mittelspannungstarif",
+          "tariffType": "grid",
+          "customerType": "",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "[constant_with_several_prices] energy has 9 entries",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] power applies only part of the time"
+          ]
+        },
+        {
+          "id": "grid-haushalt-und-kleingewerbe-ne7",
+          "tariffName": "Haushalt und Kleingewerbe",
+          "tariffType": "grid",
+          "customerType": "",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[constant_with_several_prices] energy has 9 entries",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] power applies only part of the time",
+            "[constant_with_time_window] reactivePower applies only part of the time"
+          ]
+        },
+        {
+          "id": "grid-gewerbetarif-ne7",
+          "tariffName": "Gewerbetarif",
+          "tariffType": "grid",
+          "customerType": "",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[constant_with_several_prices] energy has 9 entries",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] power applies only part of the time",
+            "[constant_with_time_window] reactivePower applies only part of the time"
+          ]
+        },
+        {
+          "id": "grid-industrietarif-ne7",
+          "tariffName": "Industrietarif",
+          "tariffType": "grid",
+          "customerType": "",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[constant_with_several_prices] energy has 9 entries",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] power applies only part of the time",
+            "[constant_with_time_window] reactivePower applies only part of the time"
+          ]
+        },
+        {
+          "id": "grid-offentliche-beleuchtung-ne7",
+          "tariffName": "Öffentliche Beleuchtung",
+          "tariffType": "grid",
+          "customerType": "",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[constant_with_several_prices] energy has 9 entries",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] power applies only part of the time",
+            "[constant_with_time_window] reactivePower applies only part of the time"
+          ]
+        },
+        {
+          "id": "grid-baustromtarif-ne7",
+          "tariffName": "Baustromtarif",
+          "tariffType": "grid",
+          "customerType": "",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[constant_with_several_prices] energy has 9 entries",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] power applies only part of the time",
+            "[constant_with_time_window] reactivePower applies only part of the time"
+          ]
+        }
+      ],
+      "vse": {
+        "1.0.0": {
+          "valid": false,
+          "errors": 43,
+          "summary": [
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 40
+            },
+            {
+              "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+              "message": "must be >= 10000",
+              "count": 2
+            },
+            {
+              "path": "tariffs/*/prices/power/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 1
+            }
+          ]
+        },
+        "1.0.1": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
+        }
+      }
+    }
+  ],
+  "days": [],
+  "products": []
+}

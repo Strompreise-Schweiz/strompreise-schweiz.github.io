@@ -1,0 +1,110 @@
+{
+  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE conformance does not block anything.",
+  "utility": "Werke Fehraltorf",
+  "slug": "werke-fehraltorf",
+  "summary": {
+    "errors": 2,
+    "warnings": 2,
+    "accepted": 0,
+    "incompleteDays": 0
+  },
+  "vseDefinitions": {
+    "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
+    "1.0.1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.1.yaml"
+  },
+  "sources": {
+    "tariffs": [
+      {
+        "name": "tariffs-2026-2027",
+        "url": "https://www.werkefehraltorf.ch/_docn/182011/Tarife_Strom_2027_%28maschinenlesbares_Format%29.json",
+        "sha256": "0cf3ea21637ea67bda4b2f19c257fd90395c20e87b1c81ca7fedb68dd532860b",
+        "vse": {
+          "1.0.0": {
+            "valid": false,
+            "errors": 46,
+            "summary": [
+              {
+                "path": "tariffs/*/prices/energy/*",
+                "message": "must have required property 'weekdays'",
+                "count": 15
+              },
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'customerVoltageLevel'",
+                "count": 11
+              },
+              {
+                "path": "tariffs/*/prices/power/*",
+                "message": "must have required property 'weekdays'",
+                "count": 9
+              },
+              {
+                "path": "tariffs/*/prices/reactivePower/*",
+                "message": "must have required property 'weekdays'",
+                "count": 9
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityEnergy/*",
+                "message": "must have required property 'weekdays'",
+                "count": 1
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+                "message": "must be >= 10000",
+                "count": 1
+              }
+            ]
+          },
+          "1.0.1": {
+            "valid": true,
+            "errors": 0,
+            "summary": []
+          }
+        }
+      }
+    ],
+    "days": []
+  },
+  "tariffs": [
+    {
+      "year": 2026,
+      "published": false,
+      "online": false,
+      "repairs": [],
+      "issues": [
+        {
+          "severity": "error",
+          "code": "dso_number_mismatch",
+          "message": "file has 10136012345, config has CH10765012345"
+        },
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "year": 2027,
+      "published": false,
+      "online": false,
+      "repairs": [],
+      "issues": [
+        {
+          "severity": "error",
+          "code": "dso_number_mismatch",
+          "message": "file has 10136012345, config has CH10765012345"
+        },
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": []
+    }
+  ],
+  "days": [],
+  "products": []
+}

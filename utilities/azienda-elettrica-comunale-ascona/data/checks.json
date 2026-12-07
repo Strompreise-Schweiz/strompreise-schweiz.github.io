@@ -1,0 +1,72 @@
+{
+  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE conformance does not block anything.",
+  "utility": "Comune di Ascona, Azienda Elettrica Comunale",
+  "slug": "azienda-elettrica-comunale-ascona",
+  "summary": {
+    "errors": 0,
+    "warnings": 0,
+    "accepted": 0,
+    "incompleteDays": 0
+  },
+  "vseDefinitions": {
+    "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
+    "1.0.1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.1.yaml"
+  },
+  "sources": {
+    "tariffs": [
+      {
+        "name": "tariffs-2027",
+        "url": "https://www.ascona.ch/Tariffe-2027-secondo-l-art-7b-OAEI-Json-07f77300",
+        "sha256": "e9f6a256971af8b4ec1df35cb8a5b21c0ec2f8aef2cc5f3a42f79c8b9a26b135",
+        "vse": {
+          "1.0.0": {
+            "valid": false,
+            "errors": 3,
+            "summary": [
+              {
+                "path": "",
+                "message": "must have required property 'dsoName'",
+                "count": 1
+              },
+              {
+                "path": "",
+                "message": "must have required property 'dsoNumber'",
+                "count": 1
+              },
+              {
+                "path": "tariffs",
+                "message": "must be array",
+                "count": 1
+              }
+            ]
+          },
+          "1.0.1": {
+            "valid": false,
+            "errors": 3,
+            "summary": [
+              {
+                "path": "",
+                "message": "must have required property 'dsoName'",
+                "count": 1
+              },
+              {
+                "path": "",
+                "message": "must have required property 'dsoNumber'",
+                "count": 1
+              },
+              {
+                "path": "tariffs",
+                "message": "must be array",
+                "count": 1
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "days": []
+  },
+  "tariffs": [],
+  "days": [],
+  "products": []
+}

@@ -1,0 +1,182 @@
+{
+  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE conformance does not block anything.",
+  "utility": "Romande Energie SA",
+  "slug": "romande-energie",
+  "summary": {
+    "errors": 0,
+    "warnings": 1,
+    "accepted": 0,
+    "incompleteDays": 0
+  },
+  "vseDefinitions": {
+    "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
+    "1.0.1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.1.yaml"
+  },
+  "sources": {
+    "tariffs": [
+      {
+        "name": "tariffs-2027",
+        "url": "https://corpweb-st-prd-chn-dcdedafvgsbuejdj.a01.azurefd.net/public/document/2026-08/20260821_tarifs%20RE_BVE%202027.json",
+        "sha256": "47846c88d267c4ce53c48508b34abe933641f97663e1caa553c7afd93d63b289",
+        "vse": {
+          "1.0.0": {
+            "valid": false,
+            "errors": 586,
+            "summary": [
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityEnergy/*",
+                "message": "must have required property 'weekdays'",
+                "count": 262
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+                "message": "must be >= 10000",
+                "count": 262
+              },
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'customerVoltageLevel'",
+                "count": 18
+              },
+              {
+                "path": "tariffs/*/prices/energy/*",
+                "message": "must have required property 'weekdays'",
+                "count": 13
+              },
+              {
+                "path": "tariffs/*/prices/energy/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 11
+              },
+              {
+                "path": "tariffs/*/prices/power/*",
+                "message": "must have required property 'weekdays'",
+                "count": 5
+              },
+              {
+                "path": "tariffs/*/prices/reactivePower/*",
+                "message": "must have required property 'weekdays'",
+                "count": 5
+              },
+              {
+                "path": "tariffs/*/prices/power/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 4
+              },
+              {
+                "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 4
+              },
+              {
+                "path": "tariffs/*/prices/cantonalTaxes/*/cantonEnergy/*",
+                "message": "must have required property 'weekdays'",
+                "count": 2
+              }
+            ]
+          },
+          "1.0.1": {
+            "valid": true,
+            "errors": 0,
+            "summary": []
+          }
+        }
+      }
+    ],
+    "days": []
+  },
+  "tariffs": [
+    {
+      "year": 2027,
+      "published": true,
+      "online": true,
+      "repairs": [],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "grid-double-ne7",
+          "tariffName": "Double",
+          "tariffType": "grid",
+          "customerType": "Client basse tension avec consommation inférieure à 50'000 kWh/an: ce profil s’adresse aux ménages ou professionnels qui ont la possibilité de moduler leur consommation d’électricité en fonction des heures pleines et des heures creuses. Il est également conseillé aux ménages avec application thermique (pompe à chaleur, chauffage électrique, chauffe-eau) ou possédant un appareil à forte consommation d’électricité qui peut être enclenché durant les heures creuses.",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[implausible_energy_price] 10.62 CHF/kWh: was it entered in Rappen?"
+          ]
+        },
+        {
+          "id": "electricity-forfait-ep-profil-normal-energie-romande",
+          "tariffName": "Forfait EP profil normal Energie Romande",
+          "tariffType": "electricity",
+          "customerType": "ancien tarif plus applicable à de nouveaux clients ou à des changements",
+          "problems": [
+            "[implausible_energy_price] 16.22 CHF/kWh: was it entered in Rappen?"
+          ]
+        },
+        {
+          "id": "electricity-forfait-ep-profil-reduit-et-permanent-energie-romande",
+          "tariffName": "Forfait EP profil Réduit et Permanent Energie Romande",
+          "tariffType": "electricity",
+          "customerType": "ancien tarif plus applicable à de nouveaux clients ou à des changements",
+          "problems": [
+            "[implausible_energy_price] 14.85 CHF/kWh: was it entered in Rappen?"
+          ]
+        },
+        {
+          "id": "electricity-ep-simple-au-compteur-energie-romande",
+          "tariffName": "EP simple au compteur Energie Romande",
+          "tariffType": "electricity",
+          "customerType": "ancien tarif plus applicable à de nouveaux clients ou à des changements",
+          "problems": [
+            "[implausible_energy_price] 14.3 CHF/kWh: was it entered in Rappen?"
+          ]
+        }
+      ],
+      "vse": {
+        "1.0.0": {
+          "valid": false,
+          "errors": 295,
+          "summary": [
+            {
+              "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+              "message": "must be >= 10000",
+              "count": 262
+            },
+            {
+              "path": "tariffs/*",
+              "message": "must have required property 'customerVoltageLevel'",
+              "count": 15
+            },
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 10
+            },
+            {
+              "path": "tariffs/*/prices/power/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 4
+            },
+            {
+              "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 4
+            }
+          ]
+        },
+        "1.0.1": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
+        }
+      }
+    }
+  ],
+  "days": [],
+  "products": []
+}

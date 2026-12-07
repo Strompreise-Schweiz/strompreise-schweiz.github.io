@@ -1,0 +1,500 @@
+{
+  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE conformance does not block anything.",
+  "utility": "Elektrizitätsversorgung Diessenhofen",
+  "slug": "elektrizitaetsversorgung-diessenhofen",
+  "summary": {
+    "errors": 2,
+    "warnings": 12,
+    "accepted": 0,
+    "incompleteDays": 0
+  },
+  "vseDefinitions": {
+    "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
+    "1.0.1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.1.yaml"
+  },
+  "sources": {
+    "tariffs": [
+      {
+        "name": "tariffs-2026-2027",
+        "url": "https://www.diessenhofen.ch/public/upload/assets/4720/Tarife_EV_Diessenhofen_2026-2027%20%28maschinenlesbar%29.json?fp=1787755979975",
+        "sha256": "f853ec0692834d862a46001d7d512e0dcb52bdf2a3a0149e603fc11b9a3f6c63",
+        "vse": {
+          "1.0.0": {
+            "valid": false,
+            "errors": 145,
+            "summary": [
+              {
+                "path": "tariffs/*/endDate",
+                "message": "must match format \"date\"",
+                "count": 36
+              },
+              {
+                "path": "tariffs/*/startDate",
+                "message": "must match format \"date\"",
+                "count": 36
+              },
+              {
+                "path": "tariffs/*/prices/energy/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 26
+              },
+              {
+                "path": "tariffs/*/customerVoltageLevel",
+                "message": "must be >= 2",
+                "count": 14
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityEnergy/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 12
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+                "message": "must be >= 10000",
+                "count": 12
+              },
+              {
+                "path": "tariffs/*/prices/power/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 6
+              },
+              {
+                "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 2
+              },
+              {
+                "path": "dsoNumber",
+                "message": "must be integer",
+                "count": 1
+              }
+            ]
+          },
+          "1.0.1": {
+            "valid": false,
+            "errors": 87,
+            "summary": [
+              {
+                "path": "tariffs/*/endDate",
+                "message": "must match format \"date\"",
+                "count": 36
+              },
+              {
+                "path": "tariffs/*/startDate",
+                "message": "must match format \"date\"",
+                "count": 36
+              },
+              {
+                "path": "tariffs/*/customerVoltageLevel",
+                "message": "must be >= 2",
+                "count": 14
+              },
+              {
+                "path": "dsoNumber",
+                "message": "must be integer",
+                "count": 1
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "days": []
+  },
+  "tariffs": [
+    {
+      "year": 2026,
+      "published": false,
+      "online": false,
+      "repairs": [
+        {
+          "code": "datetime_to_date",
+          "detail": "removed the time 00:00:00 from a date",
+          "count": 72
+        },
+        {
+          "code": "overnight_window_split",
+          "detail": "split a window across midnight in two, because VSE 1.0.1 requires from < to",
+          "count": 40
+        },
+        {
+          "code": "dso_number_to_integer",
+          "detail": "converted \"10271012345\" to an integer",
+          "count": 1
+        }
+      ],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-leistungstarif-027-n-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messung-niederspannung-direkt-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messung-niederspannung-wandler-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messung-virtuell-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messung-mittelspannung-wandler-ne5",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "error",
+          "code": "dso_number_mismatch",
+          "message": "file has 10271012345, config has CH10149012345"
+        },
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "electricity-oeb-e-012-e-ne0",
+          "tariffName": "Oeb E 012 (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-baustrom-e-070-e-ne0",
+          "tariffName": "Baustrom E 070 (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-leistungstarif-100-e-050-e-ne0",
+          "tariffName": "Leistungstarif 100 E 050 (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-leistungstarif-750-e-055-e-ne0",
+          "tariffName": "Leistungstarif 750 E 055 (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-leistungstarif-plus-ns-e-058-e-ne0",
+          "tariffName": "Leistungstarif Plus (NS) E 058 (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-basistarif-e-010-e-ne0",
+          "tariffName": "Basistarif E 010 (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-leistungstarif-027-e-ne0",
+          "tariffName": "Leistungstarif 027 (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "grid-basistarif-010-n-ne7",
+          "tariffName": "Basistarif 010 (N)",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 12 month/weekday pairs, e.g. Jan/Sa"
+          ]
+        },
+        {
+          "id": "grid-oeb-012-n-ne7",
+          "tariffName": "Oeb 012 (N)",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 12 month/weekday pairs, e.g. Jan/Sa"
+          ]
+        },
+        {
+          "id": "grid-baustrom-070-n-ne7",
+          "tariffName": "Baustrom 070 (N)",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 12 month/weekday pairs, e.g. Jan/Sa"
+          ]
+        },
+        {
+          "id": "grid-leistungstarif-100-050-n-ne5",
+          "tariffName": "Leistungstarif 100 / 050 (N)",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 12 month/weekday pairs, e.g. Jan/Sa"
+          ]
+        },
+        {
+          "id": "grid-leistungstarif-750-055-n-ne5",
+          "tariffName": "Leistungstarif 750 / 055 (N)",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 12 month/weekday pairs, e.g. Jan/Sa"
+          ]
+        },
+        {
+          "id": "grid-leistungstarif-plus-058-n-ne5",
+          "tariffName": "Leistungstarif Plus 058 (N)",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 12 month/weekday pairs, e.g. Jan/Sa"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "published": false,
+      "online": false,
+      "repairs": [
+        {
+          "code": "datetime_to_date",
+          "detail": "removed the time 00:00:00 from a date",
+          "count": 72
+        },
+        {
+          "code": "overnight_window_split",
+          "detail": "split a window across midnight in two, because VSE 1.0.1 requires from < to",
+          "count": 40
+        },
+        {
+          "code": "dso_number_to_integer",
+          "detail": "converted \"10271012345\" to an integer",
+          "count": 1
+        }
+      ],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "grid-leistungstarif-027-n-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messung-niederspannung-direkt-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messung-niederspannung-wandler-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messung-virtuell-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messung-mittelspannung-wandler-ne5",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "error",
+          "code": "dso_number_mismatch",
+          "message": "file has 10271012345, config has CH10149012345"
+        },
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "electricity-oeb-e-012-e-ne0",
+          "tariffName": "Oeb E 012 (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-baustrom-e-070-e-ne0",
+          "tariffName": "Baustrom E 070 (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-leistungstarif-100-e-050-e-ne0",
+          "tariffName": "Leistungstarif 100 E 050 (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-leistungstarif-750-e-055-e-ne0",
+          "tariffName": "Leistungstarif 750 E 055 (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-leistungstarif-plus-ns-e-058-e-ne0",
+          "tariffName": "Leistungstarif Plus (NS) E 058 (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-basistarif-e-010-e-ne0",
+          "tariffName": "Basistarif E 010 (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-leistungstarif-027-e-ne0",
+          "tariffName": "Leistungstarif 027 (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "grid-basistarif-010-n-ne7",
+          "tariffName": "Basistarif 010 (N)",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 12 month/weekday pairs, e.g. Jan/Sa"
+          ]
+        },
+        {
+          "id": "grid-oeb-012-n-ne7",
+          "tariffName": "Oeb 012 (N)",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 12 month/weekday pairs, e.g. Jan/Sa"
+          ]
+        },
+        {
+          "id": "grid-baustrom-070-n-ne7",
+          "tariffName": "Baustrom 070 (N)",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 12 month/weekday pairs, e.g. Jan/Sa"
+          ]
+        },
+        {
+          "id": "grid-leistungstarif-100-050-n-ne5",
+          "tariffName": "Leistungstarif 100 / 050 (N)",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 12 month/weekday pairs, e.g. Jan/Sa"
+          ]
+        },
+        {
+          "id": "grid-leistungstarif-750-055-n-ne5",
+          "tariffName": "Leistungstarif 750 / 055 (N)",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 12 month/weekday pairs, e.g. Jan/Sa"
+          ]
+        },
+        {
+          "id": "grid-leistungstarif-plus-058-n-ne5",
+          "tariffName": "Leistungstarif Plus 058 (N)",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "[energy_time_overlap] several prices for parts of 12 month/weekday pairs, e.g. Jan/Sa"
+          ]
+        }
+      ]
+    }
+  ],
+  "days": [],
+  "products": []
+}

@@ -1,0 +1,208 @@
+{
+  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE conformance does not block anything.",
+  "utility": "Wasser- und Elektrizitätswerk Walenstadt",
+  "slug": "wasser-und-elektrizitaetswerk-walenstadt",
+  "summary": {
+    "errors": 0,
+    "warnings": 1,
+    "accepted": 0,
+    "incompleteDays": 0
+  },
+  "vseDefinitions": {
+    "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
+    "1.0.1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.1.yaml"
+  },
+  "sources": {
+    "tariffs": [
+      {
+        "name": "tariffs-2027",
+        "url": "https://www.ew-walenstadt.ch/files/json/WEW_Maschinenlesbare_Tarife_2027_Json-Datei.json",
+        "sha256": "8f41928f8c303780506407713c0370c0462c014ef2ba2ffb50cb58f6924f9bca",
+        "vse": {
+          "1.0.0": {
+            "valid": false,
+            "errors": 14,
+            "summary": [
+              {
+                "path": "tariffs/*/prices/energy/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 8
+              },
+              {
+                "path": "tariffs/*/prices/power/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 2
+              },
+              {
+                "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 2
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityEnergy/*",
+                "message": "must have required property 'weekdays'",
+                "count": 1
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+                "message": "must be >= 10000",
+                "count": 1
+              }
+            ]
+          },
+          "1.0.1": {
+            "valid": true,
+            "errors": 0,
+            "summary": []
+          }
+        }
+      }
+    ],
+    "days": []
+  },
+  "tariffs": [
+    {
+      "year": 2027,
+      "published": true,
+      "online": true,
+      "repairs": [],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "electricity-haushalt-et-ne7",
+          "tariffName": "Haushalt ET",
+          "tariffType": "electricity",
+          "customerType": "",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[constant_with_several_prices] energy has 3 entries",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        },
+        {
+          "id": "electricity-gewerbe-ne7",
+          "tariffName": "Gewerbe",
+          "tariffType": "electricity",
+          "customerType": "",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[constant_with_several_prices] energy has 3 entries",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        },
+        {
+          "id": "electricity-industrie-n-ne7",
+          "tariffName": "Industrie N",
+          "tariffType": "electricity",
+          "customerType": "",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[constant_with_several_prices] energy has 3 entries",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        },
+        {
+          "id": "electricity-industrie-m-ne7",
+          "tariffName": "Industrie M",
+          "tariffType": "electricity",
+          "customerType": "",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[constant_with_several_prices] energy has 3 entries",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        },
+        {
+          "id": "electricity-ps-ne7",
+          "tariffName": "PS",
+          "tariffType": "electricity",
+          "customerType": "",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[constant_with_several_prices] energy has 3 entries",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        },
+        {
+          "id": "grid-haushalt-et-ne7",
+          "tariffName": "Haushalt ET",
+          "tariffType": "grid",
+          "customerType": "",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[constant_with_several_prices] energy has 3 entries",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time"
+          ]
+        },
+        {
+          "id": "grid-industrie-m-ne5",
+          "tariffName": "Industrie M",
+          "tariffType": "grid",
+          "customerType": "",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "[constant_with_several_prices] energy has 3 entries",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] power applies only part of the time",
+            "[constant_with_time_window] reactivePower applies only part of the time"
+          ]
+        },
+        {
+          "id": "grid-gewerbe-ne7",
+          "tariffName": "Gewerbe",
+          "tariffType": "grid",
+          "customerType": "",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[constant_with_several_prices] energy has 3 entries",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] energy applies only part of the time",
+            "[constant_with_time_window] power applies only part of the time",
+            "[constant_with_time_window] reactivePower applies only part of the time"
+          ]
+        }
+      ],
+      "vse": {
+        "1.0.0": {
+          "valid": false,
+          "errors": 1,
+          "summary": [
+            {
+              "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+              "message": "must be >= 10000",
+              "count": 1
+            }
+          ]
+        },
+        "1.0.1": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
+        }
+      }
+    }
+  ],
+  "days": [],
+  "products": []
+}

@@ -1,0 +1,492 @@
+{
+  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE conformance does not block anything.",
+  "utility": "Elektrizitätsversorgung Diepoldsau",
+  "slug": "elektrizitaetsversorgung-diepoldsau",
+  "summary": {
+    "errors": 2,
+    "warnings": 0,
+    "accepted": 0,
+    "incompleteDays": 0
+  },
+  "vseDefinitions": {
+    "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
+    "1.0.1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.1.yaml"
+  },
+  "sources": {
+    "tariffs": [
+      {
+        "name": "tariffs-2026-2027",
+        "url": "https://www.werke-diepoldsau.ch/public/upload/assets/6546/maschinenlesbare%20Tarife%202027%20Diepoldsau.json?fp=1",
+        "sha256": "9f80590fcfe769dd5587912d3ac1741c56e1348d0a4a9491a66d6c8235bebd1f",
+        "vse": {
+          "1.0.0": {
+            "valid": false,
+            "errors": 221,
+            "summary": [
+              {
+                "path": "tariffs/*/prices/energy/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 64
+              },
+              {
+                "path": "tariffs/*/endDate",
+                "message": "must match format \"date\"",
+                "count": 42
+              },
+              {
+                "path": "tariffs/*/startDate",
+                "message": "must match format \"date\"",
+                "count": 42
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityEnergy/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 20
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+                "message": "must be >= 10000",
+                "count": 20
+              },
+              {
+                "path": "tariffs/*/prices/power/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 20
+              },
+              {
+                "path": "tariffs/*/customerVoltageLevel",
+                "message": "must be >= 2",
+                "count": 12
+              },
+              {
+                "path": "dsoNumber",
+                "message": "must be integer",
+                "count": 1
+              }
+            ]
+          },
+          "1.0.1": {
+            "valid": false,
+            "errors": 117,
+            "summary": [
+              {
+                "path": "tariffs/*/endDate",
+                "message": "must match format \"date\"",
+                "count": 42
+              },
+              {
+                "path": "tariffs/*/startDate",
+                "message": "must match format \"date\"",
+                "count": 42
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+                "message": "must be >= 1",
+                "count": 20
+              },
+              {
+                "path": "tariffs/*/customerVoltageLevel",
+                "message": "must be >= 2",
+                "count": 12
+              },
+              {
+                "path": "dsoNumber",
+                "message": "must be integer",
+                "count": 1
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "days": []
+  },
+  "tariffs": [
+    {
+      "year": 2026,
+      "published": false,
+      "online": false,
+      "repairs": [
+        {
+          "code": "datetime_to_date",
+          "detail": "removed the time 00:00:00 from a date",
+          "count": 84
+        },
+        {
+          "code": "overnight_window_split",
+          "detail": "split a window across midnight in two, because VSE 1.0.1 requires from < to",
+          "count": 64
+        },
+        {
+          "code": "dso_number_to_integer",
+          "detail": "converted \"---12345\" to an integer",
+          "count": 1
+        }
+      ],
+      "issues": [
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "dsoNumber",
+          "message": "must be >= 10000000000"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "electricity-top-e-ne0",
+          "tariffName": "Top (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-expert-e-ne0",
+          "tariffName": "Expert (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-comfort-e-ne0",
+          "tariffName": "Comfort (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-premium-e-ne0",
+          "tariffName": "Premium (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-kompakt-neu-baustrom-e-ne0",
+          "tariffName": "Kompakt (neu Baustrom) (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-baustrom-e-ne0",
+          "tariffName": "Baustrom (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "grid-ms-3000-neu-ms-ne5-5c6490",
+          "tariffName": "MS < 3000 (neu MS)",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "prices/municipalityTaxes/0/municipalityNumber: must be >= 1, is 0"
+          ]
+        },
+        {
+          "id": "grid-ms-3000-neu-ms-ne5-5c6490-2",
+          "tariffName": "MS > 3000 (neu MS)",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "prices/municipalityTaxes/0/municipalityNumber: must be >= 1, is 0"
+          ]
+        },
+        {
+          "id": "grid-ns-top-3000-neu-top-ne7-5c6490",
+          "tariffName": "NS Top < 3000 (neu Top)",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "prices/municipalityTaxes/0/municipalityNumber: must be >= 1, is 0"
+          ]
+        },
+        {
+          "id": "grid-ns-top-3000-neu-top-ne7-5c6490-2",
+          "tariffName": "NS Top > 3000 (neu Top)",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "prices/municipalityTaxes/0/municipalityNumber: must be >= 1, is 0"
+          ]
+        },
+        {
+          "id": "grid-expert-3000-neu-expert-ne7-5c6490",
+          "tariffName": "Expert < 3000 (neu Expert)",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "prices/municipalityTaxes/0/municipalityNumber: must be >= 1, is 0"
+          ]
+        },
+        {
+          "id": "grid-expert-3000-neu-expert-ne7-5c6490-2",
+          "tariffName": "Expert > 3000 (neu Expert)",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "prices/municipalityTaxes/0/municipalityNumber: must be >= 1, is 0"
+          ]
+        },
+        {
+          "id": "grid-comfort-ne7",
+          "tariffName": "Comfort",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "prices/municipalityTaxes/0/municipalityNumber: must be >= 1, is 0"
+          ]
+        },
+        {
+          "id": "grid-premium-ne7",
+          "tariffName": "Premium",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "prices/municipalityTaxes/0/municipalityNumber: must be >= 1, is 0"
+          ]
+        },
+        {
+          "id": "grid-kompakt-neu-baustrom-ne7",
+          "tariffName": "Kompakt (neu Baustrom)",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "prices/municipalityTaxes/0/municipalityNumber: must be >= 1, is 0"
+          ]
+        },
+        {
+          "id": "grid-baustrom-ne7",
+          "tariffName": "Baustrom",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "prices/municipalityTaxes/0/municipalityNumber: must be >= 1, is 0"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "published": false,
+      "online": false,
+      "repairs": [
+        {
+          "code": "datetime_to_date",
+          "detail": "removed the time 00:00:00 from a date",
+          "count": 84
+        },
+        {
+          "code": "overnight_window_split",
+          "detail": "split a window across midnight in two, because VSE 1.0.1 requires from < to",
+          "count": 64
+        },
+        {
+          "code": "dso_number_to_integer",
+          "detail": "converted \"---12345\" to an integer",
+          "count": 1
+        }
+      ],
+      "issues": [
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "dsoNumber",
+          "message": "must be >= 10000000000"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "electricity-top-e-ne0",
+          "tariffName": "Top (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-expert-e-ne0",
+          "tariffName": "Expert (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-comfort-e-ne0",
+          "tariffName": "Comfort (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-premium-e-ne0",
+          "tariffName": "Premium (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-kompakt-neu-baustrom-e-ne0",
+          "tariffName": "Kompakt (neu Baustrom) (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-baustrom-e-ne0",
+          "tariffName": "Baustrom (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "grid-ms-3000-neu-ms-ne5-5c6490",
+          "tariffName": "MS < 3000 (neu MS)",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "prices/municipalityTaxes/0/municipalityNumber: must be >= 1, is 0"
+          ]
+        },
+        {
+          "id": "grid-ms-3000-neu-ms-ne5-5c6490-2",
+          "tariffName": "MS > 3000 (neu MS)",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 5,
+          "problems": [
+            "prices/municipalityTaxes/0/municipalityNumber: must be >= 1, is 0"
+          ]
+        },
+        {
+          "id": "grid-ns-top-3000-neu-top-ne7-5c6490",
+          "tariffName": "NS Top < 3000 (neu Top)",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "prices/municipalityTaxes/0/municipalityNumber: must be >= 1, is 0"
+          ]
+        },
+        {
+          "id": "grid-ns-top-3000-neu-top-ne7-5c6490-2",
+          "tariffName": "NS Top > 3000 (neu Top)",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "prices/municipalityTaxes/0/municipalityNumber: must be >= 1, is 0"
+          ]
+        },
+        {
+          "id": "grid-expert-3000-neu-expert-ne7-5c6490",
+          "tariffName": "Expert < 3000 (neu Expert)",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "prices/municipalityTaxes/0/municipalityNumber: must be >= 1, is 0"
+          ]
+        },
+        {
+          "id": "grid-expert-3000-neu-expert-ne7-5c6490-2",
+          "tariffName": "Expert > 3000 (neu Expert)",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "prices/municipalityTaxes/0/municipalityNumber: must be >= 1, is 0"
+          ]
+        },
+        {
+          "id": "grid-comfort-ne7",
+          "tariffName": "Comfort",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "prices/municipalityTaxes/0/municipalityNumber: must be >= 1, is 0"
+          ]
+        },
+        {
+          "id": "grid-premium-ne7",
+          "tariffName": "Premium",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "prices/municipalityTaxes/0/municipalityNumber: must be >= 1, is 0"
+          ]
+        },
+        {
+          "id": "grid-kompakt-neu-baustrom-ne7",
+          "tariffName": "Kompakt (neu Baustrom)",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "prices/municipalityTaxes/0/municipalityNumber: must be >= 1, is 0"
+          ]
+        },
+        {
+          "id": "grid-baustrom-ne7",
+          "tariffName": "Baustrom",
+          "tariffType": "grid",
+          "customerType": "Gross",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "prices/municipalityTaxes/0/municipalityNumber: must be >= 1, is 0"
+          ]
+        }
+      ]
+    }
+  ],
+  "days": [],
+  "products": []
+}

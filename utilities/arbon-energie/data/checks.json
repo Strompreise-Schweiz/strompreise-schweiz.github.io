@@ -1,0 +1,439 @@
+{
+  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE conformance does not block anything.",
+  "utility": "Arbon Energie AG",
+  "slug": "arbon-energie",
+  "summary": {
+    "errors": 0,
+    "warnings": 4,
+    "accepted": 0,
+    "incompleteDays": 0
+  },
+  "vseDefinitions": {
+    "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
+    "1.0.1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.1.yaml"
+  },
+  "sources": {
+    "tariffs": [
+      {
+        "name": "tariffs-2026-2027",
+        "url": "https://sec-energy.ch/tarifdaten/arbon/tariffs-10047012345-arbon-energie-ag-2027.json",
+        "sha256": "50b3e3c11034872a2354a2b8d31cdb1031411a5cd4c8b8c8435002dee585ef4a",
+        "vse": {
+          "1.0.0": {
+            "valid": false,
+            "errors": 109,
+            "summary": [
+              {
+                "path": "tariffs/*/prices/energy/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 60
+              },
+              {
+                "path": "tariffs/*/customerVoltageLevel",
+                "message": "must be >= 2",
+                "count": 22
+              },
+              {
+                "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 12
+              },
+              {
+                "path": "tariffs/*/prices/power/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+                "count": 8
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+                "message": "must be >= 10000",
+                "count": 4
+              },
+              {
+                "path": "tariffs/*/prices/reactivePower/*/priceUnit",
+                "message": "must be equal to one of the allowed values: CHF/kWh, CHF/kW, CHF/kW/M, CHF/kVarh, CHF/M, CHF",
+                "count": 3
+              }
+            ]
+          },
+          "1.0.1": {
+            "valid": false,
+            "errors": 25,
+            "summary": [
+              {
+                "path": "tariffs/*/customerVoltageLevel",
+                "message": "must be >= 2",
+                "count": 22
+              },
+              {
+                "path": "tariffs/*/prices/reactivePower/*/priceUnit",
+                "message": "must be equal to one of the allowed values: CHF/kWh, CHF/kW, CHF/kW/M, CHF/kW/Y, CHF/kVarh, CHF/M, CHF",
+                "count": 3
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "days": []
+  },
+  "tariffs": [
+    {
+      "year": 2026,
+      "published": true,
+      "online": true,
+      "repairs": [],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "indistinguishable_tariffs",
+          "message": "2 tariffs share grid / Industrie Mittelspannung / 5 / Industrie / 2026-01-01"
+        },
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "electricity-nn-industrie-eco-100-mwh-industrie-1-mio-ne0-fc1a72",
+          "tariffName": "NN Industrie ECO >100 MWh Industrie > 1 Mio.",
+          "tariffType": "electricity",
+          "customerType": "Industrie",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-nn-industrie-eco-100-mwh-industrie-1-mio-ne0-fc1a72-2",
+          "tariffName": "NN Industrie ECO+ >100 MWh Industrie > 1 Mio.",
+          "tariffType": "electricity",
+          "customerType": "Industrie",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-nn-industrie-classic-100-mwh-industrie-1-mio-ne0",
+          "tariffName": "NN Industrie Classic >100 MWh Industrie > 1 Mio.",
+          "tariffType": "electricity",
+          "customerType": "Industrie",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-nn-industrie-eco-100-mwh-industrie-1-mio-2-500-h-ne0-fc1a72",
+          "tariffName": "NN Industrie ECO >100 MWh Industrie < 1 Mio. > 2.500 h",
+          "tariffType": "electricity",
+          "customerType": "Industrie",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-nn-industrie-eco-100-mwh-industrie-1-mio-2-500-h-ne0-fc1a72-2",
+          "tariffName": "NN Industrie ECO+ >100 MWh Industrie < 1 Mio. > 2.500 h",
+          "tariffType": "electricity",
+          "customerType": "Industrie",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-nn-industrie-classic-100-mwh-industrie-1-mio-2-500-h-ne0-fc1a72",
+          "tariffName": "NN Industrie Classic >100 MWh Industrie < 1 Mio. > 2.500 h",
+          "tariffType": "electricity",
+          "customerType": "Industrie",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-nn-industrie-eco-100-mwh-industrie-1-mio-2-500-h-ne0-fc1a72-3",
+          "tariffName": "NN Industrie ECO >100 MWh Industrie < 1 Mio. < 2.500 h",
+          "tariffType": "electricity",
+          "customerType": "Industrie",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-nn-industrie-eco-100-mwh-industrie-1-mio-2-500-h-ne0-fc1a72-4",
+          "tariffName": "NN Industrie ECO+ >100 MWh Industrie < 1 Mio. < 2.500 h",
+          "tariffType": "electricity",
+          "customerType": "Industrie",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-nn-industrie-classic-100-mwh-industrie-1-mio-2-500-h-ne0-fc1a72-2",
+          "tariffName": "NN Industrie Classic >100 MWh Industrie < 1 Mio. < 2.500 h",
+          "tariffType": "electricity",
+          "customerType": "Industrie",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "metering-virtueller-zahler-ne0",
+          "tariffName": "virtueller Zähler",
+          "tariffType": "metering",
+          "customerType": "vZEV",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "metering-leg-zev-vzev-zahler-ne0",
+          "tariffName": "LEG / ZEV / vZEV Zähler",
+          "tariffType": "metering",
+          "customerType": "LEG / ZEV / vZEV",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        }
+      ],
+      "vse": {
+        "1.0.0": {
+          "valid": false,
+          "errors": 31,
+          "summary": [
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 19
+            },
+            {
+              "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 6
+            },
+            {
+              "path": "tariffs/*/prices/power/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 4
+            },
+            {
+              "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+              "message": "must be >= 10000",
+              "count": 2
+            }
+          ]
+        },
+        "1.0.1": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
+        }
+      }
+    },
+    {
+      "year": 2027,
+      "published": true,
+      "online": true,
+      "repairs": [],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "indistinguishable_tariffs",
+          "message": "2 tariffs share grid / Industrie Mittelspannung / 5 / Industrie / 2027-01-01"
+        },
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "grid-basisstrom-ne7",
+          "tariffName": "Basisstrom",
+          "tariffType": "grid",
+          "customerType": "Haushalt & Kleingewerbe",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "prices/reactivePower/0/priceUnit: must be equal to one of the allowed values: [\"CHF/kWh\",\"CHF/kW\",\"CHF/kW/M\",\"CHF/kW/Y\",\"CHF/kVarh\",\"CHF/M\",\"CHF\"], is \"Rp./kVarh\""
+          ]
+        },
+        {
+          "id": "electricity-nn-industrie-eco-100-mwh-industrie-1-mio-ne0-fc1a72",
+          "tariffName": "NN Industrie ECO >100 MWh Industrie > 1 Mio.",
+          "tariffType": "electricity",
+          "customerType": "Industrie",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-nn-industrie-eco-100-mwh-industrie-1-mio-ne0-fc1a72-2",
+          "tariffName": "NN Industrie ECO+ >100 MWh Industrie > 1 Mio.",
+          "tariffType": "electricity",
+          "customerType": "Industrie",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-nn-industrie-classic-100-mwh-industrie-1-mio-ne0",
+          "tariffName": "NN Industrie Classic >100 MWh Industrie > 1 Mio.",
+          "tariffType": "electricity",
+          "customerType": "Industrie",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "grid-temporaranschlusse-ne7",
+          "tariffName": "Temporäranschlüsse",
+          "tariffType": "grid",
+          "customerType": "Temporär",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "prices/reactivePower/0/priceUnit: must be equal to one of the allowed values: [\"CHF/kWh\",\"CHF/kW\",\"CHF/kW/M\",\"CHF/kW/Y\",\"CHF/kVarh\",\"CHF/M\",\"CHF\"], is \"Rp./kVarh\""
+          ]
+        },
+        {
+          "id": "electricity-nn-industrie-eco-100-mwh-industrie-1-mio-2-500-h-ne0-fc1a72",
+          "tariffName": "NN Industrie ECO >100 MWh Industrie < 1 Mio. > 2.500 h",
+          "tariffType": "electricity",
+          "customerType": "Industrie",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-nn-industrie-eco-100-mwh-industrie-1-mio-2-500-h-ne0-fc1a72-2",
+          "tariffName": "NN Industrie ECO+ >100 MWh Industrie < 1 Mio. > 2.500 h",
+          "tariffType": "electricity",
+          "customerType": "Industrie",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-nn-industrie-classic-100-mwh-industrie-1-mio-2-500-h-ne0-fc1a72",
+          "tariffName": "NN Industrie Classic >100 MWh Industrie < 1 Mio. > 2.500 h",
+          "tariffType": "electricity",
+          "customerType": "Industrie",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "grid-offentliche-beleuchtung-ne7",
+          "tariffName": "Öffentliche Beleuchtung",
+          "tariffType": "grid",
+          "customerType": "Sonderkunde",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "prices/reactivePower/0/priceUnit: must be equal to one of the allowed values: [\"CHF/kWh\",\"CHF/kW\",\"CHF/kW/M\",\"CHF/kW/Y\",\"CHF/kVarh\",\"CHF/M\",\"CHF\"], is \"Rp./kVarh\""
+          ]
+        },
+        {
+          "id": "electricity-nn-industrie-eco-100-mwh-industrie-1-mio-2-500-h-ne0-fc1a72-3",
+          "tariffName": "NN Industrie ECO >100 MWh Industrie < 1 Mio. < 2.500 h",
+          "tariffType": "electricity",
+          "customerType": "Industrie",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-nn-industrie-eco-100-mwh-industrie-1-mio-2-500-h-ne0-fc1a72-4",
+          "tariffName": "NN Industrie ECO+ >100 MWh Industrie < 1 Mio. < 2.500 h",
+          "tariffType": "electricity",
+          "customerType": "Industrie",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-nn-industrie-classic-100-mwh-industrie-1-mio-2-500-h-ne0-fc1a72-2",
+          "tariffName": "NN Industrie Classic >100 MWh Industrie < 1 Mio. < 2.500 h",
+          "tariffType": "electricity",
+          "customerType": "Industrie",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "metering-virtueller-zahler-ne0",
+          "tariffName": "virtueller Zähler",
+          "tariffType": "metering",
+          "customerType": "vZEV",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "metering-leg-zev-vzev-zahler-ne0",
+          "tariffName": "LEG / ZEV / vZEV Zähler",
+          "tariffType": "metering",
+          "customerType": "LEG / ZEV / vZEV",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        }
+      ],
+      "vse": {
+        "1.0.0": {
+          "valid": false,
+          "errors": 22,
+          "summary": [
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 12
+            },
+            {
+              "path": "tariffs/*/prices/power/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 4
+            },
+            {
+              "path": "tariffs/*/prices/reactivePower/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 4
+            },
+            {
+              "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+              "message": "must be >= 10000",
+              "count": 2
+            }
+          ]
+        },
+        "1.0.1": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
+        }
+      }
+    }
+  ],
+  "days": [],
+  "products": []
+}

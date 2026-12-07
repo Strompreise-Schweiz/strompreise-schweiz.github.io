@@ -1,0 +1,52 @@
+{
+  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE conformance does not block anything.",
+  "utility": "Alpen Energie Dorfgemeinde Meiringen",
+  "slug": "alpen-energie-meiringen",
+  "summary": {
+    "errors": 0,
+    "warnings": 0,
+    "accepted": 0,
+    "incompleteDays": 0
+  },
+  "vseDefinitions": {
+    "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
+    "1.0.1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.1.yaml"
+  },
+  "sources": {
+    "tariffs": [
+      {
+        "name": "tariffs-2026-2027",
+        "url": "https://www.youtility.ch/stromtarife/Meiringen.json",
+        "sha256": "8d84a0762ebf2e42c3575a2a02d7c1f6fd09738a82662d530572c0c8495743f8",
+        "vse": {
+          "1.0.0": {
+            "valid": false,
+            "errors": 1,
+            "summary": [
+              {
+                "path": "",
+                "message": "not valid JSON",
+                "count": 1
+              }
+            ]
+          },
+          "1.0.1": {
+            "valid": false,
+            "errors": 1,
+            "summary": [
+              {
+                "path": "",
+                "message": "not valid JSON",
+                "count": 1
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "days": []
+  },
+  "tariffs": [],
+  "days": [],
+  "products": []
+}

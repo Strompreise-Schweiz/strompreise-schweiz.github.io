@@ -1,0 +1,573 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/tariff-document/v1.schema.json",
+  "dsoName": "Licht- und Wasserwerk AG Kandersteg",
+  "dsoNumber": 10379012345,
+  "_meta": {
+    "schemaVersion": "4.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "7.1.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "year": 2027,
+    "pricesExcludeVat": true,
+    "source": [
+      {
+        "name": "tariffs-2027",
+        "url": "https://94608c74-99bb-4405-9767-0a612af226dc.filesusr.com/ugd/f64c93_c764154d4dc4453492f36130d41897ca.json?dn=Stromtarife_mslesbar_2027.json",
+        "sha256": "a1156d758b3c6627031c728c0b36c12c0859f7ba5f026f8e18897e98fae77d63"
+      }
+    ],
+    "repairs": [],
+    "corrections": []
+  },
+  "tariffs": [
+    {
+      "tariffName": "2027 Energietarif NS ET",
+      "tariffType": "electricity",
+      "standardBasegroup": true,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "Basistarif nach Art. 18 StromVV",
+      "customerType": "Niederspannung Einheitstarif",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1323,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-2027-energietarif-ns-et"
+    },
+    {
+      "tariffName": "2027 Energietarif NS Baustrom",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "Temporärer Strombezug",
+      "customerType": "Niederspannung Baustrom",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1323,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-2027-energietarif-ns-baustrom"
+    },
+    {
+      "tariffName": "2027 Energietarif NS Gewerbe",
+      "tariffType": "electricity",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "> 50'000 kWh/a mit Leistungsmessung",
+      "customerType": "Niederspannung Gewerbe",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1323,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ]
+      },
+      "id": "electricity-2027-energietarif-ns-gewerbe"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "2027 Netznutzungstarif NS ET ganzjährige Nutzung",
+      "tariffType": "grid",
+      "standardBasegroup": true,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "Basistarif nach Art. 18 StromVV für ganzjährige Nutzung",
+      "customerType": "Niederspannung Einheitstarif ganzjährige Nutzung",
+      "prices": {
+        "base": {
+          "price": 6,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1258,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.1258,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-2027-netznutzungstarif-ns-et-ganzjahrige-nutzung-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "2027 Netznutzungstarif NS ET nicht ganzjährige Nutzung",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "Basistarif nach Art. 18 StromVV für nicht ganzjährige Nutzung",
+      "customerType": "Niederspannung Einheitstarif nicht ganzjährige Nutzung",
+      "prices": {
+        "base": {
+          "price": 20,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1258,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.1258,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-2027-netznutzungstarif-ns-et-nicht-ganzjahrige-nutzung-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "2027 Netznutzungstarif NS Baustrom",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "Temporärer Strombezug",
+      "customerType": "Niederspannung Baustrom",
+      "prices": {
+        "base": {
+          "price": 30,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.1258,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.1258,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-2027-netznutzungstarif-ns-baustrom-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "2027 Netznutzungstarif NS Gewerbe",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "> 50'000 kWh/a mit Leistungsmessung",
+      "customerType": "Niederspannung Gewerbe",
+      "prices": {
+        "base": {
+          "price": 20,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0908,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 10.5,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.06,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.0908,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-2027-netznutzungstarif-ns-gewerbe-ne7"
+    },
+    {
+      "customerVoltageLevel": 5,
+      "tariffName": "2027 Netznutzungstarif Netz MS",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "Anschluss auf Mittelspannung",
+      "customerType": "Netz Mittelspannung",
+      "prices": {
+        "base": {
+          "price": 20,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0195,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 7,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.06,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0.0195,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-2027-netznutzungstarif-netz-ms-ne5"
+    },
+    {
+      "tariffName": "2027 Messtarif NS ET",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "Basistarif nach Art. 18 StromVV",
+      "customerType": "Niederspannung Einheitstarif",
+      "prices": {
+        "base": {
+          "price": 5,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-2027-messtarif-ns-et"
+    },
+    {
+      "tariffName": "2027 Messtarif NS Baustrom",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "Temporärer Strombezug",
+      "customerType": "Niederspannung Baustrom",
+      "prices": {
+        "base": {
+          "price": 5,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-2027-messtarif-ns-baustrom"
+    },
+    {
+      "tariffName": "2027 Messtarif NS Gewerbe",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "> 50'000 kWh/a mit Leistungsmessung",
+      "customerType": "Niederspannung Gewerbe",
+      "prices": {
+        "base": {
+          "price": 5,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-2027-messtarif-ns-gewerbe"
+    },
+    {
+      "tariffName": "2027 Messtarif Netz MS",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "Anschluss auf Mittelspannung",
+      "customerType": "Netz Mittelspannung",
+      "prices": {
+        "base": {
+          "price": 5,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-2027-messtarif-netz-ms"
+    },
+    {
+      "tariffName": "2027 Abgaben NS ET",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "Basistarif nach Art. 18 StromVV",
+      "customerType": "Niederspannung Einheitstarif",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 565,
+            "municipalityName": "Kandersteg",
+            "municipalityBase": {
+              "price": 2.1,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-2027-abgaben-ns-et"
+    },
+    {
+      "tariffName": "2027 Abgaben NS Baustrom",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "Temporärer Strombezug",
+      "customerType": "Niederspannung Baustrom",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 565,
+            "municipalityName": "Kandersteg",
+            "municipalityBase": {
+              "price": 2.1,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-2027-abgaben-ns-baustrom"
+    },
+    {
+      "tariffName": "2027 Abgaben NS Gewerbe",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "> 50'000 kWh/a mit Leistungsmessung",
+      "customerType": "Niederspannung Gewerbe",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 565,
+            "municipalityName": "Kandersteg",
+            "municipalityBase": {
+              "price": 2.1,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-2027-abgaben-ns-gewerbe"
+    },
+    {
+      "tariffName": "2027 Abgaben Netz MS",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "Anschluss auf Mittelspannung",
+      "customerType": "Netz Mittelspannung",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 565,
+            "municipalityName": "Kandersteg",
+            "municipalityBase": {
+              "price": 2.1,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-2027-abgaben-netz-ms"
+    }
+  ],
+  "products": []
+}

@@ -1,0 +1,113 @@
+{
+  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE conformance does not block anything.",
+  "utility": "Technische Betriebe St. Margrethen",
+  "slug": "technische-betriebe-st-margrethen",
+  "summary": {
+    "errors": 0,
+    "warnings": 1,
+    "accepted": 0,
+    "incompleteDays": 0
+  },
+  "vseDefinitions": {
+    "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
+    "1.0.1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.1.yaml"
+  },
+  "sources": {
+    "tariffs": [
+      {
+        "name": "tariffs-2027",
+        "url": "https://www.stmargrethen.ch/public/upload/assets/3881/Maschinenlesbare%20Tarife%202027.json?fp=1787301134212",
+        "sha256": "3061e3300d86c385135c349e7c54c194aed7e600a6bda290227053804713bd9c",
+        "vse": {
+          "1.0.0": {
+            "valid": false,
+            "errors": 2,
+            "summary": [
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+                "message": "must be >= 10000",
+                "count": 2
+              }
+            ]
+          },
+          "1.0.1": {
+            "valid": false,
+            "errors": 10,
+            "summary": [
+              {
+                "path": "tariffs/*/prices/energy/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, Su",
+                "count": 10
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "days": []
+  },
+  "tariffs": [
+    {
+      "year": 2027,
+      "published": true,
+      "online": true,
+      "repairs": [
+        {
+          "code": "end_of_day_to_2359",
+          "detail": "converted the end of day 00:00 to 23:59 (VSE 1.0.1)",
+          "count": 10
+        },
+        {
+          "code": "weekday_spelling",
+          "detail": "converted weekday So to Su, the OpenAPI enum value",
+          "count": 10
+        }
+      ],
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "grid-swissgrid-kosten-ne7",
+          "tariffName": "Swissgrid-Kosten",
+          "tariffType": "grid",
+          "customerType": "Alle Endverbraucher",
+          "customerVoltageLevel": 7,
+          "problems": [
+            "[constant_with_several_prices] energy has 3 entries",
+            "[energy_time_overlap] several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+          ]
+        }
+      ],
+      "vse": {
+        "1.0.0": {
+          "valid": false,
+          "errors": 12,
+          "summary": [
+            {
+              "path": "tariffs/*/prices/energy/*/weekdays/*",
+              "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, So",
+              "count": 10
+            },
+            {
+              "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+              "message": "must be >= 10000",
+              "count": 2
+            }
+          ]
+        },
+        "1.0.1": {
+          "valid": true,
+          "errors": 0,
+          "summary": []
+        }
+      }
+    }
+  ],
+  "days": [],
+  "products": []
+}

@@ -1,0 +1,269 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/tariff-document/v1.schema.json",
+  "dsoName": "Arosa Energie",
+  "dsoNumber": 10460012345,
+  "_meta": {
+    "schemaVersion": "4.0",
+    "vseVersion": "1.0.1",
+    "generator": {
+      "name": "tariff-core",
+      "version": "7.1.0",
+      "url": "https://github.com/Strompreise-Schweiz/tariff-core"
+    },
+    "year": 2026,
+    "pricesExcludeVat": true,
+    "source": [
+      {
+        "name": "tariffs-2026",
+        "url": "https://arosaenergie.ch/sites/default/files/2026-08/Maschinenlesbare%20Tarife%202027.json",
+        "sha256": "2a06c2bc5a1cd5283e21510d262550ac5c12daad0d3c1dc95407d14d8bef3d68"
+      }
+    ],
+    "repairs": [
+      {
+        "code": "overnight_window_split",
+        "detail": "split a window across midnight in two, because VSE 1.0.1 requires from < to",
+        "count": 16
+      },
+      {
+        "code": "minute_gap_closed",
+        "detail": "closed a gap of one minute between two windows, such as 06:59 to 07:00",
+        "count": 16
+      }
+    ],
+    "corrections": []
+  },
+  "tariffs": [
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "ae Standart (2)",
+      "tariffType": "metering",
+      "tariffForm": "constant",
+      "startDate": "2026-11-01",
+      "endDate": "2027-10-31",
+      "comment": "",
+      "customerType": "Grundversorgte Kunden",
+      "prices": {
+        "base": {
+          "price": 6.5,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-ae-standart-2-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "ae Standart (3)",
+      "tariffType": "regional_fees",
+      "tariffForm": "constant",
+      "startDate": "2026-11-01",
+      "endDate": "2027-10-31",
+      "comment": "",
+      "customerType": "Grundversorgte Kunden",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 3921,
+            "municipalityName": "Arosa",
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.021,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-ae-standart-3-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "ae basis (2)",
+      "tariffType": "metering",
+      "tariffForm": "constant",
+      "startDate": "2026-11-01",
+      "endDate": "2027-10-31",
+      "comment": "",
+      "customerType": "Grundversorgte Kunden",
+      "prices": {
+        "base": {
+          "price": 6.5,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-ae-basis-2-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "ae basis (3)",
+      "tariffType": "regional_fees",
+      "tariffForm": "constant",
+      "startDate": "2026-11-01",
+      "endDate": "2027-10-31",
+      "comment": "",
+      "customerType": "Grundversorgte Kunden",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 3921,
+            "municipalityName": "Arosa",
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.021,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-ae-basis-3-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "ae Leistung (2)",
+      "tariffType": "metering",
+      "tariffForm": "constant",
+      "startDate": "2026-11-01",
+      "endDate": "2027-10-31",
+      "comment": "",
+      "customerType": "Marktkunden",
+      "prices": {
+        "base": {
+          "price": 6.5,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-ae-leistung-2-ne7-1d324c"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "ae Leistung (3)",
+      "tariffType": "regional_fees",
+      "tariffForm": "constant",
+      "startDate": "2026-11-01",
+      "endDate": "2027-10-31",
+      "comment": "",
+      "customerType": "Markkunden",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 3921,
+            "municipalityName": "Arosa",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.021,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-ae-leistung-3-ne7-6a49a7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "ae Leistung+ (2)",
+      "tariffType": "metering",
+      "tariffForm": "constant",
+      "startDate": "2026-11-01",
+      "endDate": "2027-10-31",
+      "comment": "",
+      "customerType": "Marktkunden",
+      "prices": {
+        "base": {
+          "price": 6.5,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-ae-leistung-2-ne7-1d324c-2"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "ae Leistung+ (3)",
+      "tariffType": "regional_fees",
+      "tariffForm": "constant",
+      "startDate": "2026-11-01",
+      "endDate": "2027-10-31",
+      "comment": "",
+      "customerType": "Markkunden",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 3921,
+            "municipalityName": "Arosa",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.021,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-ae-leistung-3-ne7-6a49a7-2"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "ae Provisorien (3)",
+      "tariffType": "regional_fees",
+      "tariffForm": "constant",
+      "startDate": "2026-11-01",
+      "endDate": "2027-10-31",
+      "comment": "",
+      "customerType": "Grunversorgte Kunden",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 3921,
+            "municipalityName": "Arosa",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0.021,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ]
+      },
+      "id": "regional-fees-ae-provisorien-3-ne7"
+    }
+  ],
+  "products": []
+}

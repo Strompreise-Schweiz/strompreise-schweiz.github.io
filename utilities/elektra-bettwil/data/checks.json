@@ -1,0 +1,197 @@
+{
+  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE conformance does not block anything.",
+  "utility": "Elektra Bettwil",
+  "slug": "elektra-bettwil",
+  "summary": {
+    "errors": 5,
+    "warnings": 4,
+    "accepted": 0,
+    "incompleteDays": 0
+  },
+  "vseDefinitions": {
+    "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
+    "1.0.1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.1.yaml"
+  },
+  "sources": {
+    "tariffs": [
+      {
+        "name": "tariffs-2026",
+        "url": "https://www.elektrabettwil.ch/.cm4all/uproc.php/0/Tarife_Elektra_Bettwil_Finanzverwaltung_(VNB)_2026.json?cdp=a&_=19d86f7b550",
+        "sha256": "11e9a53cb098ef300c8429fe047d6e4b838c37486d8139dca2eb05f297fc37b9",
+        "vse": {
+          "1.0.0": {
+            "valid": false,
+            "errors": 19,
+            "summary": [
+              {
+                "path": "tariffs/*/endDate",
+                "message": "must match format \"date\"",
+                "count": 7
+              },
+              {
+                "path": "tariffs/*/startDate",
+                "message": "must match format \"date\"",
+                "count": 7
+              },
+              {
+                "path": "tariffs/*/customerVoltageLevel",
+                "message": "must be >= 2",
+                "count": 2
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityNumber",
+                "message": "must be >= 10000",
+                "count": 2
+              },
+              {
+                "path": "dsoNumber",
+                "message": "must be integer",
+                "count": 1
+              }
+            ]
+          },
+          "1.0.1": {
+            "valid": false,
+            "errors": 27,
+            "summary": [
+              {
+                "path": "tariffs/*/prices/energy/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, Su",
+                "count": 8
+              },
+              {
+                "path": "tariffs/*/endDate",
+                "message": "must match format \"date\"",
+                "count": 7
+              },
+              {
+                "path": "tariffs/*/startDate",
+                "message": "must match format \"date\"",
+                "count": 7
+              },
+              {
+                "path": "tariffs/*/customerVoltageLevel",
+                "message": "must be >= 2",
+                "count": 2
+              },
+              {
+                "path": "tariffs/*/prices/municipalityTaxes/*/municipalityEnergy/*/weekdays/*",
+                "message": "must be equal to one of the allowed values: Mo, Tu, We, Th, Fr, Sa, Su",
+                "count": 2
+              },
+              {
+                "path": "dsoNumber",
+                "message": "must be integer",
+                "count": 1
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "days": []
+  },
+  "tariffs": [
+    {
+      "year": 2026,
+      "published": false,
+      "online": false,
+      "repairs": [
+        {
+          "code": "datetime_to_date",
+          "detail": "removed the time 00:00:00 from a date",
+          "count": 14
+        },
+        {
+          "code": "weekday_spelling",
+          "detail": "converted weekday So to Su, the OpenAPI enum value",
+          "count": 10
+        },
+        {
+          "code": "dso_number_to_integer",
+          "detail": "converted \"10705012345\" to an integer",
+          "count": 1
+        }
+      ],
+      "issues": [
+        {
+          "severity": "error",
+          "code": "energy_time_overlap",
+          "tariff": "grid-strom-classic-normal-n-ne7",
+          "message": "several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+        },
+        {
+          "severity": "error",
+          "code": "energy_time_overlap",
+          "tariff": "grid-strom-classic-leistung-n-ne7",
+          "message": "several prices for parts of 84 month/weekday pairs, e.g. Jan/Mo"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messung-niederspannung-direkt-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "error",
+          "code": "implausible_end_date",
+          "tariff": "metering-messung-niederspannung-direkt-ne7",
+          "message": "ends 2999-12-31: tariffs are set per year"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messung-niederspannung-wandler-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "error",
+          "code": "implausible_end_date",
+          "tariff": "metering-messung-niederspannung-wandler-ne7",
+          "message": "ends 2999-12-31: tariffs are set per year"
+        },
+        {
+          "severity": "warning",
+          "code": "multilevel_with_single_price",
+          "tariff": "metering-messung-virtuell-ne7",
+          "message": "only one price level: should this be constant?"
+        },
+        {
+          "severity": "error",
+          "code": "implausible_end_date",
+          "tariff": "metering-messung-virtuell-ne7",
+          "message": "ends 2999-12-31: tariffs are set per year"
+        },
+        {
+          "severity": "warning",
+          "code": "no_default_product",
+          "message": "no product is marked default: which product does a household get without choosing?"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "electricity-strom-classic-normal-e-ne0",
+          "tariffName": "Strom classic Normal (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        },
+        {
+          "id": "electricity-strom-classic-leistung-e-ne0",
+          "tariffName": "Strom classic Leistung (E)",
+          "tariffType": "electricity",
+          "customerType": "Gross",
+          "customerVoltageLevel": 0,
+          "problems": [
+            "customerVoltageLevel: must be >= 2, is 0"
+          ]
+        }
+      ]
+    }
+  ],
+  "days": [],
+  "products": []
+}

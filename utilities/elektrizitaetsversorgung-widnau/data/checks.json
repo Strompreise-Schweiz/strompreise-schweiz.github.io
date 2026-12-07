@@ -1,0 +1,447 @@
+{
+  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE conformance does not block anything.",
+  "utility": "Elektrizitätsversorgung der Gemeinde Widnau",
+  "slug": "elektrizitaetsversorgung-widnau",
+  "summary": {
+    "errors": 50,
+    "warnings": 0,
+    "accepted": 0,
+    "incompleteDays": 0
+  },
+  "vseDefinitions": {
+    "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
+    "1.0.1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.1.yaml"
+  },
+  "sources": {
+    "tariffs": [
+      {
+        "name": "tariffs-2027",
+        "url": "https://www.widnau.ch/_docn/7184557/Tarife_Zusammengefasst_f%C3%BCr_ElCom.json",
+        "sha256": "f50e31f78db7239dcc261d0db41a1c2991920ab83a888ec439cfcc6ae3c7b33f",
+        "vse": {
+          "1.0.0": {
+            "valid": false,
+            "errors": 50,
+            "summary": [
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'customerVoltageLevel'",
+                "count": 6
+              },
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'tariffName'",
+                "count": 6
+              },
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'tariffType'",
+                "count": 6
+              },
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'tariffForm'",
+                "count": 6
+              },
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'startDate'",
+                "count": 6
+              },
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'endDate'",
+                "count": 6
+              },
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'customerType'",
+                "count": 6
+              },
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'prices'",
+                "count": 6
+              },
+              {
+                "path": "",
+                "message": "must have required property 'dsoName'",
+                "count": 1
+              },
+              {
+                "path": "",
+                "message": "must have required property 'dsoNumber'",
+                "count": 1
+              }
+            ]
+          },
+          "1.0.1": {
+            "valid": false,
+            "errors": 44,
+            "summary": [
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'tariffName'",
+                "count": 6
+              },
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'tariffType'",
+                "count": 6
+              },
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'tariffForm'",
+                "count": 6
+              },
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'startDate'",
+                "count": 6
+              },
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'endDate'",
+                "count": 6
+              },
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'customerType'",
+                "count": 6
+              },
+              {
+                "path": "tariffs/*",
+                "message": "must have required property 'prices'",
+                "count": 6
+              },
+              {
+                "path": "",
+                "message": "must have required property 'dsoName'",
+                "count": 1
+              },
+              {
+                "path": "",
+                "message": "must have required property 'dsoNumber'",
+                "count": 1
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "days": []
+  },
+  "tariffs": [
+    {
+      "year": 2026,
+      "published": false,
+      "online": false,
+      "repairs": [],
+      "issues": [
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "dsoName",
+          "message": "must be string"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "dsoNumber",
+          "message": "must be integer"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/0",
+          "message": "must match \"then\" schema"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/0",
+          "message": "must have required property 'tariffName'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/0",
+          "message": "must have required property 'tariffType'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/0",
+          "message": "must have required property 'tariffForm'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/0",
+          "message": "must have required property 'startDate'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/0",
+          "message": "must have required property 'endDate'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/0",
+          "message": "must have required property 'customerType'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/0/prices",
+          "message": "must have required property 'dynamic'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/1",
+          "message": "must match \"then\" schema"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/1",
+          "message": "must have required property 'tariffName'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/1",
+          "message": "must have required property 'tariffType'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/1",
+          "message": "must have required property 'tariffForm'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/1",
+          "message": "must have required property 'startDate'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/1",
+          "message": "must have required property 'endDate'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/1",
+          "message": "must have required property 'customerType'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/1/prices",
+          "message": "must have required property 'dynamic'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/2",
+          "message": "must match \"then\" schema"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/2",
+          "message": "must have required property 'tariffName'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/2",
+          "message": "must have required property 'tariffType'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/2",
+          "message": "must have required property 'tariffForm'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/2",
+          "message": "must have required property 'startDate'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/2",
+          "message": "must have required property 'endDate'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/2",
+          "message": "must have required property 'customerType'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/2/prices",
+          "message": "must have required property 'dynamic'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/3",
+          "message": "must match \"then\" schema"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/3",
+          "message": "must have required property 'tariffName'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/3",
+          "message": "must have required property 'tariffType'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/3",
+          "message": "must have required property 'tariffForm'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/3",
+          "message": "must have required property 'startDate'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/3",
+          "message": "must have required property 'endDate'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/3",
+          "message": "must have required property 'customerType'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/3/prices",
+          "message": "must have required property 'dynamic'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/4",
+          "message": "must match \"then\" schema"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/4",
+          "message": "must have required property 'tariffName'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/4",
+          "message": "must have required property 'tariffType'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/4",
+          "message": "must have required property 'tariffForm'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/4",
+          "message": "must have required property 'startDate'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/4",
+          "message": "must have required property 'endDate'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/4",
+          "message": "must have required property 'customerType'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/4/prices",
+          "message": "must have required property 'dynamic'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/5",
+          "message": "must match \"then\" schema"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/5",
+          "message": "must have required property 'tariffName'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/5",
+          "message": "must have required property 'tariffType'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/5",
+          "message": "must have required property 'tariffForm'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/5",
+          "message": "must have required property 'startDate'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/5",
+          "message": "must have required property 'endDate'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/5",
+          "message": "must have required property 'customerType'"
+        },
+        {
+          "severity": "error",
+          "code": "schema",
+          "path": "tariffs/5/prices",
+          "message": "must have required property 'dynamic'"
+        }
+      ],
+      "excluded": []
+    }
+  ],
+  "days": [],
+  "products": []
+}
