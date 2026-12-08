@@ -7,7 +7,7 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "9.0.0",
+      "version": "10.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -1063,41 +1063,5 @@
       "id": "grid-2027-nn-netzebene-3-ne3"
     }
   ],
-  "products": [
-    {
-      "id": "standard",
-      "name": "2027 Standardstrom 50 + 2027 NN Netzebene 7 Standardstrom 50 / Naturstrom 50",
-      "default": true,
-      "components": {
-        "electricity": {
-          "tariff": "electricity-2027-standardstrom-50",
-          "basis": "standardBasegroup"
-        },
-        "grid": {
-          "tariff": "grid-2027-nn-netzebene-7-standardstrom-50-naturstrom-50-ne7",
-          "basis": "standardBasegroup"
-        },
-        "metering": {
-          "basis": "choice",
-          "options": [
-            "metering-2027-direktmessung-ne7-bis-80-ampere",
-            "metering-2027-wandlermessung-ne7-ab-80-ampere",
-            "metering-2027-messtarif-ne-5",
-            "metering-2027-messtarif-ne-3"
-          ],
-          "usual": "metering-2027-direktmessung-ne7-bis-80-ampere"
-        }
-      },
-      "regionalFees": {
-        "tariffs": [
-          "regional-fees-2027-konzessionsabgaben-kanton-nidwalden-ne7",
-          "regional-fees-2027-konzessionsabgaben-kanton-nidwalden-ne5",
-          "regional-fees-2027-konzessionsabgaben-kanton-nidwalden-ne3"
-        ],
-        "usual": [
-          "regional-fees-2027-konzessionsabgaben-kanton-nidwalden-ne7"
-        ]
-      }
-    }
-  ]
+  "products": []
 }

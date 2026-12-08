@@ -128,6 +128,30 @@
           ]
         }
       ],
+      "basicSupply": {
+        "electricity": {
+          "tariff": "electricity-ewz-natur",
+          "from": "utility"
+        },
+        "grid": {
+          "tariff": "grid-nna-zh-ne7",
+          "from": "utility"
+        },
+        "regionalFees": {
+          "tariffs": [
+            "regional-fees-a-l-stadt-zurich",
+            "regional-fees-a-l-cazis",
+            "regional-fees-a-l-domleschg",
+            "regional-fees-a-l-flerden",
+            "regional-fees-a-l-furstenau",
+            "regional-fees-a-l-masein",
+            "regional-fees-a-l-rothenbrunnen",
+            "regional-fees-a-l-tschappina",
+            "regional-fees-a-l-urmein"
+          ],
+          "from": "project"
+        }
+      },
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -218,6 +242,14 @@
           ]
         }
       ],
+      "basicSupply": {
+        "regionalFees": {
+          "tariffs": [
+            "regional-fees-a-l"
+          ],
+          "from": "project"
+        }
+      },
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -248,22 +280,5 @@
       }
     }
   ],
-  "days": [],
-  "products": [
-    {
-      "id": "standard",
-      "year": 2026,
-      "default": true,
-      "missing": [
-        "metering"
-      ],
-      "dynamic": [],
-      "days": 0,
-      "incomplete": [],
-      "notes": [
-        "grid-nna-zh-ne7: reactive power is not included",
-        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
-      ]
-    }
-  ]
+  "days": []
 }

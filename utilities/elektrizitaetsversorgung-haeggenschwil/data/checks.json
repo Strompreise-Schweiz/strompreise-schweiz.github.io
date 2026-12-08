@@ -112,6 +112,18 @@
         }
       ],
       "excluded": [],
+      "basicSupply": {
+        "metering": {
+          "tariff": "metering-basistarif-elh02-haushalt-m",
+          "from": "project"
+        },
+        "regionalFees": {
+          "tariffs": [
+            "regional-fees-basistarif-elh02-haushalt-a"
+          ],
+          "from": "project"
+        }
+      },
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -143,6 +155,26 @@
       "repairs": [],
       "issues": [],
       "excluded": [],
+      "basicSupply": {
+        "electricity": {
+          "tariff": "electricity-niederspannung-haushalt-basistarif-e",
+          "from": "utility"
+        },
+        "grid": {
+          "tariff": "grid-niederspannung-haushalt-basistarif-n-ne7",
+          "from": "utility"
+        },
+        "metering": {
+          "tariff": "metering-direktmessung",
+          "from": "project"
+        },
+        "regionalFees": {
+          "tariffs": [
+            "regional-fees-abgabe-an-das-gemeinwesen"
+          ],
+          "from": "project"
+        }
+      },
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -178,21 +210,5 @@
       }
     }
   ],
-  "days": [],
-  "products": [
-    {
-      "id": "standard",
-      "year": 2027,
-      "default": true,
-      "missing": [
-        "metering"
-      ],
-      "dynamic": [],
-      "days": 0,
-      "incomplete": [],
-      "notes": [
-        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
-      ]
-    }
-  ]
+  "days": []
 }

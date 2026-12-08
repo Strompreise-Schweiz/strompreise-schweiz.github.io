@@ -7,7 +7,7 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "9.0.0",
+      "version": "10.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -434,40 +434,5 @@
       "id": "regional-fees-evt-temporar"
     }
   ],
-  "products": [
-    {
-      "id": "standard",
-      "name": "EVT Basis + EVT Basis",
-      "default": true,
-      "components": {
-        "electricity": {
-          "tariff": "electricity-evt-basis",
-          "basis": "standardBasegroup"
-        },
-        "grid": {
-          "tariff": "grid-evt-basis-ne2",
-          "basis": "standardBasegroup"
-        },
-        "metering": {
-          "basis": "choice",
-          "options": [
-            "metering-evt-basis",
-            "metering-evt-power",
-            "metering-evt-temporar"
-          ],
-          "usual": "metering-evt-basis"
-        }
-      },
-      "regionalFees": {
-        "tariffs": [
-          "regional-fees-evt-basis",
-          "regional-fees-evt-power",
-          "regional-fees-evt-temporar"
-        ],
-        "usual": [
-          "regional-fees-evt-basis"
-        ]
-      }
-    }
-  ]
+  "products": []
 }

@@ -7,7 +7,7 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "9.0.0",
+      "version": "10.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -764,40 +764,5 @@
       "id": "electricity-vivapower-europa-ne5"
     }
   ],
-  "products": [
-    {
-      "id": "standard",
-      "name": "VivaPower Grischa NE7 + Netznutzung H NE7",
-      "default": true,
-      "components": {
-        "electricity": {
-          "tariff": "electricity-vivapower-grischa-ne7",
-          "basis": "standardBasegroup"
-        },
-        "grid": {
-          "tariff": "grid-netznutzung-h-ne7-ne7",
-          "basis": "standardBasegroup"
-        },
-        "metering": {
-          "basis": "choice",
-          "options": [
-            "metering-messtarif-direktmessung-ne7",
-            "metering-messtarif-wandlermessung-ne7",
-            "metering-messtarif-virtuelle-messung-ne7",
-            "metering-messtarif-wandlermessung-ne5",
-            "metering-messtarif-virtuelle-messung-ne5"
-          ],
-          "usual": "metering-messtarif-direktmessung-ne7"
-        }
-      },
-      "regionalFees": {
-        "tariffs": [
-          "regional-fees-konzessionsabgaben"
-        ],
-        "usual": [
-          "regional-fees-konzessionsabgaben"
-        ]
-      }
-    }
-  ]
+  "products": []
 }

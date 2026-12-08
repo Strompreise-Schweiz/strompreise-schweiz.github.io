@@ -7,7 +7,7 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "9.0.0",
+      "version": "10.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -759,39 +759,5 @@
       "id": "metering-wandlermessung-20-kv"
     }
   ],
-  "products": [
-    {
-      "id": "standard",
-      "name": "Naturstrom Basic (Standardstromprodukt) + Niederspannung S (N)",
-      "default": true,
-      "components": {
-        "electricity": {
-          "tariff": "electricity-naturstrom-basic-standardstromprodukt-91ceed",
-          "basis": "standardBasegroup"
-        },
-        "grid": {
-          "tariff": "grid-niederspannung-s-n-ne7",
-          "basis": "standardBasegroup"
-        },
-        "metering": {
-          "basis": "choice",
-          "options": [
-            "metering-direktmessung",
-            "metering-wandlermessung-400-v",
-            "metering-virtuelle-messung",
-            "metering-wandlermessung-20-kv"
-          ],
-          "usual": "metering-direktmessung"
-        }
-      },
-      "regionalFees": {
-        "tariffs": [
-          "regional-fees-abgabe-an-das-gemeinwesen"
-        ],
-        "usual": [
-          "regional-fees-abgabe-an-das-gemeinwesen"
-        ]
-      }
-    }
-  ]
+  "products": []
 }

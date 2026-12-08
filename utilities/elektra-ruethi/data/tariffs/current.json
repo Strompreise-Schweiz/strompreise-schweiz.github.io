@@ -7,7 +7,7 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "9.0.0",
+      "version": "10.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2026,
@@ -2115,40 +2115,5 @@
       "id": "regional-fees-gemeindeabgaben-ab-100-000-kwh"
     }
   ],
-  "products": [
-    {
-      "id": "standard",
-      "name": "Premium + RDN400",
-      "default": true,
-      "components": {
-        "electricity": {
-          "tariff": "electricity-premium",
-          "basis": "standardBasegroup"
-        },
-        "grid": {
-          "tariff": "grid-rdn400-ne7",
-          "basis": "standardBasegroup"
-        },
-        "metering": {
-          "basis": "choice",
-          "options": [
-            "metering-direktmessung-niederspannung",
-            "metering-wandlermessung-niederspannung",
-            "metering-wandlermessung-mittelspannung",
-            "metering-virtuelle-messung-spannungsebenenunabhangig"
-          ],
-          "usual": "metering-direktmessung-niederspannung"
-        }
-      },
-      "regionalFees": {
-        "tariffs": [
-          "regional-fees-gemeindeabgaben-bis-100-000-kwh",
-          "regional-fees-gemeindeabgaben-ab-100-000-kwh"
-        ],
-        "usual": [
-          "regional-fees-gemeindeabgaben-bis-100-000-kwh"
-        ]
-      }
-    }
-  ]
+  "products": []
 }

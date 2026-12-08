@@ -7,7 +7,7 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "9.0.0",
+      "version": "10.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -1862,39 +1862,5 @@
       "id": "metering-indirekte-messung-ne5-2027"
     }
   ],
-  "products": [
-    {
-      "id": "standard",
-      "name": "Eniwa Naturstrom Schweiz (NE7) 2027 + Netznutzung NE7 < 50'000 kWh 2027",
-      "default": true,
-      "components": {
-        "electricity": {
-          "tariff": "electricity-eniwa-naturstrom-schweiz-ne7-2027",
-          "basis": "standardBasegroup"
-        },
-        "grid": {
-          "tariff": "grid-netznutzung-ne7-50-000-kwh-2027-ne7-292960",
-          "basis": "standardBasegroup"
-        },
-        "metering": {
-          "basis": "choice",
-          "options": [
-            "metering-direkte-messung-ne7-2027",
-            "metering-indirekte-messung-ne7-2027",
-            "metering-indirekte-messung-ne5-2027"
-          ],
-          "usual": "metering-direkte-messung-ne7-2027"
-        }
-      },
-      "regionalFees": {
-        "tariffs": [
-          "regional-fees-kommunale-abgaben-ne7-2027",
-          "regional-fees-kommunale-abgaben-ne5-2027"
-        ],
-        "usual": [
-          "regional-fees-kommunale-abgaben-ne7-2027"
-        ]
-      }
-    }
-  ]
+  "products": []
 }

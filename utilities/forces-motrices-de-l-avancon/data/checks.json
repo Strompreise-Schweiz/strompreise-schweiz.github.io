@@ -92,6 +92,26 @@
       "repairs": [],
       "issues": [],
       "excluded": [],
+      "basicSupply": {
+        "electricity": {
+          "tariff": "electricity-simple-m1-energie-suisse",
+          "from": "utility"
+        },
+        "grid": {
+          "tariff": "grid-simple-m1-ne7",
+          "from": "utility"
+        },
+        "metering": {
+          "tariff": "metering-bt-direct",
+          "from": "project"
+        },
+        "regionalFees": {
+          "tariffs": [
+            "regional-fees-taxes-communales-et-cantonales-nr7"
+          ],
+          "from": "project"
+        }
+      },
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -127,22 +147,5 @@
       }
     }
   ],
-  "days": [],
-  "products": [
-    {
-      "id": "standard",
-      "year": 2027,
-      "default": true,
-      "missing": [
-        "metering"
-      ],
-      "dynamic": [],
-      "days": 0,
-      "incomplete": [],
-      "notes": [
-        "grid-simple-m1-ne7: reactive power is not included",
-        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
-      ]
-    }
-  ]
+  "days": []
 }

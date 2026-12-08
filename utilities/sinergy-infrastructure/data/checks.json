@@ -102,6 +102,18 @@
         }
       ],
       "excluded": [],
+      "basicSupply": {
+        "metering": {
+          "tariff": "metering-comptage-categorie-1-comptage-direct-2026",
+          "from": "project"
+        },
+        "regionalFees": {
+          "tariffs": [
+            "regional-fees-taxes-categorie-1-2026"
+          ],
+          "from": "project"
+        }
+      },
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -133,6 +145,26 @@
       "repairs": [],
       "issues": [],
       "excluded": [],
+      "basicSupply": {
+        "electricity": {
+          "tariff": "electricity-energie-categorie-1-2027",
+          "from": "utility"
+        },
+        "grid": {
+          "tariff": "grid-acheminement-categorie-1-2027-ne7",
+          "from": "utility"
+        },
+        "metering": {
+          "tariff": "metering-comptage-categorie-1-comptage-direct-2027",
+          "from": "project"
+        },
+        "regionalFees": {
+          "tariffs": [
+            "regional-fees-taxes-categorie-1-2027"
+          ],
+          "from": "project"
+        }
+      },
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -158,22 +190,5 @@
       }
     }
   ],
-  "days": [],
-  "products": [
-    {
-      "id": "standard",
-      "year": 2027,
-      "default": true,
-      "missing": [
-        "metering"
-      ],
-      "dynamic": [],
-      "days": 0,
-      "incomplete": [],
-      "notes": [
-        "grid-acheminement-categorie-1-2027-ne7: reactive power is not included",
-        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
-      ]
-    }
-  ]
+  "days": []
 }

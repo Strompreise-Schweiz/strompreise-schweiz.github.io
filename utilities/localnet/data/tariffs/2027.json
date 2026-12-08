@@ -7,7 +7,7 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "9.0.0",
+      "version": "10.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -407,40 +407,5 @@
       "id": "regional-fees-gemeindeabgabe-ms"
     }
   ],
-  "products": [
-    {
-      "id": "standard",
-      "name": "Energie Standard + NS",
-      "default": true,
-      "components": {
-        "electricity": {
-          "tariff": "electricity-energie-standard",
-          "basis": "standardBasegroup"
-        },
-        "grid": {
-          "tariff": "grid-ns-ne7",
-          "basis": "standardBasegroup"
-        },
-        "metering": {
-          "basis": "choice",
-          "options": [
-            "metering-ns-direktmessung",
-            "metering-ns-wandlermessung",
-            "metering-ms-messung"
-          ],
-          "usual": "metering-ns-direktmessung"
-        }
-      },
-      "regionalFees": {
-        "tariffs": [
-          "regional-fees-gemeindeabgabe-ns",
-          "regional-fees-gemeindeabgabe-ns-profi",
-          "regional-fees-gemeindeabgabe-ms"
-        ],
-        "usual": [
-          "regional-fees-gemeindeabgabe-ns"
-        ]
-      }
-    }
-  ]
+  "products": []
 }

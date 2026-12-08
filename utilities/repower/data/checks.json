@@ -100,6 +100,59 @@
         }
       ],
       "excluded": [],
+      "basicSupply": {
+        "electricity": {
+          "tariff": "electricity-grischunpower",
+          "from": "utility"
+        },
+        "grid": {
+          "tariff": "grid-basis-ne7",
+          "from": "utility"
+        },
+        "metering": {
+          "tariff": "metering-physische-niederspannungsmessung-ns-ohne-wandlermessung",
+          "from": "project"
+        },
+        "regionalFees": {
+          "tariffs": [
+            "regional-fees-abgaben-an-gemeinwesen-gde-bever",
+            "regional-fees-abgaben-an-gemeinwesen-gde-breil-brigels",
+            "regional-fees-abgaben-an-gemeinwesen-gde-conters-im-prattigau",
+            "regional-fees-abgaben-an-gemeinwesen-gde-disentis-muster",
+            "regional-fees-abgaben-an-gemeinwesen-gde-falera",
+            "regional-fees-abgaben-an-gemeinwesen-gde-fideris",
+            "regional-fees-abgaben-an-gemeinwesen-gde-flasch",
+            "regional-fees-abgaben-an-gemeinwesen-gde-furna",
+            "regional-fees-abgaben-an-gemeinwesen-gde-grusch",
+            "regional-fees-abgaben-an-gemeinwesen-gde-ilanz-glion",
+            "regional-fees-abgaben-an-gemeinwesen-gde-jenaz",
+            "regional-fees-abgaben-an-gemeinwesen-gde-klosters-serneus",
+            "regional-fees-abgaben-an-gemeinwesen-gde-kublis",
+            "regional-fees-abgaben-an-gemeinwesen-gde-la-punt-chamues-ch",
+            "regional-fees-abgaben-an-gemeinwesen-gde-laax",
+            "regional-fees-abgaben-an-gemeinwesen-gde-landquart",
+            "regional-fees-abgaben-an-gemeinwesen-gde-lumnezia",
+            "regional-fees-abgaben-an-gemeinwesen-gde-luzein",
+            "regional-fees-abgaben-an-gemeinwesen-gde-madulain",
+            "regional-fees-abgaben-an-gemeinwesen-gde-malans",
+            "regional-fees-abgaben-an-gemeinwesen-gde-obersaxen-mundaun",
+            "regional-fees-abgaben-an-gemeinwesen-gde-pontresina",
+            "regional-fees-abgaben-an-gemeinwesen-gde-safiental",
+            "regional-fees-abgaben-an-gemeinwesen-gde-sagogn",
+            "regional-fees-abgaben-an-gemeinwesen-gde-samedan",
+            "regional-fees-abgaben-an-gemeinwesen-gde-schiers",
+            "regional-fees-abgaben-an-gemeinwesen-gde-schluein",
+            "regional-fees-abgaben-an-gemeinwesen-gde-seewis-im-prattigau",
+            "regional-fees-abgaben-an-gemeinwesen-gde-sils-im-engadin-segl",
+            "regional-fees-abgaben-an-gemeinwesen-gde-silvaplana",
+            "regional-fees-abgaben-an-gemeinwesen-gde-sumvitg",
+            "regional-fees-abgaben-an-gemeinwesen-gde-trun",
+            "regional-fees-abgaben-an-gemeinwesen-gde-zizers",
+            "regional-fees-abgaben-an-gemeinwesen-gde-zuoz"
+          ],
+          "from": "project"
+        }
+      },
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -135,23 +188,5 @@
       }
     }
   ],
-  "days": [],
-  "products": [
-    {
-      "id": "standard",
-      "year": 2027,
-      "default": true,
-      "missing": [
-        "metering"
-      ],
-      "dynamic": [],
-      "days": 0,
-      "incomplete": [],
-      "notes": [
-        "Silvaplana (3790): 0.16 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh: do not add it to a total",
-        "grid-basis-ne7: reactive power is not included",
-        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
-      ]
-    }
-  ]
+  "days": []
 }

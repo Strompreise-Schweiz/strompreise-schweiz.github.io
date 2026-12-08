@@ -7,7 +7,7 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "9.0.0",
+      "version": "10.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -1312,42 +1312,5 @@
       "id": "regional-fees-pcp-bt2-ne7"
     }
   ],
-  "products": [
-    {
-      "id": "standard",
-      "name": "S1 Energie + S1 Acheminement",
-      "default": true,
-      "components": {
-        "electricity": {
-          "tariff": "electricity-s1-energie",
-          "basis": "standardBasegroup"
-        },
-        "grid": {
-          "tariff": "grid-s1-acheminement-ne7",
-          "basis": "standardBasegroup"
-        },
-        "metering": {
-          "basis": "choice",
-          "options": [
-            "metering-bt-direct-mesure",
-            "metering-bt-indirect-mesure",
-            "metering-virtuel-mesure"
-          ],
-          "usual": "metering-bt-direct-mesure"
-        }
-      },
-      "regionalFees": {
-        "tariffs": [
-          "regional-fees-pcp-s1-ne7",
-          "regional-fees-pcp-s2-ne7",
-          "regional-fees-pcp-d1-ne7",
-          "regional-fees-pcp-bt1-ne7",
-          "regional-fees-pcp-bt2-ne7"
-        ],
-        "usual": [
-          "regional-fees-pcp-s1-ne7"
-        ]
-      }
-    }
-  ]
+  "products": []
 }

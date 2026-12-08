@@ -157,6 +157,26 @@
         }
       ],
       "excluded": [],
+      "basicSupply": {
+        "electricity": {
+          "tariff": "electricity-vitale-standard-profil-double",
+          "from": "utility"
+        },
+        "grid": {
+          "tariff": "grid-utilisation-du-reseau-profil-double-ne7",
+          "from": "utility"
+        },
+        "metering": {
+          "tariff": "metering-comptage-basse-tension-avec-mesure-directe",
+          "from": "project"
+        },
+        "regionalFees": {
+          "tariffs": [
+            "regional-fees-redevances-cantonales-profil-double"
+          ],
+          "from": "project"
+        }
+      },
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -197,21 +217,5 @@
       }
     }
   ],
-  "days": [],
-  "products": [
-    {
-      "id": "standard",
-      "year": 2027,
-      "default": true,
-      "missing": [
-        "metering"
-      ],
-      "dynamic": [],
-      "days": 0,
-      "incomplete": [],
-      "notes": [
-        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
-      ]
-    }
-  ]
+  "days": []
 }

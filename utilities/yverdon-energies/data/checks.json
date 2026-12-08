@@ -110,6 +110,22 @@
         }
       ],
       "excluded": [],
+      "basicSupply": {
+        "electricity": {
+          "tariff": "electricity-bt-simple-energie",
+          "from": "utility"
+        },
+        "grid": {
+          "tariff": "grid-bt-simple-reseau-ne7",
+          "from": "utility"
+        },
+        "regionalFees": {
+          "tariffs": [
+            "regional-fees-taxes"
+          ],
+          "from": "project"
+        }
+      },
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -169,6 +185,22 @@
         }
       ],
       "excluded": [],
+      "basicSupply": {
+        "electricity": {
+          "tariff": "electricity-bt-simple-energie",
+          "from": "utility"
+        },
+        "grid": {
+          "tariff": "grid-bt-simple-reseau-ne7",
+          "from": "utility"
+        },
+        "regionalFees": {
+          "tariffs": [
+            "regional-fees-taxes"
+          ],
+          "from": "project"
+        }
+      },
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -209,39 +241,5 @@
       }
     }
   ],
-  "days": [],
-  "products": [
-    {
-      "id": "standard",
-      "year": 2026,
-      "default": true,
-      "missing": [
-        "metering"
-      ],
-      "dynamic": [],
-      "days": 0,
-      "incomplete": [],
-      "notes": [
-        "Yverdon-les-Bains (1400): 2 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh: do not add it to a total",
-        "grid-bt-simple-reseau-ne7: reactive power is not included",
-        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
-      ]
-    },
-    {
-      "id": "standard",
-      "year": 2027,
-      "default": true,
-      "missing": [
-        "metering"
-      ],
-      "dynamic": [],
-      "days": 0,
-      "incomplete": [],
-      "notes": [
-        "Yverdon-les-Bains (1400): 2.02 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh: do not add it to a total",
-        "grid-bt-simple-reseau-ne7: reactive power is not included",
-        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
-      ]
-    }
-  ]
+  "days": []
 }

@@ -102,6 +102,12 @@
         }
       ],
       "excluded": [],
+      "basicSupply": {
+        "metering": {
+          "tariff": "metering-els-01-haushalt-400-v-m",
+          "from": "project"
+        }
+      },
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -133,6 +139,26 @@
       "repairs": [],
       "issues": [],
       "excluded": [],
+      "basicSupply": {
+        "electricity": {
+          "tariff": "electricity-els-01-e",
+          "from": "utility"
+        },
+        "grid": {
+          "tariff": "grid-els-01-n-ne7",
+          "from": "utility"
+        },
+        "metering": {
+          "tariff": "metering-direktmessung",
+          "from": "project"
+        },
+        "regionalFees": {
+          "tariffs": [
+            "regional-fees-abgaben-fur-das-gemeinwesen"
+          ],
+          "from": "project"
+        }
+      },
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -158,22 +184,5 @@
       }
     }
   ],
-  "days": [],
-  "products": [
-    {
-      "id": "standard",
-      "year": 2027,
-      "default": true,
-      "missing": [
-        "metering"
-      ],
-      "dynamic": [],
-      "days": 0,
-      "incomplete": [],
-      "notes": [
-        "grid-els-01-n-ne7: reactive power is not included",
-        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
-      ]
-    }
-  ]
+  "days": []
 }

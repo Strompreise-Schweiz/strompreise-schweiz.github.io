@@ -7,7 +7,7 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "9.0.0",
+      "version": "10.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -1879,40 +1879,5 @@
       "id": "metering-industrie-mittelspannung-ms-messtarif"
     }
   ],
-  "products": [
-    {
-      "id": "standard",
-      "name": "Haushalt DT Energietarif basic + Haushalt DT Netznutzung",
-      "default": true,
-      "components": {
-        "electricity": {
-          "tariff": "electricity-haushalt-dt-energietarif-basic",
-          "basis": "standardBasegroup"
-        },
-        "grid": {
-          "tariff": "grid-haushalt-dt-netznutzung-ne7",
-          "basis": "standardBasegroup"
-        },
-        "metering": {
-          "basis": "choice",
-          "options": [
-            "metering-baustrom-messtarif",
-            "metering-haushalt-dt-messtarif",
-            "metering-gewerbe-messtarif",
-            "metering-industrie-niederspannung-ns-messtarif",
-            "metering-industrie-mittelspannung-ms-messtarif"
-          ]
-        }
-      },
-      "regionalFees": {
-        "tariffs": [
-          "regional-fees-kommunale-und-kantonale-abgaben-ns",
-          "regional-fees-kantonale-abgaben-ms"
-        ],
-        "usual": [
-          "regional-fees-kommunale-und-kantonale-abgaben-ns"
-        ]
-      }
-    }
-  ]
+  "products": []
 }

@@ -177,6 +177,22 @@
         }
       ],
       "excluded": [],
+      "basicSupply": {
+        "electricity": {
+          "tariff": "electricity-basis-gwb-standard",
+          "from": "utility"
+        },
+        "grid": {
+          "tariff": "grid-basis-ne7",
+          "from": "utility"
+        },
+        "regionalFees": {
+          "tariffs": [
+            "regional-fees-gemeindeabgabe-a199e5"
+          ],
+          "from": "project"
+        }
+      },
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -202,22 +218,5 @@
       }
     }
   ],
-  "days": [],
-  "products": [
-    {
-      "id": "standard",
-      "year": 2027,
-      "default": true,
-      "missing": [
-        "metering"
-      ],
-      "dynamic": [],
-      "days": 0,
-      "incomplete": [],
-      "notes": [
-        "grid-basis-ne7: reactive power is not included",
-        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
-      ]
-    }
-  ]
+  "days": []
 }

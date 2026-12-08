@@ -7,7 +7,7 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "9.0.0",
+      "version": "10.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -360,34 +360,5 @@
       "id": "metering-virtuelle-messung"
     }
   ],
-  "products": [
-    {
-      "id": "standard",
-      "name": "100% erneuerbare Energie (Niederspannung) + Niederspannung I (N)",
-      "default": true,
-      "components": {
-        "electricity": {
-          "tariff": "electricity-100-erneuerbare-energie-niederspannung",
-          "basis": "standardBasegroup"
-        },
-        "grid": {
-          "tariff": "grid-niederspannung-i-n-ne7",
-          "basis": "standardBasegroup"
-        },
-        "metering": {
-          "basis": "choice",
-          "options": [
-            "metering-direktmessung",
-            "metering-wandlermessung",
-            "metering-wandlermessung-20kv",
-            "metering-virtuelle-messung"
-          ],
-          "usual": "metering-direktmessung"
-        }
-      },
-      "regionalFees": {
-        "tariffs": []
-      }
-    }
-  ]
+  "products": []
 }

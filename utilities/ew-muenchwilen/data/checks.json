@@ -111,6 +111,12 @@
           ]
         }
       ],
+      "basicSupply": {
+        "metering": {
+          "tariff": "metering-messpreis-direkt-ns-ne7",
+          "from": "project"
+        }
+      },
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -160,6 +166,20 @@
           ]
         }
       ],
+      "basicSupply": {
+        "electricity": {
+          "tariff": "electricity-basis-energie-blau-standard-ne7",
+          "from": "utility"
+        },
+        "grid": {
+          "tariff": "grid-basis-netznutzung-ne7",
+          "from": "utility"
+        },
+        "metering": {
+          "tariff": "metering-messpreis-direkt-ns-ne7",
+          "from": "project"
+        }
+      },
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -185,21 +205,5 @@
       }
     }
   ],
-  "days": [],
-  "products": [
-    {
-      "id": "standard",
-      "year": 2027,
-      "default": true,
-      "missing": [
-        "metering"
-      ],
-      "dynamic": [],
-      "days": 0,
-      "incomplete": [],
-      "notes": [
-        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
-      ]
-    }
-  ]
+  "days": []
 }

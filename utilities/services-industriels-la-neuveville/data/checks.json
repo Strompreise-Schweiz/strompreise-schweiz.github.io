@@ -123,6 +123,18 @@
         }
       ],
       "excluded": [],
+      "basicSupply": {
+        "metering": {
+          "tariff": "metering-tarif-de-mesure-a",
+          "from": "project"
+        },
+        "regionalFees": {
+          "tariffs": [
+            "regional-fees-seln"
+          ],
+          "from": "project"
+        }
+      },
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -175,6 +187,26 @@
       ],
       "issues": [],
       "excluded": [],
+      "basicSupply": {
+        "electricity": {
+          "tariff": "electricity-seln-double-topaze",
+          "from": "utility"
+        },
+        "grid": {
+          "tariff": "grid-seln-double-ne7",
+          "from": "utility"
+        },
+        "metering": {
+          "tariff": "metering-tarif-de-mesure-a",
+          "from": "project"
+        },
+        "regionalFees": {
+          "tariffs": [
+            "regional-fees-seln"
+          ],
+          "from": "project"
+        }
+      },
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -215,21 +247,5 @@
       }
     }
   ],
-  "days": [],
-  "products": [
-    {
-      "id": "standard",
-      "year": 2027,
-      "default": true,
-      "missing": [
-        "metering"
-      ],
-      "dynamic": [],
-      "days": 0,
-      "incomplete": [],
-      "notes": [
-        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
-      ]
-    }
-  ]
+  "days": []
 }

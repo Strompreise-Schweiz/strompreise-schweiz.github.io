@@ -102,6 +102,18 @@
         }
       ],
       "excluded": [],
+      "basicSupply": {
+        "metering": {
+          "tariff": "metering-ne7-mesure-directe",
+          "from": "project"
+        },
+        "regionalFees": {
+          "tariffs": [
+            "regional-fees-redevances-a-la-collectivite-et-pour-l-eclairage-public"
+          ],
+          "from": "project"
+        }
+      },
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -133,6 +145,26 @@
       "repairs": [],
       "issues": [],
       "excluded": [],
+      "basicSupply": {
+        "electricity": {
+          "tariff": "electricity-classique-seeland",
+          "from": "utility"
+        },
+        "grid": {
+          "tariff": "grid-classique-ne7",
+          "from": "utility"
+        },
+        "metering": {
+          "tariff": "metering-ne7-mesure-directe",
+          "from": "project"
+        },
+        "regionalFees": {
+          "tariffs": [
+            "regional-fees-redevances-a-la-collectivite-et-pour-l-eclairage-public"
+          ],
+          "from": "project"
+        }
+      },
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -158,22 +190,5 @@
       }
     }
   ],
-  "days": [],
-  "products": [
-    {
-      "id": "standard",
-      "year": 2027,
-      "default": true,
-      "missing": [
-        "metering"
-      ],
-      "dynamic": [],
-      "days": 0,
-      "incomplete": [],
-      "notes": [
-        "grid-classique-ne7: reactive power is not included",
-        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
-      ]
-    }
-  ]
+  "days": []
 }

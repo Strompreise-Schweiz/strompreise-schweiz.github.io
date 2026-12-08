@@ -7,7 +7,7 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "9.0.0",
+      "version": "10.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -1479,40 +1479,5 @@
       "id": "regional-fees-taxes-et-pcp"
     }
   ],
-  "products": [
-    {
-      "id": "standard",
-      "name": "Energie Consommation modérée + Réseau Consommation modérée",
-      "default": true,
-      "components": {
-        "electricity": {
-          "tariff": "electricity-energie-consommation-moderee",
-          "basis": "standardBasegroup"
-        },
-        "grid": {
-          "tariff": "grid-reseau-consommation-moderee-ne7",
-          "basis": "standardBasegroup"
-        },
-        "metering": {
-          "basis": "choice",
-          "options": [
-            "metering-mesure-consomation-elevee-ne7",
-            "metering-mesure-consommation-moderee-ne7",
-            "metering-mesure-consommation-moderee-option-double-tarif-ne7",
-            "metering-mesure-consommation-moderee-option-interruptible-ne7",
-            "metering-mesure-temporaire-ne7"
-          ],
-          "usual": "metering-mesure-consommation-moderee-ne7"
-        }
-      },
-      "regionalFees": {
-        "tariffs": [
-          "regional-fees-taxes-et-pcp"
-        ],
-        "usual": [
-          "regional-fees-taxes-et-pcp"
-        ]
-      }
-    }
-  ]
+  "products": []
 }

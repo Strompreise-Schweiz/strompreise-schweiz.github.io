@@ -7,7 +7,7 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "9.0.0",
+      "version": "10.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -430,39 +430,5 @@
       "id": "regional-fees-tarif-gh-a"
     }
   ],
-  "products": [
-    {
-      "id": "standard",
-      "name": "Tarif KN (E) + Tarif KN (N)",
-      "default": true,
-      "components": {
-        "electricity": {
-          "tariff": "electricity-tarif-kn-e",
-          "basis": "standardBasegroup"
-        },
-        "grid": {
-          "tariff": "grid-tarif-kn-n-ne7",
-          "basis": "standardBasegroup"
-        },
-        "metering": {
-          "basis": "choice",
-          "options": [
-            "metering-tarif-kn-m",
-            "metering-tarif-gn-m",
-            "metering-tarif-gh-m"
-          ]
-        }
-      },
-      "regionalFees": {
-        "tariffs": [
-          "regional-fees-tarif-kn-a",
-          "regional-fees-tarif-gn-a",
-          "regional-fees-tarif-gh-a"
-        ],
-        "usual": [
-          "regional-fees-tarif-kn-a"
-        ]
-      }
-    }
-  ]
+  "products": []
 }

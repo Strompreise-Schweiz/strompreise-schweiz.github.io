@@ -77,6 +77,26 @@
       "repairs": [],
       "issues": [],
       "excluded": [],
+      "basicSupply": {
+        "electricity": {
+          "tariff": "electricity-2027-energietarif-ns-et",
+          "from": "utility"
+        },
+        "grid": {
+          "tariff": "grid-2027-netznutzungstarif-ns-et-ganzjahrige-nutzung-ne7",
+          "from": "utility"
+        },
+        "metering": {
+          "tariff": "metering-2027-messtarif-ns-et",
+          "from": "project"
+        },
+        "regionalFees": {
+          "tariffs": [
+            "regional-fees-2027-abgaben-ns-et"
+          ],
+          "from": "project"
+        }
+      },
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -102,22 +122,5 @@
       }
     }
   ],
-  "days": [],
-  "products": [
-    {
-      "id": "standard",
-      "year": 2027,
-      "default": true,
-      "missing": [
-        "metering"
-      ],
-      "dynamic": [],
-      "days": 0,
-      "incomplete": [],
-      "notes": [
-        "grid-2027-netznutzungstarif-ns-et-ganzjahrige-nutzung-ne7: reactive power is not included",
-        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
-      ]
-    }
-  ]
+  "days": []
 }

@@ -7,7 +7,7 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "9.0.0",
+      "version": "10.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -692,39 +692,5 @@
       "id": "regional-fees-abgabe-an-das-gemeinwesen"
     }
   ],
-  "products": [
-    {
-      "id": "standard",
-      "name": "Naturstrom (Kundengruppe S) + Kundengruppe S (N)",
-      "default": true,
-      "components": {
-        "electricity": {
-          "tariff": "electricity-naturstrom-kundengruppe-s",
-          "basis": "standardBasegroup"
-        },
-        "grid": {
-          "tariff": "grid-kundengruppe-s-n-ne7",
-          "basis": "standardBasegroup"
-        },
-        "metering": {
-          "basis": "choice",
-          "options": [
-            "metering-standardmessung-direktmessung",
-            "metering-grossanschlussmessung-wandlermessung-ns",
-            "metering-grossanschlussmessung-wandlermessung-ms",
-            "metering-virtuelle-messung"
-          ],
-          "usual": "metering-standardmessung-direktmessung"
-        }
-      },
-      "regionalFees": {
-        "tariffs": [
-          "regional-fees-abgabe-an-das-gemeinwesen"
-        ],
-        "usual": [
-          "regional-fees-abgabe-an-das-gemeinwesen"
-        ]
-      }
-    }
-  ]
+  "products": []
 }

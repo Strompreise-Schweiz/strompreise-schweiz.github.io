@@ -110,6 +110,26 @@
         }
       ],
       "excluded": [],
+      "basicSupply": {
+        "electricity": {
+          "tariff": "electricity-tarif-unique-energy-blue",
+          "from": "utility"
+        },
+        "grid": {
+          "tariff": "grid-basse-tension-tarif-unique-bt-tu-ne7",
+          "from": "utility"
+        },
+        "metering": {
+          "tariff": "metering-mesure-basse-tension-sans-mesure-par-transformateur",
+          "from": "project"
+        },
+        "regionalFees": {
+          "tariffs": [
+            "regional-fees-taxes-et-redevances"
+          ],
+          "from": "project"
+        }
+      },
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -155,23 +175,5 @@
       }
     }
   ],
-  "days": [],
-  "products": [
-    {
-      "id": "standard",
-      "year": 2027,
-      "default": true,
-      "missing": [
-        "metering"
-      ],
-      "dynamic": [],
-      "days": 0,
-      "incomplete": [],
-      "notes": [
-        "7 locations have a cap in the comments of the utility (capped: true), which VSE cannot express: the price per kWh applies only up to the cap",
-        "grid-basse-tension-tarif-unique-bt-tu-ne7: reactive power is not included",
-        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
-      ]
-    }
-  ]
+  "days": []
 }

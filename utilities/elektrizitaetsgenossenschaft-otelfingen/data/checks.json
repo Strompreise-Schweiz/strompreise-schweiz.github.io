@@ -67,6 +67,16 @@
       "repairs": [],
       "issues": [],
       "excluded": [],
+      "basicSupply": {
+        "electricity": {
+          "tariff": "electricity-et30-energie",
+          "from": "utility"
+        },
+        "grid": {
+          "tariff": "grid-et30-netz-ne7",
+          "from": "utility"
+        }
+      },
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -87,22 +97,5 @@
       }
     }
   ],
-  "days": [],
-  "products": [
-    {
-      "id": "standard",
-      "year": 2027,
-      "default": true,
-      "missing": [
-        "metering"
-      ],
-      "dynamic": [],
-      "days": 0,
-      "incomplete": [],
-      "notes": [
-        "grid-et30-netz-ne7: reactive power is not included",
-        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
-      ]
-    }
-  ]
+  "days": []
 }

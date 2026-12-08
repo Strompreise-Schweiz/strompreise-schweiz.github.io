@@ -7,7 +7,7 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "9.0.0",
+      "version": "10.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2026,
@@ -355,33 +355,5 @@
       "id": "metering-messung-niederspannung-mit-virtuellem-messpunkt-2026"
     }
   ],
-  "products": [
-    {
-      "id": "standard",
-      "name": "Biberstrom 2026 + Netznutzung Basistarif < 50'000 kWh 2026",
-      "default": true,
-      "components": {
-        "electricity": {
-          "tariff": "electricity-biberstrom-2026",
-          "basis": "standardBasegroup"
-        },
-        "grid": {
-          "tariff": "grid-netznutzung-basistarif-50-000-kwh-2026-ne7",
-          "basis": "standardBasegroup"
-        },
-        "metering": {
-          "basis": "choice",
-          "options": [
-            "metering-messung-niederspannung-direkt-2026",
-            "metering-messung-niederspannung-indirekt-wandlermessung-2026",
-            "metering-messung-niederspannung-mit-virtuellem-messpunkt-2026"
-          ],
-          "usual": "metering-messung-niederspannung-direkt-2026"
-        }
-      },
-      "regionalFees": {
-        "tariffs": []
-      }
-    }
-  ]
+  "products": []
 }

@@ -7,7 +7,7 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "9.0.0",
+      "version": "10.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -1728,34 +1728,5 @@
       "id": "metering-virtueller-messpunkt"
     }
   ],
-  "products": [
-    {
-      "id": "standard",
-      "name": "basis (Energie) + basis (Netznutzung)",
-      "default": true,
-      "components": {
-        "electricity": {
-          "tariff": "electricity-basis-energie",
-          "basis": "standardBasegroup"
-        },
-        "grid": {
-          "tariff": "grid-basis-netznutzung-ne7",
-          "basis": "standardBasegroup"
-        },
-        "metering": {
-          "basis": "choice",
-          "options": [
-            "metering-direktmessung",
-            "metering-ns-wandlermessung",
-            "metering-ms-wandlermessung",
-            "metering-virtueller-messpunkt"
-          ],
-          "usual": "metering-direktmessung"
-        }
-      },
-      "regionalFees": {
-        "tariffs": []
-      }
-    }
-  ]
+  "products": []
 }

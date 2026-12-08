@@ -7,7 +7,7 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "9.0.0",
+      "version": "10.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -6929,40 +6929,5 @@
       "id": "electricity-ep-simple-au-compteur-energie-suisse"
     }
   ],
-  "products": [
-    {
-      "id": "standard",
-      "name": "Simple Energie Suisse + Simple",
-      "default": true,
-      "components": {
-        "electricity": {
-          "tariff": "electricity-simple-energie-suisse",
-          "basis": "standardBasegroup"
-        },
-        "grid": {
-          "tariff": "grid-simple-ne7",
-          "basis": "standardBasegroup"
-        },
-        "metering": {
-          "basis": "choice",
-          "options": [
-            "metering-bt-direct",
-            "metering-bt-indirect",
-            "metering-mt-indirect",
-            "metering-virtuel-bt",
-            "metering-virtuel-mt"
-          ],
-          "usual": "metering-bt-direct"
-        }
-      },
-      "regionalFees": {
-        "tariffs": [
-          "regional-fees-taxes-cantonales-et-communales"
-        ],
-        "usual": [
-          "regional-fees-taxes-cantonales-et-communales"
-        ]
-      }
-    }
-  ]
+  "products": []
 }

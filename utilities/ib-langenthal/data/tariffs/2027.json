@@ -7,7 +7,7 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "9.0.0",
+      "version": "10.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -445,38 +445,5 @@
       "id": "grid-ns-flex-ne7"
     }
   ],
-  "products": [
-    {
-      "id": "standard",
-      "name": "IBL BasisStrom < 50 MWh + NS T1",
-      "default": true,
-      "components": {
-        "electricity": {
-          "tariff": "electricity-ibl-basisstrom-50-mwh-f7cf4b",
-          "basis": "standardBasegroup"
-        },
-        "grid": {
-          "tariff": "grid-ns-t1-ne7",
-          "basis": "standardBasegroup"
-        },
-        "metering": {
-          "basis": "choice",
-          "options": [
-            "metering-ns-direktmessung",
-            "metering-ns-wandlermessung",
-            "metering-ms-wandlermessung"
-          ],
-          "usual": "metering-ns-direktmessung"
-        }
-      },
-      "regionalFees": {
-        "tariffs": [
-          "regional-fees-abgaben-stadt-langenthal"
-        ],
-        "usual": [
-          "regional-fees-abgaben-stadt-langenthal"
-        ]
-      }
-    }
-  ]
+  "products": []
 }

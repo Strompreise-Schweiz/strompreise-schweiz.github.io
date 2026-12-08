@@ -7,7 +7,7 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "9.0.0",
+      "version": "10.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -1983,34 +1983,5 @@
       "id": "metering-virtuelle-messung"
     }
   ],
-  "products": [
-    {
-      "id": "standard",
-      "name": "Haushalte / Kleingewerbe Energie + Haushalte / Kleingewerbe Netznutzung",
-      "default": true,
-      "components": {
-        "electricity": {
-          "tariff": "electricity-haushalte-kleingewerbe-energie",
-          "basis": "standardBasegroup"
-        },
-        "grid": {
-          "tariff": "grid-haushalte-kleingewerbe-netznutzung-ne7",
-          "basis": "standardBasegroup"
-        },
-        "metering": {
-          "basis": "choice",
-          "options": [
-            "metering-niederspannung-direktmessung",
-            "metering-niederspannung-wandlermessung",
-            "metering-mittelspannung-wandlermessung",
-            "metering-virtuelle-messung"
-          ],
-          "usual": "metering-niederspannung-direktmessung"
-        }
-      },
-      "regionalFees": {
-        "tariffs": []
-      }
-    }
-  ]
+  "products": []
 }

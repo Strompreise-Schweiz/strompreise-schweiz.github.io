@@ -128,6 +128,20 @@
       "repairs": [],
       "issues": [],
       "excluded": [],
+      "basicSupply": {
+        "electricity": {
+          "tariff": "electricity-emn-050-energietarif",
+          "from": "utility"
+        },
+        "grid": {
+          "tariff": "grid-emn-050-netznutzung-ne7",
+          "from": "utility"
+        },
+        "metering": {
+          "tariff": "metering-emn-050-messtarif-direkt",
+          "from": "project"
+        }
+      },
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -153,22 +167,5 @@
       }
     }
   ],
-  "days": [],
-  "products": [
-    {
-      "id": "standard",
-      "year": 2027,
-      "default": true,
-      "missing": [
-        "metering"
-      ],
-      "dynamic": [],
-      "days": 0,
-      "incomplete": [],
-      "notes": [
-        "grid-emn-050-netznutzung-ne7: reactive power is not included",
-        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
-      ]
-    }
-  ]
+  "days": []
 }

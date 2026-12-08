@@ -77,6 +77,26 @@
       "repairs": [],
       "issues": [],
       "excluded": [],
+      "basicSupply": {
+        "electricity": {
+          "tariff": "electricity-ewr-energie-s-basis",
+          "from": "utility"
+        },
+        "grid": {
+          "tariff": "grid-ewr-netz-s-ne7",
+          "from": "utility"
+        },
+        "metering": {
+          "tariff": "metering-messkosten-niederspannung-ohne-wandlermessung",
+          "from": "project"
+        },
+        "regionalFees": {
+          "tariffs": [
+            "regional-fees-konzessionsabgabe-an-gemeinwesen-niederspannung"
+          ],
+          "from": "project"
+        }
+      },
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -102,22 +122,5 @@
       }
     }
   ],
-  "days": [],
-  "products": [
-    {
-      "id": "standard",
-      "year": 2027,
-      "default": true,
-      "missing": [
-        "metering"
-      ],
-      "dynamic": [],
-      "days": 0,
-      "incomplete": [],
-      "notes": [
-        "grid-ewr-netz-s-ne7: reactive power is not included",
-        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
-      ]
-    }
-  ]
+  "days": []
 }

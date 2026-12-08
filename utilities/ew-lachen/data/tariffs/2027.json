@@ -7,7 +7,7 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "9.0.0",
+      "version": "10.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -1041,53 +1041,5 @@
       "id": "regional-fees-kommunale-und-kantonale-abgaben"
     }
   ],
-  "products": [
-    {
-      "id": "standard",
-      "name": "EMN 050 Energietarif + EMN 050 Netznutzung",
-      "default": true,
-      "components": {
-        "electricity": {
-          "tariff": "electricity-emn-050-energietarif",
-          "basis": "standardBasegroup"
-        },
-        "grid": {
-          "tariff": "grid-emn-050-netznutzung-ne7",
-          "basis": "standardBasegroup"
-        },
-        "metering": {
-          "basis": "choice",
-          "options": [
-            "metering-emn-050-messtarif-direkt",
-            "metering-emn-050-messtarif-indirekt",
-            "metering-emn-050-messtarif-virtuell",
-            "metering-emn-100-messtarif-direkt",
-            "metering-emn-100-messtarif-indirekt",
-            "metering-emn-100-messtarif-virtuell",
-            "metering-emn-100ns-messtarif-direkt",
-            "metering-emn-100ns-messtarif-indirekt",
-            "metering-emn-100ns-messtarif-virtuell",
-            "metering-emn-100hs-messtarif-direkt",
-            "metering-emn-100hs-messtarif-indirekt",
-            "metering-emn-100hs-messtarif-virtuell",
-            "metering-emn-t-messtarif-direkt",
-            "metering-emn-t-messtarif-indirekt",
-            "metering-emn-t-messtarif-virtuell",
-            "metering-emn-050-lt-messtarif-direkt",
-            "metering-emn-050-lt-messtarif-indirekt",
-            "metering-emn-050-lt-messtarif-virtuell"
-          ],
-          "usual": "metering-emn-050-messtarif-direkt"
-        }
-      },
-      "regionalFees": {
-        "tariffs": [
-          "regional-fees-kommunale-und-kantonale-abgaben"
-        ],
-        "usual": [
-          "regional-fees-kommunale-und-kantonale-abgaben"
-        ]
-      }
-    }
-  ]
+  "products": []
 }

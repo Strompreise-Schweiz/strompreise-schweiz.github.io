@@ -7,7 +7,7 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "9.0.0",
+      "version": "10.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -1936,39 +1936,5 @@
       "id": "regional-fees-taxes-et-redevances"
     }
   ],
-  "products": [
-    {
-      "id": "standard",
-      "name": "Tarif unique (Energy Blue) + Basse tension tarif unique (BT TU)",
-      "default": true,
-      "components": {
-        "electricity": {
-          "tariff": "electricity-tarif-unique-energy-blue",
-          "basis": "standardBasegroup"
-        },
-        "grid": {
-          "tariff": "grid-basse-tension-tarif-unique-bt-tu-ne7",
-          "basis": "standardBasegroup"
-        },
-        "metering": {
-          "basis": "choice",
-          "options": [
-            "metering-mesure-basse-tension-sans-mesure-par-transformateur",
-            "metering-mesure-basse-tension-avec-mesure-par-transformateur",
-            "metering-mesure-moyenne-tension",
-            "metering-mesure-virtuelle"
-          ],
-          "usual": "metering-mesure-basse-tension-sans-mesure-par-transformateur"
-        }
-      },
-      "regionalFees": {
-        "tariffs": [
-          "regional-fees-taxes-et-redevances"
-        ],
-        "usual": [
-          "regional-fees-taxes-et-redevances"
-        ]
-      }
-    }
-  ]
+  "products": []
 }

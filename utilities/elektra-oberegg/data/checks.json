@@ -118,6 +118,14 @@
         }
       ],
       "excluded": [],
+      "basicSupply": {
+        "regionalFees": {
+          "tariffs": [
+            "regional-fees-elo-01-basistarif-50-mwh-a"
+          ],
+          "from": "project"
+        }
+      },
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -165,6 +173,20 @@
       ],
       "issues": [],
       "excluded": [],
+      "basicSupply": {
+        "electricity": {
+          "tariff": "electricity-100-erneuerbare-energie-niederspannung",
+          "from": "utility"
+        },
+        "grid": {
+          "tariff": "grid-niederspannung-i-n-ne7",
+          "from": "utility"
+        },
+        "metering": {
+          "tariff": "metering-direktmessung",
+          "from": "project"
+        }
+      },
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -190,22 +212,5 @@
       }
     }
   ],
-  "days": [],
-  "products": [
-    {
-      "id": "standard",
-      "year": 2027,
-      "default": true,
-      "missing": [
-        "metering"
-      ],
-      "dynamic": [],
-      "days": 0,
-      "incomplete": [],
-      "notes": [
-        "grid-niederspannung-i-n-ne7: reactive power is not included",
-        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
-      ]
-    }
-  ]
+  "days": []
 }

@@ -7,7 +7,7 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "9.0.0",
+      "version": "10.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -1571,40 +1571,5 @@
       "id": "regional-fees-taxes-communales-et-cantonales-nr5"
     }
   ],
-  "products": [
-    {
-      "id": "standard",
-      "name": "Simple M1 Energie Suisse + Simple M1",
-      "default": true,
-      "components": {
-        "electricity": {
-          "tariff": "electricity-simple-m1-energie-suisse",
-          "basis": "standardBasegroup"
-        },
-        "grid": {
-          "tariff": "grid-simple-m1-ne7",
-          "basis": "standardBasegroup"
-        },
-        "metering": {
-          "basis": "choice",
-          "options": [
-            "metering-bt-direct",
-            "metering-bt-indirect",
-            "metering-mt",
-            "metering-virtuel"
-          ],
-          "usual": "metering-bt-direct"
-        }
-      },
-      "regionalFees": {
-        "tariffs": [
-          "regional-fees-taxes-communales-et-cantonales-nr7",
-          "regional-fees-taxes-communales-et-cantonales-nr5"
-        ],
-        "usual": [
-          "regional-fees-taxes-communales-et-cantonales-nr7"
-        ]
-      }
-    }
-  ]
+  "products": []
 }

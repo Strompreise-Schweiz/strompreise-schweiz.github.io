@@ -128,6 +128,12 @@
           ]
         }
       ],
+      "basicSupply": {
+        "metering": {
+          "tariff": "metering-niederspannung-ns-direktmessung-ne7",
+          "from": "project"
+        }
+      },
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -194,6 +200,20 @@
           ]
         }
       ],
+      "basicSupply": {
+        "electricity": {
+          "tariff": "electricity-basisstrom-horn-eco-ne7-b87fb1",
+          "from": "utility"
+        },
+        "grid": {
+          "tariff": "grid-basisstrom-ne7",
+          "from": "utility"
+        },
+        "metering": {
+          "tariff": "metering-niederspannung-ns-direktmessung-ne7",
+          "from": "project"
+        }
+      },
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -219,21 +239,5 @@
       }
     }
   ],
-  "days": [],
-  "products": [
-    {
-      "id": "standard",
-      "year": 2027,
-      "default": true,
-      "missing": [
-        "metering"
-      ],
-      "dynamic": [],
-      "days": 0,
-      "incomplete": [],
-      "notes": [
-        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
-      ]
-    }
-  ]
+  "days": []
 }

@@ -102,6 +102,18 @@
         }
       ],
       "excluded": [],
+      "basicSupply": {
+        "metering": {
+          "tariff": "metering-messdienstleistung-bei-direktmessung",
+          "from": "project"
+        },
+        "regionalFees": {
+          "tariffs": [
+            "regional-fees-basis-econo-abgaben"
+          ],
+          "from": "project"
+        }
+      },
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -133,6 +145,16 @@
       "repairs": [],
       "issues": [],
       "excluded": [],
+      "basicSupply": {
+        "electricity": {
+          "tariff": "electricity-basis-econo-energie-2027",
+          "from": "utility"
+        },
+        "grid": {
+          "tariff": "grid-basis-econo-netznutzung-2027-ne7",
+          "from": "utility"
+        }
+      },
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -153,21 +175,5 @@
       }
     }
   ],
-  "days": [],
-  "products": [
-    {
-      "id": "standard",
-      "year": 2027,
-      "default": true,
-      "missing": [
-        "metering"
-      ],
-      "dynamic": [],
-      "days": 0,
-      "incomplete": [],
-      "notes": [
-        "grid-basis-econo-netznutzung-2027-ne7: reactive power is not included"
-      ]
-    }
-  ]
+  "days": []
 }
