@@ -68,19 +68,6 @@
         "canton": "AG",
         "entries": [
           {
-            "tariff": "regional-fees-standard-ne7-2e8806",
-            "name": "Standard",
-            "tariffComment": "Gewerbe u. Industrie Fest",
-            "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
-          },
-          {
-            "tariff": "regional-fees-standard-ne7-37ee17",
-            "name": "Standard",
-            "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
-          },
-          {
             "tariff": "regional-fees-standard-ne7-707397",
             "name": "Standard",
             "tariffComment": "Haushalt",
@@ -88,22 +75,40 @@
             "energy": [{"unit": "CHF_kWh", "value": 0.01}]
           },
           {
+            "tariff": "regional-fees-standard-ne7-2e8806",
+            "name": "Standard",
+            "tariffComment": "Gewerbe u. Industrie Fest",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}],
+            "optional": true
+          },
+          {
+            "tariff": "regional-fees-standard-ne7-37ee17",
+            "name": "Standard",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}],
+            "optional": true
+          },
+          {
             "tariff": "regional-fees-standard-ne7-9ecedb",
             "name": "Standard",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}],
+            "optional": true
           },
           {
             "tariff": "regional-fees-standard-ne7-ef89cd",
             "name": "Standard",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}],
+            "optional": true
           },
           {
             "tariff": "regional-fees-standard-ne7-fbfd24",
             "name": "Standard",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}],
+            "optional": true
           }
         ]
       }
@@ -256,13 +261,12 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "8.2.0",
+      "version": "9.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "tariffs": "tariffs/2027.json",
     "days": null,
     "notes": [
-      "AG: 6 tariffs named Standard (regional-fees-standard-ne7-2e8806, regional-fees-standard-ne7-37ee17, regional-fees-standard-ne7-707397, regional-fees-standard-ne7-9ecedb, regional-fees-standard-ne7-ef89cd, regional-fees-standard-ne7-fbfd24), usually variants of one fee: mark those a household does not pay with regionalFees.optional",
       "grid-standard-ne7-707397: reactive power is not included",
       "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
     ]

@@ -7,7 +7,7 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "8.2.0",
+      "version": "9.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -21,6 +21,26 @@
     ],
     "repairs": [],
     "corrections": []
+  },
+  "basicSupply": {
+    "electricity": {
+      "tariff": "electricity-standard-blu-ethg-etb-eths-etob",
+      "from": "utility"
+    },
+    "grid": {
+      "tariff": "grid-grundtarif-niederspannung-ethg-ne7",
+      "from": "utility"
+    },
+    "metering": {
+      "tariff": "metering-direkte-messung",
+      "from": "project"
+    },
+    "regionalFees": {
+      "tariffs": [
+        "regional-fees-konzession-einwohnergemeinde-suhr"
+      ],
+      "from": "project"
+    }
   },
   "tariffs": [
     {
@@ -573,6 +593,9 @@
       },
       "regionalFees": {
         "tariffs": [
+          "regional-fees-konzession-einwohnergemeinde-suhr"
+        ],
+        "usual": [
           "regional-fees-konzession-einwohnergemeinde-suhr"
         ]
       }

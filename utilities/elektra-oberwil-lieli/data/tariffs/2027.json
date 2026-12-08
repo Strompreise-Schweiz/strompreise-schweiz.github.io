@@ -7,7 +7,7 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "8.2.0",
+      "version": "9.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -21,6 +21,22 @@
     ],
     "repairs": [],
     "corrections": []
+  },
+  "basicSupply": {
+    "electricity": {
+      "tariff": "electricity-tarif-kn-e",
+      "from": "utility"
+    },
+    "grid": {
+      "tariff": "grid-tarif-kn-n-ne7",
+      "from": "utility"
+    },
+    "regionalFees": {
+      "tariffs": [
+        "regional-fees-tarif-kn-a"
+      ],
+      "from": "project"
+    }
   },
   "tariffs": [
     {
@@ -442,6 +458,9 @@
           "regional-fees-tarif-kn-a",
           "regional-fees-tarif-gn-a",
           "regional-fees-tarif-gh-a"
+        ],
+        "usual": [
+          "regional-fees-tarif-kn-a"
         ]
       }
     }

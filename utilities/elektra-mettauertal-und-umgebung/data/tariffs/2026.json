@@ -7,7 +7,7 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "8.2.0",
+      "version": "9.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2026,
@@ -21,6 +21,26 @@
     ],
     "repairs": [],
     "corrections": []
+  },
+  "basicSupply": {
+    "electricity": {
+      "tariff": "electricity-e-emu-flex-2026",
+      "from": "utility"
+    },
+    "grid": {
+      "tariff": "grid-n-emu-flex-2026-ne7",
+      "from": "utility"
+    },
+    "metering": {
+      "tariff": "metering-m-emu-messtarif-ne7-direktmessung-2026",
+      "from": "project"
+    },
+    "regionalFees": {
+      "tariffs": [
+        "regional-fees-a-emu-konzessionsabgaben-ne7-2026"
+      ],
+      "from": "project"
+    }
   },
   "tariffs": [
     {
@@ -743,6 +763,9 @@
         "tariffs": [
           "regional-fees-a-emu-konzessionsabgaben-ne7-2026",
           "regional-fees-a-emu-konzessionsabgaben-ne5-2026"
+        ],
+        "usual": [
+          "regional-fees-a-emu-konzessionsabgaben-ne7-2026"
         ]
       }
     }

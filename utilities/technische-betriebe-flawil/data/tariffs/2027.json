@@ -7,7 +7,7 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "8.2.0",
+      "version": "9.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -21,6 +21,26 @@
     ],
     "repairs": [],
     "corrections": []
+  },
+  "basicSupply": {
+    "electricity": {
+      "tariff": "electricity-tbf-haushalt-standard-energietarif",
+      "from": "utility"
+    },
+    "grid": {
+      "tariff": "grid-tbf-haushalt-netztarif-ne7",
+      "from": "utility"
+    },
+    "metering": {
+      "tariff": "metering-tbf-messtarif",
+      "from": "project"
+    },
+    "regionalFees": {
+      "tariffs": [
+        "regional-fees-tbf-haushalt-abgabe-an-die-gemeinde"
+      ],
+      "from": "project"
+    }
   },
   "tariffs": [
     {
@@ -2224,6 +2244,9 @@
           "regional-fees-tbf-top500-abgabe-an-die-gemeinde",
           "regional-fees-tbf-pro2-abgabe-an-die-gemeinde",
           "regional-fees-tbf-baustrom-abgabe-an-die-gemeinde"
+        ],
+        "usual": [
+          "regional-fees-tbf-haushalt-abgabe-an-die-gemeinde"
         ]
       }
     }

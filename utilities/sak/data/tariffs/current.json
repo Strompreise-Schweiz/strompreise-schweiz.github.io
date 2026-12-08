@@ -7,7 +7,7 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "8.2.0",
+      "version": "9.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2026,
@@ -27,6 +27,27 @@
       }
     ],
     "corrections": []
+  },
+  "basicSupply": {
+    "electricity": {
+      "tariff": "electricity-premium-naturstrom-basic-2026",
+      "from": "utility"
+    },
+    "grid": {
+      "tariff": "grid-sbn400-2026-ne7",
+      "from": "utility"
+    },
+    "metering": {
+      "tariff": "metering-direktmessung-niederspannung-ns-2026",
+      "from": "project"
+    },
+    "regionalFees": {
+      "tariffs": [
+        "regional-fees-allgemeine-gemeindeabgabe-ns-2026",
+        "regional-fees-energiefonds-ns-2026"
+      ],
+      "from": "project"
+    }
   },
   "tariffs": [
     {
@@ -3433,6 +3454,10 @@
           "regional-fees-allgemeine-gemeindeabgabe-ms-2026",
           "regional-fees-energiefonds-ns-2026",
           "regional-fees-energiefonds-ms-2026"
+        ],
+        "usual": [
+          "regional-fees-allgemeine-gemeindeabgabe-ns-2026",
+          "regional-fees-energiefonds-ns-2026"
         ]
       }
     }

@@ -7,7 +7,7 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "8.2.0",
+      "version": "9.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -21,6 +21,22 @@
     ],
     "repairs": [],
     "corrections": []
+  },
+  "basicSupply": {
+    "electricity": {
+      "tariff": "electricity-ewo-naturstrom-basis",
+      "from": "utility"
+    },
+    "grid": {
+      "tariff": "grid-ewo-basis-netz-ne7",
+      "from": "utility"
+    },
+    "regionalFees": {
+      "tariffs": [
+        "regional-fees-ewo-basis-netz-abgaben-an-gemeinwesen"
+      ],
+      "from": "project"
+    }
   },
   "tariffs": [
     {
@@ -1522,6 +1538,9 @@
           "regional-fees-ewo-strassenbeleuchtung-netz-abgaben-an-gemeinwesen",
           "regional-fees-ewo-temporar-netz-ns-abgaben-an-gemeinwesen",
           "regional-fees-ewo-temporar-netz-ms-abgaben-an-gemeinwesen"
+        ],
+        "usual": [
+          "regional-fees-ewo-basis-netz-abgaben-an-gemeinwesen"
         ]
       }
     }

@@ -7,7 +7,7 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "8.2.0",
+      "version": "9.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -21,6 +21,22 @@
     ],
     "repairs": [],
     "corrections": []
+  },
+  "basicSupply": {
+    "electricity": {
+      "tariff": "electricity-tariffa-per-consumo-permanente-energia-2027",
+      "from": "utility"
+    },
+    "grid": {
+      "tariff": "grid-tariffa-per-consumo-permanente-rete-2027-ne7",
+      "from": "utility"
+    },
+    "regionalFees": {
+      "tariffs": [
+        "regional-fees-tariffa-per-consumo-permanente-contributi-2027"
+      ],
+      "from": "project"
+    }
   },
   "tariffs": [
     {
@@ -740,6 +756,9 @@
           "regional-fees-tariffa-per-consumo-saltuario-contributi-2027",
           "regional-fees-tariffa-per-grandi-consumatori-contributi-2027",
           "regional-fees-tariffa-per-clienti-media-tensione-contributi-2027"
+        ],
+        "usual": [
+          "regional-fees-tariffa-per-consumo-permanente-contributi-2027"
         ]
       }
     }

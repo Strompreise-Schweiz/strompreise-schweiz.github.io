@@ -7,7 +7,7 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "8.2.0",
+      "version": "9.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -21,6 +21,26 @@
     ],
     "repairs": [],
     "corrections": []
+  },
+  "basicSupply": {
+    "electricity": {
+      "tariff": "electricity-ewr-energie-s-basis",
+      "from": "utility"
+    },
+    "grid": {
+      "tariff": "grid-ewr-netz-s-ne7",
+      "from": "utility"
+    },
+    "metering": {
+      "tariff": "metering-messkosten-niederspannung-ohne-wandlermessung",
+      "from": "project"
+    },
+    "regionalFees": {
+      "tariffs": [
+        "regional-fees-konzessionsabgabe-an-gemeinwesen-niederspannung"
+      ],
+      "from": "project"
+    }
   },
   "tariffs": [
     {
@@ -753,6 +773,9 @@
         "tariffs": [
           "regional-fees-konzessionsabgabe-an-gemeinwesen-niederspannung",
           "regional-fees-konzessionsabgabe-an-gemeinwesen-hochspannung-mittelspannung"
+        ],
+        "usual": [
+          "regional-fees-konzessionsabgabe-an-gemeinwesen-niederspannung"
         ]
       }
     }

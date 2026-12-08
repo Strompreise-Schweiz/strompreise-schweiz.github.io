@@ -7,7 +7,7 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "8.2.0",
+      "version": "9.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -21,6 +21,22 @@
     ],
     "repairs": [],
     "corrections": []
+  },
+  "basicSupply": {
+    "electricity": {
+      "tariff": "electricity-e-grundpreis-50-000-kwh-2027",
+      "from": "utility"
+    },
+    "grid": {
+      "tariff": "grid-n-grundpreis-50-000-kwh-2027-ne7",
+      "from": "utility"
+    },
+    "regionalFees": {
+      "tariffs": [
+        "regional-fees-g-gemeinwesen-2027"
+      ],
+      "from": "project"
+    }
   },
   "tariffs": [
     {
@@ -450,6 +466,9 @@
       },
       "regionalFees": {
         "tariffs": [
+          "regional-fees-g-gemeinwesen-2027"
+        ],
+        "usual": [
           "regional-fees-g-gemeinwesen-2027"
         ]
       }
