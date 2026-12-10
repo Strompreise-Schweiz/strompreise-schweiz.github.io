@@ -4,7 +4,7 @@
   "slug": "elektra-sisseln",
   "summary": {
     "errors": 0,
-    "warnings": 3,
+    "warnings": 2,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -114,27 +114,10 @@
           },
           "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
           "owner": "utility"
-        },
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?",
-          "owner": "none"
         }
       ],
       "excluded": [],
-      "basicSupply": {
-        "metering": {
-          "tariff": "metering-messtarif-direktmessung-netzebene-7-2026",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
-            "regional-fees-konzessionsabgabe-2026"
-          ],
-          "from": "project"
-        }
-      },
+      "customerGroups": [],
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -187,26 +170,23 @@
       ],
       "issues": [],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-nso-2027-e",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-nso-2027-n-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-messtarif-direktmessung-netzebene-7-2027",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "NSO 2027 (E) + NSO 2027 (N)",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-nso-2027-e",
+          "grid": "grid-nso-2027-n-ne7",
+          "metering": "metering-messtarif-direktmessung-netzebene-7-2027",
+          "regionalFees": [
             "regional-fees-konzessionsabgabe-2027"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

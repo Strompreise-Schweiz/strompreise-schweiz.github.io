@@ -100,21 +100,15 @@
         }
       ],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-grischunpower",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-basis-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-physische-niederspannungsmessung-ns-ohne-wandlermessung",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "Grischunpower + Basis",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-grischunpower",
+          "grid": "grid-basis-ne7",
+          "metering": "metering-physische-niederspannungsmessung-ns-ohne-wandlermessung",
+          "regionalFees": [
             "regional-fees-abgaben-an-gemeinwesen-gde-bever",
             "regional-fees-abgaben-an-gemeinwesen-gde-breil-brigels",
             "regional-fees-abgaben-an-gemeinwesen-gde-conters-im-prattigau",
@@ -150,9 +144,12 @@
             "regional-fees-abgaben-an-gemeinwesen-gde-zizers",
             "regional-fees-abgaben-an-gemeinwesen-gde-zuoz"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

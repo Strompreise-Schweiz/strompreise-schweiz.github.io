@@ -4,7 +4,7 @@
   "slug": "elektra-zeiningen",
   "summary": {
     "errors": 0,
-    "warnings": 5,
+    "warnings": 4,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -111,15 +111,10 @@
           },
           "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
           "owner": "utility"
-        },
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?",
-          "owner": "none"
         }
       ],
       "excluded": [],
+      "customerGroups": [],
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -162,16 +157,15 @@
       ],
       "issues": [],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-kn-2027-basic-energie",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-kn-2027-basic-netz-ne7",
-          "from": "utility"
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "KN-2027-Basic-Energie + KN-2027-Basic-Netz",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-kn-2027-basic-energie",
+          "grid": "grid-kn-2027-basic-netz-ne7"
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

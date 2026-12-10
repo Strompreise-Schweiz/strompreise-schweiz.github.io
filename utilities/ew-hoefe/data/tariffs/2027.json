@@ -3,11 +3,11 @@
   "dsoName": "EW Höfe AG",
   "dsoNumber": 10021012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -21,16 +21,6 @@
     ],
     "repairs": [],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-hofner-strom-ch-2027",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-hofner-stromnetz-400b-netz-2027-ne7",
-      "from": "utility"
-    }
   },
   "tariffs": [
     {
@@ -847,5 +837,13 @@
       "id": "electricity-hofner-strom-ch-50-2027-ne5"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "Höfner Strom CH 2027 + Höfner Stromnetz 400B Netz 2027",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-hofner-strom-ch-2027",
+      "grid": "grid-hofner-stromnetz-400b-netz-2027-ne7"
+    }
+  ]
 }

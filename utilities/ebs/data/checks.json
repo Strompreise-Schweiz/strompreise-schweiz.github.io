@@ -73,26 +73,23 @@
       ],
       "issues": [],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-e-casa-muotastrom-ne7",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-n-casa-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-niederspannung-direktmessung-ne7",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "E-Casa_Muotastrom + N-Casa",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-e-casa-muotastrom-ne7",
+          "grid": "grid-n-casa-ne7",
+          "metering": "metering-niederspannung-direktmessung-ne7",
+          "regionalFees": [
             "regional-fees-gemeindesteuer-ne7"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -125,26 +122,23 @@
       ],
       "issues": [],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-e-casa-muotastrom-ne7",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-n-casa-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-niederspannung-direktmessung-ne7",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "E-Casa_Muotastrom + N-Casa",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-e-casa-muotastrom-ne7",
+          "grid": "grid-n-casa-ne7",
+          "metering": "metering-niederspannung-direktmessung-ne7",
+          "regionalFees": [
             "regional-fees-gemeindesteuer-ne7"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

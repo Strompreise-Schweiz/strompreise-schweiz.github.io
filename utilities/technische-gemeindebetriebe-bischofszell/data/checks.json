@@ -77,26 +77,23 @@
       "repairs": [],
       "issues": [],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-50-mwh-energie-136b84",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-haushalt-netz-50-mwh-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-direktmessung",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "<50 MWh Energie  + Haushalt Netz <50 MWh",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-50-mwh-energie-136b84",
+          "grid": "grid-haushalt-netz-50-mwh-ne7",
+          "metering": "metering-direktmessung",
+          "regionalFees": [
             "regional-fees-konzession-gemeinde"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

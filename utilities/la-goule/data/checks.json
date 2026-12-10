@@ -110,26 +110,23 @@
         }
       ],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-tarif-unique-energy-blue",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-basse-tension-tarif-unique-bt-tu-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-mesure-basse-tension-sans-mesure-par-transformateur",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "Tarif unique (Energy Blue) + Basse tension tarif unique (BT TU)",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-tarif-unique-energy-blue",
+          "grid": "grid-basse-tension-tarif-unique-bt-tu-ne7",
+          "metering": "metering-mesure-basse-tension-sans-mesure-par-transformateur",
+          "regionalFees": [
             "regional-fees-taxes-et-redevances"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

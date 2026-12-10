@@ -82,26 +82,23 @@
       "repairs": [],
       "issues": [],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-haushalt-energie",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-hh-und-gewerbe-bis-50-000-kwh-netz-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-direktmessung",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "Haushalt Energie  + HH und Gewerbe bis 50 000 kWh Netz",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-haushalt-energie",
+          "grid": "grid-hh-und-gewerbe-bis-50-000-kwh-netz-ne7",
+          "metering": "metering-direktmessung",
+          "regionalFees": [
             "regional-fees-konzessionen"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

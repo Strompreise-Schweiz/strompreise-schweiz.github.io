@@ -4,7 +4,7 @@
   "slug": "elektra-berneck",
   "summary": {
     "errors": 0,
-    "warnings": 3,
+    "warnings": 2,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -77,22 +77,21 @@
       "repairs": [],
       "issues": [],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-e-basis-einfachtarif-bis-50-000-kwh-2026",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-n-basis-einfachtarif-bis-50-000-kwh-2026-ne7",
-          "from": "utility"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "E - Basis Einfachtarif bis 50'000 kWh - 2026 + N - Basis Einfachtarif bis 50'000 kWh - 2026",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-e-basis-einfachtarif-bis-50-000-kwh-2026",
+          "grid": "grid-n-basis-einfachtarif-bis-50-000-kwh-2026-ne7",
+          "regionalFees": [
             "regional-fees-g-ns-gemeinwesen-bis-50-000-kwh-2026"
           ],
-          "from": "project"
+          "derived": [
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -140,23 +139,10 @@
           },
           "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
           "owner": "utility"
-        },
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?",
-          "owner": "none"
         }
       ],
       "excluded": [],
-      "basicSupply": {
-        "regionalFees": {
-          "tariffs": [
-            "regional-fees-g-ns-gemeinwesen-bis-50-000-kwh-2027"
-          ],
-          "from": "project"
-        }
-      },
+      "customerGroups": [],
       "vse": {
         "1.0.0": {
           "valid": false,

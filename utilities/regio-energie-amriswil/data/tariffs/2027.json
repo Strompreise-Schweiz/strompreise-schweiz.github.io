@@ -3,11 +3,11 @@
   "dsoName": "Regio Energie Amriswil (REA) ",
   "dsoNumber": 10130012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -21,26 +21,6 @@
     ],
     "repairs": [],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-strom-small-standard-27",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-strom-small-standard-27-ne7",
-      "from": "utility"
-    },
-    "metering": {
-      "tariff": "metering-messtarif-direktmessung-ns-27",
-      "from": "project"
-    },
-    "regionalFees": {
-      "tariffs": [
-        "regional-fees-strom-small-standard-abgaben-27"
-      ],
-      "from": "project"
-    }
   },
   "tariffs": [
     {
@@ -793,5 +773,21 @@
       "id": "regional-fees-stromtemporary-abgaben-27"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "Strom Small Standard 27 + Strom Small Standard 27",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-strom-small-standard-27",
+      "grid": "grid-strom-small-standard-27-ne7",
+      "metering": "metering-messtarif-direktmessung-ns-27",
+      "regionalFees": [
+        "regional-fees-strom-small-standard-abgaben-27"
+      ],
+      "derived": [
+        "metering",
+        "regionalFees"
+      ]
+    }
+  ]
 }

@@ -4,7 +4,7 @@
   "slug": "rabiosa-energie",
   "summary": {
     "errors": 0,
-    "warnings": 3,
+    "warnings": 2,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -93,12 +93,6 @@
           },
           "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
           "owner": "utility"
-        },
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?",
-          "owner": "none"
         }
       ],
       "excluded": [
@@ -121,18 +115,7 @@
           ]
         }
       ],
-      "basicSupply": {
-        "metering": {
-          "tariff": "metering-messtarif-ne7-2026",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
-            "regional-fees-offentliche-abgaben-ne7-2026"
-          ],
-          "from": "project"
-        }
-      },
+      "customerGroups": [],
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -198,22 +181,21 @@
           ]
         }
       ],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-kunden-ol-energie-2027",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-kunden-ol-netznutzung-2027-ne7",
-          "from": "utility"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "Kunden oL Energie 2027 + Kunden oL Netznutzung 2027",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-kunden-ol-energie-2027",
+          "grid": "grid-kunden-ol-netznutzung-2027-ne7",
+          "regionalFees": [
             "regional-fees-offentliche-abgaben-ne7-2027"
           ],
-          "from": "project"
+          "derived": [
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

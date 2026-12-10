@@ -3,11 +3,11 @@
   "dsoName": "Energie Service Biel/Bienne",
   "dsoNumber": 10069012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -21,26 +21,6 @@
     ],
     "repairs": [],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-classique-seeland",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-classique-ne7",
-      "from": "utility"
-    },
-    "metering": {
-      "tariff": "metering-ne7-mesure-directe",
-      "from": "project"
-    },
-    "regionalFees": {
-      "tariffs": [
-        "regional-fees-redevances-a-la-collectivite-et-pour-l-eclairage-public"
-      ],
-      "from": "project"
-    }
   },
   "tariffs": [
     {
@@ -807,5 +787,21 @@
       "id": "electricity-industrie-biel-bienne"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "Classique Seeland   + Classique ",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-classique-seeland",
+      "grid": "grid-classique-ne7",
+      "metering": "metering-ne7-mesure-directe",
+      "regionalFees": [
+        "regional-fees-redevances-a-la-collectivite-et-pour-l-eclairage-public"
+      ],
+      "derived": [
+        "metering",
+        "regionalFees"
+      ]
+    }
+  ]
 }

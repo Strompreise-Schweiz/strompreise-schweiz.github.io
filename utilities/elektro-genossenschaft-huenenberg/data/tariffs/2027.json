@@ -3,11 +3,11 @@
   "dsoName": "EGH Elektro-Genossenschaft Hünenberg",
   "dsoNumber": 10311012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -27,22 +27,6 @@
       }
     ],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-2027-dt-doppeltarif-e",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-2027-dt-doppeltarif-n-ne7",
-      "from": "utility"
-    },
-    "regionalFees": {
-      "tariffs": [
-        "regional-fees-2027-dt-doppeltarif-a"
-      ],
-      "from": "project"
-    }
   },
   "tariffs": [
     {
@@ -2953,5 +2937,19 @@
       "id": "metering-2027-mt-messtarif-vm"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "2027 - DT Doppeltarif - E  + 2027- DT Doppeltarif - N ",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-2027-dt-doppeltarif-e",
+      "grid": "grid-2027-dt-doppeltarif-n-ne7",
+      "regionalFees": [
+        "regional-fees-2027-dt-doppeltarif-a"
+      ],
+      "derived": [
+        "regionalFees"
+      ]
+    }
+  ]
 }

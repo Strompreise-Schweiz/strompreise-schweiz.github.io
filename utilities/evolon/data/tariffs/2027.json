@@ -3,11 +3,11 @@
   "dsoName": "Evolon AG",
   "dsoNumber": 10110012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -27,22 +27,6 @@
       }
     ],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-standard",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-ns-et-ne7",
-      "from": "utility"
-    },
-    "regionalFees": {
-      "tariffs": [
-        "regional-fees-gemeindeabgaben"
-      ],
-      "from": "project"
-    }
   },
   "tariffs": [
     {
@@ -852,5 +836,19 @@
       "id": "regional-fees-gemeindeabgaben"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "Standard + NS ET",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-standard",
+      "grid": "grid-ns-et-ne7",
+      "regionalFees": [
+        "regional-fees-gemeindeabgaben"
+      ],
+      "derived": [
+        "regionalFees"
+      ]
+    }
+  ]
 }

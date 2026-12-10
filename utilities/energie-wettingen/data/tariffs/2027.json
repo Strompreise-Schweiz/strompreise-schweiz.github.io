@@ -3,11 +3,11 @@
   "dsoName": "Energie Wettingen AG",
   "dsoNumber": 10786012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -21,22 +21,6 @@
     ],
     "repairs": [],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-2027-basic-energie-wasserstrom",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-2027-basic-netznutzung-ne7",
-      "from": "utility"
-    },
-    "regionalFees": {
-      "tariffs": [
-        "regional-fees-2027-abgaben"
-      ],
-      "from": "project"
-    }
   },
   "tariffs": [
     {
@@ -381,5 +365,19 @@
       "id": "metering-2027-industry-messtarif"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "2027 Basic Energie \"wasserstrom\" + 2027 Basic Netznutzung",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-2027-basic-energie-wasserstrom",
+      "grid": "grid-2027-basic-netznutzung-ne7",
+      "regionalFees": [
+        "regional-fees-2027-abgaben"
+      ],
+      "derived": [
+        "regionalFees"
+      ]
+    }
+  ]
 }

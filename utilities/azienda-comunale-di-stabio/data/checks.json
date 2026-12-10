@@ -4,7 +4,7 @@
   "slug": "azienda-comunale-di-stabio",
   "summary": {
     "errors": 0,
-    "warnings": 4,
+    "warnings": 3,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -120,27 +120,10 @@
           },
           "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
           "owner": "utility"
-        },
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?",
-          "owner": "none"
         }
       ],
       "excluded": [],
-      "basicSupply": {
-        "metering": {
-          "tariff": "metering-misurazione-7s05-ne7",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
-            "regional-fees-taxes-et-pcp-bt-ne7"
-          ],
-          "from": "project"
-        }
-      },
+      "customerGroups": [],
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -183,26 +166,23 @@
       ],
       "issues": [],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-energia-7s05",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-rete-7s05-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-misurazione-7s05-ne7",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "Energia 7S05 + Rete 7S05",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-energia-7s05",
+          "grid": "grid-rete-7s05-ne7",
+          "metering": "metering-misurazione-7s05-ne7",
+          "regionalFees": [
             "regional-fees-taxes-et-pcp"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

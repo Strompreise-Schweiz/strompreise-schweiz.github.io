@@ -77,26 +77,23 @@
       "repairs": [],
       "issues": [],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-standard-blu-ethg-etb-eths-etob",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-grundtarif-niederspannung-ethg-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-direkte-messung",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "Standard Blu -ETHG, ETB,ETHS, ETöB + Grundtarif Niederspannung (ETHG)",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-standard-blu-ethg-etb-eths-etob",
+          "grid": "grid-grundtarif-niederspannung-ethg-ne7",
+          "metering": "metering-direkte-messung",
+          "regionalFees": [
             "regional-fees-konzession-einwohnergemeinde-suhr"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

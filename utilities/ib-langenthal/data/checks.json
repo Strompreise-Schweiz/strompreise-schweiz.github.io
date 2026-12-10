@@ -4,7 +4,7 @@
   "slug": "ib-langenthal",
   "summary": {
     "errors": 0,
-    "warnings": 4,
+    "warnings": 3,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -93,27 +93,10 @@
           },
           "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
           "owner": "utility"
-        },
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?",
-          "owner": "none"
         }
       ],
       "excluded": [],
-      "basicSupply": {
-        "metering": {
-          "tariff": "metering-ns-direktmessung",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
-            "regional-fees-abgaben-stadt-langenthal"
-          ],
-          "from": "project"
-        }
-      },
+      "customerGroups": [],
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -152,26 +135,23 @@
         }
       ],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-ibl-basisstrom-50-mwh-f7cf4b",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-ns-t1-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-ns-direktmessung",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "IBL BasisStrom < 50 MWh + NS T1",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-ibl-basisstrom-50-mwh-f7cf4b",
+          "grid": "grid-ns-t1-ne7",
+          "metering": "metering-ns-direktmessung",
+          "regionalFees": [
             "regional-fees-abgaben-stadt-langenthal"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

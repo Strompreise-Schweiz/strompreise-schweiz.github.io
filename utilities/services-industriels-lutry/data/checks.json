@@ -4,7 +4,7 @@
   "slug": "services-industriels-lutry",
   "summary": {
     "errors": 0,
-    "warnings": 3,
+    "warnings": 2,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -93,27 +93,24 @@
       ],
       "issues": [],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-double-standard-energie",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-double-standard-reseau-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-cout-pour-la-mesure-ne7",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "Double Standard_Energie + Double Standard_Réseau",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-double-standard-energie",
+          "grid": "grid-double-standard-reseau-ne7",
+          "metering": "metering-cout-pour-la-mesure-ne7",
+          "regionalFees": [
             "regional-fees-taxes-cantonales-ne7",
             "regional-fees-taxes-communales-ne7"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -172,28 +169,10 @@
           },
           "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
           "owner": "utility"
-        },
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?",
-          "owner": "none"
         }
       ],
       "excluded": [],
-      "basicSupply": {
-        "metering": {
-          "tariff": "metering-cout-pour-la-mesure",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
-            "regional-fees-taxes-cantonales",
-            "regional-fees-taxes-communales"
-          ],
-          "from": "project"
-        }
-      },
+      "customerGroups": [],
       "vse": {
         "1.0.0": {
           "valid": false,

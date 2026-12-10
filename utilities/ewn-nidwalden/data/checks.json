@@ -4,7 +4,7 @@
   "slug": "ewn-nidwalden",
   "summary": {
     "errors": 0,
-    "warnings": 7,
+    "warnings": 6,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -109,27 +109,10 @@
           },
           "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
           "owner": "utility"
-        },
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?",
-          "owner": "none"
         }
       ],
       "excluded": [],
-      "basicSupply": {
-        "metering": {
-          "tariff": "metering-2026-direktmessung-ne7-bis-80-ampere",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
-            "regional-fees-2026-konzessionsabgaben-kanton-nidwalden-ne7"
-          ],
-          "from": "project"
-        }
-      },
+      "customerGroups": [],
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -229,26 +212,23 @@
           ]
         }
       ],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-2027-standardstrom-50",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-2027-nn-netzebene-7-standardstrom-50-naturstrom-50-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-2027-direktmessung-ne7-bis-80-ampere",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "2027 Standardstrom 50 + 2027 NN Netzebene 7 Standardstrom 50 / Naturstrom 50",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-2027-standardstrom-50",
+          "grid": "grid-2027-nn-netzebene-7-standardstrom-50-naturstrom-50-ne7",
+          "metering": "metering-2027-direktmessung-ne7-bis-80-ampere",
+          "regionalFees": [
             "regional-fees-2027-konzessionsabgaben-kanton-nidwalden-ne7"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

@@ -3,11 +3,11 @@
   "dsoName": "Elektrizitätswerk der Stadt Zürich",
   "dsoNumber": 10100012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2026,
@@ -27,30 +27,6 @@
       }
     ],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-ewz-natur",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-nna-zh-ne7",
-      "from": "utility"
-    },
-    "regionalFees": {
-      "tariffs": [
-        "regional-fees-a-l-stadt-zurich",
-        "regional-fees-a-l-cazis",
-        "regional-fees-a-l-domleschg",
-        "regional-fees-a-l-flerden",
-        "regional-fees-a-l-furstenau",
-        "regional-fees-a-l-masein",
-        "regional-fees-a-l-rothenbrunnen",
-        "regional-fees-a-l-tschappina",
-        "regional-fees-a-l-urmein"
-      ],
-      "from": "project"
-    }
   },
   "tariffs": [
     {
@@ -3205,5 +3181,27 @@
       "id": "electricity-ewz-pronatur-ruckvergutung"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "ewz.natur + NNA_ZH",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-ewz-natur",
+      "grid": "grid-nna-zh-ne7",
+      "regionalFees": [
+        "regional-fees-a-l-stadt-zurich",
+        "regional-fees-a-l-cazis",
+        "regional-fees-a-l-domleschg",
+        "regional-fees-a-l-flerden",
+        "regional-fees-a-l-furstenau",
+        "regional-fees-a-l-masein",
+        "regional-fees-a-l-rothenbrunnen",
+        "regional-fees-a-l-tschappina",
+        "regional-fees-a-l-urmein"
+      ],
+      "derived": [
+        "regionalFees"
+      ]
+    }
+  ]
 }

@@ -3,11 +3,11 @@
   "dsoName": "ewl Kabelnetz AG",
   "dsoNumber": 10150012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -27,29 +27,6 @@
       }
     ],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-ewl-naturstrom-ch-50-mwh",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-ewl-netzflex-ne7",
-      "from": "utility"
-    },
-    "metering": {
-      "tariff": "metering-ne7-direkte-messung",
-      "from": "project"
-    },
-    "regionalFees": {
-      "tariffs": [
-        "regional-fees-abgaben-stadt-luzern",
-        "regional-fees-abgaben-schwarzenberg",
-        "regional-fees-abgabe-stadt-kriens",
-        "regional-fees-abgabe-malters"
-      ],
-      "from": "project"
-    }
   },
   "tariffs": [
     {
@@ -1321,5 +1298,24 @@
       "id": "electricity-ewl-naturstrom-ch-500-4000-mwh"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "ewl Naturstrom CH <50 MWh + ewl NetzFlex",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-ewl-naturstrom-ch-50-mwh",
+      "grid": "grid-ewl-netzflex-ne7",
+      "metering": "metering-ne7-direkte-messung",
+      "regionalFees": [
+        "regional-fees-abgaben-stadt-luzern",
+        "regional-fees-abgaben-schwarzenberg",
+        "regional-fees-abgabe-stadt-kriens",
+        "regional-fees-abgabe-malters"
+      ],
+      "derived": [
+        "metering",
+        "regionalFees"
+      ]
+    }
+  ]
 }

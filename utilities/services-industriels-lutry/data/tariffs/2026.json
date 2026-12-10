@@ -3,11 +3,11 @@
   "dsoName": "Commune de Lutry, Electricité",
   "dsoNumber": 10096012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2026,
@@ -27,27 +27,6 @@
       }
     ],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-double-standard-energie",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-double-standard-reseau-ne7",
-      "from": "utility"
-    },
-    "metering": {
-      "tariff": "metering-cout-pour-la-mesure-ne7",
-      "from": "project"
-    },
-    "regionalFees": {
-      "tariffs": [
-        "regional-fees-taxes-cantonales-ne7",
-        "regional-fees-taxes-communales-ne7"
-      ],
-      "from": "project"
-    }
   },
   "tariffs": [
     {
@@ -1213,5 +1192,22 @@
       "id": "regional-fees-taxes-communales-ne7"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "Double Standard_Energie + Double Standard_Réseau",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-double-standard-energie",
+      "grid": "grid-double-standard-reseau-ne7",
+      "metering": "metering-cout-pour-la-mesure-ne7",
+      "regionalFees": [
+        "regional-fees-taxes-cantonales-ne7",
+        "regional-fees-taxes-communales-ne7"
+      ],
+      "derived": [
+        "metering",
+        "regionalFees"
+      ]
+    }
+  ]
 }

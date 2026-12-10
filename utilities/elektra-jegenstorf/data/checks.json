@@ -81,26 +81,23 @@
         }
       ],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-elektra-standard",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-elektra-b-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-messpreis-direktmessung",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "elektra standard + elektra b",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-elektra-standard",
+          "grid": "grid-elektra-b-ne7",
+          "metering": "metering-messpreis-direktmessung",
+          "regionalFees": [
             "regional-fees-konzessionsabgaben-gemeinde"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

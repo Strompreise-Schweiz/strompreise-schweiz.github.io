@@ -3,11 +3,11 @@
   "dsoName": "Service électricité de la commune de Develier",
   "dsoNumber": 10408012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -27,26 +27,6 @@
       }
     ],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-sed-double-topaze",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-sed-double-ne7",
-      "from": "utility"
-    },
-    "metering": {
-      "tariff": "metering-tarif-de-mesure-a",
-      "from": "project"
-    },
-    "regionalFees": {
-      "tariffs": [
-        "regional-fees-sed"
-      ],
-      "from": "project"
-    }
   },
   "tariffs": [
     {
@@ -2318,5 +2298,21 @@
       "id": "metering-tarif-de-mesure-b"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "SED DOUBLE TOPAZE + SED DOUBLE",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-sed-double-topaze",
+      "grid": "grid-sed-double-ne7",
+      "metering": "metering-tarif-de-mesure-a",
+      "regionalFees": [
+        "regional-fees-sed"
+      ],
+      "derived": [
+        "metering",
+        "regionalFees"
+      ]
+    }
+  ]
 }

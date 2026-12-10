@@ -3,11 +3,11 @@
   "dsoName": "Wasser- und Elektrizitätswerk Steinhausen AG",
   "dsoNumber": 10046012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -21,16 +21,6 @@
     ],
     "repairs": [],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-2027-energie-standard",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-2027-privat-und-gewerbe-netz-ne7",
-      "from": "utility"
-    }
   },
   "tariffs": [
     {
@@ -322,5 +312,13 @@
       "id": "metering-2027-ms-messtarif"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "2027 Energie Standard + 2027 Privat und Gewerbe - Netz",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-2027-energie-standard",
+      "grid": "grid-2027-privat-und-gewerbe-netz-ne7"
+    }
+  ]
 }

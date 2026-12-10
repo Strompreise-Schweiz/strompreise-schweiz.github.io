@@ -163,26 +163,23 @@
         }
       ],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-s1-energie",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-s1-acheminement-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-bt-direct-mesure",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "S1 Energie + S1 Acheminement",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-s1-energie",
+          "grid": "grid-s1-acheminement-ne7",
+          "metering": "metering-bt-direct-mesure",
+          "regionalFees": [
             "regional-fees-pcp-s1-ne7"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -300,26 +297,23 @@
         }
       ],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-s1-energie",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-s1-acheminement-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-bt-direct-mesure",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "S1 Energie + S1 Acheminement",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-s1-energie",
+          "grid": "grid-s1-acheminement-ne7",
+          "metering": "metering-bt-direct-mesure",
+          "regionalFees": [
             "regional-fees-pcp-s1-ne7"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

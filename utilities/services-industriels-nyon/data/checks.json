@@ -98,26 +98,23 @@
       ],
       "issues": [],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-energie-utilisation-moderee-simple-tarif",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-reseau-utilisation-moderee-simple-tarif-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-mesure-bt-ne7",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "Energie Utilisation Modérée Simple Tarif + Réseau Utilisation Modérée Simple Tarif",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-energie-utilisation-moderee-simple-tarif",
+          "grid": "grid-reseau-utilisation-moderee-simple-tarif-ne7",
+          "metering": "metering-mesure-bt-ne7",
+          "regionalFees": [
             "regional-fees-taxes-et-pcp-bt-ne7"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -165,26 +162,23 @@
       ],
       "issues": [],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-energie-utilisation-moderee-simple-tarif",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-reseau-utilisation-moderee-simple-tarif-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-mesure-bt-ne7",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "Energie Utilisation Modérée Simple Tarif + Réseau Utilisation Modérée Simple Tarif",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-energie-utilisation-moderee-simple-tarif",
+          "grid": "grid-reseau-utilisation-moderee-simple-tarif-ne7",
+          "metering": "metering-mesure-bt-ne7",
+          "regionalFees": [
             "regional-fees-taxes-et-pcp"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

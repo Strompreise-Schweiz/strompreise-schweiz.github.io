@@ -4,7 +4,7 @@
   "slug": "technische-betriebe-weinfelden",
   "summary": {
     "errors": 0,
-    "warnings": 3,
+    "warnings": 2,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -89,12 +89,6 @@
           },
           "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
           "owner": "utility"
-        },
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?",
-          "owner": "none"
         }
       ],
       "excluded": [
@@ -116,6 +110,7 @@
           ]
         }
       ],
+      "customerGroups": [],
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -170,16 +165,15 @@
           ]
         }
       ],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-haushalt-und-kleingewerbe-basistarif-ne7",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-haushalt-und-kleingewerbe-basistarif-ne7",
-          "from": "utility"
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "Haushalt und Kleingewerbe (Basistarif) + Haushalt und Kleingewerbe (Basistarif)",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-haushalt-und-kleingewerbe-basistarif-ne7",
+          "grid": "grid-haushalt-und-kleingewerbe-basistarif-ne7"
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

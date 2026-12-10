@@ -4,7 +4,7 @@
   "slug": "ev-gebenstorf",
   "summary": {
     "errors": 0,
-    "warnings": 3,
+    "warnings": 2,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -93,23 +93,10 @@
           },
           "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
           "owner": "utility"
-        },
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?",
-          "owner": "none"
         }
       ],
       "excluded": [],
-      "basicSupply": {
-        "regionalFees": {
-          "tariffs": [
-            "regional-fees-tarif-kn-26-3"
-          ],
-          "from": "project"
-        }
-      },
+      "customerGroups": [],
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -141,22 +128,21 @@
       "repairs": [],
       "issues": [],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-tarif-kn-27",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-tarif-kn-27-1-ne7",
-          "from": "utility"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "Tarif KN 27 + Tarif KN 27 (1)",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-tarif-kn-27",
+          "grid": "grid-tarif-kn-27-1-ne7",
+          "regionalFees": [
             "regional-fees-tarif-kn-27-3"
           ],
-          "from": "project"
+          "derived": [
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

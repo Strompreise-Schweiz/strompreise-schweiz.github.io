@@ -4,7 +4,7 @@
   "slug": "regio-energie-amriswil",
   "summary": {
     "errors": 0,
-    "warnings": 5,
+    "warnings": 4,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -93,23 +93,10 @@
           },
           "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
           "owner": "utility"
-        },
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?",
-          "owner": "none"
         }
       ],
       "excluded": [],
-      "basicSupply": {
-        "regionalFees": {
-          "tariffs": [
-            "regional-fees-strom-small-standard-abgaben"
-          ],
-          "from": "project"
-        }
-      },
+      "customerGroups": [],
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -166,26 +153,23 @@
         }
       ],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-strom-small-standard-27",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-strom-small-standard-27-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-messtarif-direktmessung-ns-27",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "Strom Small Standard 27 + Strom Small Standard 27",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-strom-small-standard-27",
+          "grid": "grid-strom-small-standard-27-ne7",
+          "metering": "metering-messtarif-direktmessung-ns-27",
+          "regionalFees": [
             "regional-fees-strom-small-standard-abgaben-27"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

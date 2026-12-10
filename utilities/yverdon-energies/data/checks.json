@@ -110,22 +110,21 @@
         }
       ],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-bt-simple-energie",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-bt-simple-reseau-ne7",
-          "from": "utility"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "BT Simple - Énergie + BT Simple - Réseau",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-bt-simple-energie",
+          "grid": "grid-bt-simple-reseau-ne7",
+          "regionalFees": [
             "regional-fees-taxes"
           ],
-          "from": "project"
+          "derived": [
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -185,22 +184,21 @@
         }
       ],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-bt-simple-energie",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-bt-simple-reseau-ne7",
-          "from": "utility"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "BT Simple - Énergie + BT Simple - Réseau",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-bt-simple-energie",
+          "grid": "grid-bt-simple-reseau-ne7",
+          "regionalFees": [
             "regional-fees-taxes"
           ],
-          "from": "project"
+          "derived": [
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

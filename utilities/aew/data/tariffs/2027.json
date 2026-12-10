@@ -3,11 +3,11 @@
   "dsoName": "AEW",
   "dsoNumber": 10117012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -27,26 +27,6 @@
       }
     ],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-aew-classic-tarif-e",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-aew-classic-tarif-nn-ne7",
-      "from": "utility"
-    },
-    "metering": {
-      "tariff": "metering-aew-classic-direkte-messung",
-      "from": "project"
-    },
-    "regionalFees": {
-      "tariffs": [
-        "regional-fees-aew-classic-tarif-abgaben"
-      ],
-      "from": "project"
-    }
   },
   "tariffs": [
     {
@@ -2170,5 +2150,21 @@
       "id": "metering-aew-power-dynamic-tarif-messung-wandlermessung"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "AEW Classic - Tarif E + AEW Classic - Tarif NN",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-aew-classic-tarif-e",
+      "grid": "grid-aew-classic-tarif-nn-ne7",
+      "metering": "metering-aew-classic-direkte-messung",
+      "regionalFees": [
+        "regional-fees-aew-classic-tarif-abgaben"
+      ],
+      "derived": [
+        "metering",
+        "regionalFees"
+      ]
+    }
+  ]
 }

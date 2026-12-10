@@ -3,11 +3,11 @@
   "dsoName": "Technische Betriebe Weinfelden AG",
   "dsoNumber": 10269012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -21,16 +21,6 @@
     ],
     "repairs": [],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-haushalt-und-kleingewerbe-basistarif-ne7",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-haushalt-und-kleingewerbe-basistarif-ne7",
-      "from": "utility"
-    }
   },
   "tariffs": [
     {
@@ -2622,5 +2612,13 @@
       "id": "electricity-baustrom-ne7"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "Haushalt und Kleingewerbe (Basistarif) + Haushalt und Kleingewerbe (Basistarif)",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-haushalt-und-kleingewerbe-basistarif-ne7",
+      "grid": "grid-haushalt-und-kleingewerbe-basistarif-ne7"
+    }
+  ]
 }

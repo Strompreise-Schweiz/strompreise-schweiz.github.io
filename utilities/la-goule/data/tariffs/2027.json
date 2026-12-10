@@ -3,11 +3,11 @@
   "dsoName": "Société des Forces Electriques de la Goule SA",
   "dsoNumber": 10475012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -27,26 +27,6 @@
       }
     ],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-tarif-unique-energy-blue",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-basse-tension-tarif-unique-bt-tu-ne7",
-      "from": "utility"
-    },
-    "metering": {
-      "tariff": "metering-mesure-basse-tension-sans-mesure-par-transformateur",
-      "from": "project"
-    },
-    "regionalFees": {
-      "tariffs": [
-        "regional-fees-taxes-et-redevances"
-      ],
-      "from": "project"
-    }
   },
   "tariffs": [
     {
@@ -1936,5 +1916,21 @@
       "id": "regional-fees-taxes-et-redevances"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "Tarif unique (Energy Blue) + Basse tension tarif unique (BT TU)",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-tarif-unique-energy-blue",
+      "grid": "grid-basse-tension-tarif-unique-bt-tu-ne7",
+      "metering": "metering-mesure-basse-tension-sans-mesure-par-transformateur",
+      "regionalFees": [
+        "regional-fees-taxes-et-redevances"
+      ],
+      "derived": [
+        "metering",
+        "regionalFees"
+      ]
+    }
+  ]
 }

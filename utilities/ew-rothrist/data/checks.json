@@ -77,26 +77,23 @@
       "repairs": [],
       "issues": [],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-ewr-energie-s-basis",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-ewr-netz-s-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-messkosten-niederspannung-ohne-wandlermessung",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "EWR.Energie S Basis + EWR.Netz S",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-ewr-energie-s-basis",
+          "grid": "grid-ewr-netz-s-ne7",
+          "metering": "metering-messkosten-niederspannung-ohne-wandlermessung",
+          "regionalFees": [
             "regional-fees-konzessionsabgabe-an-gemeinwesen-niederspannung"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

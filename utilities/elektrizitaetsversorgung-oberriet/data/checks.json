@@ -93,26 +93,23 @@
       ],
       "issues": [],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-energie-dt-2026",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-netznutzung-dt-2026-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-direktmessung-2026",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "Energie DT 2026 + Netznutzung DT 2026",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-energie-dt-2026",
+          "grid": "grid-netznutzung-dt-2026-ne7",
+          "metering": "metering-direktmessung-2026",
+          "regionalFees": [
             "regional-fees-kommunale-abgaben-politische-gemeinde-netzebene-7-2026"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -160,26 +157,23 @@
       ],
       "issues": [],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-energie-dt-2027",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-netznutzung-dt-2027-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-direktmessung-2027",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "Energie DT 2027 + Netznutzung DT 2027",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-energie-dt-2027",
+          "grid": "grid-netznutzung-dt-2027-ne7",
+          "metering": "metering-direktmessung-2027",
+          "regionalFees": [
             "regional-fees-kommunale-abgaben-politische-gemeinde-netzebene-7-2027"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

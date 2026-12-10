@@ -3,11 +3,11 @@
   "dsoName": "Elektrizitätsgenossenschaft Siggenthal",
   "dsoNumber": 10304012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -21,26 +21,6 @@
     ],
     "repairs": [],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-haushalt-energie",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-hh-und-gewerbe-bis-50-000-kwh-netz-ne7",
-      "from": "utility"
-    },
-    "metering": {
-      "tariff": "metering-direktmessung",
-      "from": "project"
-    },
-    "regionalFees": {
-      "tariffs": [
-        "regional-fees-konzessionen"
-      ],
-      "from": "project"
-    }
   },
   "tariffs": [
     {
@@ -599,5 +579,21 @@
       "id": "regional-fees-konzessionen"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "Haushalt Energie  + HH und Gewerbe bis 50 000 kWh Netz",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-haushalt-energie",
+      "grid": "grid-hh-und-gewerbe-bis-50-000-kwh-netz-ne7",
+      "metering": "metering-direktmessung",
+      "regionalFees": [
+        "regional-fees-konzessionen"
+      ],
+      "derived": [
+        "metering",
+        "regionalFees"
+      ]
+    }
+  ]
 }

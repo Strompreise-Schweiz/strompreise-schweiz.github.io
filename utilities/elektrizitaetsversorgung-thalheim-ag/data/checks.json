@@ -4,7 +4,7 @@
   "slug": "elektrizitaetsversorgung-thalheim-ag",
   "summary": {
     "errors": 0,
-    "warnings": 3,
+    "warnings": 2,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -93,27 +93,10 @@
           },
           "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
           "owner": "utility"
-        },
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?",
-          "owner": "none"
         }
       ],
       "excluded": [],
-      "basicSupply": {
-        "metering": {
-          "tariff": "metering-evt-basis",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
-            "regional-fees-evt-basis"
-          ],
-          "from": "project"
-        }
-      },
+      "customerGroups": [],
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -145,26 +128,23 @@
       "repairs": [],
       "issues": [],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-evt-basis",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-evt-basis-ne2",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-evt-basis",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "EVT Basis + EVT Basis",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-evt-basis",
+          "grid": "grid-evt-basis-ne2",
+          "metering": "metering-evt-basis",
+          "regionalFees": [
             "regional-fees-evt-basis"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

@@ -92,28 +92,25 @@
       "repairs": [],
       "issues": [],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-mischstrom-h",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-einfach-haushalt-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-direktmessung",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "Mischstrom H + Einfach Haushalt",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-mischstrom-h",
+          "grid": "grid-einfach-haushalt-ne7",
+          "metering": "metering-direktmessung",
+          "regionalFees": [
             "regional-fees-leistungen-gemeinde-steffisburg-kwh",
             "regional-fees-leistungen-gemeinde-heimberg-kwh",
             "regional-fees-leistungen-gemeinde-fahrni-kwh"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

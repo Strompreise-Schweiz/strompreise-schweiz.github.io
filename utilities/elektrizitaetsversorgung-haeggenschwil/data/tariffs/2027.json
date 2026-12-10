@@ -3,11 +3,11 @@
   "dsoName": "Elektrizitätsversorgung Häggenschwil",
   "dsoNumber": 10690012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -21,26 +21,6 @@
     ],
     "repairs": [],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-niederspannung-haushalt-basistarif-e",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-niederspannung-haushalt-basistarif-n-ne7",
-      "from": "utility"
-    },
-    "metering": {
-      "tariff": "metering-direktmessung",
-      "from": "project"
-    },
-    "regionalFees": {
-      "tariffs": [
-        "regional-fees-abgabe-an-das-gemeinwesen"
-      ],
-      "from": "project"
-    }
   },
   "tariffs": [
     {
@@ -426,5 +406,21 @@
       "id": "grid-niederspannung-gewerbe-industrie-n-ne7"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "Niederspannung Haushalt (Basistarif) (E) + Niederspannung Haushalt (Basistarif) (N)",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-niederspannung-haushalt-basistarif-e",
+      "grid": "grid-niederspannung-haushalt-basistarif-n-ne7",
+      "metering": "metering-direktmessung",
+      "regionalFees": [
+        "regional-fees-abgabe-an-das-gemeinwesen"
+      ],
+      "derived": [
+        "metering",
+        "regionalFees"
+      ]
+    }
+  ]
 }

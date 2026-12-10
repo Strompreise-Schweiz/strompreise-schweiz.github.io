@@ -3,11 +3,11 @@
   "dsoName": "Technische Werke der Gemeinde Affeltrangen",
   "dsoNumber": 10420012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -27,22 +27,6 @@
       }
     ],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-e-haushalt-50-000-kwh-2027",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-n-haushalt-50-000-kwh-2027-ne7",
-      "from": "utility"
-    },
-    "regionalFees": {
-      "tariffs": [
-        "regional-fees-g-abgaben-gemeinwesen-2027"
-      ],
-      "from": "project"
-    }
   },
   "tariffs": [
     {
@@ -1876,5 +1860,19 @@
       "id": "regional-fees-g-abgaben-gemeinwesen-2027"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "E - Haushalt ≤ 50'000 kWh - 2027 + N -Haushalt ≤ 50'000 kWh - 2027",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-e-haushalt-50-000-kwh-2027",
+      "grid": "grid-n-haushalt-50-000-kwh-2027-ne7",
+      "regionalFees": [
+        "regional-fees-g-abgaben-gemeinwesen-2027"
+      ],
+      "derived": [
+        "regionalFees"
+      ]
+    }
+  ]
 }

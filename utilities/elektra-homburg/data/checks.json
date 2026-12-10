@@ -62,20 +62,19 @@
       "repairs": [],
       "issues": [],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-haushalte-kleingewerbe-energie",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-haushalte-kleingewerbe-netznutzung-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-niederspannung-direktmessung",
-          "from": "project"
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "Haushalte / Kleingewerbe Energie + Haushalte / Kleingewerbe Netznutzung",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-haushalte-kleingewerbe-energie",
+          "grid": "grid-haushalte-kleingewerbe-netznutzung-ne7",
+          "metering": "metering-niederspannung-direktmessung",
+          "derived": [
+            "metering"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

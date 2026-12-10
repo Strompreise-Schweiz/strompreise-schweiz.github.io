@@ -3,11 +3,11 @@
   "dsoName": "Sinergy Infrastructure SA",
   "dsoNumber": 10456012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -21,26 +21,6 @@
     ],
     "repairs": [],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-energie-categorie-1-2027",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-acheminement-categorie-1-2027-ne7",
-      "from": "utility"
-    },
-    "metering": {
-      "tariff": "metering-comptage-categorie-1-comptage-direct-2027",
-      "from": "project"
-    },
-    "regionalFees": {
-      "tariffs": [
-        "regional-fees-taxes-categorie-1-2027"
-      ],
-      "from": "project"
-    }
   },
   "tariffs": [
     {
@@ -376,5 +356,21 @@
       "id": "regional-fees-taxes-categorie-2-2027"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "Energie - Catégorie 1 - 2027 + Acheminement - Catégorie 1 - 2027",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-energie-categorie-1-2027",
+      "grid": "grid-acheminement-categorie-1-2027-ne7",
+      "metering": "metering-comptage-categorie-1-comptage-direct-2027",
+      "regionalFees": [
+        "regional-fees-taxes-categorie-1-2027"
+      ],
+      "derived": [
+        "metering",
+        "regionalFees"
+      ]
+    }
+  ]
 }

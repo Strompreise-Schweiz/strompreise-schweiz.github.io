@@ -77,26 +77,23 @@
       "repairs": [],
       "issues": [],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-basistarif-haushalt-und-gewerbe-energie",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-basistarif-haushalt-und-gewerbe-netz-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-direktmessung",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "Basistarif Haushalt und Gewerbe Energie + Basistarif Haushalt und Gewerbe Netz",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-basistarif-haushalt-und-gewerbe-energie",
+          "grid": "grid-basistarif-haushalt-und-gewerbe-netz-ne7",
+          "metering": "metering-direktmessung",
+          "regionalFees": [
             "regional-fees-konzession-gemeinde"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

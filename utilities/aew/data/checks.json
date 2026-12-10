@@ -4,7 +4,7 @@
   "slug": "aew",
   "summary": {
     "errors": 0,
-    "warnings": 8,
+    "warnings": 7,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -115,27 +115,10 @@
           },
           "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
           "owner": "utility"
-        },
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?",
-          "owner": "none"
         }
       ],
       "excluded": [],
-      "basicSupply": {
-        "metering": {
-          "tariff": "metering-aew-classic-tarif-messung-direkte-messung",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
-            "regional-fees-aew-classic-standard-tarif-abgaben"
-          ],
-          "from": "project"
-        }
-      },
+      "customerGroups": [],
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -214,26 +197,23 @@
         }
       ],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-aew-classic-tarif-e",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-aew-classic-tarif-nn-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-aew-classic-direkte-messung",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "AEW Classic - Tarif E + AEW Classic - Tarif NN",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-aew-classic-tarif-e",
+          "grid": "grid-aew-classic-tarif-nn-ne7",
+          "metering": "metering-aew-classic-direkte-messung",
+          "regionalFees": [
             "regional-fees-aew-classic-tarif-abgaben"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

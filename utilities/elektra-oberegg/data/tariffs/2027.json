@@ -3,11 +3,11 @@
   "dsoName": "Elektra Oberegg",
   "dsoNumber": 10337012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -27,20 +27,6 @@
       }
     ],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-100-erneuerbare-energie-niederspannung",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-niederspannung-i-n-ne7",
-      "from": "utility"
-    },
-    "metering": {
-      "tariff": "metering-direktmessung",
-      "from": "project"
-    }
   },
   "tariffs": [
     {
@@ -360,5 +346,17 @@
       "id": "metering-virtuelle-messung"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "100% erneuerbare Energie (Niederspannung) + Niederspannung I (N)",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-100-erneuerbare-energie-niederspannung",
+      "grid": "grid-niederspannung-i-n-ne7",
+      "metering": "metering-direktmessung",
+      "derived": [
+        "metering"
+      ]
+    }
+  ]
 }

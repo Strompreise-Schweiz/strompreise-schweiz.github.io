@@ -4,7 +4,7 @@
   "slug": "ewl",
   "summary": {
     "errors": 0,
-    "warnings": 11,
+    "warnings": 10,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -151,12 +151,6 @@
           },
           "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
           "owner": "utility"
-        },
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?",
-          "owner": "none"
         }
       ],
       "excluded": [
@@ -175,21 +169,7 @@
           ]
         }
       ],
-      "basicSupply": {
-        "metering": {
-          "tariff": "metering-ne7-direkte-messung",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
-            "regional-fees-abgaben-stadt-luzern",
-            "regional-fees-abgaben-schwarzenberg",
-            "regional-fees-abgabe-stadt-kriens",
-            "regional-fees-abgabe-malters-ne7"
-          ],
-          "from": "project"
-        }
-      },
+      "customerGroups": [],
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -280,29 +260,26 @@
         }
       ],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-ewl-naturstrom-ch-50-mwh",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-ewl-netzflex-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-ne7-direkte-messung",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "ewl Naturstrom CH <50 MWh + ewl NetzFlex",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-ewl-naturstrom-ch-50-mwh",
+          "grid": "grid-ewl-netzflex-ne7",
+          "metering": "metering-ne7-direkte-messung",
+          "regionalFees": [
             "regional-fees-abgaben-stadt-luzern",
             "regional-fees-abgaben-schwarzenberg",
             "regional-fees-abgabe-stadt-kriens",
             "regional-fees-abgabe-malters"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

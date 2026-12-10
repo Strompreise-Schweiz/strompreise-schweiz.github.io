@@ -157,26 +157,23 @@
         }
       ],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-vitale-standard-profil-double",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-utilisation-du-reseau-profil-double-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-comptage-basse-tension-avec-mesure-directe",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "Vitale Standard - Profil Double + Utilisation du réseau - Profil Double",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-vitale-standard-profil-double",
+          "grid": "grid-utilisation-du-reseau-profil-double-ne7",
+          "metering": "metering-comptage-basse-tension-avec-mesure-directe",
+          "regionalFees": [
             "regional-fees-redevances-cantonales-profil-double"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

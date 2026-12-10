@@ -3,11 +3,11 @@
   "dsoName": "Kantonales Elektrizitätswerk Nidwalden",
   "dsoNumber": 10038012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -27,26 +27,6 @@
       }
     ],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-2027-standardstrom-50",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-2027-nn-netzebene-7-standardstrom-50-naturstrom-50-ne7",
-      "from": "utility"
-    },
-    "metering": {
-      "tariff": "metering-2027-direktmessung-ne7-bis-80-ampere",
-      "from": "project"
-    },
-    "regionalFees": {
-      "tariffs": [
-        "regional-fees-2027-konzessionsabgaben-kanton-nidwalden-ne7"
-      ],
-      "from": "project"
-    }
   },
   "tariffs": [
     {
@@ -1063,5 +1043,21 @@
       "id": "grid-2027-nn-netzebene-3-ne3"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "2027 Standardstrom 50 + 2027 NN Netzebene 7 Standardstrom 50 / Naturstrom 50",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-2027-standardstrom-50",
+      "grid": "grid-2027-nn-netzebene-7-standardstrom-50-naturstrom-50-ne7",
+      "metering": "metering-2027-direktmessung-ne7-bis-80-ampere",
+      "regionalFees": [
+        "regional-fees-2027-konzessionsabgaben-kanton-nidwalden-ne7"
+      ],
+      "derived": [
+        "metering",
+        "regionalFees"
+      ]
+    }
+  ]
 }

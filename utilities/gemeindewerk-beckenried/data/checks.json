@@ -4,7 +4,7 @@
   "slug": "gemeindewerk-beckenried",
   "summary": {
     "errors": 0,
-    "warnings": 5,
+    "warnings": 4,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -108,15 +108,10 @@
           },
           "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
           "owner": "utility"
-        },
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?",
-          "owner": "none"
         }
       ],
       "excluded": [],
+      "customerGroups": [],
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -177,22 +172,21 @@
         }
       ],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-basis-gwb-standard",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-basis-ne7",
-          "from": "utility"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "Basis GWB Standard + Basis",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-basis-gwb-standard",
+          "grid": "grid-basis-ne7",
+          "regionalFees": [
             "regional-fees-gemeindeabgabe-a199e5"
           ],
-          "from": "project"
+          "derived": [
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

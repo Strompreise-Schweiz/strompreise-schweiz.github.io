@@ -4,7 +4,7 @@
   "slug": "elektrizitaetsversorgung-albula-alvra",
   "summary": {
     "errors": 0,
-    "warnings": 3,
+    "warnings": 2,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -83,21 +83,10 @@
           },
           "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
           "owner": "utility"
-        },
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?",
-          "owner": "none"
         }
       ],
       "excluded": [],
-      "basicSupply": {
-        "metering": {
-          "tariff": "metering-messpreis-tarif-a-ne7-2026",
-          "from": "project"
-        }
-      },
+      "customerGroups": [],
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -124,20 +113,19 @@
       "repairs": [],
       "issues": [],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-energie-tarif-a-ne7-2027",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-netznutzung-tarif-a-ne7-2027-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-messpreis-tarif-a-ne7-2027",
-          "from": "project"
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "Energie, Tarif A NE7 (2027) + Netznutzung, Tarif A NE7 (2027)",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-energie-tarif-a-ne7-2027",
+          "grid": "grid-netznutzung-tarif-a-ne7-2027-ne7",
+          "metering": "metering-messpreis-tarif-a-ne7-2027",
+          "derived": [
+            "metering"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

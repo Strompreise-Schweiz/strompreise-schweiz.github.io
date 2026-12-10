@@ -3,11 +3,11 @@
   "dsoName": "Elektra Genossenschaft Homburg",
   "dsoNumber": 10656012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -21,20 +21,6 @@
     ],
     "repairs": [],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-haushalte-kleingewerbe-energie",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-haushalte-kleingewerbe-netznutzung-ne7",
-      "from": "utility"
-    },
-    "metering": {
-      "tariff": "metering-niederspannung-direktmessung",
-      "from": "project"
-    }
   },
   "tariffs": [
     {
@@ -1983,5 +1969,17 @@
       "id": "metering-virtuelle-messung"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "Haushalte / Kleingewerbe Energie + Haushalte / Kleingewerbe Netznutzung",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-haushalte-kleingewerbe-energie",
+      "grid": "grid-haushalte-kleingewerbe-netznutzung-ne7",
+      "metering": "metering-niederspannung-direktmessung",
+      "derived": [
+        "metering"
+      ]
+    }
+  ]
 }

@@ -3,11 +3,11 @@
   "dsoName": "Romande Energie",
   "dsoNumber": 10111012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -21,26 +21,6 @@
     ],
     "repairs": [],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-simple-energie-suisse",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-simple-ne7",
-      "from": "utility"
-    },
-    "metering": {
-      "tariff": "metering-bt-direct",
-      "from": "project"
-    },
-    "regionalFees": {
-      "tariffs": [
-        "regional-fees-taxes-cantonales-et-communales"
-      ],
-      "from": "project"
-    }
   },
   "tariffs": [
     {
@@ -6929,5 +6909,21 @@
       "id": "electricity-ep-simple-au-compteur-energie-suisse"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "Simple Energie Suisse + Simple",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-simple-energie-suisse",
+      "grid": "grid-simple-ne7",
+      "metering": "metering-bt-direct",
+      "regionalFees": [
+        "regional-fees-taxes-cantonales-et-communales"
+      ],
+      "derived": [
+        "metering",
+        "regionalFees"
+      ]
+    }
+  ]
 }

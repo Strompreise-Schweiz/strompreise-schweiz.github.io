@@ -4,7 +4,7 @@
   "slug": "ibc-chur",
   "summary": {
     "errors": 0,
-    "warnings": 3,
+    "warnings": 2,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -136,27 +136,10 @@
           },
           "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
           "owner": "utility"
-        },
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?",
-          "owner": "none"
         }
       ],
       "excluded": [],
-      "basicSupply": {
-        "metering": {
-          "tariff": "metering-messtarif-direktmessung-ne7",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
-            "regional-fees-konzessionsabgaben-ne7"
-          ],
-          "from": "project"
-        }
-      },
+      "customerGroups": [],
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -183,26 +166,23 @@
       "repairs": [],
       "issues": [],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-vivapower-grischa-ne7",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-netznutzung-h-ne7-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-messtarif-direktmessung-ne7",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "VivaPower Grischa NE7 + Netznutzung H NE7",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-vivapower-grischa-ne7",
+          "grid": "grid-netznutzung-h-ne7-ne7",
+          "metering": "metering-messtarif-direktmessung-ne7",
+          "regionalFees": [
             "regional-fees-konzessionsabgaben"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

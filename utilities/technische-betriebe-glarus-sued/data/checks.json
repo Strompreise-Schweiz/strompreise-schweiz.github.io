@@ -83,20 +83,19 @@
       ],
       "issues": [],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-basis-energie",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-basis-netznutzung-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-direktmessung",
-          "from": "project"
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "basis (Energie) + basis (Netznutzung)",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-basis-energie",
+          "grid": "grid-basis-netznutzung-ne7",
+          "metering": "metering-direktmessung",
+          "derived": [
+            "metering"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

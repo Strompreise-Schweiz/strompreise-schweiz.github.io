@@ -4,7 +4,7 @@
   "slug": "industrielle-betriebe-murten",
   "summary": {
     "errors": 0,
-    "warnings": 12,
+    "warnings": 10,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -132,15 +132,10 @@
           },
           "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
           "owner": "utility"
-        },
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?",
-          "owner": "none"
         }
       ],
       "excluded": [],
+      "customerGroups": [],
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -211,31 +206,10 @@
           "message": "Murten (2275): 0.34 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh: check the source, a customer would pay this on top of the total",
           "owner": "utility",
           "tariffName": "Abgabe an die Gemeinde -  Industrie"
-        },
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?",
-          "owner": "none"
         }
       ],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-energiepur-basis",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-ns-direct",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
-            "regional-fees-abgabe-an-die-gemeinde-basis"
-          ],
-          "from": "project"
-        }
-      },
+      "customerGroups": [],
       "vse": {
         "1.0.0": {
           "valid": false,

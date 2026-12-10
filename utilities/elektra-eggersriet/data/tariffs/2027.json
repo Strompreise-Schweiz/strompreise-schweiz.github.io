@@ -3,11 +3,11 @@
   "dsoName": "Elektra Eggersriet",
   "dsoNumber": 10479012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -21,16 +21,6 @@
     ],
     "repairs": [],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-e-basis-einfachtarif-bis-50-000-kwh-2027",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-n-basis-einfachtarif-bis-50-000-kwh-2027-ne7",
-      "from": "utility"
-    }
   },
   "tariffs": [
     {
@@ -404,5 +394,13 @@
       "id": "electricity-m-ns-virtuelle-messung-2027"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "E - Basis Einfachtarif bis 50'000 kWh - 2027 + N - Basis Einfachtarif bis 50'000 kWh - 2027",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-e-basis-einfachtarif-bis-50-000-kwh-2027",
+      "grid": "grid-n-basis-einfachtarif-bis-50-000-kwh-2027-ne7"
+    }
+  ]
 }

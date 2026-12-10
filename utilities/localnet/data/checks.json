@@ -4,7 +4,7 @@
   "slug": "localnet",
   "summary": {
     "errors": 0,
-    "warnings": 3,
+    "warnings": 2,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -93,27 +93,10 @@
           },
           "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
           "owner": "utility"
-        },
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?",
-          "owner": "none"
         }
       ],
       "excluded": [],
-      "basicSupply": {
-        "metering": {
-          "tariff": "metering-ns-direktmessung",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
-            "regional-fees-gemeindeabgabe-ns"
-          ],
-          "from": "project"
-        }
-      },
+      "customerGroups": [],
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -145,26 +128,23 @@
       "repairs": [],
       "issues": [],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-energie-standard",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-ns-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-ns-direktmessung",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "Energie Standard + NS",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-energie-standard",
+          "grid": "grid-ns-ne7",
+          "metering": "metering-ns-direktmessung",
+          "regionalFees": [
             "regional-fees-gemeindeabgabe-ns"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

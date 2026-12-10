@@ -3,11 +3,11 @@
   "dsoName": "Elektra Neuendorf",
   "dsoNumber": 10435012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -27,26 +27,6 @@
       }
     ],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-standard-ne7-707397",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-standard-ne7-707397",
-      "from": "utility"
-    },
-    "metering": {
-      "tariff": "metering-standard-ne7-707397",
-      "from": "project"
-    },
-    "regionalFees": {
-      "tariffs": [
-        "regional-fees-standard-ne7-707397"
-      ],
-      "from": "project"
-    }
   },
   "tariffs": [
     {
@@ -2076,5 +2056,21 @@
       "id": "electricity-green-ne7-fbfd24"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "Standard + Standard",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-standard-ne7-707397",
+      "grid": "grid-standard-ne7-707397",
+      "metering": "metering-standard-ne7-707397",
+      "regionalFees": [
+        "regional-fees-standard-ne7-707397"
+      ],
+      "derived": [
+        "metering",
+        "regionalFees"
+      ]
+    }
+  ]
 }

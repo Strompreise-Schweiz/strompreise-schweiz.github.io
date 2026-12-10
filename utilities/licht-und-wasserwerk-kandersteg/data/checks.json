@@ -77,26 +77,23 @@
       "repairs": [],
       "issues": [],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-2027-energietarif-ns-et",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-2027-netznutzungstarif-ns-et-ganzjahrige-nutzung-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-2027-messtarif-ns-et",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "2027 Energietarif NS ET + 2027 Netznutzungstarif NS ET ganzjährige Nutzung",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-2027-energietarif-ns-et",
+          "grid": "grid-2027-netznutzungstarif-ns-et-ganzjahrige-nutzung-ne7",
+          "metering": "metering-2027-messtarif-ns-et",
+          "regionalFees": [
             "regional-fees-2027-abgaben-ns-et"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

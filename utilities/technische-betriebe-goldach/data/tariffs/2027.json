@@ -3,11 +3,11 @@
   "dsoName": "\t Technische Betriebe Goldach",
   "dsoNumber": 10344012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -21,22 +21,6 @@
     ],
     "repairs": [],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-haushalt-dt-energietarif-basic",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-haushalt-dt-netznutzung-ne7",
-      "from": "utility"
-    },
-    "regionalFees": {
-      "tariffs": [
-        "regional-fees-kommunale-und-kantonale-abgaben-ns"
-      ],
-      "from": "project"
-    }
   },
   "tariffs": [
     {
@@ -1879,5 +1863,19 @@
       "id": "metering-industrie-mittelspannung-ms-messtarif"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "Haushalt DT Energietarif basic + Haushalt DT Netznutzung",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-haushalt-dt-energietarif-basic",
+      "grid": "grid-haushalt-dt-netznutzung-ne7",
+      "regionalFees": [
+        "regional-fees-kommunale-und-kantonale-abgaben-ns"
+      ],
+      "derived": [
+        "regionalFees"
+      ]
+    }
+  ]
 }

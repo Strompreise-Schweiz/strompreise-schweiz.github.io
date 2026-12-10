@@ -93,26 +93,23 @@
       ],
       "issues": [],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-premium",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-rdn400-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-direktmessung-niederspannung",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "Premium + RDN400",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-premium",
+          "grid": "grid-rdn400-ne7",
+          "metering": "metering-direktmessung-niederspannung",
+          "regionalFees": [
             "regional-fees-gemeindeabgaben-bis-100-000-kwh"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -160,26 +157,23 @@
       ],
       "issues": [],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-premium",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-rdn400-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-direktmessung-niederspannung",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "Premium + RDN400",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-premium",
+          "grid": "grid-rdn400-ne7",
+          "metering": "metering-direktmessung-niederspannung",
+          "regionalFees": [
             "regional-fees-gemeindeabgaben-bis-100-000-kwh"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

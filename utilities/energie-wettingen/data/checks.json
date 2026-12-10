@@ -4,7 +4,7 @@
   "slug": "energie-wettingen",
   "summary": {
     "errors": 0,
-    "warnings": 3,
+    "warnings": 2,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -93,23 +93,10 @@
           },
           "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
           "owner": "utility"
-        },
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?",
-          "owner": "none"
         }
       ],
       "excluded": [],
-      "basicSupply": {
-        "regionalFees": {
-          "tariffs": [
-            "regional-fees-2026-abgaben"
-          ],
-          "from": "project"
-        }
-      },
+      "customerGroups": [],
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -141,22 +128,21 @@
       "repairs": [],
       "issues": [],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-2027-basic-energie-wasserstrom",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-2027-basic-netznutzung-ne7",
-          "from": "utility"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "2027 Basic Energie \"wasserstrom\" + 2027 Basic Netznutzung",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-2027-basic-energie-wasserstrom",
+          "grid": "grid-2027-basic-netznutzung-ne7",
+          "regionalFees": [
             "regional-fees-2027-abgaben"
           ],
-          "from": "project"
+          "derived": [
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

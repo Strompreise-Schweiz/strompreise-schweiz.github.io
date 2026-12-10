@@ -3,11 +3,11 @@
   "dsoName": "Genossenschaft Elektra, Jegenstorf",
   "dsoNumber": 10487012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -21,26 +21,6 @@
     ],
     "repairs": [],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-elektra-standard",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-elektra-b-ne7",
-      "from": "utility"
-    },
-    "metering": {
-      "tariff": "metering-messpreis-direktmessung",
-      "from": "project"
-    },
-    "regionalFees": {
-      "tariffs": [
-        "regional-fees-konzessionsabgaben-gemeinde"
-      ],
-      "from": "project"
-    }
   },
   "tariffs": [
     {
@@ -443,5 +423,21 @@
       "id": "electricity-elektra-standard-industrie-gv"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "elektra standard + elektra b",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-elektra-standard",
+      "grid": "grid-elektra-b-ne7",
+      "metering": "metering-messpreis-direktmessung",
+      "regionalFees": [
+        "regional-fees-konzessionsabgaben-gemeinde"
+      ],
+      "derived": [
+        "metering",
+        "regionalFees"
+      ]
+    }
+  ]
 }

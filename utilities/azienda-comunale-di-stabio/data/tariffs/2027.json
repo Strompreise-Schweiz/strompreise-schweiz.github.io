@@ -3,11 +3,11 @@
   "dsoName": "Comune di Stabio, Elettrica",
   "dsoNumber": 10015012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -27,26 +27,6 @@
       }
     ],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-energia-7s05",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-rete-7s05-ne7",
-      "from": "utility"
-    },
-    "metering": {
-      "tariff": "metering-misurazione-7s05-ne7",
-      "from": "project"
-    },
-    "regionalFees": {
-      "tariffs": [
-        "regional-fees-taxes-et-pcp"
-      ],
-      "from": "project"
-    }
   },
   "tariffs": [
     {
@@ -1384,5 +1364,21 @@
       "id": "regional-fees-taxes-et-pcp"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "Energia 7S05 + Rete 7S05",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-energia-7s05",
+      "grid": "grid-rete-7s05-ne7",
+      "metering": "metering-misurazione-7s05-ne7",
+      "regionalFees": [
+        "regional-fees-taxes-et-pcp"
+      ],
+      "derived": [
+        "metering",
+        "regionalFees"
+      ]
+    }
+  ]
 }

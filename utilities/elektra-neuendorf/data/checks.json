@@ -4,7 +4,7 @@
   "slug": "elektra-neuendorf",
   "summary": {
     "errors": 0,
-    "warnings": 12,
+    "warnings": 11,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -142,23 +142,10 @@
           },
           "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
           "owner": "utility"
-        },
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?",
-          "owner": "none"
         }
       ],
       "excluded": [],
-      "basicSupply": {
-        "regionalFees": {
-          "tariffs": [
-            "regional-fees-standard-ne7-707397"
-          ],
-          "from": "project"
-        }
-      },
+      "customerGroups": [],
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -198,26 +185,23 @@
         }
       ],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-standard-ne7-707397",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-standard-ne7-707397",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-standard-ne7-707397",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "Standard + Standard",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-standard-ne7-707397",
+          "grid": "grid-standard-ne7-707397",
+          "metering": "metering-standard-ne7-707397",
+          "regionalFees": [
             "regional-fees-standard-ne7-707397"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

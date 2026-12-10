@@ -3,11 +3,11 @@
   "dsoName": "Services industriels de Delémont",
   "dsoNumber": 10330012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -27,26 +27,6 @@
       }
     ],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-sid-simple-topaze",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-sid-simple-ne7",
-      "from": "utility"
-    },
-    "metering": {
-      "tariff": "metering-tarif-de-mesure-a",
-      "from": "project"
-    },
-    "regionalFees": {
-      "tariffs": [
-        "regional-fees-sid"
-      ],
-      "from": "project"
-    }
   },
   "tariffs": [
     {
@@ -2491,5 +2471,21 @@
       "id": "metering-tarif-de-mesure-b"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "SID SIMPLE TOPAZE + SID SIMPLE",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-sid-simple-topaze",
+      "grid": "grid-sid-simple-ne7",
+      "metering": "metering-tarif-de-mesure-a",
+      "regionalFees": [
+        "regional-fees-sid"
+      ],
+      "derived": [
+        "metering",
+        "regionalFees"
+      ]
+    }
+  ]
 }

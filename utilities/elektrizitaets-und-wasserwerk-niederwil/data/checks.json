@@ -77,22 +77,21 @@
       "repairs": [],
       "issues": [],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-kleinbezuger-e",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-kleinbezuger-n-ne7",
-          "from": "utility"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "Kleinbezüger (E) + Kleinbezüger (N)",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-kleinbezuger-e",
+          "grid": "grid-kleinbezuger-n-ne7",
+          "regionalFees": [
             "regional-fees-kleinbezuger-a"
           ],
-          "from": "project"
+          "derived": [
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

@@ -158,27 +158,24 @@
           ]
         }
       ],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-premium-naturstrom-basic-2026",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-sbn400-2026-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-direktmessung-niederspannung-ns-2026",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "Premium Naturstrom Basic - 2026 + SBN400 - 2026",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-premium-naturstrom-basic-2026",
+          "grid": "grid-sbn400-2026-ne7",
+          "metering": "metering-direktmessung-niederspannung-ns-2026",
+          "regionalFees": [
             "regional-fees-allgemeine-gemeindeabgabe-ns-2026",
             "regional-fees-energiefonds-ns-2026"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -305,27 +302,24 @@
           ]
         }
       ],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-premium-naturstrom-basic-2027",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-sbn400-2027-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-direktmessung-niederspannung-ns-2027",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "Premium Naturstrom Basic - 2027 + SBN400 - 2027",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-premium-naturstrom-basic-2027",
+          "grid": "grid-sbn400-2027-ne7",
+          "metering": "metering-direktmessung-niederspannung-ns-2027",
+          "regionalFees": [
             "regional-fees-allgemeine-gemeindeabgabe-ns-2027",
             "regional-fees-energiefonds-ns-2027"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

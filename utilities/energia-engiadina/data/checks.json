@@ -77,24 +77,23 @@
       "repairs": [],
       "issues": [],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-h1-c7-energie",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-h1-c2-netz-ne7",
-          "from": "utility"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "H1-C7  Energie + H1-C2 Netz ",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-h1-c7-energie",
+          "grid": "grid-h1-c2-netz-ne7",
+          "regionalFees": [
             "regional-fees-abgaben-scuol",
             "regional-fees-abgaben-valsot",
             "regional-fees-abgaben-zernez"
           ],
-          "from": "project"
+          "derived": [
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

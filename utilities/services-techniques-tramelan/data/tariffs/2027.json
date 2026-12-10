@@ -3,11 +3,11 @@
   "dsoName": "Services Techniques Tramelan",
   "dsoNumber": 10255012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -27,26 +27,6 @@
       }
     ],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-set-double-topaze",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-set-double-ne7",
-      "from": "utility"
-    },
-    "metering": {
-      "tariff": "metering-tarif-de-mesure-a",
-      "from": "project"
-    },
-    "regionalFees": {
-      "tariffs": [
-        "regional-fees-set-taxes-tous-les-clients-sauf-mt"
-      ],
-      "from": "project"
-    }
   },
   "tariffs": [
     {
@@ -2332,5 +2312,21 @@
       "id": "regional-fees-set-taxes-mt"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "SET DOUBLE TOPAZE + SET DOUBLE",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-set-double-topaze",
+      "grid": "grid-set-double-ne7",
+      "metering": "metering-tarif-de-mesure-a",
+      "regionalFees": [
+        "regional-fees-set-taxes-tous-les-clients-sauf-mt"
+      ],
+      "derived": [
+        "metering",
+        "regionalFees"
+      ]
+    }
+  ]
 }

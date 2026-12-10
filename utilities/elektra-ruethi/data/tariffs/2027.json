@@ -3,11 +3,11 @@
   "dsoName": "Elektra Rüthi (SG)",
   "dsoNumber": 10735012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -27,26 +27,6 @@
       }
     ],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-premium",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-rdn400-ne7",
-      "from": "utility"
-    },
-    "metering": {
-      "tariff": "metering-direktmessung-niederspannung",
-      "from": "project"
-    },
-    "regionalFees": {
-      "tariffs": [
-        "regional-fees-gemeindeabgaben-bis-100-000-kwh"
-      ],
-      "from": "project"
-    }
   },
   "tariffs": [
     {
@@ -2115,5 +2095,21 @@
       "id": "regional-fees-gemeindeabgaben-ab-100-000-kwh"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "Premium + RDN400",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-premium",
+      "grid": "grid-rdn400-ne7",
+      "metering": "metering-direktmessung-niederspannung",
+      "regionalFees": [
+        "regional-fees-gemeindeabgaben-bis-100-000-kwh"
+      ],
+      "derived": [
+        "metering",
+        "regionalFees"
+      ]
+    }
+  ]
 }

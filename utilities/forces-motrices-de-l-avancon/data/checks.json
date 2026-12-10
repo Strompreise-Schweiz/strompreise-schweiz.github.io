@@ -92,26 +92,23 @@
       "repairs": [],
       "issues": [],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-simple-m1-energie-suisse",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-simple-m1-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-bt-direct",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "Simple M1 Energie Suisse + Simple M1",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-simple-m1-energie-suisse",
+          "grid": "grid-simple-m1-ne7",
+          "metering": "metering-bt-direct",
+          "regionalFees": [
             "regional-fees-taxes-communales-et-cantonales-nr7"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

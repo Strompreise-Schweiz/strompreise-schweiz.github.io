@@ -67,20 +67,19 @@
       "repairs": [],
       "issues": [],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-e-herrli-basis-economy",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-n-economy-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-direktmessung",
-          "from": "project"
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "E Herrli.basis Economy + N Economy",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-e-herrli-basis-economy",
+          "grid": "grid-n-economy-ne7",
+          "metering": "metering-direktmessung",
+          "derived": [
+            "metering"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

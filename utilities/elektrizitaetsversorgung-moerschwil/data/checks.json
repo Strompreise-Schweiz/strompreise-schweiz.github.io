@@ -4,7 +4,7 @@
   "slug": "elektrizitaetsversorgung-moerschwil",
   "summary": {
     "errors": 0,
-    "warnings": 3,
+    "warnings": 2,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -104,23 +104,10 @@
           },
           "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
           "owner": "utility"
-        },
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?",
-          "owner": "none"
         }
       ],
       "excluded": [],
-      "basicSupply": {
-        "regionalFees": {
-          "tariffs": [
-            "regional-fees-doppeltarif-naturstrom-basic-a"
-          ],
-          "from": "project"
-        }
-      },
+      "customerGroups": [],
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -163,26 +150,23 @@
       ],
       "issues": [],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-naturstrom-basic-standardstromprodukt-91ceed",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-niederspannung-s-n-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-direktmessung",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "Naturstrom Basic (Standardstromprodukt) + Niederspannung S (N)",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-naturstrom-basic-standardstromprodukt-91ceed",
+          "grid": "grid-niederspannung-s-n-ne7",
+          "metering": "metering-direktmessung",
+          "regionalFees": [
             "regional-fees-abgabe-an-das-gemeinwesen"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

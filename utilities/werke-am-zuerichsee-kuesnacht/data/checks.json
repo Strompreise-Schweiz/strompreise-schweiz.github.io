@@ -78,20 +78,19 @@
       ],
       "issues": [],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-haushalt-und-gewerbe-dt-vivostrom",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-haushalt-und-gewerbe-dt-netznutzung-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-messtarif-direktmessung",
-          "from": "project"
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "Haushalt und Gewerbe DT (Vivostrom) + Haushalt und Gewerbe DT (Netznutzung)",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-haushalt-und-gewerbe-dt-vivostrom",
+          "grid": "grid-haushalt-und-gewerbe-dt-netznutzung-ne7",
+          "metering": "metering-messtarif-direktmessung",
+          "derived": [
+            "metering"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

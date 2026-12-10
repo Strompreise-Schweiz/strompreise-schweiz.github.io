@@ -3,11 +3,11 @@
   "dsoName": "Service des Energies, Commune d'Yverdon-les-Bains",
   "dsoNumber": 10082012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2026,
@@ -21,22 +21,6 @@
     ],
     "repairs": [],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-bt-simple-energie",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-bt-simple-reseau-ne7",
-      "from": "utility"
-    },
-    "regionalFees": {
-      "tariffs": [
-        "regional-fees-taxes"
-      ],
-      "from": "project"
-    }
   },
   "tariffs": [
     {
@@ -1837,5 +1821,19 @@
       "id": "metering-mt-mesure"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "BT Simple - Énergie + BT Simple - Réseau",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-bt-simple-energie",
+      "grid": "grid-bt-simple-reseau-ne7",
+      "regionalFees": [
+        "regional-fees-taxes"
+      ],
+      "derived": [
+        "regionalFees"
+      ]
+    }
+  ]
 }

@@ -3,11 +3,11 @@
   "dsoName": "Services Industriels de Genève (SIG)",
   "dsoNumber": 10225012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -21,26 +21,6 @@
     ],
     "repairs": [],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-vitale-standard-profil-double",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-utilisation-du-reseau-profil-double-ne7",
-      "from": "utility"
-    },
-    "metering": {
-      "tariff": "metering-comptage-basse-tension-avec-mesure-directe",
-      "from": "project"
-    },
-    "regionalFees": {
-      "tariffs": [
-        "regional-fees-redevances-cantonales-profil-double"
-      ],
-      "from": "project"
-    }
   },
   "tariffs": [
     {
@@ -5277,5 +5257,21 @@
       "id": "electricity-vitale-geneve-nature-profil-ip"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "Vitale Standard - Profil Double + Utilisation du réseau - Profil Double",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-vitale-standard-profil-double",
+      "grid": "grid-utilisation-du-reseau-profil-double-ne7",
+      "metering": "metering-comptage-basse-tension-avec-mesure-directe",
+      "regionalFees": [
+        "regional-fees-redevances-cantonales-profil-double"
+      ],
+      "derived": [
+        "metering",
+        "regionalFees"
+      ]
+    }
+  ]
 }

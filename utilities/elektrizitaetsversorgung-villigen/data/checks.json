@@ -4,7 +4,7 @@
   "slug": "elektrizitaetsversorgung-villigen",
   "summary": {
     "errors": 0,
-    "warnings": 3,
+    "warnings": 2,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -108,12 +108,6 @@
           },
           "message": "no grid tariff has standardBasegroup: which one does a household get without choosing?",
           "owner": "utility"
-        },
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?",
-          "owner": "none"
         }
       ],
       "excluded": [
@@ -167,14 +161,7 @@
           ]
         }
       ],
-      "basicSupply": {
-        "regionalFees": {
-          "tariffs": [
-            "regional-fees-haushalt-82be2d"
-          ],
-          "from": "project"
-        }
-      },
+      "customerGroups": [],
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -221,22 +208,21 @@
       "repairs": [],
       "issues": [],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-haushalt-0653e1",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-haushalt-ne7-0653e1",
-          "from": "utility"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "Haushalt + Haushalt",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-haushalt-0653e1",
+          "grid": "grid-haushalt-ne7-0653e1",
+          "regionalFees": [
             "regional-fees-haushalt-0653e1"
           ],
-          "from": "project"
+          "derived": [
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

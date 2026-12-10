@@ -3,11 +3,11 @@
   "dsoName": "Gemeindewerke Erstfeld",
   "dsoNumber": 10562012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -21,26 +21,6 @@
     ],
     "repairs": [],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-kraftpaket-standard-2027",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-netznutzung-ns-basis-2027-ne7",
-      "from": "utility"
-    },
-    "metering": {
-      "tariff": "metering-direktmessung-ns-basis-2027",
-      "from": "project"
-    },
-    "regionalFees": {
-      "tariffs": [
-        "regional-fees-abgaben-an-gemeinwesen-2027"
-      ],
-      "from": "project"
-    }
   },
   "tariffs": [
     {
@@ -480,5 +460,21 @@
       "id": "regional-fees-abgaben-an-gemeinwesen-2027"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "Kraftpaket Standard - 2027 + Netznutzung NS Basis - 2027",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-kraftpaket-standard-2027",
+      "grid": "grid-netznutzung-ns-basis-2027-ne7",
+      "metering": "metering-direktmessung-ns-basis-2027",
+      "regionalFees": [
+        "regional-fees-abgaben-an-gemeinwesen-2027"
+      ],
+      "derived": [
+        "metering",
+        "regionalFees"
+      ]
+    }
+  ]
 }

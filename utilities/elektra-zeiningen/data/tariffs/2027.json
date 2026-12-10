@@ -3,11 +3,11 @@
   "dsoName": "EV Zeiningen",
   "dsoNumber": 10828012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -27,16 +27,6 @@
       }
     ],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-kn-2027-basic-energie",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-kn-2027-basic-netz-ne7",
-      "from": "utility"
-    }
   },
   "tariffs": [
     {
@@ -520,5 +510,13 @@
       "id": "electricity-gn-2027-basic-energie"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "KN-2027-Basic-Energie + KN-2027-Basic-Netz",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-kn-2027-basic-energie",
+      "grid": "grid-kn-2027-basic-netz-ne7"
+    }
+  ]
 }

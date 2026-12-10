@@ -3,11 +3,11 @@
   "dsoName": "Technische Betriebe Glarus Süd",
   "dsoNumber": 10990012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -27,20 +27,6 @@
       }
     ],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-basis-energie",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-basis-netznutzung-ne7",
-      "from": "utility"
-    },
-    "metering": {
-      "tariff": "metering-direktmessung",
-      "from": "project"
-    }
   },
   "tariffs": [
     {
@@ -1728,5 +1714,17 @@
       "id": "metering-virtueller-messpunkt"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "basis (Energie) + basis (Netznutzung)",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-basis-energie",
+      "grid": "grid-basis-netznutzung-ne7",
+      "metering": "metering-direktmessung",
+      "derived": [
+        "metering"
+      ]
+    }
+  ]
 }

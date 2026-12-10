@@ -3,11 +3,11 @@
   "dsoName": "Licht- und Wasserwerk AG Kandersteg",
   "dsoNumber": 10379012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -21,26 +21,6 @@
     ],
     "repairs": [],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-2027-energietarif-ns-et",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-2027-netznutzungstarif-ns-et-ganzjahrige-nutzung-ne7",
-      "from": "utility"
-    },
-    "metering": {
-      "tariff": "metering-2027-messtarif-ns-et",
-      "from": "project"
-    },
-    "regionalFees": {
-      "tariffs": [
-        "regional-fees-2027-abgaben-ns-et"
-      ],
-      "from": "project"
-    }
   },
   "tariffs": [
     {
@@ -589,5 +569,21 @@
       "id": "regional-fees-2027-abgaben-netz-ms"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "2027 Energietarif NS ET + 2027 Netznutzungstarif NS ET ganzjährige Nutzung",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-2027-energietarif-ns-et",
+      "grid": "grid-2027-netznutzungstarif-ns-et-ganzjahrige-nutzung-ne7",
+      "metering": "metering-2027-messtarif-ns-et",
+      "regionalFees": [
+        "regional-fees-2027-abgaben-ns-et"
+      ],
+      "derived": [
+        "metering",
+        "regionalFees"
+      ]
+    }
+  ]
 }

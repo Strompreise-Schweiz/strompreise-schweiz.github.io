@@ -77,22 +77,21 @@
       "repairs": [],
       "issues": [],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-tarif-kn-e",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-tarif-kn-n-ne7",
-          "from": "utility"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "Tarif KN (E) + Tarif KN (N)",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-tarif-kn-e",
+          "grid": "grid-tarif-kn-n-ne7",
+          "regionalFees": [
             "regional-fees-tarif-kn-a"
           ],
-          "from": "project"
+          "derived": [
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

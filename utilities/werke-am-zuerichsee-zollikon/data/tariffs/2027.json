@@ -3,11 +3,11 @@
   "dsoName": "Werke am Zürichsee AG (Zollikon)",
   "dsoNumber": 10981012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -27,20 +27,6 @@
       }
     ],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-haushalt-und-gewerbe-dt-vivostrom",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-haushalt-und-gewerbe-dt-netznutzung-ne7",
-      "from": "utility"
-    },
-    "metering": {
-      "tariff": "metering-messtarif-direktmessung",
-      "from": "project"
-    }
   },
   "tariffs": [
     {
@@ -1656,5 +1642,17 @@
       "id": "grid-haushalt-und-gewerbe-dt-netznutzung-2-ne7"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "Haushalt und Gewerbe DT (Vivostrom) + Haushalt und Gewerbe DT (Netznutzung)",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-haushalt-und-gewerbe-dt-vivostrom",
+      "grid": "grid-haushalt-und-gewerbe-dt-netznutzung-ne7",
+      "metering": "metering-messtarif-direktmessung",
+      "derived": [
+        "metering"
+      ]
+    }
+  ]
 }

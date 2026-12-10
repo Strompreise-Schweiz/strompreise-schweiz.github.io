@@ -3,11 +3,11 @@
   "dsoName": "Commune mixte de Nods",
   "dsoNumber": 10632012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -27,26 +27,6 @@
       }
     ],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-sen-double-topaze",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-sen-double-ne7",
-      "from": "utility"
-    },
-    "metering": {
-      "tariff": "metering-tarif-de-mesure-a",
-      "from": "project"
-    },
-    "regionalFees": {
-      "tariffs": [
-        "regional-fees-sen"
-      ],
-      "from": "project"
-    }
   },
   "tariffs": [
     {
@@ -2063,5 +2043,21 @@
       "id": "metering-tarif-de-mesure-b"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "SEN DOUBLE TOPAZE + SEN DOUBLE",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-sen-double-topaze",
+      "grid": "grid-sen-double-ne7",
+      "metering": "metering-tarif-de-mesure-a",
+      "regionalFees": [
+        "regional-fees-sen"
+      ],
+      "derived": [
+        "metering",
+        "regionalFees"
+      ]
+    }
+  ]
 }
