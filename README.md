@@ -52,13 +52,24 @@ See [`docs/decisions.md`](https://github.com/Strompreise-Schweiz/tariff-core/blo
 | Details of the utility | `utilities/<slug>/data/supplier.json` and logo | a person |
 | Utilities with their own repo | `repositories.json` | a person |
 
-`basicSupply` in the yearly file names the tariffs a household in the basic supply has without choosing
-anything: electricity, grid, metering and regional fees. Nothing is summed.
+`customerGroups` in the yearly file says which tariffs belong together: `standard` is the basic supply of
+a household, with electricity, grid, metering and regional fees. Only ids, nothing is summed.
 
 The workflow "Update tariffs" downloads the yearly files weekly and after each change to `curation/`
 or `config/`, and builds everything.
 
 The folder name must equal `slug` in `config/source.json`, because it is part of the URL.
+
+## Fixing the data
+
+1. `utilities/<slug>/data/checks.json` lists what is wrong, per year, and the
+   [status page](https://data.strompreise-schweiz.ch/status.html) shows it for every utility. `owner`
+   says who has to act: `utility`, `project` or `none`.
+2. Fix it in `utilities/<slug>/curation/<year>.json`, each change with a `reason`. The
+   [table in tariff-core](https://github.com/Strompreise-Schweiz/tariff-core#what-a-person-does) says
+   which entry fixes what.
+3. Push or open a pull request. "Update tariffs" rebuilds `data/`. The file of the utility stays
+   unchanged in `data/sources/`.
 
 ## Adding a utility
 
