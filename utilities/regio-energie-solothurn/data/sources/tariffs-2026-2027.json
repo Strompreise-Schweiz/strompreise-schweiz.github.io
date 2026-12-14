@@ -1,3086 +1,1534 @@
-{
-  "dsoName": "Regio Energie Solothurn",
-  "dsoNumber": 10072012345,
-  "tariffs": [
-    {
-      "customerVoltageLevel": 7,
-      "tariffName": "NST 1 - Netz",
-      "tariffType": "grid",
-      "standardBasegroup": false,
-      "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
-      "comment": "",
-      "customerType": "Bezug bis 50 MWh/a",
-      "prices": {
-        "base": {
-          "price": 7,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "from": "00:00",
-            "to": "00:00",
-            "price": 0.1223,
-            "priceUnit": "CHF/kWh"
-          }
-        ],
-        "power": [
-          {
-            "from": "00:00",
-            "to": "00:00",
-            "price": 0,
-            "priceUnit": "CHF/kW/M"
-          }
-        ],
-        "reactivePower": [
-          {
-            "from": "00:00",
-            "to": "00:00",
-            "price": 0.041,
-            "priceUnit": "CHF/kVarh"
-          }
-        ],
-        "refundStorage": {
-          "price": 0.1223,
-          "priceUnit": "CHF/kWh"
-        }
-      }
-    },
-    {
-      "tariffName": "NE 7 - Direktmessung",
-      "tariffType": "metering",
-      "standardBasegroup": false,
-      "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
-      "comment": "",
-      "customerType": "Direktmessung Netzebene 7",
-      "prices": {
-        "base": {
-          "price": 5,
-          "priceUnit": "CHF/M"
-        }
-      }
-    },
-    {
-      "tariffName": "NE 7 - Wandlermessung",
-      "tariffType": "metering",
-      "standardBasegroup": false,
-      "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
-      "comment": "",
-      "customerType": "Wandlermessung Netzebene 7",
-      "prices": {
-        "base": {
-          "price": 9.5,
-          "priceUnit": "CHF/M"
-        }
-      }
-    },
-    {
-      "tariffName": "NE 7 - Gemeindeabgaben ",
-      "tariffType": "regional_fees",
-      "standardBasegroup": false,
-      "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
-      "comment": "",
-      "customerType": "Kunden Netzebene 7",
-      "prices": {
-        "municipalityTaxes": [
-          {
-            "municipalityNumber": 393,
-            "municipalityName": "Rüti bei Büren",
-            "municipalityBase": {
-              "price": 0,
-              "priceUnit": "CHF/M"
-            },
-            "municipalityEnergy": [
-              {
-                "from": "00:00",
-                "to": "00:00",
-                "price": 0.02,
-                "priceUnit": "CHF/kWh"
-              }
-            ],
-            "municipalityComment": ""
-          },
-          {
-            "municipalityNumber": 2601,
-            "municipalityName": "Solothurn",
-            "municipalityBase": {
-              "price": 0,
-              "priceUnit": "CHF/M"
-            },
-            "municipalityEnergy": [
-              {
-                "from": "00:00",
-                "to": "00:00",
-                "price": 0.013,
-                "priceUnit": "CHF/kWh"
-              }
-            ],
-            "municipalityComment": ""
-          },
-          {
-            "municipalityNumber": 2534,
-            "municipalityName": "Zuchwil",
-            "municipalityBase": {
-              "price": 0,
-              "priceUnit": "CHF/M"
-            },
-            "municipalityEnergy": [
-              {
-                "from": "00:00",
-                "to": "00:00",
-                "price": 0.006,
-                "priceUnit": "CHF/kWh"
-              }
-            ],
-            "municipalityComment": ""
-          },
-          {
-            "municipalityNumber": 381,
-            "municipalityName": "Arch",
-            "municipalityBase": {
-              "price": 0,
-              "priceUnit": "CHF/M"
-            },
-            "municipalityEnergy": [
-              {
-                "from": "00:00",
-                "to": "00:00",
-                "price": 0.01,
-                "priceUnit": "CHF/kWh"
-              }
-            ],
-            "municipalityComment": ""
-          },
-          {
-            "municipalityNumber": 2550,
-            "municipalityName": "Langendorf",
-            "municipalityBase": {
-              "price": 0,
-              "priceUnit": "CHF/M"
-            },
-            "municipalityEnergy": [
-              {
-                "from": "00:00",
-                "to": "00:00",
-                "price": 0.01,
-                "priceUnit": "CHF/kWh"
-              }
-            ],
-            "municipalityComment": ""
-          },
-          {
-            "municipalityNumber": 388,
-            "municipalityName": "Leuzigen",
-            "municipalityBase": {
-              "price": 0,
-              "priceUnit": "CHF/M"
-            },
-            "municipalityEnergy": [
-              {
-                "from": "00:00",
-                "to": "00:00",
-                "price": 0.01,
-                "priceUnit": "CHF/kWh"
-              }
-            ],
-            "municipalityComment": ""
-          },
-          {
-            "municipalityNumber": 2551,
-            "municipalityName": "Lommiswil",
-            "municipalityBase": {
-              "price": 0,
-              "priceUnit": "CHF/M"
-            },
-            "municipalityEnergy": [
-              {
-                "from": "00:00",
-                "to": "00:00",
-                "price": 0.01,
-                "priceUnit": "CHF/kWh"
-              }
-            ],
-            "municipalityComment": ""
-          },
-          {
-            "municipalityNumber": 2532,
-            "municipalityName": "Subingen",
-            "municipalityBase": {
-              "price": 0,
-              "priceUnit": "CHF/M"
-            },
-            "municipalityEnergy": [
-              {
-                "from": "00:00",
-                "to": "00:00",
-                "price": 0.01,
-                "priceUnit": "CHF/kWh"
-              }
-            ],
-            "municipalityComment": ""
-          },
-          {
-            "municipalityNumber": 2517,
-            "municipalityName": "Derendingen",
-            "municipalityBase": {
-              "price": 0,
-              "priceUnit": "CHF/M"
-            },
-            "municipalityEnergy": [
-              {
-                "from": "00:00",
-                "to": "00:00",
-                "price": 0.0065,
-                "priceUnit": "CHF/kWh"
-              }
-            ],
-            "municipalityComment": ""
-          }
-        ]
-      }
-    },
-    {
-      "tariffName": "NE 5 - Gemeindeabgaben",
-      "tariffType": "regional_fees",
-      "standardBasegroup": false,
-      "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
-      "comment": "",
-      "customerType": "Kunden Netzebene 5",
-      "prices": {
-        "municipalityTaxes": [
-          {
-            "municipalityNumber": 2601,
-            "municipalityName": "Solothurn",
-            "municipalityBase": {
-              "price": 0,
-              "priceUnit": "CHF/M"
-            },
-            "municipalityEnergy": [
-              {
-                "from": "00:00",
-                "to": "00:00",
-                "price": 0.013,
-                "priceUnit": "CHF/kWh"
-              }
-            ],
-            "municipalityComment": ""
-          }
-        ]
-      }
-    },
-    {
-      "customerVoltageLevel": 7,
-      "tariffName": "NST 2 - Netz",
-      "tariffType": "grid",
-      "standardBasegroup": false,
-      "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
-      "comment": "",
-      "customerType": "Bezug ab 50 MWh/a",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "from": "00:00",
-            "to": "00:00",
-            "price": 0.0933,
-            "priceUnit": "CHF/kWh"
-          }
-        ],
-        "power": [
-          {
-            "from": "00:00",
-            "to": "00:00",
-            "price": 9.5,
-            "priceUnit": "CHF/kW/M"
-          }
-        ],
-        "reactivePower": [
-          {
-            "from": "00:00",
-            "to": "00:00",
-            "price": 0.041,
-            "priceUnit": "CHF/kVarh"
-          }
-        ],
-        "refundStorage": {
-          "price": 0.0933,
-          "priceUnit": "CHF/kWh"
-        }
-      }
-    },
-    {
-      "customerVoltageLevel": 7,
-      "tariffName": "NST 3 / NST 4 - Netz",
-      "tariffType": "grid",
-      "standardBasegroup": false,
-      "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
-      "comment": "",
-      "customerType": "Bezug ab 500 MWh/a",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "from": "00:00",
-            "to": "00:00",
-            "price": 0.0933,
-            "priceUnit": "CHF/kWh"
-          }
-        ],
-        "power": [
-          {
-            "from": "00:00",
-            "to": "00:00",
-            "price": 9.5,
-            "priceUnit": "CHF/kW/M"
-          }
-        ],
-        "reactivePower": [
-          {
-            "from": "00:00",
-            "to": "00:00",
-            "price": 0.041,
-            "priceUnit": "CHF/kVarh"
-          }
-        ],
-        "refundStorage": {
-          "price": 0.0933,
-          "priceUnit": "CHF/kWh"
-        }
-      }
-    },
-    {
-      "customerVoltageLevel": 7,
-      "tariffName": "OeB - Netz",
-      "tariffType": "grid",
-      "standardBasegroup": false,
-      "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
-      "comment": "",
-      "customerType": "Öffentliche Beleuchtung",
-      "prices": {
-        "base": {
-          "price": 7,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "from": "00:00",
-            "to": "00:00",
-            "price": 0.1223,
-            "priceUnit": "CHF/kWh"
-          }
-        ],
-        "power": [
-          {
-            "from": "00:00",
-            "to": "00:00",
-            "price": 0,
-            "priceUnit": "CHF/kW/M"
-          }
-        ],
-        "reactivePower": [
-          {
-            "from": "00:00",
-            "to": "00:00",
-            "price": 0.041,
-            "priceUnit": "CHF/kVarh"
-          }
-        ],
-        "refundStorage": {
-          "price": 0.1223,
-          "priceUnit": "CHF/kWh"
-        }
-      }
-    },
-    {
-      "tariffName": "Haushalte und Kleingewerbe - so günstig",
-      "tariffType": "electricity",
-      "standardBasegroup": false,
-      "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
-      "comment": "",
-      "customerType": "Bezug bis 50 MWh/a",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1635,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1025,
-            "priceUnit": "CHF/kWh"
-          }
-        ]
-      }
-    },
-    {
-      "tariffName": "Haushalte und Kleingewerbe - so erneuerbar",
-      "tariffType": "electricity",
-      "standardBasegroup": false,
-      "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
-      "comment": "",
-      "customerType": "Bezug bis 50 MWh/a",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1655,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1045,
-            "priceUnit": "CHF/kWh"
-          }
-        ]
-      }
-    },
-    {
-      "tariffName": "Haushalte und Kleingewerbe - so regional",
-      "tariffType": "electricity",
-      "standardBasegroup": false,
-      "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
-      "comment": "",
-      "customerType": "Bezug bis 50 MWh/a",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1675,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1065,
-            "priceUnit": "CHF/kWh"
-          }
-        ]
-      }
-    },
-    {
-      "tariffName": "Haushalte und Kleingewerbe - so natürlich",
-      "tariffType": "electricity",
-      "standardBasegroup": false,
-      "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
-      "comment": "",
-      "customerType": "Bezug bis 50 MWh/a",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1855,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1245,
-            "priceUnit": "CHF/kWh"
-          }
-        ]
-      }
-    },
-    {
-      "tariffName": "Gewerbe - so günstig",
-      "tariffType": "electricity",
-      "standardBasegroup": false,
-      "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
-      "comment": "",
-      "customerType": "Bezug ab 50 MWh/a",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1605,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.0995,
-            "priceUnit": "CHF/kWh"
-          }
-        ]
-      }
-    },
-    {
-      "tariffName": "Gewerbe - so erneuerbar",
-      "tariffType": "electricity",
-      "standardBasegroup": false,
-      "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
-      "comment": "",
-      "customerType": "Bezug ab 50 MWh/a",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1625,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1015,
-            "priceUnit": "CHF/kWh"
-          }
-        ]
-      }
-    },
-    {
-      "tariffName": "Gewerbe - so regional",
-      "tariffType": "electricity",
-      "standardBasegroup": false,
-      "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
-      "comment": "",
-      "customerType": "Bezug ab 50 MWh/a",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1645,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1035,
-            "priceUnit": "CHF/kWh"
-          }
-        ]
-      }
-    },
-    {
-      "tariffName": "Gewerbe - so natürlich",
-      "tariffType": "electricity",
-      "standardBasegroup": false,
-      "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
-      "comment": "",
-      "customerType": "Bezug ab 50 MWh/a",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1825,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1215,
-            "priceUnit": "CHF/kWh"
-          }
-        ]
-      }
-    },
-    {
-      "tariffName": "Industrie - so günstig",
-      "tariffType": "electricity",
-      "standardBasegroup": false,
-      "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
-      "comment": "",
-      "customerType": "Bezug ab 500 MWh/a",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1585,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.0975,
-            "priceUnit": "CHF/kWh"
-          }
-        ]
-      }
-    },
-    {
-      "tariffName": "Industrie - so erneuerbar",
-      "tariffType": "electricity",
-      "standardBasegroup": false,
-      "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
-      "comment": "",
-      "customerType": "Bezug ab 500 MWh/a",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1605,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.0995,
-            "priceUnit": "CHF/kWh"
-          }
-        ]
-      }
-    },
-    {
-      "tariffName": "Industrie - so regional",
-      "tariffType": "electricity",
-      "standardBasegroup": false,
-      "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
-      "comment": "",
-      "customerType": "Bezug ab 500 MWh/a",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1625,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1015,
-            "priceUnit": "CHF/kWh"
-          }
-        ]
-      }
-    },
-    {
-      "tariffName": "Industrie - so natürlich",
-      "tariffType": "electricity",
-      "standardBasegroup": false,
-      "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
-      "comment": "",
-      "customerType": "Bezug ab 500 MWh/a",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1805,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1195,
-            "priceUnit": "CHF/kWh"
-          }
-        ]
-      }
-    },
-    {
-      "tariffName": "Öffentliche Beleuchtung - so günstig",
-      "tariffType": "electricity",
-      "standardBasegroup": false,
-      "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
-      "comment": "",
-      "customerType": "Öffentliche Beleuchtung",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1635,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1025,
-            "priceUnit": "CHF/kWh"
-          }
-        ]
-      }
-    },
-    {
-      "tariffName": "Öffentliche Beleuchtung - so erneuerbar",
-      "tariffType": "electricity",
-      "standardBasegroup": false,
-      "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
-      "comment": "",
-      "customerType": "Öffentliche Beleuchtung",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1655,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1045,
-            "priceUnit": "CHF/kWh"
-          }
-        ]
-      }
-    },
-    {
-      "tariffName": "Öffentliche Beleuchtung - so regional",
-      "tariffType": "electricity",
-      "standardBasegroup": false,
-      "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
-      "comment": "",
-      "customerType": "Öffentliche Beleuchtung",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1675,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1065,
-            "priceUnit": "CHF/kWh"
-          }
-        ]
-      }
-    },
-    {
-      "tariffName": "Öffentliche Beleuchtung - so natürlich",
-      "tariffType": "electricity",
-      "standardBasegroup": false,
-      "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
-      "comment": "",
-      "customerType": "Öffentliche Beleuchtung",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1855,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1245,
-            "priceUnit": "CHF/kWh"
-          }
-        ]
-      }
-    },
-    {
-      "customerVoltageLevel": 5,
-      "tariffName": "MS BD hoch - Netz",
-      "tariffType": "grid",
-      "standardBasegroup": false,
-      "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
-      "comment": "",
-      "customerType": "Mittelspannung, Benutzungsdauer > 3500h",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "from": "00:00",
-            "to": "00:00",
-            "price": 0.0653,
-            "priceUnit": "CHF/kWh"
-          }
-        ],
-        "power": [
-          {
-            "from": "00:00",
-            "to": "00:00",
-            "price": 9,
-            "priceUnit": "CHF/kW/M"
-          }
-        ],
-        "reactivePower": [
-          {
-            "from": "00:00",
-            "to": "00:00",
-            "price": 0.041,
-            "priceUnit": "CHF/kVarh"
-          }
-        ],
-        "refundStorage": {
-          "price": 0.0653,
-          "priceUnit": "CHF/kWh"
-        }
-      }
-    },
-    {
-      "customerVoltageLevel": 5,
-      "tariffName": "MS BD tief - Netz",
-      "tariffType": "grid",
-      "standardBasegroup": false,
-      "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
-      "comment": "",
-      "customerType": "Mittelspannung, Benutzungsdauer < 3500h",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "from": "00:00",
-            "to": "00:00",
-            "price": 0.0903,
-            "priceUnit": "CHF/kWh"
-          }
-        ],
-        "power": [
-          {
-            "from": "00:00",
-            "to": "00:00",
-            "price": 9.5,
-            "priceUnit": "CHF/kW/M"
-          }
-        ],
-        "reactivePower": [
-          {
-            "from": "00:00",
-            "to": "00:00",
-            "price": 0.041,
-            "priceUnit": "CHF/kVarh"
-          }
-        ],
-        "refundStorage": {
-          "price": 0.0903,
-          "priceUnit": "CHF/kWh"
-        }
-      }
-    },
-    {
-      "tariffName": "NE 5 - Messung",
-      "tariffType": "metering",
-      "standardBasegroup": false,
-      "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
-      "comment": "",
-      "customerType": "Messung Netzebene 5",
-      "prices": {
-        "base": {
-          "price": 48.5,
-          "priceUnit": "CHF/M"
-        }
-      }
-    },
-    {
-      "customerVoltageLevel": 7,
-      "tariffName": "NST 1 - Netz",
-      "tariffType": "grid",
-      "standardBasegroup": true,
-      "tariffForm": "constant",
-      "startDate": "2027-01-01",
-      "endDate": "2027-12-31",
-      "comment": "",
-      "customerType": "Bezug bis 50 MWh/a",
-      "prices": {
-        "base": {
-          "price": 7,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "from": "00:00",
-            "to": "00:00",
-            "price": 0.1175,
-            "priceUnit": "CHF/kWh"
-          }
-        ],
-        "power": [
-          {
-            "from": "00:00",
-            "to": "00:00",
-            "price": 0,
-            "priceUnit": "CHF/kW/M"
-          }
-        ],
-        "reactivePower": [
-          {
-            "from": "00:00",
-            "to": "00:00",
-            "price": 0.041,
-            "priceUnit": "CHF/kVarh"
-          }
-        ],
-        "refundStorage": {
-          "price": 0.1175,
-          "priceUnit": "CHF/kWh"
-        }
-      }
-    },
-    {
-      "tariffName": "NE 7 - Direktmessung",
-      "tariffType": "metering",
-      "standardBasegroup": false,
-      "tariffForm": "constant",
-      "startDate": "2027-01-01",
-      "endDate": "2027-12-31",
-      "comment": "",
-      "customerType": "Direktmessung Netzebene 7",
-      "prices": {
-        "base": {
-          "price": 5,
-          "priceUnit": "CHF/M"
-        }
-      }
-    },
-    {
-      "tariffName": "NE 7 - Wandlermessung",
-      "tariffType": "metering",
-      "standardBasegroup": false,
-      "tariffForm": "constant",
-      "startDate": "2027-01-01",
-      "endDate": "2027-12-31",
-      "comment": "",
-      "customerType": "Wandlermessung Netzebene 7",
-      "prices": {
-        "base": {
-          "price": 9.5,
-          "priceUnit": "CHF/M"
-        }
-      }
-    },
-    {
-      "tariffName": "NE 7 - Gemeindeabgaben",
-      "tariffType": "regional_fees",
-      "standardBasegroup": false,
-      "tariffForm": "constant",
-      "startDate": "2027-01-01",
-      "endDate": "2027-12-31",
-      "comment": "",
-      "customerType": "Kunden Netzebene 7",
-      "prices": {
-        "municipalityTaxes": [
-          {
-            "municipalityNumber": 393,
-            "municipalityName": "Rüti bei Büren",
-            "municipalityBase": {
-              "price": 0,
-              "priceUnit": "CHF/M"
-            },
-            "municipalityEnergy": [
-              {
-                "from": "00:00",
-                "to": "00:00",
-                "price": 0.02,
-                "priceUnit": "CHF/kWh"
-              }
-            ],
-            "municipalityComment": ""
-          },
-          {
-            "municipalityNumber": 2601,
-            "municipalityName": "Solothurn",
-            "municipalityBase": {
-              "price": 0,
-              "priceUnit": "CHF/M"
-            },
-            "municipalityEnergy": [
-              {
-                "from": "00:00",
-                "to": "00:00",
-                "price": 0.014,
-                "priceUnit": "CHF/kWh"
-              }
-            ],
-            "municipalityComment": ""
-          },
-          {
-            "municipalityNumber": 2534,
-            "municipalityName": "Zuchwil",
-            "municipalityBase": {
-              "price": 0,
-              "priceUnit": "CHF/M"
-            },
-            "municipalityEnergy": [
-              {
-                "from": "00:00",
-                "to": "00:00",
-                "price": 0.06,
-                "priceUnit": "CHF/kWh"
-              }
-            ],
-            "municipalityComment": ""
-          },
-          {
-            "municipalityNumber": 381,
-            "municipalityName": "Arch",
-            "municipalityBase": {
-              "price": 0,
-              "priceUnit": "CHF/M"
-            },
-            "municipalityEnergy": [
-              {
-                "from": "00:00",
-                "to": "00:00",
-                "price": 0.01,
-                "priceUnit": "CHF/kWh"
-              }
-            ],
-            "municipalityComment": ""
-          },
-          {
-            "municipalityNumber": 2550,
-            "municipalityName": "Langendorf",
-            "municipalityBase": {
-              "price": 0,
-              "priceUnit": "CHF/M"
-            },
-            "municipalityEnergy": [
-              {
-                "from": "00:00",
-                "to": "00:00",
-                "price": 0.01,
-                "priceUnit": "CHF/kWh"
-              }
-            ],
-            "municipalityComment": ""
-          },
-          {
-            "municipalityNumber": 388,
-            "municipalityName": "Leuzigen",
-            "municipalityBase": {
-              "price": 0,
-              "priceUnit": "CHF/M"
-            },
-            "municipalityEnergy": [
-              {
-                "from": "00:00",
-                "to": "00:00",
-                "price": 0.01,
-                "priceUnit": "CHF/kWh"
-              }
-            ],
-            "municipalityComment": ""
-          },
-          {
-            "municipalityNumber": 2551,
-            "municipalityName": "Lommiswil",
-            "municipalityBase": {
-              "price": 0,
-              "priceUnit": "CHF/M"
-            },
-            "municipalityEnergy": [
-              {
-                "from": "00:00",
-                "to": "00:00",
-                "price": 0.01,
-                "priceUnit": "CHF/kWh"
-              }
-            ],
-            "municipalityComment": ""
-          },
-          {
-            "municipalityNumber": 2532,
-            "municipalityName": "Subingen",
-            "municipalityBase": {
-              "price": 0,
-              "priceUnit": "CHF/M"
-            },
-            "municipalityEnergy": [
-              {
-                "from": "00:00",
-                "to": "00:00",
-                "price": 0.01,
-                "priceUnit": "CHF/kWh"
-              }
-            ],
-            "municipalityComment": ""
-          },
-          {
-            "municipalityNumber": 2517,
-            "municipalityName": "Derendingen",
-            "municipalityBase": {
-              "price": 0,
-              "priceUnit": "CHF/M"
-            },
-            "municipalityEnergy": [
-              {
-                "from": "00:00",
-                "to": "00:00",
-                "price": 0.0065,
-                "priceUnit": "CHF/kWh"
-              }
-            ],
-            "municipalityComment": ""
-          }
-        ]
-      }
-    },
-    {
-      "tariffName": "NE 5 - Gemeindeabgaben",
-      "tariffType": "regional_fees",
-      "standardBasegroup": false,
-      "tariffForm": "constant",
-      "startDate": "2027-01-01",
-      "endDate": "2027-12-31",
-      "comment": "",
-      "customerType": "Kunden Netzebene 5",
-      "prices": {
-        "municipalityTaxes": [
-          {
-            "municipalityNumber": 2601,
-            "municipalityName": "Solothurn",
-            "municipalityBase": {
-              "price": 0,
-              "priceUnit": "CHF/M"
-            },
-            "municipalityEnergy": [
-              {
-                "from": "00:00",
-                "to": "00:00",
-                "price": 0.014,
-                "priceUnit": "CHF/kWh"
-              }
-            ],
-            "municipalityComment": ""
-          }
-        ]
-      }
-    },
-    {
-      "customerVoltageLevel": 7,
-      "tariffName": "NST 2 - Netz",
-      "tariffType": "grid",
-      "standardBasegroup": false,
-      "tariffForm": "constant",
-      "startDate": "2027-01-01",
-      "endDate": "2027-12-31",
-      "comment": "",
-      "customerType": "Bezug ab 50 MWh/a",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "from": "00:00",
-            "to": "00:00",
-            "price": 0.0875,
-            "priceUnit": "CHF/kWh"
-          }
-        ],
-        "power": [
-          {
-            "from": "00:00",
-            "to": "00:00",
-            "price": 9.5,
-            "priceUnit": "CHF/kW/M"
-          }
-        ],
-        "reactivePower": [
-          {
-            "from": "00:00",
-            "to": "00:00",
-            "price": 0.041,
-            "priceUnit": "CHF/kVarh"
-          }
-        ],
-        "refundStorage": {
-          "price": 0.0875,
-          "priceUnit": "CHF/kWh"
-        }
-      }
-    },
-    {
-      "customerVoltageLevel": 7,
-      "tariffName": "NST 3 / NST 4 - Netz",
-      "tariffType": "grid",
-      "standardBasegroup": false,
-      "tariffForm": "constant",
-      "startDate": "2027-01-01",
-      "endDate": "2027-12-31",
-      "comment": "",
-      "customerType": "Bezug ab 500 MWh/a",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "from": "00:00",
-            "to": "00:00",
-            "price": 0.0875,
-            "priceUnit": "CHF/kWh"
-          }
-        ],
-        "power": [
-          {
-            "from": "00:00",
-            "to": "00:00",
-            "price": 9.5,
-            "priceUnit": "CHF/kW/M"
-          }
-        ],
-        "reactivePower": [
-          {
-            "from": "00:00",
-            "to": "00:00",
-            "price": 0.041,
-            "priceUnit": "CHF/kVarh"
-          }
-        ],
-        "refundStorage": {
-          "price": 0.0875,
-          "priceUnit": "CHF/kWh"
-        }
-      }
-    },
-    {
-      "customerVoltageLevel": 7,
-      "tariffName": "OeB - Netz",
-      "tariffType": "grid",
-      "standardBasegroup": false,
-      "tariffForm": "constant",
-      "startDate": "2027-01-01",
-      "endDate": "2027-12-31",
-      "comment": "",
-      "customerType": "Öffentliche Beleuchtung",
-      "prices": {
-        "base": {
-          "price": 7,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "from": "00:00",
-            "to": "00:00",
-            "price": 0.1175,
-            "priceUnit": "CHF/kWh"
-          }
-        ],
-        "power": [
-          {
-            "from": "00:00",
-            "to": "00:00",
-            "price": 0,
-            "priceUnit": "CHF/kW/M"
-          }
-        ],
-        "reactivePower": [
-          {
-            "from": "00:00",
-            "to": "00:00",
-            "price": 0.041,
-            "priceUnit": "CHF/kVarh"
-          }
-        ],
-        "refundStorage": {
-          "price": 0.1175,
-          "priceUnit": "CHF/kWh"
-        }
-      }
-    },
-    {
-      "tariffName": "Haushalte und Kleingewerbe - so günstig",
-      "tariffType": "electricity",
-      "standardBasegroup": false,
-      "tariffForm": "multilevel",
-      "startDate": "2027-01-01",
-      "endDate": "2027-12-31",
-      "comment": "",
-      "customerType": "Bezug bis 50 MWh/a",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1395,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.089,
-            "priceUnit": "CHF/kWh"
-          }
-        ]
-      }
-    },
-    {
-      "tariffName": "Haushalte und Kleingewerbe - so erneuerbar",
-      "tariffType": "electricity",
-      "standardBasegroup": false,
-      "tariffForm": "multilevel",
-      "startDate": "2027-01-01",
-      "endDate": "2027-12-31",
-      "comment": "",
-      "customerType": "Bezug bis 50 MWh/a",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1415,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.089,
-            "priceUnit": "CHF/kWh"
-          }
-        ]
-      }
-    },
-    {
-      "tariffName": "Haushalte und Kleingewerbe - so regional",
-      "tariffType": "electricity",
-      "standardBasegroup": true,
-      "tariffForm": "multilevel",
-      "startDate": "2027-01-01",
-      "endDate": "2027-12-31",
-      "comment": "",
-      "customerType": "Bezug bis 50 MWh/a",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1435,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.091,
-            "priceUnit": "CHF/kWh"
-          }
-        ]
-      }
-    },
-    {
-      "tariffName": "Haushalte und Kleingewerbe - so natürlich",
-      "tariffType": "electricity",
-      "standardBasegroup": false,
-      "tariffForm": "multilevel",
-      "startDate": "2027-01-01",
-      "endDate": "2027-12-31",
-      "comment": "",
-      "customerType": "Bezug bis 50 MWh/a",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1535,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.101,
-            "priceUnit": "CHF/kWh"
-          }
-        ]
-      }
-    },
-    {
-      "tariffName": "Gewerbe - so günstig",
-      "tariffType": "electricity",
-      "standardBasegroup": false,
-      "tariffForm": "multilevel",
-      "startDate": "2027-01-01",
-      "endDate": "2027-12-31",
-      "comment": "",
-      "customerType": "Bezug ab 50 MWh/a",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1365,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.084,
-            "priceUnit": "CHF/kWh"
-          }
-        ]
-      }
-    },
-    {
-      "tariffName": "Gewerbe - so erneuerbar",
-      "tariffType": "electricity",
-      "standardBasegroup": false,
-      "tariffForm": "multilevel",
-      "startDate": "2027-01-01",
-      "endDate": "2027-12-31",
-      "comment": "",
-      "customerType": "Bezug ab 50 MWh/a",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1385,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.086,
-            "priceUnit": "CHF/kWh"
-          }
-        ]
-      }
-    },
-    {
-      "tariffName": "Gewerbe - so regional",
-      "tariffType": "electricity",
-      "standardBasegroup": false,
-      "tariffForm": "multilevel",
-      "startDate": "2027-01-01",
-      "endDate": "2027-12-31",
-      "comment": "",
-      "customerType": "Bezug ab 50 MWh/a",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1405,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.088,
-            "priceUnit": "CHF/kWh"
-          }
-        ]
-      }
-    },
-    {
-      "tariffName": "Gewerbe - so natürlich",
-      "tariffType": "electricity",
-      "standardBasegroup": false,
-      "tariffForm": "multilevel",
-      "startDate": "2027-01-01",
-      "endDate": "2027-12-31",
-      "comment": "",
-      "customerType": "Bezug ab 50 MWh/a",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1505,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.098,
-            "priceUnit": "CHF/kWh"
-          }
-        ]
-      }
-    },
-    {
-      "tariffName": "Industrie - so günstig",
-      "tariffType": "electricity",
-      "standardBasegroup": false,
-      "tariffForm": "multilevel",
-      "startDate": "2027-01-01",
-      "endDate": "2027-12-31",
-      "comment": "",
-      "customerType": "Bezug ab 500 MWh/a",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1345,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.082,
-            "priceUnit": "CHF/kWh"
-          }
-        ]
-      }
-    },
-    {
-      "tariffName": "Industrie - so erneuerbar",
-      "tariffType": "electricity",
-      "standardBasegroup": false,
-      "tariffForm": "multilevel",
-      "startDate": "2027-01-01",
-      "endDate": "2027-12-31",
-      "comment": "",
-      "customerType": "Bezug ab 500 MWh/a",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1365,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.084,
-            "priceUnit": "CHF/kWh"
-          }
-        ]
-      }
-    },
-    {
-      "tariffName": "Industrie - so regional",
-      "tariffType": "electricity",
-      "standardBasegroup": false,
-      "tariffForm": "multilevel",
-      "startDate": "2027-01-01",
-      "endDate": "2027-12-31",
-      "comment": "",
-      "customerType": "Bezug ab 500 MWh/a",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1385,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.086,
-            "priceUnit": "CHF/kWh"
-          }
-        ]
-      }
-    },
-    {
-      "tariffName": "Industrie - so natürlich",
-      "tariffType": "electricity",
-      "standardBasegroup": false,
-      "tariffForm": "multilevel",
-      "startDate": "2027-01-01",
-      "endDate": "2027-12-31",
-      "comment": "",
-      "customerType": "Bezug ab 500 MWh/a",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1485,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.096,
-            "priceUnit": "CHF/kWh"
-          }
-        ]
-      }
-    },
-    {
-      "tariffName": "Öffentliche Beleuchtung - so günstig",
-      "tariffType": "electricity",
-      "standardBasegroup": false,
-      "tariffForm": "multilevel",
-      "startDate": "2027-01-01",
-      "endDate": "2027-12-31",
-      "comment": "",
-      "customerType": "Öffentliche Beleuchtung",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1395,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.087,
-            "priceUnit": "CHF/kWh"
-          }
-        ]
-      }
-    },
-    {
-      "tariffName": "Öffentliche Beleuchtung - so erneuerbar",
-      "tariffType": "electricity",
-      "standardBasegroup": false,
-      "tariffForm": "multilevel",
-      "startDate": "2027-01-01",
-      "endDate": "2027-12-31",
-      "comment": "",
-      "customerType": "Öffentliche Beleuchtung",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1415,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.089,
-            "priceUnit": "CHF/kWh"
-          }
-        ]
-      }
-    },
-    {
-      "tariffName": "Öffentliche Beleuchtung - so regional",
-      "tariffType": "electricity",
-      "standardBasegroup": false,
-      "tariffForm": "multilevel",
-      "startDate": "2027-01-01",
-      "endDate": "2027-12-31",
-      "comment": "",
-      "customerType": "Öffentliche Beleuchtung",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1435,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.091,
-            "priceUnit": "CHF/kWh"
-          }
-        ]
-      }
-    },
-    {
-      "tariffName": "Öffentliche Beleuchtung - so natürlich",
-      "tariffType": "electricity",
-      "standardBasegroup": false,
-      "tariffForm": "multilevel",
-      "startDate": "2027-01-01",
-      "endDate": "2027-12-31",
-      "comment": "",
-      "customerType": "Öffentliche Beleuchtung",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.1535,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.101,
-            "priceUnit": "CHF/kWh"
-          }
-        ]
-      }
-    },
-    {
-      "customerVoltageLevel": 5,
-      "tariffName": "MS BD hoch - Netz",
-      "tariffType": "grid",
-      "standardBasegroup": false,
-      "tariffForm": "constant",
-      "startDate": "2027-01-01",
-      "endDate": "2027-12-31",
-      "comment": "",
-      "customerType": "Mittelspannung, Benutzungsdauer > 3500h",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "from": "00:00",
-            "to": "00:00",
-            "price": 0.0615,
-            "priceUnit": "CHF/kWh"
-          }
-        ],
-        "power": [
-          {
-            "from": "00:00",
-            "to": "00:00",
-            "price": 9,
-            "priceUnit": "CHF/kW/M"
-          }
-        ],
-        "reactivePower": [
-          {
-            "from": "00:00",
-            "to": "00:00",
-            "price": 0.041,
-            "priceUnit": "CHF/kVarh"
-          }
-        ],
-        "refundStorage": {
-          "price": 0.0615,
-          "priceUnit": "CHF/kWh"
-        }
-      }
-    },
-    {
-      "customerVoltageLevel": 5,
-      "tariffName": "MS BD tief - Netz",
-      "tariffType": "grid",
-      "standardBasegroup": false,
-      "tariffForm": "constant",
-      "startDate": "2027-01-01",
-      "endDate": "2027-12-31",
-      "comment": "",
-      "customerType": "Mittelspannung, Benutzungsdauer < 3500h",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "from": "00:00",
-            "to": "00:00",
-            "price": 0.0865,
-            "priceUnit": "CHF/kWh"
-          }
-        ],
-        "power": [
-          {
-            "from": "00:00",
-            "to": "00:00",
-            "price": 9.5,
-            "priceUnit": "CHF/kW/M"
-          }
-        ],
-        "reactivePower": [
-          {
-            "from": "00:00",
-            "to": "00:00",
-            "price": 0.041,
-            "priceUnit": "CHF/kVarh"
-          }
-        ],
-        "refundStorage": {
-          "price": 0.0865,
-          "priceUnit": "CHF/kWh"
-        }
-      }
-    },
-    {
-      "tariffName": "NE 5 - Messung",
-      "tariffType": "metering",
-      "standardBasegroup": false,
-      "tariffForm": "constant",
-      "startDate": "2027-01-01",
-      "endDate": "2027-12-31",
-      "comment": "",
-      "customerType": "Messung Netzebene 5",
-      "prices": {
-        "base": {
-          "price": 48.5,
-          "priceUnit": "CHF/M"
-        }
-      }
-    }
-  ]
-}
+<!DOCTYPE html>
+<html lang="de" dir="ltr" prefix="og: https://ogp.me/ns#">
+  <head>
+    <meta charset="utf-8" />
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-NKSHN7Z');</script>
+<noscript><style>form.antibot * :not(.antibot-message) { display: none !important; }</style>
+</noscript><meta name="description" content="Stromprodukte und aktuelle Tarife auf einen Blick. Berechnen Sie Ihre Kosten mit dem Stromrechner und finden Sie die Anträge für Ihren Stromanschluss." />
+<link rel="canonical" href="https://www.regioenergie.ch/produkte-tarife-strom" />
+<link rel="icon" sizes="16x16" href="/themes/custom/regio/images/favicon/favicon-16x16.png" />
+<link rel="icon" sizes="32x32" href="/themes/custom/regio/images/favicon/favicon-32x32.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/themes/custom/regio/images/favicon/apple-touch-icon.png" />
+<meta name="Generator" content="Drupal 11 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="alternate" hreflang="de" href="https://www.regioenergie.ch/produkte-tarife-strom" />
+<link rel="icon" href="/themes/custom/regio/images/favicon/favicon-32x32.png" type="image/png" />
+
+    <title>Stromprodukte und Tarife | Regio Energie Solothurn</title>
+    <link rel="stylesheet" media="all" href="/core/themes/stable9/css/system/components/align.module.css?tq1vwa" />
+<link rel="stylesheet" media="all" href="/core/themes/stable9/css/system/components/container-inline.module.css?tq1vwa" />
+<link rel="stylesheet" media="all" href="/core/themes/stable9/css/system/components/clearfix.module.css?tq1vwa" />
+<link rel="stylesheet" media="all" href="/core/themes/stable9/css/system/components/hidden.module.css?tq1vwa" />
+<link rel="stylesheet" media="all" href="/core/themes/stable9/css/system/components/js.module.css?tq1vwa" />
+<link rel="stylesheet" media="all" href="/modules/contrib/extlink/css/extlink.css?tq1vwa" />
+<link rel="stylesheet" media="all" href="/modules/contrib/paragraphs/css/paragraphs.unpublished.css?tq1vwa" />
+<link rel="stylesheet" media="all" href="/themes/custom/regio/dist/regio.css?tq1vwa" />
+
+    
+  </head>
+  <body>
+        <a href="#main-content" class="visually-hidden focusable">
+      Direkt zum Inhalt
+    </a>
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NKSHN7Z" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+      <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    <div class="flex min-h-screen flex-col">
+
+  
+  <header class="di-header" data-header>
+
+    <div class="di-header__meta">
+    <div class="di-bar">
+      <div class="di-header__meta-inner">
+        <a class="di-header__brand" href="/" rel="home">
+                      <img class="di-header__logo" src="/themes/custom/regio/images/regio-logo.svg" alt="Regio Energie Solothurn" />
+                  </a>
+
+        <div class="di-header__meta-right">
+                <a class="di-meta-link" href="/karriere-offene-stellen">Jobs</a>
+      <a class="di-meta-link" href="/kontakt">Kontakt</a>
+  
+
+                      <a class="di-chip di-chip--grey" href="/search">
+              <i class="ri-search-line" aria-hidden="true"></i><span>Suche</span>
+            </a>
+                                <a class="di-chip di-chip--brand" href="https://okp.regioenergie.ch/de/services/login.php">
+              <i class="ri-user-3-line" aria-hidden="true"></i><span>Kundenlogin</span>
+            </a>
+                  </div>
+
+                <div class="di-header__actions">
+                      <a class="di-chip di-chip--grey di-chip--square" href="/search" aria-label="Suche">
+              <i class="ri-search-line" aria-hidden="true"></i>
+            </a>
+                                <a class="di-chip di-chip--brand di-chip--square" href="https://okp.regioenergie.ch/de/services/login.php" aria-label="Kundenlogin">
+              <i class="ri-user-3-line" aria-hidden="true"></i>
+            </a>
+                    <button class="di-header__burger" type="button"
+                  data-mobilenav-open aria-controls="di-mobilenav" aria-expanded="false"
+                  aria-label="Open menu">
+            <i class="ri-menu-line text-2xl" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+    <div class="di-bar">
+    <div class="di-header__navbar">
+                              <div class="di-has-mega group">
+          <button class="di-header__cta" type="button">
+            <span>Kundencenter</span>
+            <i class="ri-arrow-down-s-line di-nav__caret" aria-hidden="true"></i>
+          </button>
+                      <div class="di-mega">
+              <div class="di-bar"><div class="di-mega__grid">
+            <div class="di-mega__col--highlight di-mega__col--promo">
+        <div class="di-mega__promo">
+          <img class="di-mega__promo-img" src="/themes/custom/regio/images/kundencenter.svg" alt="" aria-hidden="true" />        </div>
+        <div class="di-mega__col flex-1">
+          <h3 class="di-mega__title">Schnellzugriff</h3>                      <a class="di-mega__item" href="/umzug">Umzug melden</a>
+                      <a class="di-mega__item" href="/rechnung-erklaert">Rechnung erklärt</a>
+                      <a class="di-mega__item" href="/ratenzahlung-vereinbaren">Ratenzahlung</a>
+                      <a class="di-mega__item" href="https://www.regioenergie.ch/produkte-tarife-strom">Strompreise und Produktewechsel</a>
+                      <a class="di-mega__item" href="https://www.regioenergie.ch/produkte-tarife-gas">Gaspreise und Produktewechsel</a>
+                  </div>
+      </div>
+                <div class="di-mega__col">
+        <h3 class="di-mega__title">Bau und Infrastruktur</h3>                  <a class="di-mega__item" href="/planauskunft">Planauskunft</a>
+                  <a class="di-mega__item" href="/baustellen">Aktuelle Baustellen</a>
+                  <a class="di-mega__item" href="/defekte-strassenbeleuchtung-melden">Defekte Strassenbeleuchtung melden</a>
+                  <a class="di-mega__item" href="/zustaendigkeiten-hausanschluss">Zuständigkeiten Hausanschluss</a>
+              </div>
+                <div class="di-mega__col">
+        <h3 class="di-mega__title">Gut zu Wissen</h3>                  <a class="di-mega__item" href="/smart-meter">Smart Meter</a>
+                  <a class="di-mega__item" href="/zahlungsmethoden">Zahlungsmethoden</a>
+                  <a class="di-mega__item" href="/faq">FAQ</a>
+              </div>
+      </div>
+</div>
+            </div>
+                  </div>
+            <nav aria-label="Hauptnavigation">
+            <ul class="di-nav__list">
+                <li class="di-nav__item group">
+        <a href="/strom"
+           class="di-nav__link is-active"
+           aria-current="page">
+          <span>Strom</span>
+          <i class="di-nav__caret ri-arrow-down-s-line" aria-hidden="true"></i>        </a>
+                            <button type="button" class="di-nav__toggle" data-nav-toggle aria-expanded="false"
+                  aria-label="Untermenü Strom">
+            <i class="di-nav__caret ri-arrow-down-s-line" aria-hidden="true"></i>
+          </button>
+          <div class="di-mega">
+            <div class="di-bar">
+                <div class="di-mega__grid">
+          <div class="di-mega__col di-mega__col--highlight">
+        <h3 class="di-mega__title">Stromlieferung für Unternehmen</h3>                  <a class="di-mega__item" href="/stromlieferung-fuer-unternehmen">Produkte &amp; Tarife</a>
+                  <a class="di-mega__item" href="/strompreisrechner-gewerbe">Strompreisrechner Gewerbe</a>
+              </div>
+          <div class="di-mega__col">
+        <h3 class="di-mega__title">Strom</h3>                  <a class="di-mega__item" href="/produkte-tarife-strom">Produkte &amp; Tarife</a>
+                  <a class="di-mega__item" href="/stromkennzeichnung">Stromkennzeichnung</a>
+                  <a class="di-mega__item" href="/stromrechner">Stromrechner</a>
+                  <a class="di-mega__item" href="/top-40">Top40</a>
+              </div>
+          <div class="di-mega__col">
+        <h3 class="di-mega__title">Installationen</h3>                  <a class="di-mega__item" href="/elektroinstallationen">Elektroinstallationen</a>
+                  <a class="di-mega__item" href="/antrag-stromanschluss">Strom: Anschluss</a>
+              </div>
+      </div>
+
+            </div>
+          </div>
+              </li>
+                <li class="di-nav__item group">
+        <a href="/fernwaerme"
+           class="di-nav__link"
+           >
+          <span>Wärme</span>
+          <i class="di-nav__caret ri-arrow-down-s-line" aria-hidden="true"></i>        </a>
+                            <button type="button" class="di-nav__toggle" data-nav-toggle aria-expanded="false"
+                  aria-label="Untermenü Wärme">
+            <i class="di-nav__caret ri-arrow-down-s-line" aria-hidden="true"></i>
+          </button>
+          <div class="di-mega">
+            <div class="di-bar">
+                <div class="di-mega__grid">
+          <div class="di-mega__col di-mega__col--highlight">
+        <h3 class="di-mega__title">Contracting</h3>                  <a class="di-mega__item" href="/contracting">Unser Angebot</a>
+                  <a class="di-mega__item" href="/contracting">Finanzierungsmodelle</a>
+              </div>
+          <div class="di-mega__col">
+        <h3 class="di-mega__title">Gas</h3>                  <a class="di-mega__item" href="/produkte-tarife-gas">Produkte &amp; Tarife</a>
+                  <a class="di-mega__item" href="/gasrechner">Gasrechner</a>
+                  <a class="di-mega__item" href="/biogaserdgas">Biogas/Erdgas</a>
+                  <a class="di-mega__item" href="/antrag-gasanschlussinstallationsanzeige-erdgas">Gas: Anschluss &amp; Installation</a>
+                  <a class="di-mega__item" href="/gaslieferung-fuer-unternehmen">Gaslieferung für Unternehmen</a>
+              </div>
+          <div class="di-mega__col">
+        <h3 class="di-mega__title">Fernwärme</h3>                  <a class="di-mega__item" href="/fernwaerme">Fernwärme</a>
+                  <a class="di-mega__item" href="/waermeverbund">Wärmeverbund</a>
+              </div>
+          <div class="di-mega__col">
+        <h3 class="di-mega__title">Energieberatung</h3>                  <a class="di-mega__item" href="/energieberatung">Impulsberatung</a>
+                  <a class="di-mega__item" href="/energieberatung">GEAK &amp; GEAK Plus</a>
+              </div>
+      </div>
+
+            </div>
+          </div>
+              </li>
+                <li class="di-nav__item group">
+        <a href="/wasser"
+           class="di-nav__link"
+           >
+          <span>Wasser</span>
+          <i class="di-nav__caret ri-arrow-down-s-line" aria-hidden="true"></i>        </a>
+                            <button type="button" class="di-nav__toggle" data-nav-toggle aria-expanded="false"
+                  aria-label="Untermenü Wasser">
+            <i class="di-nav__caret ri-arrow-down-s-line" aria-hidden="true"></i>
+          </button>
+          <div class="di-mega">
+            <div class="di-bar">
+                <div class="di-mega__grid">
+          <div class="di-mega__col di-mega__col--highlight">
+        <h3 class="di-mega__title">Nützliches</h3>                  <a class="di-mega__item" href="/trinkwasserqualitaet">Trinkwasserqualität</a>
+              </div>
+          <div class="di-mega__col">
+        <h3 class="di-mega__title">Wasser</h3>                  <a class="di-mega__item" href="https://www.regioenergie.ch/wasser">Trinkwasser</a>
+                  <a class="di-mega__item" href="https://www.regioenergie.ch/wasser#temporaererwasserbezugabhydrant">Temporärer Wasserbezug</a>
+                  <a class="di-mega__item" href="https://www.regioenergie.ch/wasser#temporaererwasserbezugabhydrant">Unterhalt von Anlagen</a>
+                  <a class="di-mega__item" href="/antrag-wasseranschlussinstallationsanzeige-wasser">Wasser: Anschluss &amp; Installation</a>
+              </div>
+      </div>
+
+            </div>
+          </div>
+              </li>
+                <li class="di-nav__item group">
+        <a href="/batteriespeicher"
+           class="di-nav__link"
+           >
+          <span>Energielösungen</span>
+          <i class="di-nav__caret ri-arrow-down-s-line" aria-hidden="true"></i>        </a>
+                            <button type="button" class="di-nav__toggle" data-nav-toggle aria-expanded="false"
+                  aria-label="Untermenü Energielösungen">
+            <i class="di-nav__caret ri-arrow-down-s-line" aria-hidden="true"></i>
+          </button>
+          <div class="di-mega">
+            <div class="di-bar">
+                <div class="di-mega__grid">
+          <div class="di-mega__col di-mega__col--highlight">
+        <h3 class="di-mega__title">Für Unternehmen und Gemeinden</h3>                  <a class="di-mega__item" href="/energieloesungen-fuer-unternehmen-und-liegenschaften">Energielösungen für Unternehmen</a>
+                  <a class="di-mega__item" href="/dienstleistungen-fuer-gemeinden">Dienstleistungen für Gemeinden</a>
+              </div>
+          <div class="di-mega__col">
+        <h3 class="di-mega__title">Energie selbst produzieren</h3>                  <a class="di-mega__item" href="/wie-starte-ich-mein-pv-projekt">Wie starte ich mein PV-Projekt?</a>
+                  <a class="di-mega__item" href="https://rechner.eturnity.ch/regio_energie_solothurn/">Solarrechner</a>
+                  <a class="di-mega__item" href="/batteriespeicher">Batteriespeicher</a>
+                  <a class="di-mega__item" href="/solarmanager">Solarmanager</a>
+              </div>
+          <div class="di-mega__col">
+        <h3 class="di-mega__title">Energie gemeinsam nutzen</h3>                  <a class="di-mega__item" href="/zev-vzev-und-leg-einfach-erklaert">ZEV, vZEV und LEG: einfach erklärt</a>
+                  <a class="di-mega__item" href="/vzev-check">ZEV/vZEV anmelden</a>
+              </div>
+          <div class="di-mega__col">
+        <h3 class="di-mega__title">E-Mobilität</h3>                  <a class="di-mega__item" href="/e-mobilitaet">Ladelösungen für Zuhause</a>
+                  <a class="di-mega__item" href="/e-mobilitaet">Ladelösungen für Unternehmen</a>
+                  <a class="di-mega__item" href="https://www.regioenergie.ch/e-mobilitaet#bidirektionales-laden">Bidirektionales Laden</a>
+              </div>
+      </div>
+
+            </div>
+          </div>
+              </li>
+                <li class="di-nav__item group">
+        <a href="/medienmitteilungen"
+           class="di-nav__link"
+           >
+          <span>Medien &amp; News</span>
+          <i class="di-nav__caret ri-arrow-down-s-line" aria-hidden="true"></i>        </a>
+                            <button type="button" class="di-nav__toggle" data-nav-toggle aria-expanded="false"
+                  aria-label="Untermenü Medien &amp; News">
+            <i class="di-nav__caret ri-arrow-down-s-line" aria-hidden="true"></i>
+          </button>
+          <div class="di-mega">
+            <div class="di-bar">
+                <div class="di-mega__grid">
+          <div class="di-mega__col di-mega__col--highlight">
+        <h3 class="di-mega__title">Aktuelles</h3>                  <a class="di-mega__item" href="/news">News</a>
+                  <a class="di-mega__item" href="https://ga-weissenstein.roundshot.com/weissenstein/#/">Webcam Solothurn</a>
+              </div>
+          <div class="di-mega__col">
+        <h3 class="di-mega__title">Medien</h3>                  <a class="di-mega__item" href="/medienmitteilungen">Medienmitteilungen</a>
+              </div>
+          <div class="di-mega__col">
+        <h3 class="di-mega__title">Kundenmagazin energie</h3>                  <a class="di-mega__item" href="/kundenmagazin-energie">aktuelle Beiträge</a>
+              </div>
+      </div>
+
+            </div>
+          </div>
+              </li>
+                <li class="di-nav__item group">
+        <a href="/ueber-uns"
+           class="di-nav__link"
+           >
+          <span>Über uns</span>
+          <i class="di-nav__caret ri-arrow-down-s-line" aria-hidden="true"></i>        </a>
+                            <button type="button" class="di-nav__toggle" data-nav-toggle aria-expanded="false"
+                  aria-label="Untermenü Über uns">
+            <i class="di-nav__caret ri-arrow-down-s-line" aria-hidden="true"></i>
+          </button>
+          <div class="di-mega">
+            <div class="di-bar">
+                <div class="di-mega__grid">
+          <div class="di-mega__col di-mega__col--highlight">
+        <h3 class="di-mega__title">Wer sind wir</h3>                  <a class="di-mega__item" href="/ueber-uns">Unternehmen</a>
+                  <a class="di-mega__item" href="/versorgungsgebiet">Versorgungsgebiet</a>
+                  <a class="di-mega__item" href="/geschichte">Geschichte</a>
+                  <a class="di-mega__item" href="/geschaeftsbericht">Geschäftsbericht</a>
+              </div>
+          <div class="di-mega__col">
+        <h3 class="di-mega__title">Arbeiten bei uns</h3>                  <a class="di-mega__item" href="/arbeiten-bei-uns">Arbeiten bei uns</a>
+                  <a class="di-mega__item" href="/arbeiten-bei-uns">Ausbildung</a>
+                  <a class="di-mega__item" href="https://www.regioenergie.ch/karriere-offene-stellen">Offene Stellen</a>
+              </div>
+          <div class="di-mega__col">
+        <h3 class="di-mega__title">Engagement</h3>                  <a class="di-mega__item" href="/engagement">Für die Energiezukunft</a>
+                  <a class="di-mega__item" href="/engagement">Für die Region</a>
+              </div>
+          <div class="di-mega__col">
+        <h3 class="di-mega__title">Innovation und Partner</h3>                  <a class="di-mega__item" href="/hybridwerk">Hybridwerk</a>
+                  <a class="di-mega__item" href="/partnerunternehmen">Partnerunternehmen</a>
+              </div>
+      </div>
+
+            </div>
+          </div>
+              </li>
+      </ul>
+
+
+
+      </nav>
+    </div>
+  </div>
+
+    <div class="di-mobilenav" id="di-mobilenav" data-mobilenav hidden>
+    <div class="di-mobilenav__panel" role="dialog" aria-modal="true" aria-label="Hauptnavigation">
+
+            <div class="di-mobilenav__head">
+        <div class="di-bar di-mobilenav__head-inner">
+          <a class="di-header__brand" href="/" rel="home">
+                          <img class="di-header__logo" src="/themes/custom/regio/images/regio-logo.svg" alt="Regio Energie Solothurn" />
+                      </a>
+          <div class="di-header__actions">
+                          <a class="di-chip di-chip--grey di-chip--square" href="/search" aria-label="Suche">
+                <i class="ri-search-line" aria-hidden="true"></i>
+              </a>
+                                      <a class="di-chip di-chip--brand di-chip--square" href="https://okp.regioenergie.ch/de/services/login.php" aria-label="Kundenlogin">
+                <i class="ri-user-3-line" aria-hidden="true"></i>
+              </a>
+                        <button class="di-header__burger" type="button" data-mobilenav-close aria-label="Close menu">
+              <i class="ri-close-line text-2xl" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+            <div class="di-mobilenav__body di-bar">
+                            <button type="button" class="di-mobilenav__kundencenter" data-nav-toggle
+                  aria-expanded="false" aria-controls="di-mobilenav-kundencenter">
+            <span>Kundencenter</span>
+            <i class="ri-arrow-down-s-line" aria-hidden="true"></i>
+          </button>
+          <div class="di-mobilenav__kundencenter-menu" id="di-mobilenav-kundencenter"><div class="di-mega__grid">
+            <div class="di-mega__col--highlight di-mega__col--promo">
+        <div class="di-mega__promo">
+          <img class="di-mega__promo-img" src="/themes/custom/regio/images/kundencenter.svg" alt="" aria-hidden="true" />        </div>
+        <div class="di-mega__col flex-1">
+          <h3 class="di-mega__title">Schnellzugriff</h3>                      <a class="di-mega__item" href="/umzug">Umzug melden</a>
+                      <a class="di-mega__item" href="/rechnung-erklaert">Rechnung erklärt</a>
+                      <a class="di-mega__item" href="/ratenzahlung-vereinbaren">Ratenzahlung</a>
+                      <a class="di-mega__item" href="https://www.regioenergie.ch/produkte-tarife-strom">Strompreise und Produktewechsel</a>
+                      <a class="di-mega__item" href="https://www.regioenergie.ch/produkte-tarife-gas">Gaspreise und Produktewechsel</a>
+                  </div>
+      </div>
+                <div class="di-mega__col">
+        <h3 class="di-mega__title">Bau und Infrastruktur</h3>                  <a class="di-mega__item" href="/planauskunft">Planauskunft</a>
+                  <a class="di-mega__item" href="/baustellen">Aktuelle Baustellen</a>
+                  <a class="di-mega__item" href="/defekte-strassenbeleuchtung-melden">Defekte Strassenbeleuchtung melden</a>
+                  <a class="di-mega__item" href="/zustaendigkeiten-hausanschluss">Zuständigkeiten Hausanschluss</a>
+              </div>
+                <div class="di-mega__col">
+        <h3 class="di-mega__title">Gut zu Wissen</h3>                  <a class="di-mega__item" href="/smart-meter">Smart Meter</a>
+                  <a class="di-mega__item" href="/zahlungsmethoden">Zahlungsmethoden</a>
+                  <a class="di-mega__item" href="/faq">FAQ</a>
+              </div>
+      </div>
+</div>
+                <div class="di-mobilenav__list">    <ul class="di-nav__list">
+                <li class="di-nav__item group">
+        <a href="/strom"
+           class="di-nav__link is-active"
+           aria-current="page">
+          <span>Strom</span>
+          <i class="di-nav__caret ri-arrow-down-s-line" aria-hidden="true"></i>        </a>
+                            <button type="button" class="di-nav__toggle" data-nav-toggle aria-expanded="false"
+                  aria-label="Untermenü Strom">
+            <i class="di-nav__caret ri-arrow-down-s-line" aria-hidden="true"></i>
+          </button>
+          <div class="di-mega">
+            <div class="di-bar">
+                <div class="di-mega__grid">
+          <div class="di-mega__col di-mega__col--highlight">
+        <h3 class="di-mega__title">Stromlieferung für Unternehmen</h3>                  <a class="di-mega__item" href="/stromlieferung-fuer-unternehmen">Produkte &amp; Tarife</a>
+                  <a class="di-mega__item" href="/strompreisrechner-gewerbe">Strompreisrechner Gewerbe</a>
+              </div>
+          <div class="di-mega__col">
+        <h3 class="di-mega__title">Strom</h3>                  <a class="di-mega__item" href="/produkte-tarife-strom">Produkte &amp; Tarife</a>
+                  <a class="di-mega__item" href="/stromkennzeichnung">Stromkennzeichnung</a>
+                  <a class="di-mega__item" href="/stromrechner">Stromrechner</a>
+                  <a class="di-mega__item" href="/top-40">Top40</a>
+              </div>
+          <div class="di-mega__col">
+        <h3 class="di-mega__title">Installationen</h3>                  <a class="di-mega__item" href="/elektroinstallationen">Elektroinstallationen</a>
+                  <a class="di-mega__item" href="/antrag-stromanschluss">Strom: Anschluss</a>
+              </div>
+      </div>
+
+            </div>
+          </div>
+              </li>
+                <li class="di-nav__item group">
+        <a href="/fernwaerme"
+           class="di-nav__link"
+           >
+          <span>Wärme</span>
+          <i class="di-nav__caret ri-arrow-down-s-line" aria-hidden="true"></i>        </a>
+                            <button type="button" class="di-nav__toggle" data-nav-toggle aria-expanded="false"
+                  aria-label="Untermenü Wärme">
+            <i class="di-nav__caret ri-arrow-down-s-line" aria-hidden="true"></i>
+          </button>
+          <div class="di-mega">
+            <div class="di-bar">
+                <div class="di-mega__grid">
+          <div class="di-mega__col di-mega__col--highlight">
+        <h3 class="di-mega__title">Contracting</h3>                  <a class="di-mega__item" href="/contracting">Unser Angebot</a>
+                  <a class="di-mega__item" href="/contracting">Finanzierungsmodelle</a>
+              </div>
+          <div class="di-mega__col">
+        <h3 class="di-mega__title">Gas</h3>                  <a class="di-mega__item" href="/produkte-tarife-gas">Produkte &amp; Tarife</a>
+                  <a class="di-mega__item" href="/gasrechner">Gasrechner</a>
+                  <a class="di-mega__item" href="/biogaserdgas">Biogas/Erdgas</a>
+                  <a class="di-mega__item" href="/antrag-gasanschlussinstallationsanzeige-erdgas">Gas: Anschluss &amp; Installation</a>
+                  <a class="di-mega__item" href="/gaslieferung-fuer-unternehmen">Gaslieferung für Unternehmen</a>
+              </div>
+          <div class="di-mega__col">
+        <h3 class="di-mega__title">Fernwärme</h3>                  <a class="di-mega__item" href="/fernwaerme">Fernwärme</a>
+                  <a class="di-mega__item" href="/waermeverbund">Wärmeverbund</a>
+              </div>
+          <div class="di-mega__col">
+        <h3 class="di-mega__title">Energieberatung</h3>                  <a class="di-mega__item" href="/energieberatung">Impulsberatung</a>
+                  <a class="di-mega__item" href="/energieberatung">GEAK &amp; GEAK Plus</a>
+              </div>
+      </div>
+
+            </div>
+          </div>
+              </li>
+                <li class="di-nav__item group">
+        <a href="/wasser"
+           class="di-nav__link"
+           >
+          <span>Wasser</span>
+          <i class="di-nav__caret ri-arrow-down-s-line" aria-hidden="true"></i>        </a>
+                            <button type="button" class="di-nav__toggle" data-nav-toggle aria-expanded="false"
+                  aria-label="Untermenü Wasser">
+            <i class="di-nav__caret ri-arrow-down-s-line" aria-hidden="true"></i>
+          </button>
+          <div class="di-mega">
+            <div class="di-bar">
+                <div class="di-mega__grid">
+          <div class="di-mega__col di-mega__col--highlight">
+        <h3 class="di-mega__title">Nützliches</h3>                  <a class="di-mega__item" href="/trinkwasserqualitaet">Trinkwasserqualität</a>
+              </div>
+          <div class="di-mega__col">
+        <h3 class="di-mega__title">Wasser</h3>                  <a class="di-mega__item" href="https://www.regioenergie.ch/wasser">Trinkwasser</a>
+                  <a class="di-mega__item" href="https://www.regioenergie.ch/wasser#temporaererwasserbezugabhydrant">Temporärer Wasserbezug</a>
+                  <a class="di-mega__item" href="https://www.regioenergie.ch/wasser#temporaererwasserbezugabhydrant">Unterhalt von Anlagen</a>
+                  <a class="di-mega__item" href="/antrag-wasseranschlussinstallationsanzeige-wasser">Wasser: Anschluss &amp; Installation</a>
+              </div>
+      </div>
+
+            </div>
+          </div>
+              </li>
+                <li class="di-nav__item group">
+        <a href="/batteriespeicher"
+           class="di-nav__link"
+           >
+          <span>Energielösungen</span>
+          <i class="di-nav__caret ri-arrow-down-s-line" aria-hidden="true"></i>        </a>
+                            <button type="button" class="di-nav__toggle" data-nav-toggle aria-expanded="false"
+                  aria-label="Untermenü Energielösungen">
+            <i class="di-nav__caret ri-arrow-down-s-line" aria-hidden="true"></i>
+          </button>
+          <div class="di-mega">
+            <div class="di-bar">
+                <div class="di-mega__grid">
+          <div class="di-mega__col di-mega__col--highlight">
+        <h3 class="di-mega__title">Für Unternehmen und Gemeinden</h3>                  <a class="di-mega__item" href="/energieloesungen-fuer-unternehmen-und-liegenschaften">Energielösungen für Unternehmen</a>
+                  <a class="di-mega__item" href="/dienstleistungen-fuer-gemeinden">Dienstleistungen für Gemeinden</a>
+              </div>
+          <div class="di-mega__col">
+        <h3 class="di-mega__title">Energie selbst produzieren</h3>                  <a class="di-mega__item" href="/wie-starte-ich-mein-pv-projekt">Wie starte ich mein PV-Projekt?</a>
+                  <a class="di-mega__item" href="https://rechner.eturnity.ch/regio_energie_solothurn/">Solarrechner</a>
+                  <a class="di-mega__item" href="/batteriespeicher">Batteriespeicher</a>
+                  <a class="di-mega__item" href="/solarmanager">Solarmanager</a>
+              </div>
+          <div class="di-mega__col">
+        <h3 class="di-mega__title">Energie gemeinsam nutzen</h3>                  <a class="di-mega__item" href="/zev-vzev-und-leg-einfach-erklaert">ZEV, vZEV und LEG: einfach erklärt</a>
+                  <a class="di-mega__item" href="/vzev-check">ZEV/vZEV anmelden</a>
+              </div>
+          <div class="di-mega__col">
+        <h3 class="di-mega__title">E-Mobilität</h3>                  <a class="di-mega__item" href="/e-mobilitaet">Ladelösungen für Zuhause</a>
+                  <a class="di-mega__item" href="/e-mobilitaet">Ladelösungen für Unternehmen</a>
+                  <a class="di-mega__item" href="https://www.regioenergie.ch/e-mobilitaet#bidirektionales-laden">Bidirektionales Laden</a>
+              </div>
+      </div>
+
+            </div>
+          </div>
+              </li>
+                <li class="di-nav__item group">
+        <a href="/medienmitteilungen"
+           class="di-nav__link"
+           >
+          <span>Medien &amp; News</span>
+          <i class="di-nav__caret ri-arrow-down-s-line" aria-hidden="true"></i>        </a>
+                            <button type="button" class="di-nav__toggle" data-nav-toggle aria-expanded="false"
+                  aria-label="Untermenü Medien &amp; News">
+            <i class="di-nav__caret ri-arrow-down-s-line" aria-hidden="true"></i>
+          </button>
+          <div class="di-mega">
+            <div class="di-bar">
+                <div class="di-mega__grid">
+          <div class="di-mega__col di-mega__col--highlight">
+        <h3 class="di-mega__title">Aktuelles</h3>                  <a class="di-mega__item" href="/news">News</a>
+                  <a class="di-mega__item" href="https://ga-weissenstein.roundshot.com/weissenstein/#/">Webcam Solothurn</a>
+              </div>
+          <div class="di-mega__col">
+        <h3 class="di-mega__title">Medien</h3>                  <a class="di-mega__item" href="/medienmitteilungen">Medienmitteilungen</a>
+              </div>
+          <div class="di-mega__col">
+        <h3 class="di-mega__title">Kundenmagazin energie</h3>                  <a class="di-mega__item" href="/kundenmagazin-energie">aktuelle Beiträge</a>
+              </div>
+      </div>
+
+            </div>
+          </div>
+              </li>
+                <li class="di-nav__item group">
+        <a href="/ueber-uns"
+           class="di-nav__link"
+           >
+          <span>Über uns</span>
+          <i class="di-nav__caret ri-arrow-down-s-line" aria-hidden="true"></i>        </a>
+                            <button type="button" class="di-nav__toggle" data-nav-toggle aria-expanded="false"
+                  aria-label="Untermenü Über uns">
+            <i class="di-nav__caret ri-arrow-down-s-line" aria-hidden="true"></i>
+          </button>
+          <div class="di-mega">
+            <div class="di-bar">
+                <div class="di-mega__grid">
+          <div class="di-mega__col di-mega__col--highlight">
+        <h3 class="di-mega__title">Wer sind wir</h3>                  <a class="di-mega__item" href="/ueber-uns">Unternehmen</a>
+                  <a class="di-mega__item" href="/versorgungsgebiet">Versorgungsgebiet</a>
+                  <a class="di-mega__item" href="/geschichte">Geschichte</a>
+                  <a class="di-mega__item" href="/geschaeftsbericht">Geschäftsbericht</a>
+              </div>
+          <div class="di-mega__col">
+        <h3 class="di-mega__title">Arbeiten bei uns</h3>                  <a class="di-mega__item" href="/arbeiten-bei-uns">Arbeiten bei uns</a>
+                  <a class="di-mega__item" href="/arbeiten-bei-uns">Ausbildung</a>
+                  <a class="di-mega__item" href="https://www.regioenergie.ch/karriere-offene-stellen">Offene Stellen</a>
+              </div>
+          <div class="di-mega__col">
+        <h3 class="di-mega__title">Engagement</h3>                  <a class="di-mega__item" href="/engagement">Für die Energiezukunft</a>
+                  <a class="di-mega__item" href="/engagement">Für die Region</a>
+              </div>
+          <div class="di-mega__col">
+        <h3 class="di-mega__title">Innovation und Partner</h3>                  <a class="di-mega__item" href="/hybridwerk">Hybridwerk</a>
+                  <a class="di-mega__item" href="/partnerunternehmen">Partnerunternehmen</a>
+              </div>
+      </div>
+
+            </div>
+          </div>
+              </li>
+      </ul>
+
+
+
+</div>
+      </div>
+
+            <div class="di-mobilenav__footer">
+        <div class="di-bar">      <a class="di-meta-link" href="/karriere-offene-stellen">Jobs</a>
+      <a class="di-meta-link" href="/kontakt">Kontakt</a>
+  
+
+</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+  
+  
+  <main role="main" class="flex-1">
+    <a id="main-content" tabindex="-1"></a>
+
+    <div class="layout-content">
+      <div class="">
+          <div>
+    <div data-drupal-messages-fallback class="hidden"></div>
+<div id="block-regio-content">
+  
+    
+      <article data-history-node-id="17">
+  
+            <div><section class="di-hero-product">
+  <div class="di-hero-product__banner">
+    <span class="di-hero-product__accent" aria-hidden="true"></span>
+    <div class="di-hero-product__media">
+            <div>
+            <div>    <img loading="eager" style="object-position: 43% 73%" srcset="/sites/default/files/styles/scale_width_480/public/2026-11/MZ9_3900.jpg.webp?itok=BhVO-aR2 480w, /sites/default/files/styles/scale_width_720/public/2026-11/MZ9_3900.jpg.webp?itok=DDc_Q2VE 720w, /sites/default/files/styles/scale_width_960/public/2026-11/MZ9_3900.jpg.webp?itok=oXYJ-F3I 960w, /sites/default/files/styles/scale_width_1280/public/2026-11/MZ9_3900.jpg.webp?itok=EE1bWhbE 1280w, /sites/default/files/styles/scale_width_1920/public/2026-11/MZ9_3900.jpg.webp?itok=OWDKU2rH 1920w" sizes="(min-width: 1272px) 1224px, 100vw" width="1280" height="853" src="/sites/default/files/styles/scale_width_1280/public/2026-11/MZ9_3900.jpg.webp?itok=EE1bWhbE" alt="Lampe" />
+
+
+</div>
+      
+ </div>
+      </div>
+  </div>
+
+  <div class="di-hero-product__panel">
+    <div class="di-hero-product__col di-hero-product__col--intro">
+      <h1 class="di-hero-product__title di-h1">Stromprodukte und Tarife</h1>            <p class="di-hero-product__text di-body">Die Regio Energie Solothurn stellt die Stromversorgung der Einwohnerinnen und Einwohner verschiedener Gemeinden sicher. Hier finden Sie alle Informationen rund um Strom – Produkte, Preise, Einspeisung und Anschluss.</p>              <div class="di-hero-product__download">          <a class="di-download-item flex items-start gap-[6px] bg-surface p-[9px] no-underline md:gap-2 md:p-3"
+   href="https://www.regioenergie.ch/sites/default/files/2026-10/2608_Strompreise_2027_Haushalte%20und%20Kleingewerbe_WEB.pdf" download>
+  <i class="ri-file-download-line shrink-0 text-[32px] leading-none text-brand md:text-[36px]" aria-hidden="true"></i>
+  <span class="flex min-w-0 flex-col gap-1">
+    <span class="di-label block break-words text-ink">Strompreise Haushalte und Kleingewerbe 2027</span>
+  </span>
+</a>
+
+      </div>
+          </div>
+
+    <div class="di-hero-product__col di-hero-product__col--aside">
+              <h2 class="di-hero-product__links-title di-h4">Direkt zu den Inhalten</h2>                  <div class="di-hero-product__links-list">          <a class="di-anchor-link" href="#stromprodukt">
+        <span class="di-anchor-link__text di-label">Stromprodukte</span>
+        <i class="ri-arrow-down-line di-anchor-link__arrow" aria-hidden="true"></i>
+      </a>
+          <a class="di-anchor-link" href="#strompreise">
+        <span class="di-anchor-link__text di-label">Strompreise</span>
+        <i class="ri-arrow-down-line di-anchor-link__arrow" aria-hidden="true"></i>
+      </a>
+          <a class="di-anchor-link" href="#strompreisrechner">
+        <span class="di-anchor-link__text di-label">Strompreisrechner</span>
+        <i class="ri-arrow-down-line di-anchor-link__arrow" aria-hidden="true"></i>
+      </a>
+          <a class="di-anchor-link" href="#antrag-stromanschluss">
+        <span class="di-anchor-link__text di-label">Antrag Stromanschluss</span>
+        <i class="ri-arrow-down-line di-anchor-link__arrow" aria-hidden="true"></i>
+      </a>
+          <a class="di-anchor-link" href="/top-40">
+        <span class="di-anchor-link__text di-label">Anmeldung TOP-40</span>
+        <i class="ri-arrow-down-line di-anchor-link__arrow" aria-hidden="true"></i>
+      </a>
+          <a class="di-anchor-link" href="https://www.regioenergie.ch/zustaendigkeiten-hausanschluss">
+        <span class="di-anchor-link__text di-label">Zuständigkeiten Hausanschluss</span>
+        <i class="ri-arrow-down-line di-anchor-link__arrow" aria-hidden="true"></i>
+      </a>
+      </div>
+                  </div>
+  </div>
+</section>
+</div>
+      
+  
+      <div>
+              <div id="stromprodukt" class="di-section-anchor"><section class="di-section di-products-slider" data-slider>
+  <div class="di-container">
+          <div class="max-w-[600px]">
+                <div class="di-ki-chat" id="ki-chat-30" data-ki-chat data-ki-endpoint="/ki/frage/427">
+  <button type="button" class="di-button di-button--primary di-button--square di-ki-chat__trigger" data-ki-trigger aria-expanded="false" aria-controls="ki-chat-30-panel">
+    <svg class="di-ki-chat__trigger-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M5.83301 20.75V19.5557H4.77734C4.36338 19.5554 4.02743 19.2197 4.02734 18.8057C4.02734 18.3916 4.36333 18.0559 4.77734 18.0557H5.83301V16.8613C5.83301 16.4472 6.16895 16.1115 6.58301 16.1113C6.99722 16.1113 7.33301 16.4471 7.33301 16.8613V18.0557H8.38867C8.80289 18.0557 9.13867 18.3914 9.13867 18.8057C9.13858 19.2198 8.80283 19.5557 8.38867 19.5557H7.33301V20.75C7.33301 21.1642 6.99722 21.5 6.58301 21.5C6.16895 21.4998 5.83301 21.1641 5.83301 20.75ZM12.9023 2.5C13.2311 2.5 13.5219 2.71423 13.6191 3.02832L15.5771 9.35449L20.4062 11.3047C20.6896 11.4193 20.875 11.6944 20.875 12C20.875 12.3056 20.6896 12.5807 20.4062 12.6953L15.5771 14.6445L13.6191 20.9717C13.5219 21.2858 13.2311 21.5 12.9023 21.5C12.5737 21.4998 12.2837 21.2856 12.1865 20.9717L10.2275 14.6445L5.39941 12.6953C5.11605 12.5807 4.93066 12.3057 4.93066 12C4.93066 11.6943 5.11605 11.4193 5.39941 11.3047L10.2275 9.35449L12.1865 3.02832L12.2314 2.91504C12.3566 2.66389 12.6149 2.50016 12.9023 2.5ZM11.5557 10.1387C11.489 10.3539 11.329 10.5279 11.1201 10.6123L7.68262 12L11.1201 13.3877C11.329 13.4721 11.489 13.6461 11.5557 13.8613L12.9023 18.2139L14.25 13.8613L14.2793 13.7832C14.3574 13.6044 14.5026 13.4616 14.6855 13.3877L18.1211 12L14.6855 10.6123C14.4766 10.5279 14.3167 10.3539 14.25 10.1387L12.9023 5.78516L11.5557 10.1387ZM4.93066 7.13867V5.94434H3.875C3.46079 5.94434 3.125 5.60855 3.125 5.19434C3.12506 4.78017 3.46082 4.44434 3.875 4.44434H4.93066V3.25C4.93066 2.83579 5.26645 2.5 5.68066 2.5C6.09483 2.50006 6.43066 2.83582 6.43066 3.25V4.44434H7.48633C7.9004 4.44445 8.23627 4.78025 8.23633 5.19434C8.23633 5.60848 7.90044 5.94422 7.48633 5.94434H6.43066V7.13867C6.43066 7.55285 6.09483 7.88861 5.68066 7.88867C5.26645 7.88867 4.93066 7.55289 4.93066 7.13867Z"/></svg>
+    <span class="di-label">KI fragen</span>
+  </button>
+
+  <div class="di-ki-chat__scrim" data-ki-scrim hidden></div>
+
+  <div class="di-ki-chat__panel" id="ki-chat-30-panel" role="dialog" aria-labelledby="ki-chat-30-title" aria-describedby="ki-chat-30-context" data-ki-panel data-ki-step="start" hidden>
+    <div class="di-ki-chat__header">
+      <div class="di-ki-chat__header-title">
+        <button type="button" class="di-ki-chat__icon-btn" data-ki-back aria-label="Neue Frage stellen" hidden>
+          <svg class="di-ki-chat__icon-btn-icon" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M6.52333 9.16667H16.6667V10.8333H6.52333L10.9933 15.3033L9.815 16.4817L3.33333 10L9.815 3.51833L10.9933 4.69667L6.52333 9.16667Z"/></svg>
+        </button>
+        <svg class="di-ki-chat__header-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M5.83301 20.75V19.5557H4.77734C4.36338 19.5554 4.02743 19.2197 4.02734 18.8057C4.02734 18.3916 4.36333 18.0559 4.77734 18.0557H5.83301V16.8613C5.83301 16.4472 6.16895 16.1115 6.58301 16.1113C6.99722 16.1113 7.33301 16.4471 7.33301 16.8613V18.0557H8.38867C8.80289 18.0557 9.13867 18.3914 9.13867 18.8057C9.13858 19.2198 8.80283 19.5557 8.38867 19.5557H7.33301V20.75C7.33301 21.1642 6.99722 21.5 6.58301 21.5C6.16895 21.4998 5.83301 21.1641 5.83301 20.75ZM12.9023 2.5C13.2311 2.5 13.5219 2.71423 13.6191 3.02832L15.5771 9.35449L20.4062 11.3047C20.6896 11.4193 20.875 11.6944 20.875 12C20.875 12.3056 20.6896 12.5807 20.4062 12.6953L15.5771 14.6445L13.6191 20.9717C13.5219 21.2858 13.2311 21.5 12.9023 21.5C12.5737 21.4998 12.2837 21.2856 12.1865 20.9717L10.2275 14.6445L5.39941 12.6953C5.11605 12.5807 4.93066 12.3057 4.93066 12C4.93066 11.6943 5.11605 11.4193 5.39941 11.3047L10.2275 9.35449L12.1865 3.02832L12.2314 2.91504C12.3566 2.66389 12.6149 2.50016 12.9023 2.5ZM11.5557 10.1387C11.489 10.3539 11.329 10.5279 11.1201 10.6123L7.68262 12L11.1201 13.3877C11.329 13.4721 11.489 13.6461 11.5557 13.8613L12.9023 18.2139L14.25 13.8613L14.2793 13.7832C14.3574 13.6044 14.5026 13.4616 14.6855 13.3877L18.1211 12L14.6855 10.6123C14.4766 10.5279 14.3167 10.3539 14.25 10.1387L12.9023 5.78516L11.5557 10.1387ZM4.93066 7.13867V5.94434H3.875C3.46079 5.94434 3.125 5.60855 3.125 5.19434C3.12506 4.78017 3.46082 4.44434 3.875 4.44434H4.93066V3.25C4.93066 2.83579 5.26645 2.5 5.68066 2.5C6.09483 2.50006 6.43066 2.83582 6.43066 3.25V4.44434H7.48633C7.9004 4.44445 8.23627 4.78025 8.23633 5.19434C8.23633 5.60848 7.90044 5.94422 7.48633 5.94434H6.43066V7.13867C6.43066 7.55285 6.09483 7.88861 5.68066 7.88867C5.26645 7.88867 4.93066 7.55289 4.93066 7.13867Z"/></svg>
+        <div class="di-ki-chat__heading">
+          <p class="di-ki-chat__title di-body" id="ki-chat-30-title">KI-Assistent</p>
+          <p class="di-ki-chat__context di-small-static" id="ki-chat-30-context">Zu: Unsere Stromprodukte</p>        </div>
+      </div>
+      <button type="button" class="di-ki-chat__icon-btn" data-ki-close aria-label="Schliessen">
+        <svg class="di-ki-chat__icon-btn-icon" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M10 8.82167L14.125 4.69667L15.3033 5.875L11.1783 10L15.3033 14.125L14.125 15.3033L10 11.1783L5.875 15.3033L4.69667 14.125L8.82167 10L4.69667 5.875L5.875 4.69667L10 8.82167Z"/></svg>
+      </button>
+    </div>
+
+    <div class="di-ki-chat__body" data-ki-body>
+      <div class="di-ki-chat__start" data-ki-start>
+        <form class="di-ki-chat__composer" data-ki-composer novalidate>
+          <label class="visually-hidden" for="ki-chat-30-input">Ihre Frage</label>
+          <textarea class="di-ki-chat__input di-body" id="ki-chat-30-input" rows="2" maxlength="1000" placeholder="Stellen Sie eine Frage zu diesem Thema" data-placeholder-start="Stellen Sie eine Frage zu diesem Thema" data-placeholder-conversation="Weitere Frage stellen …" data-ki-input></textarea>
+          <div class="di-ki-chat__toolbar">
+            <button type="submit" class="di-ki-chat__send" aria-label="Frage senden" data-ki-send disabled>
+              <svg class="di-ki-chat__icon-btn-icon" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M1.62167 7.7625C1.18667 7.6175 1.1825 7.38333 1.63 7.23417L17.5358 1.9325C17.9767 1.78583 18.2292 2.0325 18.1058 2.46417L13.5608 18.3692C13.4358 18.81 13.1817 18.825 12.995 18.4067L10 11.6667L15 5L8.33333 10L1.62167 7.7625V7.7625Z"/></svg>
+            </button>
+            <button type="button" class="di-ki-chat__send" aria-label="Antwort stoppen" data-ki-stop hidden>
+              <svg class="di-ki-chat__icon-btn-icon" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M5 4.16667H15C15.221 4.16667 15.433 4.25446 15.5893 4.41074C15.7455 4.56702 15.8333 4.77899 15.8333 5V15C15.8333 15.221 15.7455 15.433 15.5893 15.5893C15.433 15.7455 15.221 15.8333 15 15.8333H5C4.77899 15.8333 4.56702 15.7455 4.41074 15.5893C4.25446 15.433 4.16667 15.221 4.16667 15V5C4.16667 4.77899 4.25446 4.56702 4.41074 4.41074C4.56702 4.25446 4.77899 4.16667 5 4.16667V4.16667Z"/></svg>
+            </button>
+          </div>
+        </form>
+                  <div class="di-ki-chat__suggestions">
+            <p class="di-ki-chat__suggestions-label di-small-static" id="ki-chat-30-suggestions">Häufige Fragen</p>
+            <ul class="di-ki-chat__suggestion-list" aria-labelledby="ki-chat-30-suggestions">
+                              <li>
+                  <button type="button" class="di-ki-chat__suggestion" data-ki-suggestion>
+                    <svg class="di-ki-chat__suggestion-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M5.83301 20.75V19.5557H4.77734C4.36338 19.5554 4.02743 19.2197 4.02734 18.8057C4.02734 18.3916 4.36333 18.0559 4.77734 18.0557H5.83301V16.8613C5.83301 16.4472 6.16895 16.1115 6.58301 16.1113C6.99722 16.1113 7.33301 16.4471 7.33301 16.8613V18.0557H8.38867C8.80289 18.0557 9.13867 18.3914 9.13867 18.8057C9.13858 19.2198 8.80283 19.5557 8.38867 19.5557H7.33301V20.75C7.33301 21.1642 6.99722 21.5 6.58301 21.5C6.16895 21.4998 5.83301 21.1641 5.83301 20.75ZM12.9023 2.5C13.2311 2.5 13.5219 2.71423 13.6191 3.02832L15.5771 9.35449L20.4062 11.3047C20.6896 11.4193 20.875 11.6944 20.875 12C20.875 12.3056 20.6896 12.5807 20.4062 12.6953L15.5771 14.6445L13.6191 20.9717C13.5219 21.2858 13.2311 21.5 12.9023 21.5C12.5737 21.4998 12.2837 21.2856 12.1865 20.9717L10.2275 14.6445L5.39941 12.6953C5.11605 12.5807 4.93066 12.3057 4.93066 12C4.93066 11.6943 5.11605 11.4193 5.39941 11.3047L10.2275 9.35449L12.1865 3.02832L12.2314 2.91504C12.3566 2.66389 12.6149 2.50016 12.9023 2.5ZM11.5557 10.1387C11.489 10.3539 11.329 10.5279 11.1201 10.6123L7.68262 12L11.1201 13.3877C11.329 13.4721 11.489 13.6461 11.5557 13.8613L12.9023 18.2139L14.25 13.8613L14.2793 13.7832C14.3574 13.6044 14.5026 13.4616 14.6855 13.3877L18.1211 12L14.6855 10.6123C14.4766 10.5279 14.3167 10.3539 14.25 10.1387L12.9023 5.78516L11.5557 10.1387ZM4.93066 7.13867V5.94434H3.875C3.46079 5.94434 3.125 5.60855 3.125 5.19434C3.12506 4.78017 3.46082 4.44434 3.875 4.44434H4.93066V3.25C4.93066 2.83579 5.26645 2.5 5.68066 2.5C6.09483 2.50006 6.43066 2.83582 6.43066 3.25V4.44434H7.48633C7.9004 4.44445 8.23627 4.78025 8.23633 5.19434C8.23633 5.60848 7.90044 5.94422 7.48633 5.94434H6.43066V7.13867C6.43066 7.55285 6.09483 7.88861 5.68066 7.88867C5.26645 7.88867 4.93066 7.55289 4.93066 7.13867Z"/></svg>
+                    <span class="di-ki-chat__suggestion-text di-body">Wie setzt sich mein Strompreis zusammen?</span>
+                    <svg class="di-ki-chat__suggestion-arrow" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M16.172 11L10.808 5.636L12.222 4.222L20 12L12.222 19.778L10.808 18.364L16.172 13H4V11H16.172Z"/></svg>
+                  </button>
+                </li>
+                              <li>
+                  <button type="button" class="di-ki-chat__suggestion" data-ki-suggestion>
+                    <svg class="di-ki-chat__suggestion-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M5.83301 20.75V19.5557H4.77734C4.36338 19.5554 4.02743 19.2197 4.02734 18.8057C4.02734 18.3916 4.36333 18.0559 4.77734 18.0557H5.83301V16.8613C5.83301 16.4472 6.16895 16.1115 6.58301 16.1113C6.99722 16.1113 7.33301 16.4471 7.33301 16.8613V18.0557H8.38867C8.80289 18.0557 9.13867 18.3914 9.13867 18.8057C9.13858 19.2198 8.80283 19.5557 8.38867 19.5557H7.33301V20.75C7.33301 21.1642 6.99722 21.5 6.58301 21.5C6.16895 21.4998 5.83301 21.1641 5.83301 20.75ZM12.9023 2.5C13.2311 2.5 13.5219 2.71423 13.6191 3.02832L15.5771 9.35449L20.4062 11.3047C20.6896 11.4193 20.875 11.6944 20.875 12C20.875 12.3056 20.6896 12.5807 20.4062 12.6953L15.5771 14.6445L13.6191 20.9717C13.5219 21.2858 13.2311 21.5 12.9023 21.5C12.5737 21.4998 12.2837 21.2856 12.1865 20.9717L10.2275 14.6445L5.39941 12.6953C5.11605 12.5807 4.93066 12.3057 4.93066 12C4.93066 11.6943 5.11605 11.4193 5.39941 11.3047L10.2275 9.35449L12.1865 3.02832L12.2314 2.91504C12.3566 2.66389 12.6149 2.50016 12.9023 2.5ZM11.5557 10.1387C11.489 10.3539 11.329 10.5279 11.1201 10.6123L7.68262 12L11.1201 13.3877C11.329 13.4721 11.489 13.6461 11.5557 13.8613L12.9023 18.2139L14.25 13.8613L14.2793 13.7832C14.3574 13.6044 14.5026 13.4616 14.6855 13.3877L18.1211 12L14.6855 10.6123C14.4766 10.5279 14.3167 10.3539 14.25 10.1387L12.9023 5.78516L11.5557 10.1387ZM4.93066 7.13867V5.94434H3.875C3.46079 5.94434 3.125 5.60855 3.125 5.19434C3.12506 4.78017 3.46082 4.44434 3.875 4.44434H4.93066V3.25C4.93066 2.83579 5.26645 2.5 5.68066 2.5C6.09483 2.50006 6.43066 2.83582 6.43066 3.25V4.44434H7.48633C7.9004 4.44445 8.23627 4.78025 8.23633 5.19434C8.23633 5.60848 7.90044 5.94422 7.48633 5.94434H6.43066V7.13867C6.43066 7.55285 6.09483 7.88861 5.68066 7.88867C5.26645 7.88867 4.93066 7.55289 4.93066 7.13867Z"/></svg>
+                    <span class="di-ki-chat__suggestion-text di-body">Warum steigt oder sinkt mein Strompreis?</span>
+                    <svg class="di-ki-chat__suggestion-arrow" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M16.172 11L10.808 5.636L12.222 4.222L20 12L12.222 19.778L10.808 18.364L16.172 13H4V11H16.172Z"/></svg>
+                  </button>
+                </li>
+                              <li>
+                  <button type="button" class="di-ki-chat__suggestion" data-ki-suggestion>
+                    <svg class="di-ki-chat__suggestion-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M5.83301 20.75V19.5557H4.77734C4.36338 19.5554 4.02743 19.2197 4.02734 18.8057C4.02734 18.3916 4.36333 18.0559 4.77734 18.0557H5.83301V16.8613C5.83301 16.4472 6.16895 16.1115 6.58301 16.1113C6.99722 16.1113 7.33301 16.4471 7.33301 16.8613V18.0557H8.38867C8.80289 18.0557 9.13867 18.3914 9.13867 18.8057C9.13858 19.2198 8.80283 19.5557 8.38867 19.5557H7.33301V20.75C7.33301 21.1642 6.99722 21.5 6.58301 21.5C6.16895 21.4998 5.83301 21.1641 5.83301 20.75ZM12.9023 2.5C13.2311 2.5 13.5219 2.71423 13.6191 3.02832L15.5771 9.35449L20.4062 11.3047C20.6896 11.4193 20.875 11.6944 20.875 12C20.875 12.3056 20.6896 12.5807 20.4062 12.6953L15.5771 14.6445L13.6191 20.9717C13.5219 21.2858 13.2311 21.5 12.9023 21.5C12.5737 21.4998 12.2837 21.2856 12.1865 20.9717L10.2275 14.6445L5.39941 12.6953C5.11605 12.5807 4.93066 12.3057 4.93066 12C4.93066 11.6943 5.11605 11.4193 5.39941 11.3047L10.2275 9.35449L12.1865 3.02832L12.2314 2.91504C12.3566 2.66389 12.6149 2.50016 12.9023 2.5ZM11.5557 10.1387C11.489 10.3539 11.329 10.5279 11.1201 10.6123L7.68262 12L11.1201 13.3877C11.329 13.4721 11.489 13.6461 11.5557 13.8613L12.9023 18.2139L14.25 13.8613L14.2793 13.7832C14.3574 13.6044 14.5026 13.4616 14.6855 13.3877L18.1211 12L14.6855 10.6123C14.4766 10.5279 14.3167 10.3539 14.25 10.1387L12.9023 5.78516L11.5557 10.1387ZM4.93066 7.13867V5.94434H3.875C3.46079 5.94434 3.125 5.60855 3.125 5.19434C3.12506 4.78017 3.46082 4.44434 3.875 4.44434H4.93066V3.25C4.93066 2.83579 5.26645 2.5 5.68066 2.5C6.09483 2.50006 6.43066 2.83582 6.43066 3.25V4.44434H7.48633C7.9004 4.44445 8.23627 4.78025 8.23633 5.19434C8.23633 5.60848 7.90044 5.94422 7.48633 5.94434H6.43066V7.13867C6.43066 7.55285 6.09483 7.88861 5.68066 7.88867C5.26645 7.88867 4.93066 7.55289 4.93066 7.13867Z"/></svg>
+                    <span class="di-ki-chat__suggestion-text di-body">Wann ist Sommertarif? Wann ist Wintertarif?</span>
+                    <svg class="di-ki-chat__suggestion-arrow" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M16.172 11L10.808 5.636L12.222 4.222L20 12L12.222 19.778L10.808 18.364L16.172 13H4V11H16.172Z"/></svg>
+                  </button>
+                </li>
+                          </ul>
+          </div>
+              </div>
+      <div class="di-ki-chat__thread" data-ki-thread hidden></div>
+    </div>
+
+    <div class="di-ki-chat__dock" data-ki-dock hidden></div>
+
+    <div class="di-ki-chat__disclaimer di-small-static">
+      <p class="di-ki-chat__disclaimer-text">Dieser Assistent basiert auf künstlicher Intelligenz und kann Fehler machen. Bitte prüfen Sie wichtige Angaben.</p>
+      <a class="di-ki-chat__privacy" href="/datenschutz">Datenschutz und Privatsphäre</a>    </div>
+  </div>
+
+    <template data-ki-template="user">
+    <div class="di-ki-chat__msg di-ki-chat__msg--user" data-ki-message="user">
+      <p class="di-ki-chat__bubble di-body" data-ki-bubble></p>
+    </div>
+  </template>
+
+  <template data-ki-template="assistant">
+    <div class="di-ki-chat__msg di-ki-chat__msg--assistant" data-ki-message="assistant" aria-live="polite" aria-busy="true">
+      <span class="di-ki-chat__avatar"><svg class="di-ki-chat__avatar-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M5.83301 20.75V19.5557H4.77734C4.36338 19.5554 4.02743 19.2197 4.02734 18.8057C4.02734 18.3916 4.36333 18.0559 4.77734 18.0557H5.83301V16.8613C5.83301 16.4472 6.16895 16.1115 6.58301 16.1113C6.99722 16.1113 7.33301 16.4471 7.33301 16.8613V18.0557H8.38867C8.80289 18.0557 9.13867 18.3914 9.13867 18.8057C9.13858 19.2198 8.80283 19.5557 8.38867 19.5557H7.33301V20.75C7.33301 21.1642 6.99722 21.5 6.58301 21.5C6.16895 21.4998 5.83301 21.1641 5.83301 20.75ZM12.9023 2.5C13.2311 2.5 13.5219 2.71423 13.6191 3.02832L15.5771 9.35449L20.4062 11.3047C20.6896 11.4193 20.875 11.6944 20.875 12C20.875 12.3056 20.6896 12.5807 20.4062 12.6953L15.5771 14.6445L13.6191 20.9717C13.5219 21.2858 13.2311 21.5 12.9023 21.5C12.5737 21.4998 12.2837 21.2856 12.1865 20.9717L10.2275 14.6445L5.39941 12.6953C5.11605 12.5807 4.93066 12.3057 4.93066 12C4.93066 11.6943 5.11605 11.4193 5.39941 11.3047L10.2275 9.35449L12.1865 3.02832L12.2314 2.91504C12.3566 2.66389 12.6149 2.50016 12.9023 2.5ZM11.5557 10.1387C11.489 10.3539 11.329 10.5279 11.1201 10.6123L7.68262 12L11.1201 13.3877C11.329 13.4721 11.489 13.6461 11.5557 13.8613L12.9023 18.2139L14.25 13.8613L14.2793 13.7832C14.3574 13.6044 14.5026 13.4616 14.6855 13.3877L18.1211 12L14.6855 10.6123C14.4766 10.5279 14.3167 10.3539 14.25 10.1387L12.9023 5.78516L11.5557 10.1387ZM4.93066 7.13867V5.94434H3.875C3.46079 5.94434 3.125 5.60855 3.125 5.19434C3.12506 4.78017 3.46082 4.44434 3.875 4.44434H4.93066V3.25C4.93066 2.83579 5.26645 2.5 5.68066 2.5C6.09483 2.50006 6.43066 2.83582 6.43066 3.25V4.44434H7.48633C7.9004 4.44445 8.23627 4.78025 8.23633 5.19434C8.23633 5.60848 7.90044 5.94422 7.48633 5.94434H6.43066V7.13867C6.43066 7.55285 6.09483 7.88861 5.68066 7.88867C5.26645 7.88867 4.93066 7.55289 4.93066 7.13867Z"/></svg></span>
+      <div class="di-ki-chat__content">
+        <div class="di-ki-chat__status" data-ki-thinking>
+          <svg class="di-ki-chat__loader" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M18.364 5.636L16.95 7.05C15.8049 5.9048 14.2982 5.19206 12.6865 5.03324C11.0748 4.87442 9.45794 5.27933 8.11134 6.17899C6.76474 7.07865 5.77174 8.41739 5.30154 9.96711C4.83134 11.5168 4.91302 13.1816 5.53268 14.6779C6.15233 16.1741 7.27162 17.4092 8.69983 18.1727C10.128 18.9362 11.7768 19.1809 13.3652 18.8651C14.9536 18.5492 16.3833 17.6924 17.4108 16.4406C18.4382 15.1888 18.9999 13.6195 19 12H21C21 14.0822 20.278 16.1 18.957 17.7095C17.6361 19.3191 15.7979 20.4208 13.7557 20.827C11.7136 21.2332 9.59369 20.9187 7.75737 19.9372C5.92104 18.9556 4.48187 17.3677 3.68506 15.444C2.88825 13.5203 2.78311 11.3798 3.38756 9.3873C3.992 7.39477 5.26863 5.67346 6.99992 4.51666C8.73121 3.35987 10.81 2.83916 12.8822 3.04327C14.9544 3.24737 16.8917 4.16366 18.364 5.636V5.636Z"/></svg>
+          <span class="di-small-static">Antwort wird erstellt …</span>
+        </div>
+        <div class="di-ki-chat__text di-body" data-ki-text hidden></div>
+        <ul class="di-ki-chat__sources" data-ki-sources hidden></ul>
+        <div class="di-ki-chat__error" data-ki-error hidden>
+          <p class="di-ki-chat__error-text di-body" data-ki-error-text></p>
+          <button type="button" class="di-ki-chat__link di-body" data-ki-retry>
+            <svg class="di-ki-chat__link-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M5.463 4.433C7.27756 2.86066 9.59899 1.99665 12 2C17.523 2 22 6.477 22 12C22 14.136 21.33 16.116 20.19 17.74L17 12H20C20.0001 10.4316 19.5392 8.8978 18.6747 7.58926C17.8101 6.28071 16.5799 5.25516 15.1372 4.64012C13.6944 4.02509 12.1027 3.8477 10.56 4.13002C9.0172 4.41233 7.59145 5.1419 6.46 6.228L5.463 4.433ZM18.537 19.567C16.7224 21.1393 14.401 22.0033 12 22C6.477 22 2 17.523 2 12C2 9.864 2.67 7.884 3.81 6.26L7 12H4C3.99987 13.5684 4.46075 15.1022 5.32534 16.4107C6.18992 17.7193 7.42007 18.7448 8.86282 19.3599C10.3056 19.9749 11.8973 20.1523 13.44 19.87C14.9828 19.5877 16.4085 18.8581 17.54 17.772L18.537 19.567Z"/></svg>
+            <span class="di-ki-chat__link-label">Erneut versuchen</span>
+          </button>
+        </div>
+        <div class="di-ki-chat__actions" data-ki-actions hidden>
+          <button type="button" class="di-ki-chat__icon-btn" aria-label="Antwort kopieren" data-ki-copy>
+            <svg class="di-ki-chat__icon-btn-icon" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M5.83333 5V2.5C5.83333 2.27899 5.92113 2.06702 6.07741 1.91074C6.23369 1.75446 6.44565 1.66667 6.66667 1.66667H16.6667C16.8877 1.66667 17.0996 1.75446 17.2559 1.91074C17.4122 2.06702 17.5 2.27899 17.5 2.5V14.1667C17.5 14.3877 17.4122 14.5996 17.2559 14.7559C17.0996 14.9122 16.8877 15 16.6667 15H14.1667V17.5C14.1667 17.96 13.7917 18.3333 13.3275 18.3333H3.33917C3.22927 18.334 3.12033 18.3129 3.0186 18.2714C2.91687 18.2298 2.82436 18.1685 2.74638 18.0911C2.6684 18.0136 2.60649 17.9216 2.56421 17.8201C2.52193 17.7187 2.50011 17.6099 2.5 17.5L2.5025 5.83333C2.5025 5.37333 2.8775 5 3.34167 5H5.83333ZM4.16917 6.66667L4.16667 16.6667H12.5V6.66667H4.16917ZM7.5 5H14.1667V13.3333H15.8333V3.33333H7.5V5Z"/></svg>
+          </button>
+          <button type="button" class="di-ki-chat__icon-btn" aria-label="Hilfreich" aria-pressed="false" data-ki-feedback="up">
+            <svg class="di-ki-chat__icon-btn-icon" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M12.1667 6.66667H17.5C17.942 6.66667 18.366 6.84226 18.6785 7.15482C18.9911 7.46738 19.1667 7.89131 19.1667 8.33333V10.0867C19.1669 10.3045 19.1244 10.5202 19.0417 10.7217L16.4625 16.9842C16.3996 17.1368 16.2927 17.2674 16.1555 17.3592C16.0182 17.4511 15.8568 17.5001 15.6917 17.5H1.66667C1.44565 17.5 1.23369 17.4122 1.07741 17.2559C0.921131 17.0996 0.833333 16.8877 0.833333 16.6667V8.33333C0.833333 8.11232 0.921131 7.90036 1.07741 7.74408C1.23369 7.5878 1.44565 7.5 1.66667 7.5H4.56833C4.70175 7.50003 4.83322 7.46804 4.95169 7.4067C5.07017 7.34535 5.17219 7.25646 5.24917 7.1475L9.79333 0.708333C9.85078 0.626927 9.93549 0.5688 10.0321 0.544492C10.1287 0.520183 10.2309 0.531303 10.32 0.575833L11.8317 1.33167C12.2571 1.5443 12.5969 1.8961 12.7948 2.3286C12.9926 2.7611 13.0365 3.24827 12.9192 3.70917L12.1667 6.66667ZM5.83333 8.82333V15.8333H15.1333L17.5 10.0867V8.33333H12.1667C11.9128 8.3333 11.6624 8.27528 11.4344 8.16372C11.2064 8.05215 11.0069 7.88998 10.8511 7.68957C10.6953 7.48917 10.5873 7.25583 10.5354 7.00735C10.4835 6.75888 10.4891 6.50184 10.5517 6.25583L11.3042 3.29917C11.3277 3.20694 11.319 3.10943 11.2794 3.02286C11.2398 2.93629 11.1718 2.86587 11.0867 2.82333L10.5358 2.54833L6.61083 8.10833C6.4025 8.40333 6.13583 8.645 5.83333 8.82333V8.82333ZM4.16667 9.16667H2.5V15.8333H4.16667V9.16667Z"/></svg>
+          </button>
+          <button type="button" class="di-ki-chat__icon-btn" aria-label="Nicht hilfreich" aria-pressed="false" data-ki-feedback="down">
+            <svg class="di-ki-chat__icon-btn-icon" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M7.83333 13.3333H2.5C2.05797 13.3333 1.63405 13.1577 1.32149 12.8452C1.00893 12.5326 0.833333 12.1087 0.833333 11.6667V9.91333C0.833109 9.69553 0.875576 9.4798 0.958333 9.27833L3.53833 3.01667C3.60107 2.86396 3.70775 2.73333 3.84483 2.64134C3.98192 2.54936 4.14324 2.50016 4.30833 2.5H18.3333C18.5543 2.5 18.7663 2.5878 18.9226 2.74408C19.0789 2.90036 19.1667 3.11232 19.1667 3.33333V11.6667C19.1667 11.8877 19.0789 12.0996 18.9226 12.2559C18.7663 12.4122 18.5543 12.5 18.3333 12.5H15.4317C15.2983 12.5 15.1668 12.532 15.0483 12.5933C14.9298 12.6546 14.8278 12.7435 14.7508 12.8525L10.2067 19.2908C10.1492 19.3722 10.0645 19.4304 9.96789 19.4547C9.87126 19.479 9.76913 19.4679 9.68 19.4233L8.16833 18.6667C7.74292 18.454 7.40306 18.1022 7.20522 17.6697C7.00739 17.2372 6.9635 16.7501 7.08083 16.2892L7.83333 13.3333ZM14.1667 11.1767V4.16667H4.86667L2.5 9.91333V11.6667H7.83333C8.08717 11.6667 8.33764 11.7247 8.56564 11.8363C8.79364 11.9479 8.99315 12.11 9.14894 12.3104C9.30473 12.5108 9.41268 12.7442 9.46457 12.9926C9.51646 13.2411 9.5109 13.4982 9.44833 13.7442L8.69583 16.7008C8.67228 16.7931 8.68102 16.8906 8.72059 16.9771C8.76016 17.0637 8.82818 17.1341 8.91333 17.1767L9.46417 17.4517L13.3892 11.8917C13.5975 11.5967 13.8642 11.355 14.1667 11.1767V11.1767ZM15.8333 10.8333H17.5V4.16667H15.8333V10.8333Z"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </template>
+
+  <template data-ki-template="source-document">
+    <li><a class="di-ki-chat__link di-body" data-ki-source-link><svg class="di-ki-chat__link-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M12 16H8V8H12C13.0609 8 14.0783 8.42143 14.8284 9.17157C15.5786 9.92172 16 10.9391 16 12C16 13.0609 15.5786 14.0783 14.8284 14.8284C14.0783 15.5786 13.0609 16 12 16ZM10 10V14H12C12.5304 14 13.0391 13.7893 13.4142 13.4142C13.7893 13.0391 14 12.5304 14 12C14 11.4696 13.7893 10.9609 13.4142 10.5858C13.0391 10.2107 12.5304 10 12 10H10ZM15 4H5V20H19V8H15V4ZM3 2.992C3 2.444 3.447 2 3.999 2H16L21 7V20.993C21.0009 21.1243 20.976 21.2545 20.9266 21.3762C20.8772 21.4979 20.8043 21.6087 20.7121 21.7022C20.6199 21.7957 20.5101 21.8701 20.3892 21.9212C20.2682 21.9723 20.1383 21.9991 20.007 22H3.993C3.73038 21.9982 3.47902 21.8931 3.29322 21.7075C3.10742 21.5219 3.00209 21.2706 3 21.008V2.992Z"/></svg><span class="di-ki-chat__link-label" data-ki-source-title></span></a></li>
+  </template>
+
+  <template data-ki-template="source-page">
+    <li><a class="di-ki-chat__link di-body" data-ki-source-link><svg class="di-ki-chat__link-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M18.3638 15.5355L16.9496 14.1213L18.3638 12.7071C20.3164 10.7545 20.3164 7.58866 18.3638 5.63604C16.4112 3.68341 13.2453 3.68341 11.2927 5.63604L9.87849 7.05025L8.46428 5.63604L9.87849 4.22182C12.6122 1.48815 17.0443 1.48815 19.778 4.22182C22.5117 6.95549 22.5117 11.3876 19.778 14.1213L18.3638 15.5355ZM15.5353 18.364L14.1211 19.7782C11.3875 22.5118 6.95531 22.5118 4.22164 19.7782C1.48797 17.0445 1.48797 12.6123 4.22164 9.87868L5.63585 8.46446L7.05007 9.87868L5.63585 11.2929C3.68323 13.2455 3.68323 16.4113 5.63585 18.364C7.58847 20.3166 10.7543 20.3166 12.7069 18.364L14.1211 16.9497L15.5353 18.364ZM14.8282 7.75736L16.2425 9.17157L9.17139 16.2426L7.75717 14.8284L14.8282 7.75736Z"/></svg><span class="di-ki-chat__link-label" data-ki-source-title></span></a></li>
+  </template>
+</div>
+        <h2 class="di-products-slider__heading di-h1">Unsere Stromprodukte</h2>                <p class="di-products-slider__intro di-body">Unser Angebot umfasst vier verschiedene Stromprodukte, die sich in der Herkunft des gelieferten Stroms unterscheiden. Sie haben die Wahl, welches Produkt Sie beziehen möchten. </p>      </div>
+    
+        <div class="di-products-slider__viewport mt-[45px] md:mt-[60px]">
+      <div class="di-products-slider__track" data-slider-track>    <article class="di-product-card">
+  <div class="di-product-card__media">
+            <div>
+            <div>  <img loading="lazy" src="/sites/default/files/styles/card/public/2026-10/RES_WEB_Stromprodukte_1642x1026_soregional_2025.jpg.webp?itok=zQD1jkiR" width="960" height="600" alt="Logo so regional mit Diagramm Strommix" />
+
+
+</div>
+      
+ </div>
+      </div>
+  <div class="di-product-card__body">
+    <h3 class="di-product-card__title">«so regional» – Strom aus der Region</h3>    <div class="di-prose di-product-card__text"><p>Unser Standard-Stromprodukt enthält Strom, der in Solothurn und Umgebung produziert wird. So stammt dieser Strom zu einem grossen Teil aus der Kehrichtverwertungsanlage kenova AG sowie aus regionaler Wasserkraft und Sonnenenergie.&nbsp;</p>
+</div>  </div>
+</article>
+    <article class="di-product-card">
+  <div class="di-product-card__media">
+            <div>
+            <div>  <img loading="lazy" src="/sites/default/files/styles/card/public/2026-10/RES_WEB_Stromprodukte_1642x1026_sonatuerlich_2025.jpg.webp?itok=eotaxzcg" width="960" height="600" alt="Logo so natürlich mit Diagramm Stromkennzeichnung" />
+
+
+</div>
+      
+ </div>
+      </div>
+  <div class="di-product-card__body">
+    <h3 class="di-product-card__title">«so natürlich» – Strom aus neuen erneuerbaren Quellen</h3>    <div class="di-prose di-product-card__text"><p>Dieses Produkt enthält Strom, der ausschliesslich aus Solaranlagen stammt. Sie beziehen 100% Strom aus neuen erneuerbaren Energiequellen.&nbsp;</p>
+</div>  </div>
+</article>
+    <article class="di-product-card">
+  <div class="di-product-card__media">
+            <div>
+            <div>  <img loading="lazy" src="/sites/default/files/styles/card/public/2026-10/RES_WEB_Stromprodukte_1642x1026_soerneuerbar_2025.jpg.webp?itok=chiG-pmY" width="960" height="600" alt="Logo so erneuerbar mit Diagramm Stromkennzeichnung" />
+
+
+</div>
+      
+ </div>
+      </div>
+  <div class="di-product-card__body">
+    <h3 class="di-product-card__title">«so erneuerbar» – Strom aus erneuerbaren Quellen</h3>    <div class="di-prose di-product-card__text"><p>Dieses Produkt besteht zu 100% aus Strom, aus Wasserkraft aus dem In- oder Ausland.</p>
+</div>  </div>
+</article>
+    <article class="di-product-card">
+  <div class="di-product-card__media">
+            <div>
+            <div>  <img loading="lazy" src="/sites/default/files/styles/card/public/produkte/strom-so-guenstig-schild.png.webp?itok=nYygWqmO" width="238" height="149" alt="so günstig" />
+
+
+</div>
+      
+ </div>
+      </div>
+  <div class="di-product-card__body">
+    <h3 class="di-product-card__title">«so günstig» – Strom zu einem günstigen Preis</h3>    <div class="di-prose di-product-card__text"><p>Mit diesem preiswerten Produkt beziehen Sie einen Strommix aus nicht erneuerbaren Energien aus der Schweiz.&nbsp;</p>
+</div>  </div>
+</article>
+</div>
+    </div>
+
+        
+    <div class="di-products-slider__nav max-md:hidden">
+      <button type="button" class="di-slider-nav" data-slider-prev aria-label="Zurück"><i class="ri-arrow-left-s-line" aria-hidden="true"></i></button>
+      <button type="button" class="di-slider-nav" data-slider-next aria-label="Vorwärts"><i class="ri-arrow-right-s-line" aria-hidden="true"></i></button>
+    </div>
+  </div>
+</section>
+</div>
+              <div><section class="mb-[var(--Mobile-25xl,90px)] md:mb-[var(--Desktop-25xl,120px)]">
+  <div class="di-container">
+    <div class="bg-[radial-gradient(120%_120%_at_0%_58%,#F5D24C_0%,#FCF1C6_68%)] px-[var(--Mobile-xl,18px)] py-[var(--Mobile-15xl,60px)] md:px-[var(--Desktop-22xl,108px)] md:py-[var(--Desktop-15xl,80px)]">
+      <div class="grid gap-[var(--Mobile-5xl,30px)] md:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] md:items-start md:gap-[var(--Desktop-10xl,60px)]">
+      <div>
+                                  <h2 class="di-h2 mb-[var(--heading-2-margin-mobile,14px)] text-ink md:mb-[var(--heading-2-margin-desktop,18px)]">Möchten Sie Ihr Stromprodukt wechseln?</h2>
+                        <div class="di-prose di-body-small mb-[var(--paragraph-margin,16px)] max-w-prose text-ink"><p>Als <strong>Neukundin oder Neukunde</strong> haben Sie nach der Meldung des Umzugs bei der Regio Energie Solothurn 14 Tage Zeit, Ihr Stromprodukt zu wählen. Ohne Bericht Ihrerseits erhalten Sie automatisch das Standardprodukt «so regional» geliefert.&nbsp;</p><p>Sind Sie eine <strong>bestehende Kundin oder ein bestehender Kunde</strong>, können Sie Ihr Stromprodukt einmal jährlich per 1. Januar oder per Ende einer Abrechnungsperiode wechseln.&nbsp;</p><p>Ein Wechsel ist entweder per E-Mail, über das Online-Kundenportal oder über den Strompreisrechner möglich.&nbsp;</p></div>      </div>
+      <div class="infobox-cta__ctas flex flex-col items-start gap-4">
+        <a class="di-button di-button--secondary      di-button--square"
+   href="https://okp.regioenergie.ch/de/services/login.php"
+      >
+    <span>Zum Kundenportal</span>  <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
+        <a class="di-button di-button--primary      di-button--square"
+   href="mailto:kundencenter@regioenergie.ch"
+      >
+  <i class="ri-mail-open-line" aria-hidden="true"></i>  <span>kundencenter@regioenergie.ch</span>  </a>
+              </div>
+    </div>
+  </div>
+  </div>
+</section>
+</div>
+              <div id="strompreise" class="di-section-anchor"><section class="di-itl di-section">
+        <div class="di-container mb-[45px] md:mb-[60px]">
+      <div class="max-w-[600px]">
+                                              </div>
+    </div>
+  
+  <div class="mx-auto max-w-[1224px] bg-[color:var(--color-surface-muted)] md:grid md:grid-cols-[392px_1fr] md:items-start md:bg-[linear-gradient(90deg,#ffffff_0%,#ffffff_25%,var(--color-surface-muted)_25%,var(--color-surface-muted)_100%)]" data-gallery>
+
+        <figure class="relative z-10 m-0 bg-[linear-gradient(180deg,#ffffff_0%,#ffffff_50%,var(--color-surface-muted)_50%,var(--color-surface-muted)_100%)] px-[18px] pt-10 sm:px-6 md:bg-none md:px-0 md:pt-[60px]">
+      <div class="di-itl__media" data-gallery-item>
+            <div>
+            <div>    <img loading="lazy" srcset="/sites/default/files/styles/scale_width_480/public/2026-10/2608_Strompreise_2027_Haushalte%20und%20Kleingewerbe_DEF%20%282%29.jpg.webp?itok=E2fgDLV0 480w, /sites/default/files/styles/scale_width_720/public/2026-10/2608_Strompreise_2027_Haushalte%20und%20Kleingewerbe_DEF%20%282%29.jpg.webp?itok=WDuoTD4z 720w, /sites/default/files/styles/scale_width_960/public/2026-10/2608_Strompreise_2027_Haushalte%20und%20Kleingewerbe_DEF%20%282%29.jpg.webp?itok=o_5_PMdq 960w, /sites/default/files/styles/scale_width_1280/public/2026-10/2608_Strompreise_2027_Haushalte%20und%20Kleingewerbe_DEF%20%282%29.jpg.webp?itok=899ScWd4 1280w, /sites/default/files/styles/scale_width_1920/public/2026-10/2608_Strompreise_2027_Haushalte%20und%20Kleingewerbe_DEF%20%282%29.jpg.webp?itok=s2_lsYEC 1754w" sizes="(min-width: 768px) 750px, 100vw" width="960" height="679" src="/sites/default/files/styles/scale_width_960/public/2026-10/2608_Strompreise_2027_Haushalte%20und%20Kleingewerbe_DEF%20%282%29.jpg.webp?itok=o_5_PMdq" alt="Bild der Strompreise 2027" />
+
+
+</div>
+      
+ </div>
+      </div>
+              <figcaption class="mt-1 flex items-start justify-between gap-[9px] pb-3 md:gap-3 md:pb-4">
+                    <button type="button" class="di-itl__zoom ml-auto" data-gallery-trigger aria-label="Vergrössern">
+            <i class="ri-zoom-in-line" aria-hidden="true"></i>
+          </button>
+        </figcaption>
+          </figure>
+
+        <div class="bg-[color:var(--color-surface-muted)] px-[18px] pb-[30px] pt-[30px] sm:px-6 md:bg-transparent md:px-0 md:py-[60px] md:pl-20 md:pr-8 lg:pl-24 lg:pr-12">
+      <div class="flex flex-col gap-[27px] md:gap-9">
+                  <div class="flex flex-col">
+            <h2 class="di-itl__h2 di-h2 pb-[14px] md:pb-[18px]">Strompreise Haushalte und Kleingewerbe</h2>                      </div>
+                <div class="flex flex-col gap-[27px] md:gap-9"><div class="flex flex-col gap-3 md:gap-4">
+    <a class="di-download-item flex items-start gap-[6px] bg-surface p-[9px] no-underline md:gap-2 md:p-3"
+   href="https://www.regioenergie.ch/sites/default/files/2026-10/2608_Strompreise_2027_Haushalte%20und%20Kleingewerbe_WEB.pdf" download>
+  <i class="ri-file-download-line shrink-0 text-[32px] leading-none text-brand md:text-[36px]" aria-hidden="true"></i>
+  <span class="flex min-w-0 flex-col gap-1">
+    <span class="di-label block break-words text-ink">Strompreise Haushalte und Kleingewerbe 2027</span>
+  </span>
+</a>
+<a class="di-download-item flex items-start gap-[6px] bg-surface p-[9px] no-underline md:gap-2 md:p-3"
+   href="https://www.regioenergie.ch/sites/default/files/2026-10/20261012_tariffs.json" download>
+  <i class="ri-file-download-line shrink-0 text-[32px] leading-none text-brand md:text-[36px]" aria-hidden="true"></i>
+  <span class="flex min-w-0 flex-col gap-1">
+    <span class="di-label block break-words text-ink">Maschinenlesbare Tarife 2027</span>
+  </span>
+</a>
+</div>
+</div>              </div>
+    </div>
+
+        <div class="di-lightbox" data-lightbox hidden>
+      <div class="di-lightbox__backdrop" data-lightbox-close></div>
+      <div class="di-lightbox__dialog" role="dialog" aria-modal="true" aria-label="Bild">
+        <button type="button" class="di-lightbox__btn di-lightbox__close" data-lightbox-close aria-label="Schliessen">
+          <i class="ri-close-line" aria-hidden="true"></i>
+        </button>
+        <button type="button" class="di-lightbox__btn di-lightbox__prev" data-lightbox-prev aria-label="Vorheriges Bild">
+          <i class="ri-arrow-left-s-line" aria-hidden="true"></i>
+        </button>
+        <figure class="di-lightbox__figure">
+          <img class="di-lightbox__img" data-lightbox-img src="" alt="" />
+          <figcaption class="di-lightbox__caption" data-lightbox-caption hidden></figcaption>
+        </figure>
+        <button type="button" class="di-lightbox__btn di-lightbox__next" data-lightbox-next aria-label="Nächstes Bild">
+          <i class="ri-arrow-right-s-line" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+
+  </div>
+</section>
+</div>
+              <div>  <section class="di-section">
+    <div class="di-container flex flex-col items-center gap-[var(--Mobile-15xl,60px)] md:gap-[var(--Desktop-25xl,120px)]">
+      
+              <div class="flex w-full flex-col items-center gap-10 md:gap-[var(--Desktop-10xl,60px)]">
+          <h2 class="di-title max-w-[600px] text-center">Tarife Strom</h2>
+          <div class="w-full max-w-[1016px]">
+                          <div class="di-accordion" data-accordion-item>
+  <h3 class="di-accordion__heading">
+    <button type="button" class="di-accordion__trigger" data-accordion-trigger aria-expanded="true">
+      <span class="di-accordion__index di-h6">[01]</span>      <span class="di-accordion__title di-h6">Strom</span>
+      <span class="di-accordion__toggle" aria-hidden="true"><i class="ri-arrow-down-s-line"></i></span>
+    </button>
+  </h3>
+  <div class="di-accordion__panel di-prose" data-accordion-panel >                  <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                                          <a class="di-download-item flex items-start gap-[6px] bg-surface p-[9px] no-underline md:gap-2 md:p-3"
+   href="https://www.regioenergie.ch/sites/default/files/2026-10/20261012_tariffs.json" download>
+  <i class="ri-file-download-line shrink-0 text-[32px] leading-none text-brand md:text-[36px]" aria-hidden="true"></i>
+  <span class="flex min-w-0 flex-col gap-1">
+    <span class="di-label block break-words text-ink">Maschinenlesbare Tarife 2027</span>
+  </span>
+</a>
+
+                                          <a class="di-download-item flex items-start gap-[6px] bg-surface p-[9px] no-underline md:gap-2 md:p-3"
+   href="https://www.regioenergie.ch/sites/default/files/2026-10/2608_Strompreise_2027_Gewerbe_WEB.pdf" download>
+  <i class="ri-file-download-line shrink-0 text-[32px] leading-none text-brand md:text-[36px]" aria-hidden="true"></i>
+  <span class="flex min-w-0 flex-col gap-1">
+    <span class="di-label block break-words text-ink">Strompreise Gewerbe 2027</span>
+  </span>
+</a>
+
+                                          <a class="di-download-item flex items-start gap-[6px] bg-surface p-[9px] no-underline md:gap-2 md:p-3"
+   href="https://www.regioenergie.ch/sites/default/files/2026-10/2608_Strompreise_2027_Haushalte%20und%20Kleingewerbe_WEB.pdf" download>
+  <i class="ri-file-download-line shrink-0 text-[32px] leading-none text-brand md:text-[36px]" aria-hidden="true"></i>
+  <span class="flex min-w-0 flex-col gap-1">
+    <span class="di-label block break-words text-ink">Strompreise Haushalte und Kleingewerbe 2027</span>
+  </span>
+</a>
+
+                                          <a class="di-download-item flex items-start gap-[6px] bg-surface p-[9px] no-underline md:gap-2 md:p-3"
+   href="https://www.regioenergie.ch/sites/default/files/2026-10/2608_Strompreise_2027_Industrie_WEB.pdf" download>
+  <i class="ri-file-download-line shrink-0 text-[32px] leading-none text-brand md:text-[36px]" aria-hidden="true"></i>
+  <span class="flex min-w-0 flex-col gap-1">
+    <span class="di-label block break-words text-ink">Strompreise Industrie 2027</span>
+  </span>
+</a>
+
+                                          <a class="di-download-item flex items-start gap-[6px] bg-surface p-[9px] no-underline md:gap-2 md:p-3"
+   href="https://www.regioenergie.ch/sites/default/files/2026-11/2512_Strompreise_2026_Gewerbe_DEF_Web%20%286%29.pdf" download>
+  <i class="ri-file-download-line shrink-0 text-[32px] leading-none text-brand md:text-[36px]" aria-hidden="true"></i>
+  <span class="flex min-w-0 flex-col gap-1">
+    <span class="di-label block break-words text-ink">Strompreise Gewerbe 2026</span>
+  </span>
+</a>
+
+                                          <a class="di-download-item flex items-start gap-[6px] bg-surface p-[9px] no-underline md:gap-2 md:p-3"
+   href="https://www.regioenergie.ch/sites/default/files/2026-11/2512_Strompreise_2026_Haushalte%20und%20Kleingewerbe_DEF_Web%20%2817%29.pdf" download>
+  <i class="ri-file-download-line shrink-0 text-[32px] leading-none text-brand md:text-[36px]" aria-hidden="true"></i>
+  <span class="flex min-w-0 flex-col gap-1">
+    <span class="di-label block break-words text-ink">Strompreise Haushalte und Kleingewerbe 2026</span>
+  </span>
+</a>
+
+                                          <a class="di-download-item flex items-start gap-[6px] bg-surface p-[9px] no-underline md:gap-2 md:p-3"
+   href="https://www.regioenergie.ch/sites/default/files/2026-10/1_SO_2025_Haushalte%20Kleingewerbe_DEF_web%20%285%29.pdf" download>
+  <i class="ri-file-download-line shrink-0 text-[32px] leading-none text-brand md:text-[36px]" aria-hidden="true"></i>
+  <span class="flex min-w-0 flex-col gap-1">
+    <span class="di-label block break-words text-ink">Strompreise Haushalte und Kleingewerbe 2026 Solothurn</span>
+  </span>
+</a>
+
+                                          <a class="di-download-item flex items-start gap-[6px] bg-surface p-[9px] no-underline md:gap-2 md:p-3"
+   href="https://www.regioenergie.ch/sites/default/files/2026-11/2512_Strompreise_2026_Haushalte%20und%20Kleingewerbe_DEF_Web%20%2817%29_0.pdf" download>
+  <i class="ri-file-download-line shrink-0 text-[32px] leading-none text-brand md:text-[36px]" aria-hidden="true"></i>
+  <span class="flex min-w-0 flex-col gap-1">
+    <span class="di-label block break-words text-ink">Strompreise Industrie 2026</span>
+  </span>
+</a>
+
+                                          <a class="di-download-item flex items-start gap-[6px] bg-surface p-[9px] no-underline md:gap-2 md:p-3"
+   href="https://www.regioenergie.ch/sites/default/files/2026-11/2_GEMEINDEN_2025_Gewerbe_DEF_Web-neu%20%2811%29.pdf" download>
+  <i class="ri-file-download-line shrink-0 text-[32px] leading-none text-brand md:text-[36px]" aria-hidden="true"></i>
+  <span class="flex min-w-0 flex-col gap-1">
+    <span class="di-label block break-words text-ink">Strompreise Gewerbe 2025 Langendorf, Leuzigen, Lommiswil, Lüsslingen-Nennigkofen, Lüterkofen-Ichertswil, Schnottwil, Subingen, Zuchwil</span>
+  </span>
+</a>
+
+                                          <a class="di-download-item flex items-start gap-[6px] bg-surface p-[9px] no-underline md:gap-2 md:p-3"
+   href="https://www.regioenergie.ch/sites/default/files/2026-11/2_SO_2025_Gewerbe_DEF_Web-neu%20%289%29.pdf" download>
+  <i class="ri-file-download-line shrink-0 text-[32px] leading-none text-brand md:text-[36px]" aria-hidden="true"></i>
+  <span class="flex min-w-0 flex-col gap-1">
+    <span class="di-label block break-words text-ink">Strompreise Gewerbe 2025 Solothurn</span>
+  </span>
+</a>
+
+                                          <a class="di-download-item flex items-start gap-[6px] bg-surface p-[9px] no-underline md:gap-2 md:p-3"
+   href="https://www.regioenergie.ch/sites/default/files/2026-11/1_GEME_1%20%2821%29.pdf" download>
+  <i class="ri-file-download-line shrink-0 text-[32px] leading-none text-brand md:text-[36px]" aria-hidden="true"></i>
+  <span class="flex min-w-0 flex-col gap-1">
+    <span class="di-label block break-words text-ink">Strompreise Haushalte und Kleingewerbe 2025 Langendorf, Leuzigen, Lommiswil, Lüsslingen-Nennigkofen, Lüterkofen-Ichertswil, Schnottwil, Subingen, Zuchwil</span>
+  </span>
+</a>
+
+                                          <a class="di-download-item flex items-start gap-[6px] bg-surface p-[9px] no-underline md:gap-2 md:p-3"
+   href="https://www.regioenergie.ch/sites/default/files/2026-11/1_SO_2025_Haushalte%20Kleingewerbe_DEF_web%20%286%29.pdf" download>
+  <i class="ri-file-download-line shrink-0 text-[32px] leading-none text-brand md:text-[36px]" aria-hidden="true"></i>
+  <span class="flex min-w-0 flex-col gap-1">
+    <span class="di-label block break-words text-ink">Strompreise Haushalte und Kleingewerbe 2025 Solothurn</span>
+  </span>
+</a>
+
+                                          <a class="di-download-item flex items-start gap-[6px] bg-surface p-[9px] no-underline md:gap-2 md:p-3"
+   href="https://www.regioenergie.ch/sites/default/files/2026-11/3_GEMEINDEN_2025_Industrie_DEF_Web-neu%20%286%29.pdf" download>
+  <i class="ri-file-download-line shrink-0 text-[32px] leading-none text-brand md:text-[36px]" aria-hidden="true"></i>
+  <span class="flex min-w-0 flex-col gap-1">
+    <span class="di-label block break-words text-ink">Strompreise Industrie 2025 Langendorf, Leuzigen, Lommiswil, Lüsslingen-Nennigkofen, Lüterkofen-Ichertswil, Schnottwil, Subingen, Zuchwil</span>
+  </span>
+</a>
+
+                                          <a class="di-download-item flex items-start gap-[6px] bg-surface p-[9px] no-underline md:gap-2 md:p-3"
+   href="https://www.regioenergie.ch/sites/default/files/2026-11/3_SO_2025_Industrie%20NST3_DEF_Web-neu%20%286%29.pdf" download>
+  <i class="ri-file-download-line shrink-0 text-[32px] leading-none text-brand md:text-[36px]" aria-hidden="true"></i>
+  <span class="flex min-w-0 flex-col gap-1">
+    <span class="di-label block break-words text-ink">Strompreise Industrie 2025 Solothurn</span>
+  </span>
+</a>
+
+                                      </div>
+                </div>
+</div>
+                      </div>
+        </div>
+          </div>
+  </section>
+</div>
+              <div><section class="di-itl di-section">
+        <div class="di-container mb-[45px] md:mb-[60px]">
+      <div class="max-w-[600px]">
+                                              </div>
+    </div>
+  
+  <div class="mx-auto max-w-[1224px] bg-[color:var(--color-surface-muted)] md:grid md:grid-cols-[392px_1fr] md:items-start md:bg-[linear-gradient(90deg,#ffffff_0%,#ffffff_25%,var(--color-surface-muted)_25%,var(--color-surface-muted)_100%)]" data-gallery>
+
+        <figure class="relative z-10 m-0 bg-[linear-gradient(180deg,#ffffff_0%,#ffffff_50%,var(--color-surface-muted)_50%,var(--color-surface-muted)_100%)] px-[18px] pt-10 sm:px-6 md:bg-none md:px-0 md:pt-[60px]">
+      <div class="di-itl__media" data-gallery-item>
+            <div>
+            <div>    <img loading="lazy" srcset="/sites/default/files/styles/scale_width_480/public/2026-10/2608_Strompreise_2027_Energieeinspeisung_DEF%20%282%29.jpg.webp?itok=TqNs8M-t 480w, /sites/default/files/styles/scale_width_720/public/2026-10/2608_Strompreise_2027_Energieeinspeisung_DEF%20%282%29.jpg.webp?itok=gJ_z0QrI 720w, /sites/default/files/styles/scale_width_960/public/2026-10/2608_Strompreise_2027_Energieeinspeisung_DEF%20%282%29.jpg.webp?itok=Zg5WxoKH 960w, /sites/default/files/styles/scale_width_1280/public/2026-10/2608_Strompreise_2027_Energieeinspeisung_DEF%20%282%29.jpg.webp?itok=eIwHJbz8 1280w, /sites/default/files/styles/scale_width_1920/public/2026-10/2608_Strompreise_2027_Energieeinspeisung_DEF%20%282%29.jpg.webp?itok=4JWTzqta 1754w" sizes="(min-width: 768px) 750px, 100vw" width="960" height="679" src="/sites/default/files/styles/scale_width_960/public/2026-10/2608_Strompreise_2027_Energieeinspeisung_DEF%20%282%29.jpg.webp?itok=Zg5WxoKH" alt="Bild der Vergütung Energieeinspeisung 2027" />
+
+
+</div>
+      
+ </div>
+      </div>
+              <figcaption class="mt-1 flex items-start justify-between gap-[9px] pb-3 md:gap-3 md:pb-4">
+                    <button type="button" class="di-itl__zoom ml-auto" data-gallery-trigger aria-label="Vergrössern">
+            <i class="ri-zoom-in-line" aria-hidden="true"></i>
+          </button>
+        </figcaption>
+          </figure>
+
+        <div class="bg-[color:var(--color-surface-muted)] px-[18px] pb-[30px] pt-[30px] sm:px-6 md:bg-transparent md:px-0 md:py-[60px] md:pl-20 md:pr-8 lg:pl-24 lg:pr-12">
+      <div class="flex flex-col gap-[27px] md:gap-9">
+                  <div class="flex flex-col">
+            <h2 class="di-itl__h2 di-h2 pb-[14px] md:pb-[18px]">Vergütung für die Energieeinspeisung</h2>                      </div>
+                <div class="flex flex-col gap-[27px] md:gap-9"><div class="flex flex-col gap-3 md:gap-4">
+    <a class="di-download-item flex items-start gap-[6px] bg-surface p-[9px] no-underline md:gap-2 md:p-3"
+   href="https://www.regioenergie.ch/sites/default/files/2026-10/2608_Strompreise_2027_Energieeinspeisung_WEB.pdf" download>
+  <i class="ri-file-download-line shrink-0 text-[32px] leading-none text-brand md:text-[36px]" aria-hidden="true"></i>
+  <span class="flex min-w-0 flex-col gap-1">
+    <span class="di-label block break-words text-ink">Vergütung für die Energieeinspeisung 2027</span>
+  </span>
+</a>
+</div>
+</div>              </div>
+    </div>
+
+        <div class="di-lightbox" data-lightbox hidden>
+      <div class="di-lightbox__backdrop" data-lightbox-close></div>
+      <div class="di-lightbox__dialog" role="dialog" aria-modal="true" aria-label="Bild">
+        <button type="button" class="di-lightbox__btn di-lightbox__close" data-lightbox-close aria-label="Schliessen">
+          <i class="ri-close-line" aria-hidden="true"></i>
+        </button>
+        <button type="button" class="di-lightbox__btn di-lightbox__prev" data-lightbox-prev aria-label="Vorheriges Bild">
+          <i class="ri-arrow-left-s-line" aria-hidden="true"></i>
+        </button>
+        <figure class="di-lightbox__figure">
+          <img class="di-lightbox__img" data-lightbox-img src="" alt="" />
+          <figcaption class="di-lightbox__caption" data-lightbox-caption hidden></figcaption>
+        </figure>
+        <button type="button" class="di-lightbox__btn di-lightbox__next" data-lightbox-next aria-label="Nächstes Bild">
+          <i class="ri-arrow-right-s-line" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+
+  </div>
+</section>
+</div>
+              <div>  <section class="di-section">
+    <div class="di-container flex flex-col items-center gap-[var(--Mobile-15xl,60px)] md:gap-[var(--Desktop-25xl,120px)]">
+      
+              <div class="flex w-full flex-col items-center gap-10 md:gap-[var(--Desktop-10xl,60px)]">
+          <h2 class="di-title max-w-[600px] text-center">Tarife Energieeinspeisung</h2>
+          <div class="w-full max-w-[1016px]">
+                          <div class="di-accordion" data-accordion-item>
+  <h3 class="di-accordion__heading">
+    <button type="button" class="di-accordion__trigger" data-accordion-trigger aria-expanded="true">
+      <span class="di-accordion__index di-h6">[01]</span>      <span class="di-accordion__title di-h6">Energieeinspeisung</span>
+      <span class="di-accordion__toggle" aria-hidden="true"><i class="ri-arrow-down-s-line"></i></span>
+    </button>
+  </h3>
+  <div class="di-accordion__panel di-prose" data-accordion-panel >                  <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                                          <a class="di-download-item flex items-start gap-[6px] bg-surface p-[9px] no-underline md:gap-2 md:p-3"
+   href="https://www.regioenergie.ch/sites/default/files/2026-10/2608_Strompreise_2027_Energieeinspeisung_WEB.pdf" download>
+  <i class="ri-file-download-line shrink-0 text-[32px] leading-none text-brand md:text-[36px]" aria-hidden="true"></i>
+  <span class="flex min-w-0 flex-col gap-1">
+    <span class="di-label block break-words text-ink">Vergütung für die Energieeinspeisung 2027</span>
+  </span>
+</a>
+
+                                          <a class="di-download-item flex items-start gap-[6px] bg-surface p-[9px] no-underline md:gap-2 md:p-3"
+   href="https://www.regioenergie.ch/sites/default/files/2026-10/2512_Strompreise_2026_Energieeinspeisung_DEF_Web%20%282%29.pdf" download>
+  <i class="ri-file-download-line shrink-0 text-[32px] leading-none text-brand md:text-[36px]" aria-hidden="true"></i>
+  <span class="flex min-w-0 flex-col gap-1">
+    <span class="di-label block break-words text-ink">Vergütung für die Energieeinspeisung 2026</span>
+  </span>
+</a>
+
+                                          <a class="di-download-item flex items-start gap-[6px] bg-surface p-[9px] no-underline md:gap-2 md:p-3"
+   href="https://www.regioenergie.ch/sites/default/files/2026-10/1_Allg_2025_Energieeinspeisung_DEF_Web-neu-2%20%281%29%20%281%29%20%2812%29.pdf" download>
+  <i class="ri-file-download-line shrink-0 text-[32px] leading-none text-brand md:text-[36px]" aria-hidden="true"></i>
+  <span class="flex min-w-0 flex-col gap-1">
+    <span class="di-label block break-words text-ink">Vergütung für die Energieeinspeisung 2025</span>
+  </span>
+</a>
+
+                                      </div>
+                </div>
+</div>
+                      </div>
+        </div>
+          </div>
+  </section>
+</div>
+              <div id="strompreisrechner" class="di-section-anchor"><section class="di-calc">
+  <div class="di-container flex flex-col items-center gap-10 md:gap-[60px]">
+    <div class="flex flex-col items-center text-center">
+                      <h2 class="font-heading text-3xl font-medium leading-[1.1] tracking-tight text-ink md:text-h1">Strompreisrechner</h2>
+              <p class="mt-6 max-w-[600px] leading-normal text-body">Berechnen Sie Ihre Stromkosten und wählen das für Sie passende Produkt. </p>
+  </div>
+    <div class="di-calc__content">
+      <div class="di-calc__steps">
+        <h3 class="di-calc__steps-title">So funktioniert der Rechner:</h3>        <div class="di-calc__steps-list">  <article class="di-calc-step">
+  <div class="di-calc-step__media">
+            <div>
+            <div>  <img loading="lazy" src="/sites/default/files/styles/card/public/2026-11/Haus%2C%20Clipboard%20und%20gelber%20Blitz-1.png.webp?itok=SII7swoM" width="960" height="720" alt="Haus, Clipboard und gelber Blitz" />
+
+
+</div>
+      
+ </div>
+      </div>
+  <div class="di-calc-step__body">
+    <h3 class="di-calc-step__title">1. Verbrauch eingeben</h3>    <p class="di-calc-step__text"><p><span style="-webkit-text-stroke-width:0px;background-color:rgb(255, 255, 255);color:rgb(51, 48, 42);display:inline !important;float:none;font-family:arial, helvetica, sans-serif;font-size:16px;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:300;letter-spacing:normal;orphans:2;text-align:start;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;">Füllen Sie das Formular mit Angaben zu Ihrem Stromverbrauch aus.&nbsp;</span></p></p>  </div>
+</article>
+  <article class="di-calc-step">
+  <div class="di-calc-step__media">
+            <div>
+            <div>  <img loading="lazy" src="/sites/default/files/styles/card/public/2026-11/Drei%20Karten%20mit%20Blitz%2C%20Sonne%20und%20Tropfen-2.png.webp?itok=zogRPc38" width="960" height="720" alt="Drei Karten mit Blitz, Sonne und Tropfen-2" />
+
+
+</div>
+      
+ </div>
+      </div>
+  <div class="di-calc-step__body">
+    <h3 class="di-calc-step__title">2. Stromprodukte vergleichen</h3>    <p class="di-calc-step__text"><p><span style="-webkit-text-stroke-width:0px;background-color:rgb(255, 255, 255);color:rgb(51, 48, 42);display:inline !important;float:none;font-family:arial, helvetica, sans-serif;font-size:16px;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:300;letter-spacing:normal;orphans:2;text-align:start;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;">Die Preise unserer verschiedenen Stromprodukte werden angezeigt. So können Sie Ihr passendes Produkt auswählen.&nbsp;</span></p></p>  </div>
+</article>
+  <article class="di-calc-step">
+  <div class="di-calc-step__media">
+            <div>
+            <div>  <img loading="lazy" src="/sites/default/files/styles/card/public/2026-11/Bestellung%20mit%20gelbem%20Haken.png.webp?itok=bVhDneFT" width="960" height="720" alt="Bestellung mit gelbem Haken" />
+
+
+</div>
+      
+ </div>
+      </div>
+  <div class="di-calc-step__body">
+    <h3 class="di-calc-step__title">3. Bestellung</h3>    <p class="di-calc-step__text"><p><span style="-webkit-text-stroke-width:0px;background-color:rgb(255, 255, 255);color:rgb(51, 48, 42);display:inline !important;float:none;font-family:arial, helvetica, sans-serif;font-size:16px;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:300;letter-spacing:normal;orphans:2;text-align:start;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;">Falls Sie Ihr Stromprodukt wechseln möchten, können Sie die Bestellung gleich absenden oder den Wechsel im Online-Kundenportal vornehmen.&nbsp;</span></p></p>  </div>
+</article>
+</div>
+      </div>
+      <div class="di-calc__promo">  <div class="di-calc-promo">
+  <div class="di-calc-promo__media">
+            <div>
+            <div>  <img loading="lazy" src="/sites/default/files/styles/card/public/2026-11/Web_Icons-Rechner_240x170px-01.png.webp?itok=Q-OyLRcV" width="241" height="170" alt="Stromrechner" />
+
+
+</div>
+      
+ </div>
+      </div>
+  <div class="di-calc-promo__body">
+    <h3 class="di-calc-promo__title">Strompreisrechner </h3>    <p class="di-calc-promo__text"><p>für Haushalte und Kleingewerbe</p></p>    <div class="di-calc-promo__cta"><a class="di-button di-button--primary"
+   href="https://www.regioenergie.ch/stromrechner"
+      >
+  <i class="ri-arrow-right-line" aria-hidden="true"></i>  <span>Hier geht's zum Rechner</span>  </a>
+</div>  </div>
+</div>
+</div>
+    </div>
+  </div>
+</section>
+</div>
+              <div id="antrag-stromanschluss" class="di-section-anchor"><section class="di-itl di-section">
+        <div class="di-container mb-[45px] md:mb-[60px]">
+      <div class="max-w-[600px]">
+                        <h2 class="di-itl__h1 di-h1">Antragsformulare Stromanschluss</h2>                <p class="di-itl__intro di-body">Möchten Sie einen Antrag für einen Stromanschluss stellen? Füllen Sie bitte das entsprechende Formular Ihrer Gemeinde aus. Bei Fragen helfen wir Ihnen gerne weiter. </p>      </div>
+    </div>
+  
+  <div class="mx-auto max-w-[1224px] bg-[color:var(--color-surface-muted)] md:grid md:grid-cols-[392px_1fr] md:items-start md:bg-[linear-gradient(90deg,#ffffff_0%,#ffffff_25%,var(--color-surface-muted)_25%,var(--color-surface-muted)_100%)]" data-gallery>
+
+        <figure class="relative z-10 m-0 bg-[linear-gradient(180deg,#ffffff_0%,#ffffff_50%,var(--color-surface-muted)_50%,var(--color-surface-muted)_100%)] px-[18px] pt-10 sm:px-6 md:bg-none md:px-0 md:pt-[60px]">
+      <div class="di-itl__media" data-gallery-item>
+            <div>
+            <div>    <img loading="lazy" srcset="/sites/default/files/styles/scale_width_480/public/2026-11/MZ9_3000.jpg.webp?itok=LLHO7pP1 480w, /sites/default/files/styles/scale_width_720/public/2026-11/MZ9_3000.jpg.webp?itok=fhtn9Kf3 720w, /sites/default/files/styles/scale_width_960/public/2026-11/MZ9_3000.jpg.webp?itok=BSMBY812 960w, /sites/default/files/styles/scale_width_1280/public/2026-11/MZ9_3000.jpg.webp?itok=fSVwoj7w 1280w, /sites/default/files/styles/scale_width_1920/public/2026-11/MZ9_3000.jpg.webp?itok=2rtw22V9 1920w" sizes="(min-width: 768px) 750px, 100vw" width="960" height="640" src="/sites/default/files/styles/scale_width_960/public/2026-11/MZ9_3000.jpg.webp?itok=BSMBY812" alt="Anschluss" />
+
+
+</div>
+      
+ </div>
+      </div>
+              <figcaption class="mt-1 flex items-start justify-between gap-[9px] pb-3 md:gap-3 md:pb-4">
+                    <button type="button" class="di-itl__zoom ml-auto" data-gallery-trigger aria-label="Vergrössern">
+            <i class="ri-zoom-in-line" aria-hidden="true"></i>
+          </button>
+        </figcaption>
+          </figure>
+
+        <div class="bg-[color:var(--color-surface-muted)] px-[18px] pb-[30px] pt-[30px] sm:px-6 md:bg-transparent md:px-0 md:py-[60px] md:pl-20 md:pr-8 lg:pl-24 lg:pr-12">
+      <div class="flex flex-col gap-[27px] md:gap-9">
+                  <div class="flex flex-col">
+            <h2 class="di-itl__h2 di-h2 pb-[14px] md:pb-[18px]">Anschlussgesuche der Gemeinden</h2>            <div class="di-prose">
+            <div><p>Anschlussgesuch Lommiswil: Auf Anfrage bei der Regio Energie Solothurn (<a href="javascript:linkTo_UnCryptMailto(&apos;nbjmup;jogpAsfhjpfofshjf/di&apos;)">info@regioenergie.ch</a>).</p>
+<p>Temporäre Baustromanschlüsse in den Gemeinden Solothurn, Langendorf, Leuzigen, Lüterkofen, Lüsslingen- Nennigkofen, Zuchwil und Lommiswil müssen via Elektroform beantragt werden.</p>
+</div>
+      </div>          </div>
+                <div class="flex flex-col gap-[27px] md:gap-9"><div class="flex flex-col gap-3 md:gap-4">
+    <div class="flex flex-col items-start gap-3 md:gap-4"><a class="di-itl-outline" href="https://langendorf-so.ch/services/onlineschalter"><span>Anschlussgesuch Langendorf</span><i class="ri-external-link-line di-itl-outline__icon" aria-hidden="true"></i></a><a class="di-itl-outline" href="https://www.leuzigen.ch/de/verwaltung/online-schalter/"><span>Anschlussgesuch Leuzigen</span><i class="ri-external-link-line di-itl-outline__icon" aria-hidden="true"></i></a><a class="di-itl-outline" href="https://www.lueterkofen-ichertswil.ch/dienstleistungen/22151"><span>Anschlussgesuch Lüterkofen-Ichertswil</span><i class="ri-external-link-line di-itl-outline__icon" aria-hidden="true"></i></a><a class="di-itl-outline" href="https://www.luesslingen-nennigkofen.ch/dienstleistungen/31408"><span>Anschlussgesuch Lüsslingen-Nennigkofen</span><i class="ri-external-link-line di-itl-outline__icon" aria-hidden="true"></i></a><a class="di-itl-outline" href="https://www.schnottwil.ch/online-schalter"><span>Anschlussgesuch Schnottwil</span><i class="ri-external-link-line di-itl-outline__icon" aria-hidden="true"></i></a><a class="di-itl-outline" href="https://www.subingen.ch/de/Verwaltung/Formulare-und-Publikationen"><span>Anschlussgesuch Subingen</span><i class="ri-external-link-line di-itl-outline__icon" aria-hidden="true"></i></a><a class="di-itl-outline" href="https://www.zuchwil.ch/de/verwaltung/dokumente/index.php"><span>Anschlussgesuch Zuchwil</span><i class="ri-external-link-line di-itl-outline__icon" aria-hidden="true"></i></a></div>
+</div>
+</div>              </div>
+    </div>
+
+        <div class="di-lightbox" data-lightbox hidden>
+      <div class="di-lightbox__backdrop" data-lightbox-close></div>
+      <div class="di-lightbox__dialog" role="dialog" aria-modal="true" aria-label="Bild">
+        <button type="button" class="di-lightbox__btn di-lightbox__close" data-lightbox-close aria-label="Schliessen">
+          <i class="ri-close-line" aria-hidden="true"></i>
+        </button>
+        <button type="button" class="di-lightbox__btn di-lightbox__prev" data-lightbox-prev aria-label="Vorheriges Bild">
+          <i class="ri-arrow-left-s-line" aria-hidden="true"></i>
+        </button>
+        <figure class="di-lightbox__figure">
+          <img class="di-lightbox__img" data-lightbox-img src="" alt="" />
+          <figcaption class="di-lightbox__caption" data-lightbox-caption hidden></figcaption>
+        </figure>
+        <button type="button" class="di-lightbox__btn di-lightbox__next" data-lightbox-next aria-label="Nächstes Bild">
+          <i class="ri-arrow-right-s-line" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+
+  </div>
+</section>
+</div>
+              <div><section class="di-section">
+  <div class="di-container">
+    <div class="di-contact-box relative mx-auto flex max-w-[1016px] flex-col md:block">
+            <div class="di-contact-box__band order-2 -mt-[33%] bg-brand-light pb-[18px] pt-[40%] md:order-none md:mt-0 md:min-h-[440px] md:py-[var(--Desktop-10xl,60px)] md:pl-[var(--Desktop-10xl,60px)]">
+        <div class="flex flex-col gap-[var(--Desktop-lg,20px)]">
+                      <h2 class="font-heading text-3xl font-medium leading-[1.1] tracking-tight text-ink md:text-h2">Haben Sie Fragen?</h2>
+                    <p class="text-base leading-6 text-body">Wir sind gerne für Sie da. </p>          
+                      <div class="mt-4 flex flex-col items-start gap-3">
+                              <div>
+                  <h4 class="di-doc-heading">Kundencenter</h4>                                  </div>
+                                            <a class="di-contact-btn" href="mailto:kundencenter@regioenergie.ch">
+                  <i class="ri-mail-line" aria-hidden="true"></i>kundencenter@regioenergie.ch
+                </a>
+                                            <a class="di-contact-btn" href="tel:0326269000">
+                  <i class="ri-phone-line" aria-hidden="true"></i>032 626 90 00
+                </a>
+                                        </div>
+                  </div>
+      </div>
+
+            <div class="di-contact-box__photo relative z-10 order-1 mx-[18px] md:absolute md:right-0 md:top-1/2 md:z-auto md:mx-0 md:-translate-y-1/2 [&_img]:aspect-[4/3] [&_img]:w-full [&_img]:object-cover">
+        
+            <div>
+            <div>    <img loading="lazy" srcset="/sites/default/files/styles/scale_width_480/public/2026-10/MZ9_3490.jpg.webp?itok=8RdTRlzZ 480w, /sites/default/files/styles/scale_width_720/public/2026-10/MZ9_3490.jpg.webp?itok=ENakPAta 720w, /sites/default/files/styles/scale_width_960/public/2026-10/MZ9_3490.jpg.webp?itok=uRNs7uBd 960w, /sites/default/files/styles/scale_width_1280/public/2026-10/MZ9_3490.jpg.webp?itok=54m5qagr 1280w, /sites/default/files/styles/scale_width_1920/public/2026-10/MZ9_3490.jpg.webp?itok=PLYEV8lO 1920w" sizes="(min-width: 768px) 750px, 100vw" width="960" height="640" src="/sites/default/files/styles/scale_width_960/public/2026-10/MZ9_3490.jpg.webp?itok=uRNs7uBd" alt="Kundencenter Kontakt" />
+
+
+</div>
+      
+ </div>
+            </div>
+    </div>
+  </div>
+</section>
+</div>
+              <div><section class="di-section">
+  <div class="di-container flex flex-col items-center gap-10 md:gap-[60px]">
+    <h2 class="di-title max-w-[600px] text-center">Häufig gestellte Fragen</h2>    <div class="w-full max-w-[608px]">
+                <div class="di-accordion" data-accordion-item>
+  <h3 class="di-accordion__heading">
+    <button type="button" class="di-accordion__trigger" data-accordion-trigger aria-expanded="false">
+      <span class="di-accordion__index di-h6">[01]</span>      <span class="di-accordion__title di-h6">Welches Stromprodukt erhalte ich als Neukundin/Neukunde?</span>
+      <span class="di-accordion__toggle" aria-hidden="true"><i class="ri-arrow-down-s-line"></i></span>
+    </button>
+  </h3>
+  <div class="di-accordion__panel di-prose" data-accordion-panel hidden>
+            <div><p>Wenn Sie keine andere Wahl treffen, liefern wir Ihnen unser Standardstromprodukt «so regional».Dieses enthält Strom, der in Solothurn und Umgebung produziert wird.&nbsp;</p>
+</div>
+      </div>
+</div>
+          <div class="di-accordion" data-accordion-item>
+  <h3 class="di-accordion__heading">
+    <button type="button" class="di-accordion__trigger" data-accordion-trigger aria-expanded="false">
+      <span class="di-accordion__index di-h6">[02]</span>      <span class="di-accordion__title di-h6">Wann und wie kann ich als Neukundin/Neukunde mein Stromprodukt ändern?</span>
+      <span class="di-accordion__toggle" aria-hidden="true"><i class="ri-arrow-down-s-line"></i></span>
+    </button>
+  </h3>
+  <div class="di-accordion__panel di-prose" data-accordion-panel hidden>
+            <div><p>Als Neukundin oder Neukunde haben Sie nach der Meldung des Umzugs bei der Regio Energie Solothurn 14 Tage Zeit, Ihr Stromprodukt zu wählen. Ohne Bericht Ihrerseits erhalten Sie automatisch das Standardprodukt «so regional» geliefert. Ein Wechsel ist entweder per E-Mail oder über das Online-Kundenportal möglich.&nbsp;</p>
+</div>
+      </div>
+</div>
+          <div class="di-accordion" data-accordion-item>
+  <h3 class="di-accordion__heading">
+    <button type="button" class="di-accordion__trigger" data-accordion-trigger aria-expanded="false">
+      <span class="di-accordion__index di-h6">[03]</span>      <span class="di-accordion__title di-h6">Wie und wann kann ich als bestehende Kundin/bestehender Kunde mein Stromprodukt ändern?</span>
+      <span class="di-accordion__toggle" aria-hidden="true"><i class="ri-arrow-down-s-line"></i></span>
+    </button>
+  </h3>
+  <div class="di-accordion__panel di-prose" data-accordion-panel hidden>
+            <div><p>Als bestehender Kunde/bestehende Kundin Sind Sie eine bestehende Kundin oder ein bestehender Kunde, können Sie Ihr Stromprodukt einmal jährlich per 1. Januar oder per Ende einer Abrechnungsperiode wechseln. Ein Wechsel ist entweder per E-Mail oder über das Online-Kundenportal möglich.</p>
+</div>
+      </div>
+</div>
+          <div class="di-accordion" data-accordion-item>
+  <h3 class="di-accordion__heading">
+    <button type="button" class="di-accordion__trigger" data-accordion-trigger aria-expanded="false">
+      <span class="di-accordion__index di-h6">[04]</span>      <span class="di-accordion__title di-h6">Wo finde ich mein aktuelles Stromprodukt?</span>
+      <span class="di-accordion__toggle" aria-hidden="true"><i class="ri-arrow-down-s-line"></i></span>
+    </button>
+  </h3>
+  <div class="di-accordion__panel di-prose" data-accordion-panel hidden>
+            <div><p>Sie haben folgende Möglichkeiten, Ihr aktuelles Stromprodukt einzusehen:&nbsp;</p>
+<ul>
+<li data-list-item-id="e871a14e37a686be3af77219f68958247">Auf Ihrer Stromrechnung</li>
+<li data-list-item-id="e5760d5467e813ae33974edcd09c6d498">im Online-Kundenportal</li>
+</ul>
+</div>
+      </div>
+</div>
+          <div class="di-accordion" data-accordion-item>
+  <h3 class="di-accordion__heading">
+    <button type="button" class="di-accordion__trigger" data-accordion-trigger aria-expanded="false">
+      <span class="di-accordion__index di-h6">[05]</span>      <span class="di-accordion__title di-h6">Wie häufig ändern die Strompreise?</span>
+      <span class="di-accordion__toggle" aria-hidden="true"><i class="ri-arrow-down-s-line"></i></span>
+    </button>
+  </h3>
+  <div class="di-accordion__panel di-prose" data-accordion-panel hidden>
+            <div><p>Die Strompreise sind jeweils für ein Jahr gültig. Gemäss Vorgabe der Eidgenössischen Elektrizitätskommission (ElCom) werden die Strompreise jeweils am 31. August für das Folgejahr publiziert.</p>
+</div>
+      </div>
+</div>
+                    <div class="di-faq-section__more">
+          <a class="di-button di-button--primary  di-button--lg    di-button--square"
+   href="/faq"
+      >
+    <span>Alle ansehen</span>  <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
+
+        </div>
+          </div>
+  </div>
+</section>
+</div>
+          </div>
+  
+</article>
+
+  </div>
+
+  </div>
+
+      </div>
+          </div>
+  </main>
+
+  <footer class="di-footer" role="contentinfo">
+
+  <div class="di-bar">
+    <div class="di-footer__main">
+
+                    <div class="di-footer__col">
+        <h2 class="di-footer__col-title">Schnellzugriff</h2>              <a class="di-footer__link" href="/umzug-melden">Umzug melden</a>
+      <a class="di-footer__link" href="/rechnung-erklaert">Rechnung prüfen</a>
+      <a class="di-footer__link" href="/zahlungsmethoden">Zahlungsmethoden</a>
+      <a class="di-footer__link" href="https://www.regioenergie.ch/faq">FAQ</a>
+      <a class="di-footer__link" href="/kontakt">Kontakt</a>
+  
+      </div>
+                <div class="di-footer__col">
+        <h2 class="di-footer__col-title">Regio Energie Solothurn</h2>              <a class="di-footer__link" href="/ueber-uns">Über uns</a>
+      <a class="di-footer__link" href="/arbeiten-bei-uns">Arbeiten und Ausbildung bei uns</a>
+      <a class="di-footer__link" href="/engagement">Unser Engagement</a>
+      <a class="di-footer__link" href="/partnerunternehmen">Partnerunternehmen</a>
+  
+      </div>
+      
+
+
+
+      <div class="di-footer__contact">
+                  <div class="di-footer__contact-icon" aria-hidden="true">
+            <img class="di-footer__contact-img" src="/themes/custom/regio/images/pikettdienst.svg" alt="" />
+          </div>
+                <div>
+          <h2 class="di-footer__contact-title">Pikettdienst 24/7</h2>          <p class="di-footer__contact-text">Im Falle einer Störung in der Versorgung</p>                      <div class="di-footer__numbers">
+                                                <div class="di-footer__number-row">
+                    <span>Elektrizität</span>
+                    <a class="di-footer__link" href="tel:0326224761">032 622 47 61</a>
+                  </div>
+                                                                <div class="di-footer__number-row">
+                    <span>Gas / Wärme / Wasser</span>
+                    <a class="di-footer__link" href="tel:0326223731">032 622 37 31</a>
+                  </div>
+                                          </div>
+                  </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="di-footer__bottom-wrap">
+    <div class="di-bar">
+      <div class="di-footer__bottom">
+        <a href="/" rel="home" aria-label="Regio Energie Solothurn">
+                      <img class="di-footer__bottom-logo" src="/themes/custom/regio/images/regio-logo.svg" alt="Regio Energie Solothurn" />
+                  </a>
+
+                  <nav class="di-footer__legal" aria-label="Legal">
+                          <a href="/datenschutz">Datenschutz</a>                          <a href="/impressum">Impressum</a>                      </nav>
+        
+        <p class="di-footer__copyright">© Copyright 2026 - Regio Energie Solothurn</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="di-footer__accent" aria-hidden="true"></div>
+</footer>
+
+</div>
+
+  </div>
+
+    
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"node\/17","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"de"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"data":{"extlink":{"extTarget":true,"extTargetAppendNewWindowDisplay":false,"extTargetAppendNewWindowLabel":"(\u00f6ffnet in einem neuen Fenster)","extTargetNoOverride":false,"extNofollow":false,"extTitleNoOverride":false,"extNoreferrer":true,"extFollowNoOverride":false,"extClass":"0","extLabel":"(Link ist extern)","extImgClass":false,"extSubdomains":false,"extExclude":"","extInclude":"","extCssExclude":"","extCssInclude":"","extCssExplicit":"","extAlert":false,"extAlertText":"Dieser Link f\u00fchrt Sie zu einer externen Website. Wir sind nicht f\u00fcr deren Inhalte verantwortlich.","extHideIcons":false,"mailtoClass":"0","telClass":"0","mailtoLabel":"(Link sendet E-Mail)","telLabel":"(Link ist eine Telefonnummer)","extUseFontAwesome":false,"extIconPlacement":"append","extPreventOrphan":true,"extPreventOrphanTextLike":true,"extFaLinkClasses":"fa fa-external-link","extFaMailtoClasses":"fa fa-envelope-o","extUseIcon":false,"extLinkIcon":"","extMailIcon":"","extTelIcon":"","extAdditionalLinkClasses":"","extAdditionalMailtoClasses":"","extAdditionalTelClasses":"","extFaTelClasses":"fa fa-phone","allowedDomains":[],"extExcludeNoreferrer":""}},"user":{"uid":0,"permissionsHash":"ac7a637a618f13dd045c687badaf2c8f9cf855a8f35a31df0a998c293d851261"}}</script>
+<script src="/core/assets/vendor/once/once.min.js?v=1.0.1"></script>
+<script src="/sites/default/files/languages/de_8CjA1U62p4KUNBnPInpNAke59eVwpZZI4k47vUi3PdE.js?tq1vwa"></script>
+<script src="/core/misc/drupalSettingsLoader.js?v=11.3.8"></script>
+<script src="/core/misc/drupal.js?v=11.3.8"></script>
+<script src="/core/misc/drupal.init.js?v=11.3.8"></script>
+<script src="/core/../themes/custom/regio/components/elements/ki-chat/ki-chat.js?tq1vwa"></script>
+<script src="/modules/contrib/extlink/js/extlink.js?tq1vwa"></script>
+<script src="/themes/custom/regio/js/regio.js?tq1vwa"></script>
+
+  </body>
+</html>
