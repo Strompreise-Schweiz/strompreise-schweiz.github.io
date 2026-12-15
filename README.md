@@ -52,7 +52,7 @@ See [`docs/decisions.md`](https://github.com/Strompreise-Schweiz/tariff-core/blo
 | Details of the utility | `utilities/<slug>/data/supplier.json` and logo | a person |
 | Utilities with their own repo | `repositories.json` | a person |
 
-`customerGroups` in the yearly file says which tariffs belong together: `standard` is the basic supply of
+`products` in the yearly file says which tariffs belong together: `standard` is the basic supply of
 a household, with electricity, grid, metering and regional fees. Only ids, nothing is summed.
 
 The workflow "Update tariffs" downloads the yearly files weekly and after each change to `curation/`
