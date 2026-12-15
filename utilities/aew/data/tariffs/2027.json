@@ -16,7 +16,7 @@
       {
         "name": "tariffs-2026-2027",
         "url": "https://www.aew.ch/json-2027",
-        "sha256": "084ab97a8bc4e3dfe6bdc28856ca590c5dab9fbc19391d5920393b4d7f6a0d0a"
+        "sha256": "83cebe489858de7c461c206d291c7ce7750284f89fc8a006d6b2dbc89e0dbb7d"
       }
     ],
     "repairs": [
@@ -2148,6 +2148,235 @@
         }
       },
       "id": "metering-aew-power-dynamic-tarif-messung-wandlermessung"
+    },
+    {
+      "customerVoltageLevel": 3,
+      "tariffName": "AEW Netz n3 - Tarif NN",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Netznutzungsentgelt für Ausspeisung in Hochspannung für Endverbraucher ab Übergabestelle",
+      "prices": {
+        "base": {
+          "price": 4422,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.0055,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 6.4,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.008,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-aew-netz-n3-tarif-nn-ne3"
+    },
+    {
+      "tariffName": "AEW Netz n3 - Tarif Abgaben",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "Die Konzessionsabgabe an die Standortgemeinde, in der Regel 5,5 % des AEW Umsatzes für die Netznutzung, jedoch maximal CHF 60 000.00 pro Werkareal und Kalenderjahr",
+      "customerType": "Netznutzungsentgelt für Ausspeisung in Hochspannung für Endverbraucher ab Übergabestelle",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 19,
+            "municipalityName": "Aargau",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ],
+        "cantonalTaxes": [
+          {
+            "cantonName": "AG",
+            "cantonBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "cantonEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "cantonComment": "AEW Versorgungsgebiet"
+          }
+        ]
+      },
+      "id": "regional-fees-aew-netz-n3-tarif-abgaben"
+    },
+    {
+      "customerVoltageLevel": 5,
+      "tariffName": "AEW Netz n5 Profil A - Tarif NN",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Netznutzungsentgelt für Ausspeisung in Mittelspannung für Endverbraucher ab Übergabestelle. Das Produkt deckt zwei unterschiedliche Benutzungsprofile ab. Das Profil A richtet sich an Endverbraucher mit einer verhältnismässig hohen Leistung bei eher geringem Energieverbrauch. ",
+      "prices": {
+        "base": {
+          "price": 95,
+          "priceUnit": "CHF/M"
+        },
+        "energy": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.03,
+            "priceUnit": "CHF/kWh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "power": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 4.1,
+            "priceUnit": "CHF/kW/M",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "reactivePower": [
+          {
+            "from": "00:00",
+            "to": "00:00",
+            "price": 0.018,
+            "priceUnit": "CHF/kVarh",
+            "months": [],
+            "weekdays": []
+          }
+        ],
+        "refundStorage": {
+          "price": 0,
+          "priceUnit": "CHF/kWh"
+        }
+      },
+      "id": "grid-aew-netz-n5-profil-a-tarif-nn-ne5"
+    },
+    {
+      "tariffName": "AEW Netz n5 Profil A - Tarif Abgaben",
+      "tariffType": "regional_fees",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "Die Konzessionsabgabe an die Standortgemeinde, in der Regel 5,5 % des AEW Umsatzes für die Netznutzung, jedoch maximal CHF 60 000.00 pro Werkareal und Kalenderjahr",
+      "customerType": "Netznutzungsentgelt für Ausspeisung in Hochspannung für Endverbraucher ab Übergabestelle",
+      "prices": {
+        "municipalityTaxes": [
+          {
+            "municipalityNumber": 19,
+            "municipalityName": "Aargau",
+            "municipalityBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "municipalityEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "municipalityComment": ""
+          }
+        ],
+        "cantonalTaxes": [
+          {
+            "cantonName": "AG",
+            "cantonBase": {
+              "price": 0,
+              "priceUnit": "CHF/M"
+            },
+            "cantonEnergy": [
+              {
+                "from": "00:00",
+                "to": "00:00",
+                "price": 0,
+                "priceUnit": "CHF/kWh",
+                "months": [],
+                "weekdays": []
+              }
+            ],
+            "cantonComment": "AEW Versorgungsgebiet"
+          }
+        ]
+      },
+      "id": "regional-fees-aew-netz-n5-profil-a-tarif-abgaben"
+    },
+    {
+      "tariffName": "AEW Netz n5 - Messtarif",
+      "tariffType": "metering",
+      "standardBasegroup": false,
+      "tariffForm": "constant",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "",
+      "customerType": "Netznutzungsentgelt für Ausspeisung in Mittelspannung für Endverbraucher ab Übergabestelle. Das Produkt deckt zwei unterschiedliche Benutzungsprofile ab. Das Profil A richtet sich an Endverbraucher mit einer verhältnismässig hohen Leistung bei eher geringem Energieverbrauch. ",
+      "prices": {
+        "base": {
+          "price": 30,
+          "priceUnit": "CHF/M"
+        }
+      },
+      "id": "metering-aew-netz-n5-messtarif"
     }
   ],
   "products": [
